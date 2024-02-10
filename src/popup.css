@@ -7,3 +7,17 @@
     text-align: center;
     font-size: medium;
 }
+
+input {
+    cursor: pointer;
+}
+
+.user-name {
+    color: grey;
+    cursor: pointer;
+}
+
+.user-name_highlighted {
+    color: black;
+    font-weight: 700;
+}
