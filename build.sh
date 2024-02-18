@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-version='0_2'
+version='0_3'
 builddir='builds'
 name=filter-branches_${version}
 

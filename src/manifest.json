@@ -1,6 +1,6 @@
 {
   "name": "FilterBranches",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Filter branches by username on BitBucket",
   "permissions": ["tabs", "activeTab", "storage", "http://*/", "https://*/"],
   "content_security_policy": "script-src 'self' https://ssl.google-analytics.com; object-src 'self'",
