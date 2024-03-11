@@ -1,24 +1,23 @@
 chrome.runtime.onMessage.addListener(listener);
-chrome.runtime.onInstalled.addListener(function() {
-  loadContentScript();
+chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
+  if (changeInfo.status === 'complete') {
+    loadContentScript(tabId);
+  }
 });
-
-chrome.runtime.onStartup.addListener(chromeStartListener);
 
 function listener(message) {
   chrome.tabs.sendMessage(message.tabId, message.title);
 }
 
-function chromeStartListener() {
-  chrome.storage.sync.remove("tabs");
-}
-
-function loadContentScript() {
-  chrome.tabs.query({}, function(tabs) {
-    tabs.forEach(tab => {
-      if(tab.url.startsWith("http://") || tab.url.startsWith("https://")) {
-        chrome.tabs.executeScript(tab.id, {file: './content.js'});
-      }
-    })
-  })
+function loadContentScript(tabId) {
+  chrome.scripting.executeScript({
+    target: { tabId: tabId },
+    files: ['content.js']
+  }, () => {
+    if (chrome.runtime.lastError) {
+      console.error(`ERROR ${chrome.runtime.lastError.message}`);
+    } else {
+      console.log('Content script successfully injected');
+    }
+  });
 }

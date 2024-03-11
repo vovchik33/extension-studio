@@ -1,15 +1,36 @@
-#acho {
-    display: block;
-    margin: auto;
-}
-
-#dialog-box {
-    text-align: center;
-    font-size: medium;
+html {
+    width: 17em;
+    height: fit-content;
+    max-height: 200%;
 }
 
 input {
     cursor: pointer;
+    margin: 0.25em;
+}
+
+#dialog-box {
+    display: flex;
+    text-align: center;
+    font-size: medium;
+    white-space: nowrap;
+}
+
+#search-box {
+    display: flex;
+    text-align: center;
+    font-size: medium;
+    white-space: nowrap;
+}
+
+#search-text {
+    flex-grow: 1;
+    margin: 0.25em;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
 }
 
 .user-name {
@@ -20,4 +41,34 @@ input {
 .user-name_highlighted {
     color: black;
     font-weight: 700;
+}
+
+.pr {
+    padding: 0.1em 0.25em;
+    font-weight: 700;
+    border-radius: 0.25em;
+ }
+
+.pr-count {
+    color: black;
+}
+
+.pr-open {
+    color: #0747a6;
+    background-color: #deebff;
+}
+
+.pr-merged {
+    color: #064;
+    background-color: #e3fcef;
+}
+
+.pr-declined {
+    color: #bf2600;
+    background-color: #ffebe6;
+}
+
+.pr-unknown {
+    color: #7e7e7e;
+    background-color: #e8e8e8;
 }
