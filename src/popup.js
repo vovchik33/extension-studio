@@ -64,7 +64,7 @@ function listener(msg) {
                 foundUser.merged++;
             }
             if (user.pullrequest === "unknown") {
-                foundUser.unknown++;
+                foundUser.unknown += user.comments;
             }
         } else {
             const prState = {
@@ -72,15 +72,19 @@ function listener(msg) {
                 open: user.pullrequest === "open" ? 1 : 0,
                 merged: user.pullrequest === "merged" ? 1 : 0,
                 declined: user.pullrequest === "declined" ? 1 : 0,
-                unknown: user.pullrequest === "unknown" ? 1 : 0,
+                unknown: user.pullrequest === "unknown" ? 1 * user.comments : 0,
             };
             acc.push({...user, ...prState});
         }
         return acc;
     }, []);
+    
+    // console.log(`COMMENT ${JSON.stringify(groupedUsers.sort((a, b) => b.count - a.count))}`);
 
     usersList.innerHTML = `<div>${
-        groupedUsers.reduce((acc, user, idx) => {
+        groupedUsers
+          .sort((a, b) => a.count - b.count)
+          .reduce((acc, user, idx) => {
             const {username} = user;
             return acc + `<div class="user-info">
                 <input type="radio" id="user${idx}" name="users" value="${username}" ${searchText.value === username ? 'checked="checked"' : ''}"/>
@@ -89,10 +93,7 @@ function listener(msg) {
                     <span> - </span>
                     <span class="pr pr-count">${user.count}</span>
                     <span>(</span>
-                    ${user.open > 0 ? `<button title="Open" class="pr pr-open">${user.open}</button>` : ``}
-                    ${user.merged > 0 ? `<button title="Merged" class="pr pr-merged">${user.merged}</button>` : ``}
-                    ${user.declined > 0 ? `<button title="Declined" class="pr pr-declined">${user.declined}</button>` : ``}
-                    ${user.unknown > 0 ? `<button title="No status" class="pr pr-unknown">${user.unknown}</button>` : ``}
+                    ${user.unknown > 0 ? `<button title="No status" class="pr pr-unknown">${(user.unknown / user.count).toFixed(1)}</button>` : ``}
                     <span>)</span>
                 </label>
             </div>`;

@@ -7,25 +7,27 @@ chrome.runtime.onMessage.addListener(function (msg) {
 
     document.title = `Filtered by ${msg.username}`;
 
-    const branchList = document.getElementById("branch-list");
+    const branchList = document.getElementsByClassName("pull-requests-table")[0];
     const rows = branchList.getElementsByTagName("tr");
 
     const allUsers = [];
 
     for (const row of rows) {
         const avatarElement = row.getElementsByClassName("user-avatar")[0];
-        const pullRequestElement = row.getElementsByClassName("pull-request-list-trigger")[0];
 
         if (!!avatarElement) {
             const username = avatarElement.getElementsByClassName("aui-avatar-inner")[0].getElementsByTagName("img")[0].getAttribute("alt");
 
-            const prState = !!pullRequestElement ? getPullRequestState(pullRequestElement) : "unknown";
+            const prState = "unknown";
+            const prCommentsCountElement = row.getElementsByClassName("count-column-value comments")[0]?.getElementsByTagName("span")[0]?.getAttribute("title") ?? "0"
+            const prComments = !!prCommentsCountElement ? parseInt(prCommentsCountElement) : 0;
 
-            console.log(`TAG ${username} ${prState}`);
+            // console.log(`TAG ${username} ${prState} ${prComments}`);
 
             allUsers.push({
                 username: username,
                 pullrequest: prState,
+                comments: prComments,
             });
         }
 
