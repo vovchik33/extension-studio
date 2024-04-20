@@ -35,21 +35,74 @@ setInterval(() => {
     chrome.tabs.query({active: true, currentWindow: true}, function(tabs) {
         chrome.runtime.sendMessage({tabId: tabs[0].id, title: { type:"search", username: searchText.value }, shouldPersist: true});
     });
-}, 2000);
+}, 4000);
 
 chrome.runtime.onMessage.addListener(listener);
 
 function listener(msg) {
-    if (msg.type !== "users") {
-        return;
+    console.log(`COMMENT ${JSON.stringify(msg)}`);
+    switch (msg.type) {
+        case "users.branches":
+            showUsersBranches(msg);
+            return;
+        case "users.pullRequests":
+            showUsersPullRequests(msg);
+            return;
     }
+}
 
+function showUsersPullRequests(msg) {
     const { users } = msg;
-
+    
     // allUserNames = [...users];
-        // .filter(
-        //     (value, index, self) => self.indexOf(value) === index
-        // );
+    // .filter(
+    //     (value, index, self) => self.indexOf(value) === index
+    // );
+    const groupedUsers = users.reduce((acc, user) => {
+        const foundUser = acc.find((u) => u.username === user.username);
+        if (foundUser) {
+            foundUser.prCount++;
+
+            if (user.pullrequest === "unknown") {
+                foundUser.prComments += user.comments;
+            }
+        } else {
+            const prState = {
+                prCount: 1,
+                prComments: user.pullrequest === "unknown" ? 1 * user.comments : 0,
+            };
+            acc.push({...user, ...prState});
+        }
+        return acc;
+    }, []);
+    
+    usersList.innerHTML = `<div>${
+      groupedUsers
+        .sort((a, b) => a.count + b.count)
+        .reduce((acc, user, idx) => {
+            const {username} = user;
+            return acc + `<div class="user-info">
+                <input type="radio" id="user${idx}" name="users" value="${username}" ${searchText.value === username ? 'checked="checked"' : ''}"/>
+                <label for="user${idx}">
+                    <span class="${username.toLowerCase().indexOf(searchText.value.toLowerCase())>=0 ? 'user-name_highlighted' : 'user-name'}">${username}</span>
+                    <span> - </span>
+                    <span class="pr pr-count">${user.prCount}</span>
+                    <span>(</span>
+                    ${user.prComments > 0 ? `<button title="No status" class="pr pr-unknown">${(user.prComments / user.prCount).toFixed(1)}</button>` : ``}
+                    <span>)</span>
+                </label>
+            </div>`;
+        }, "")
+    }</div>`;
+}
+
+function showUsersBranches(msg) {
+    const { users } = msg;
+    
+    // allUserNames = [...users];
+    // .filter(
+    //     (value, index, self) => self.indexOf(value) === index
+    // );
     const groupedUsers = users.reduce((acc, user) => {
         const foundUser = acc.find((u) => u.username === user.username);
         if (foundUser) {
@@ -64,7 +117,7 @@ function listener(msg) {
                 foundUser.merged++;
             }
             if (user.pullrequest === "unknown") {
-                foundUser.unknown += user.comments;
+                foundUser.unknown++;
             }
         } else {
             const prState = {
@@ -72,32 +125,31 @@ function listener(msg) {
                 open: user.pullrequest === "open" ? 1 : 0,
                 merged: user.pullrequest === "merged" ? 1 : 0,
                 declined: user.pullrequest === "declined" ? 1 : 0,
-                unknown: user.pullrequest === "unknown" ? 1 * user.comments : 0,
+                unknown: user.pullrequest === "unknown" ? 1 : 0,
             };
             acc.push({...user, ...prState});
         }
         return acc;
     }, []);
     
-    // console.log(`COMMENT ${JSON.stringify(groupedUsers.sort((a, b) => b.count - a.count))}`);
-
     usersList.innerHTML = `<div>${
-        groupedUsers
-          .sort((a, b) => a.count - b.count)
-          .reduce((acc, user, idx) => {
-            const {username} = user;
-            return acc + `<div class="user-info">
+      groupedUsers.reduce((acc, user, idx) => {
+          const {username} = user;
+          return acc + `<div class="user-info">
                 <input type="radio" id="user${idx}" name="users" value="${username}" ${searchText.value === username ? 'checked="checked"' : ''}"/>
                 <label for="user${idx}">
                     <span class="${username.toLowerCase().indexOf(searchText.value.toLowerCase())>=0 ? 'user-name_highlighted' : 'user-name'}">${username}</span>
                     <span> - </span>
                     <span class="pr pr-count">${user.count}</span>
                     <span>(</span>
-                    ${user.unknown > 0 ? `<button title="No status" class="pr pr-unknown">${(user.unknown / user.count).toFixed(1)}</button>` : ``}
+                    ${user.open > 0 ? `<button title="Open" class="pr pr-open">${user.open}</button>` : ``}
+                    ${user.merged > 0 ? `<button title="Merged" class="pr pr-merged">${user.merged}</button>` : ``}
+                    ${user.declined > 0 ? `<button title="Declined" class="pr pr-declined">${user.declined}</button>` : ``}
+                    ${user.unknown > 0 ? `<button title="No status" class="pr pr-unknown">${user.unknown}</button>` : ``}
                     <span>)</span>
                 </label>
             </div>`;
-        }, "")
+      }, "")
     }</div>`;
 }
 

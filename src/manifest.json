@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "FilterBranches",
-  "version": "0.0.3",
-  "description": "Filter branches by username",
+  "version": "0.0.4",
+  "description": "Filter pull requests and branches by username",
   "permissions": ["scripting", "tabs", "activeTab", "storage"],
   "host_permissions": ["<all_urls>"],
   "content_security_policy": {
