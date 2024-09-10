@@ -74,11 +74,10 @@ function showUsersPullRequests(msg) {
             acc.push({...user, ...prState});
         }
         return acc;
-    }, []);
+    }, []).sort((a, b) => (b.prCount - a.prCount === 0) ? a.prComments - b.prComments : b.prCount - a.prCount);
     
     usersList.innerHTML = `<div>${
       groupedUsers
-        .sort((a, b) => a.count + b.count)
         .reduce((acc, user, idx) => {
             const {username} = user;
             return acc + `<div class="user-info">
@@ -130,7 +129,7 @@ function showUsersBranches(msg) {
             acc.push({...user, ...prState});
         }
         return acc;
-    }, []);
+    }, []).sort((a, b) => b.count - a.count);
     
     usersList.innerHTML = `<div>${
       groupedUsers.reduce((acc, user, idx) => {

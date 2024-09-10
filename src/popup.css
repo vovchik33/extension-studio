@@ -31,6 +31,7 @@ input {
 .user-info {
     display: flex;
     align-items: center;
+    max-height: 1.125em;
 }
 
 .user-name {
