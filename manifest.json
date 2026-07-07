@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Tabs Flow Pro",
   "version": "1.0.0",
-  "description": "Organize opened tabs automatically by moving them into separate windows based on domain and keyword categories.",
+  "description": "Organize opened tabs automatically by moving them into separate windows based on domain and tag categories.",
   "permissions": ["tabs", "storage", "commands"],
   "icons": {
     "16": "icon16.png",

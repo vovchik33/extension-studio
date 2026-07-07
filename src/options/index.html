@@ -196,12 +196,6 @@
       margin-left: 24px;
       line-height: 1.5;
     }
-    .group-keywords {
-      font-size: 12px;
-      color: #64748b;
-      margin-left: 24px;
-      margin-top: 4px;
-    }
     .tag-container {
       display: flex;
       flex-wrap: wrap;
@@ -337,7 +331,7 @@
       </div>
       <div>
         <h1>Tabs Flow Pro Settings</h1>
-        <div class="header-desc">Configure matching domains, keywords, and custom categorization tags. Changes apply in real-time!</div>
+        <div class="header-desc">Configure matching domains and tags. Tags classify tabs by URL or page title. Changes apply in real-time!</div>
       </div>
     </div>
 
@@ -364,12 +358,8 @@
               <textarea id="group-domains" placeholder="e.g. github.com, jira.com, confluence.com"></textarea>
             </div>
             <div class="form-group">
-              <label for="group-keywords">Keywords (comma-separated, matches titles)</label>
-              <input type="text" id="group-keywords" placeholder="e.g. repository, developer, pull-request">
-            </div>
-            <div class="form-group">
-              <label for="group-tags">Tags (comma-separated - e.g. Work, Home)</label>
-              <input type="text" id="group-tags" placeholder="e.g. Tech, Work, Daily">
+              <label for="group-tags">Tags (comma-separated — matches domains and page titles)</label>
+              <input type="text" id="group-tags" placeholder="e.g. Work, github, design">
             </div>
             
             <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 16px;">
@@ -438,6 +428,22 @@
             </div>
             <label class="switch">
               <input type="checkbox" id="auto-group-enable">
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Tag Matching Toggle Card -->
+        <div class="card" style="padding: 20px 24px;">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <div style="padding-right: 12px;">
+              <h4 style="margin: 0; font-size: 12.5px; font-weight: 700; color: #334155;">Match Tabs by Tags</h4>
+              <p style="margin: 4px 0 0 0; font-size: 11px; color: #64748b; line-height: 1.4;">
+                When enabled, tags are also matched against the tab title and hostname. When disabled, only domain rules are used.
+              </p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="tag-match-enable">
               <span class="slider"></span>
             </label>
           </div>

@@ -15,7 +15,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   const nameInput = document.getElementById("group-name");
   const nameWarning = document.getElementById("group-name-warning");
   const domainsInput = document.getElementById("group-domains");
-  const keywordsInput = document.getElementById("group-keywords");
   const tagsInput = document.getElementById("group-tags");
   const colorInput = document.getElementById("group-color");
   const activeInput = document.getElementById("group-active");
@@ -47,6 +46,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const restoreBtn = document.getElementById("restore-btn");
   const syncStatus = document.getElementById("sync-status");
   const autoGroupCheck = document.getElementById("auto-group-enable");
+  const tagMatchCheck = document.getElementById("tag-match-enable");
 
   let domainGroups = [];
   let selectedTags = ["All"];
@@ -55,8 +55,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   async function loadSettings() {
     domainGroups = await getStorageData("domainGroups", []);
     const autoGroup = await getStorageData("autoGroupEnabled", false);
+    const tagMatch = await getStorageData("tagMatchEnabled", true);
 
     autoGroupCheck.checked = autoGroup;
+    tagMatchCheck.checked = tagMatch;
 
     // Extract unique tags
     const tagsSet = new Set();
@@ -156,7 +158,6 @@ document.addEventListener("DOMContentLoaded", async () => {
         <div class="group-desc">
           <strong>Domains:</strong> ${group.domains.join(", ")}
         </div>
-        ${group.keywords && group.keywords.length > 0 ? `<div class="group-keywords"><strong>Keywords:</strong> ${group.keywords.join(", ")}</div>` : ''}
         <div class="tag-container">
           ${tagsList.map(t => `<span class="tag">#${t}</span>`).join("")}
         </div>
@@ -195,7 +196,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
     const domains = domainsInput.value.split(",").map(d => d.trim()).filter(Boolean);
-    const keywords = keywordsInput.value.split(",").map(k => k.trim()).filter(Boolean);
     const tags = tagsInput.value.split(",").map(t => t.trim()).filter(Boolean);
     const color = colorInput.value;
     const active = activeInput.checked;
@@ -204,7 +204,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       // Edit mode
       domainGroups = domainGroups.map(g => {
         if (g.id === editId) {
-          return { ...g, name, domains, keywords, tags, color, active };
+          return { ...g, name, domains, tags, color, active };
         }
         return g;
       });
@@ -214,7 +214,6 @@ document.addEventListener("DOMContentLoaded", async () => {
         id: "group-" + Date.now(),
         name,
         domains,
-        keywords,
         tags,
         color,
         active
@@ -235,7 +234,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     editIdInput.value = group.id;
     nameInput.value = group.name;
     domainsInput.value = group.domains.join(", ");
-    keywordsInput.value = group.keywords ? group.keywords.join(", ") : "";
     tagsInput.value = group.tags ? group.tags.join(", ") : "";
     colorInput.value = group.color || "#4f46e5";
     activeInput.checked = group.active;
@@ -274,6 +272,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   // Toggle Auto-Group Enabling
   autoGroupCheck.addEventListener("change", async () => {
     await setStorageData("autoGroupEnabled", autoGroupCheck.checked);
+  });
+
+  // Toggle tag matching in tab title and hostname
+  tagMatchCheck.addEventListener("change", async () => {
+    await setStorageData("tagMatchEnabled", tagMatchCheck.checked);
   });
 
   // Local backup action

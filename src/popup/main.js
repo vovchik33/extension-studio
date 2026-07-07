@@ -2,6 +2,8 @@
  * Tabs Flow Pro - Popup UI controller
  */
 
+import { tabMatchesGroup } from "../matchTabToGroup.ts";
+
 document.addEventListener("DOMContentLoaded", async () => {
   const groupsContainer = document.getElementById("groups-container");
   const openOptionsBtn = document.getElementById("open-options");
@@ -12,6 +14,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   let selectedTags = ["All"];
   let expandedGroupId = null;
   let manualOverrides = {};
+  let tagMatchEnabled = true;
 
   // Open Options page
   openOptionsBtn.addEventListener("click", () => {
@@ -24,6 +27,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const domainGroups = await getStorageData("domainGroups", []);
       const favorites = await getStorageData("favorite_tabs", []);
       manualOverrides = await getStorageData("manualOverrides", {});
+      tagMatchEnabled = await getStorageData("tagMatchEnabled", true);
       const tabs = await chrome.tabs.query({ windowType: 'normal' });
       const [currentTab] = await chrome.tabs.query({ active: true, currentWindow: true });
 
@@ -46,7 +50,6 @@ document.addEventListener("DOMContentLoaded", async () => {
         id: "group-favorite",
         name: "Favorite",
         domains: [],
-        keywords: [],
         tags: [],
         active: true,
         color: "#F59E0B"
@@ -56,7 +59,6 @@ document.addEventListener("DOMContentLoaded", async () => {
         id: "group-unknown",
         name: "Unknown",
         domains: [],
-        keywords: [],
         tags: [],
         active: true,
         color: "#64748B"
@@ -328,23 +330,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         let matchesAnyOther = false;
         otherFilteredGroups.forEach(og => {
           try {
-            const host = new URL(tab.url).hostname.toLowerCase();
-            const title = (tab.title || "").toLowerCase();
-
-            const domainMatch = og.domains.some(d => {
-              const cleanD = d.trim().toLowerCase();
-              if (cleanD.startsWith("*.")) {
-                return host.endsWith(cleanD.substring(2)) || host === cleanD.substring(2);
-              }
-              return host.includes(cleanD) || cleanD.includes(host);
-            });
-
-            const keywordMatch = og.keywords && og.keywords.some(kw => {
-              const cleanKw = kw.trim().toLowerCase();
-              return cleanKw && (title.includes(cleanKw) || host.includes(cleanKw));
-            });
-
-            if (domainMatch || keywordMatch) {
+            if (tabMatchesGroup(tab.url, tab.title || "", og, { tagMatchEnabled })) {
               matchesAnyOther = true;
             }
           } catch {}
@@ -368,23 +354,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           }
         }
 
-        const host = new URL(tab.url).hostname.toLowerCase();
-        const title = (tab.title || "").toLowerCase();
-
-        const domainMatch = group.domains.some(d => {
-          const cleanD = d.trim().toLowerCase();
-          if (cleanD.startsWith("*.")) {
-            return host.endsWith(cleanD.substring(2)) || host === cleanD.substring(2);
-          }
-          return host.includes(cleanD) || cleanD.includes(host);
-        });
-
-        const keywordMatch = group.keywords && group.keywords.some(kw => {
-          const cleanKw = kw.trim().toLowerCase();
-          return cleanKw && (title.includes(cleanKw) || host.includes(cleanKw));
-        });
-
-        return domainMatch || keywordMatch;
+        return tabMatchesGroup(tab.url, tab.title || "", group, { tagMatchEnabled });
       } catch {
         return false;
       }

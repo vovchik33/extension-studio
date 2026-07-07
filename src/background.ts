@@ -1,5 +1,6 @@
 import { DEFAULT_GROUPS } from "./data/defaultGroups";
-import { DEFAULT_AUTO_GROUP_ENABLED, DEFAULT_SYNC_CODE, SYNC_URL } from "./config";
+import { DEFAULT_AUTO_GROUP_ENABLED, DEFAULT_SYNC_CODE, DEFAULT_TAG_MATCH_ENABLED, SYNC_URL } from "./config";
+import { tabMatchesGroup } from "./matchTabToGroup";
 import type { DomainGroup } from "./types";
 
 async function getStorageData<T>(key: string, defaultValue: T): Promise<T> {
@@ -33,6 +34,11 @@ chrome.runtime.onInstalled.addListener(async () => {
   if (existingAutoGroup === null) {
     await setStorageData("autoGroupEnabled", DEFAULT_AUTO_GROUP_ENABLED);
   }
+
+  const existingTagMatch = await getStorageData("tagMatchEnabled", null);
+  if (existingTagMatch === null) {
+    await setStorageData("tagMatchEnabled", DEFAULT_TAG_MATCH_ENABLED);
+  }
 });
 
 async function organizeTabsIntoWindows(): Promise<void> {
@@ -41,6 +47,7 @@ async function organizeTabsIntoWindows(): Promise<void> {
 
   const manualOverrides = await getStorageData<Record<string, string | string[]>>("manualOverrides", {});
   const groupWindowMappings = await getStorageData<Record<string, number>>("groupWindowMappings", {});
+  const tagMatchEnabled = await getStorageData("tagMatchEnabled", DEFAULT_TAG_MATCH_ENABLED);
 
   const tabs = await chrome.tabs.query({ windowType: "normal" });
   const userTabs = tabs.filter(
@@ -70,26 +77,7 @@ async function organizeTabsIntoWindows(): Promise<void> {
       }
 
       const urlObj = new URL(tab.url!);
-      const host = urlObj.hostname.toLowerCase();
-      const title = (tab.title || "").toLowerCase();
-
-      const domainMatch = group.domains.some((d) => {
-        const cleanD = d.trim().toLowerCase();
-        if (cleanD.startsWith("*.")) {
-          const suffix = cleanD.substring(2);
-          return host.endsWith(suffix) || host === suffix;
-        }
-        return host.includes(cleanD) || cleanD.includes(host);
-      });
-
-      const keywordMatch =
-        group.keywords &&
-        group.keywords.some((kw) => {
-          const cleanKw = kw.trim().toLowerCase();
-          return cleanKw && (title.includes(cleanKw) || host.includes(cleanKw));
-        });
-
-      return domainMatch || keywordMatch;
+      return tabMatchesGroup(urlObj.href, tab.title || "", group, { tagMatchEnabled });
     });
 
     if (matchingTabs.length > 0) {

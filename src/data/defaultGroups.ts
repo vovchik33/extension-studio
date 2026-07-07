@@ -18,10 +18,9 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "tensorflow.org", "pytorch.org", "paperswithcode.com", "together.ai",
       "mistral.ai", "cursor.com"
     ],
-    keywords: ["ai", "gpt", "llm", "claude", "openai", "gemini", "model", "neural", "deep learning"],
-    tags: ["Work", "Research"],
+    tags: ["Work", "Research", "ai", "gpt", "llm", "claude", "openai", "gemini", "model", "neural", "deep learning"],
     active: true,
-    color: "#8B5CF6" // Violet
+    color: "#8B5CF6"
   },
   {
     id: "group-design",
@@ -32,10 +31,9 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "behance.com", "ui8.net", "unsplash.com", "pexels.com", "pixabay.com",
       "esotericsoftware.com"
     ],
-    keywords: ["design", "figma", "sketch", "canvas", "art", "ui", "ux", "vector", "illustration"],
-    tags: ["Work", "Creative"],
+    tags: ["Work", "Creative", "design", "figma", "sketch", "canvas", "art", "ui", "ux", "vector", "illustration"],
     active: true,
-    color: "#EC4899" // Pink
+    color: "#EC4899"
   },
   {
     id: "group-dev",
@@ -47,10 +45,9 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "cloud.google.com", "vercel.com", "netlify.com", "heroku.com", "circleci.com",
       "jenkins.io", "travis-ci.com", "codecov.io", "sonarqube.org", "roblox.com"
     ],
-    keywords: ["git", "code", "repo", "npm", "server", "deploy", "build", "cloud", "stack", "docker"],
-    tags: ["Work", "Tech"],
+    tags: ["Work", "Tech", "git", "code", "repo", "npm", "server", "deploy", "build", "cloud", "stack", "docker"],
     active: true,
-    color: "#3B82F6" // Blue
+    color: "#3B82F6"
   },
   {
     id: "group-cloud",
@@ -59,10 +56,9 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "drive.google.com", "dropbox.com", "onedrive.com", "icloud.com", "box.com",
       "mega.nz", "pcloud.com", "mediafire.com"
     ],
-    keywords: ["drive", "cloud", "sync", "backup", "folder", "storage", "dropbox"],
-    tags: ["Work", "Home"],
+    tags: ["Work", "Home", "drive", "cloud", "sync", "backup", "folder", "storage", "dropbox"],
     active: true,
-    color: "#06B6D4" // Cyan
+    color: "#06B6D4"
   },
   {
     id: "group-finance",
@@ -71,10 +67,9 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "paypal.com", "stripe.com", "visa.com", "mastercard.com", "americanexpress.com",
       "coinbase.com", "binance.com", "robinhood.com", "schwab.com", "fidelity.com"
     ],
-    keywords: ["bank", "pay", "finance", "crypto", "trade", "card", "wallet", "invoice", "money"],
-    tags: ["Personal", "Finance"],
+    tags: ["Personal", "Finance", "bank", "pay", "finance", "crypto", "trade", "card", "wallet", "invoice", "money"],
     active: true,
-    color: "#10B981" // Emerald
+    color: "#10B981"
   },
   {
     id: "group-google",
@@ -82,10 +77,9 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
     domains: [
       "google.com", "google.co.uk", "google.bg", "google.com.ua"
     ],
-    keywords: ["google", "search", "gmail", "maps"],
-    tags: ["Personal"],
+    tags: ["Personal", "google", "search", "gmail", "maps"],
     active: true,
-    color: "#EF4444" // Red
+    color: "#EF4444"
   },
   {
     id: "group-media",
@@ -94,10 +88,9 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "spotify.com", "youtube.com", "apple.com/music", "soundcloud.com", "pandora.com",
       "deezer.com", "tidal.com", "bandcamp.com", "kinogo.luxury"
     ],
-    keywords: ["video", "music", "song", "movie", "playlist", "watch", "stream", "listen", "audio"],
-    tags: ["Personal", "Entertainment"],
+    tags: ["Personal", "Entertainment", "video", "music", "song", "movie", "playlist", "watch", "stream", "listen", "audio"],
     active: true,
-    color: "#F59E0B" // Amber
+    color: "#F59E0B"
   },
   {
     id: "group-productivity",
@@ -107,9 +100,8 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "notion.so", "trello.com", "asana.com", "monday.com", "slack.com", "zoom.us",
       "webex.com", "microsoftteams.com"
     ],
-    keywords: ["notion", "sheets", "doc", "slide", "slack", "zoom", "teams", "board", "task", "project"],
-    tags: ["Work", "Tools"],
+    tags: ["Work", "Tools", "notion", "sheets", "doc", "slide", "slack", "zoom", "teams", "board", "task", "project"],
     active: true,
-    color: "#14B8A6" // Teal
+    color: "#14B8A6"
   }
 ];
