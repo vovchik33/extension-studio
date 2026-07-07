@@ -214,26 +214,29 @@ export function Popup() {
 
   return (
     <div className={styles.container}>
-      <div className={styles.header}>
-        <div className={styles.headerTitleContainer}>
-          <div className={styles.headerIconBadge}>
-            <LayersIcon />
+      <div className={styles.chrome}>
+        <div className={styles.header}>
+          <div className={styles.headerTitleContainer}>
+            <div className={styles.headerIconBadge}>
+              <LayersIcon />
+            </div>
+            <h1 className={styles.title}>Tabs Flow Pro</h1>
           </div>
-          <h1 className={styles.title}>Tabs Flow Pro</h1>
+          <button
+            type="button"
+            className={styles.settingsBtn}
+            title="Options"
+            onClick={() => chrome.runtime.openOptionsPage()}
+          >
+            <SettingsIcon />
+          </button>
         </div>
-        <button
-          type="button"
-          className={styles.settingsBtn}
-          title="Options"
-          onClick={() => chrome.runtime.openOptionsPage()}
-        >
-          <SettingsIcon />
-        </button>
+
+        <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="popup" />
       </div>
 
-      <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="popup" />
-
-      <div className={styles.groupList}>
+      <div className={styles.scrollBody}>
+        <div className={styles.groupList}>
         {error ? (
           <div className={styles.emptyState}>{error}</div>
         ) : filteredGroups.length === 0 ? (
@@ -411,6 +414,7 @@ export function Popup() {
             );
           })
         )}
+        </div>
       </div>
 
       <div className={styles.footer}>
