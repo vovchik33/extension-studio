@@ -1,3 +1,5 @@
+@use "../styles/tokens" as *;
+
 .wrapper {
   position: relative;
   width: 100%;
@@ -23,7 +25,7 @@
   display: flex;
   align-items: center;
   flex-wrap: nowrap;
-  gap: 6px;
+  gap: 2px;
   width: 100%;
   min-width: 0;
   max-width: 100%;
@@ -42,7 +44,7 @@
 }
 
 .barPopup {
-  padding-inline: 16px;
+  padding-inline: 12px;
 }
 
 .edgeFade {
@@ -72,8 +74,10 @@
 
 .tagBtn {
   flex-shrink: 0;
+  font-family: $font-family-ui;
   border-radius: 9999px;
-  font-weight: 700;
+  font-weight: 400;
+  letter-spacing: -0.02em;
   white-space: nowrap;
   transition: all 0.15s;
   border: 1px solid #e2e8f0;
@@ -94,14 +98,14 @@
 
 .popupTagBtn {
   composes: tagBtn;
-  padding: 2px 8px;
+  padding: 2px 4px;
   font-size: 10px;
   background-color: #ffffff;
 }
 
 .optionsTagBtn {
   composes: tagBtn;
-  padding: 4px 12px;
+  padding: 3px 6px;
   font-size: 11px;
   background-color: #f8fafc;
 }

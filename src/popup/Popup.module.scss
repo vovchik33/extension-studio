@@ -333,7 +333,7 @@
 
 .footerBtn {
   font-family: $font-family-ui;
-  border: none;
+  border: 1px solid transparent;
   border-radius: 6px;
   padding: 6px 10px;
   font-size: 10.5px;
@@ -348,21 +348,23 @@
 
 .footerBtnMerge {
   background-color: #f5f3ff;
-  border: 1px solid rgba(224, 231, 255, 0.4);
+  border-color: #c7d2fe;
   color: $color-indigo-600;
 
   &:hover {
     background-color: #ede9fe;
+    border-color: #a5b4fc;
   }
 }
 
 .footerBtnClose {
   background-color: #fef2f2;
-  border: 1px solid rgba(254, 242, 242, 0.4);
+  border-color: #fecaca;
   color: $color-red-600;
 
   &:hover {
     background-color: #fee2e2;
+    border-color: #fca5a5;
   }
 }
 
