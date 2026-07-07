@@ -62,6 +62,9 @@ export function Popup() {
   const activeGroups = effectiveGroups.filter((g) => g.active);
   const allTags = collectUniqueTags(activeGroups);
   const filteredGroups = filterGroupsByTags(effectiveGroups, selectedTags);
+  const isCurrentTabFavorite = Boolean(
+    currentTab?.url && favorites.some((f) => f.url === currentTab.url)
+  );
 
   const handleTagToggle = (tag: string) => {
     setSelectedTags((prev) => toggleSelectedTag(prev, tag));
@@ -103,6 +106,23 @@ export function Popup() {
 
     await setStorageData("favorite_tabs", nextFavorites);
     await loadData();
+  };
+
+  const toggleCurrentTabFavorite = async () => {
+    if (!currentTab?.url) return;
+
+    await toggleFavorite(
+      {
+        id: currentTab.id ?? currentTab.url,
+        title: currentTab.title || currentTab.url,
+        url: currentTab.url,
+        favIconUrl: currentTab.favIconUrl,
+        active: currentTab.active,
+        isOpen: true,
+        windowId: currentTab.windowId,
+      },
+      FAVORITE_GROUP_ID
+    );
   };
 
   const handleAddCurrentTabToGroup = async (group: DomainGroup) => {
@@ -263,9 +283,10 @@ export function Popup() {
             const isCurrentTabInGroup = currentTab
               ? groupTabsList.some((t) => t.id === currentTab.id)
               : false;
+            const isFavoriteGroup = group.id === FAVORITE_GROUP_ID;
+            const isUnknownGroup = group.id === UNKNOWN_GROUP_ID;
+            const isCurrentTabHighlighted = isFavoriteGroup ? isCurrentTabFavorite : isCurrentTabInGroup;
             const color = group.color || "#8b5cf6";
-            const isSpecialGroup =
-              group.id === UNKNOWN_GROUP_ID || group.id === FAVORITE_GROUP_ID;
 
             return (
               <div key={group.id} className={styles.groupContainer}>
@@ -277,16 +298,41 @@ export function Popup() {
                     onClick={() => setExpandedGroupId(isExpanded ? null : group.id)}
                   >
                     <span className={styles.groupColorDot} style={{ backgroundColor: color }} />
-                    <span className={cn(styles.groupName, isCurrentTabInGroup && styles.activeTabInGroup)}>
+                    <span className={cn(styles.groupName, isCurrentTabHighlighted && styles.activeTabInGroup)}>
                       {group.name}
                     </span>
-                    <span className={cn(styles.groupCount, isCurrentTabInGroup && styles.activeTabInGroup)}>
+                    <span className={cn(styles.groupCount, isCurrentTabHighlighted && styles.activeTabInGroup)}>
                       ({groupTabsList.length})
                     </span>
                   </button>
 
                   <div className={styles.groupActions}>
-                    {!isSpecialGroup && (
+                    {isFavoriteGroup && (
+                      <button
+                        type="button"
+                        className={cn(
+                          styles.rowActionBtn,
+                          isCurrentTabFavorite ? styles.removeTabBtn : styles.addTabBtn,
+                          !currentTab && !isCurrentTabFavorite && styles.disabledBtn
+                        )}
+                        title={
+                          isCurrentTabFavorite
+                            ? "Remove current tab from favorites"
+                            : currentTab
+                              ? "Add current tab to favorites"
+                              : "No active tab selected"
+                        }
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          if (currentTab) {
+                            void toggleCurrentTabFavorite();
+                          }
+                        }}
+                      >
+                        {isCurrentTabFavorite ? <MinusIcon /> : <PlusIcon />}
+                      </button>
+                    )}
+                    {!isUnknownGroup && !isFavoriteGroup && (
                       <button
                         type="button"
                         className={cn(
