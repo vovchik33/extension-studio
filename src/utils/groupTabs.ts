@@ -91,12 +91,16 @@ export function getCombinedGroupTabs(
     windowId: ot.windowId,
   }));
 
-  if (group.id !== FAVORITE_GROUP_ID) {
-    return openTabsWithFavInfo;
-  }
-
   const closedFavorites: DisplayTab[] = favorites
     .filter((f) => !openTabs.some((ot) => ot.url === f.url))
+    .filter((f) => closedFavoriteBelongsToGroup(
+      f,
+      group,
+      favorites,
+      filteredGroups,
+      manualOverrides,
+      tagMatchEnabled
+    ))
     .map((f) => ({
       id: `fav-${f.url}`,
       title: f.title,
@@ -108,4 +112,33 @@ export function getCombinedGroupTabs(
     }));
 
   return [...openTabsWithFavInfo, ...closedFavorites];
+}
+
+function closedFavoriteBelongsToGroup(
+  favorite: FavoriteTab,
+  group: DomainGroup,
+  favorites: FavoriteTab[],
+  filteredGroups: DomainGroup[],
+  manualOverrides: ManualOverrides,
+  tagMatchEnabled: boolean
+): boolean {
+  if (group.id === FAVORITE_GROUP_ID) {
+    return true;
+  }
+
+  if (favorite.groupId === group.id) {
+    return true;
+  }
+
+  const syntheticTab = { url: favorite.url, title: favorite.title } as chrome.tabs.Tab;
+  return (
+    getGroupTabs(
+      group,
+      [syntheticTab],
+      favorites,
+      filteredGroups,
+      manualOverrides,
+      tagMatchEnabled
+    ).length > 0
+  );
 }

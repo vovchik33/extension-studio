@@ -79,7 +79,7 @@ export function Popup() {
     await loadData();
   };
 
-  const toggleFavorite = async (tab: DisplayTab) => {
+  const toggleFavorite = async (tab: DisplayTab, groupId: string) => {
     let nextFavorites = await getStorageData<FavoriteTab[]>("favorite_tabs", []);
     const isFav = nextFavorites.some((f) => f.url === tab.url);
 
@@ -97,7 +97,7 @@ export function Popup() {
         title: tab.title || tab.url,
         domain,
         favIconUrl: tab.favIconUrl || "",
-        groupId: FAVORITE_GROUP_ID,
+        groupId,
       });
     }
 
@@ -387,7 +387,7 @@ export function Popup() {
                                   ? "Unflag / Unmark as favorite"
                                   : "Flag / Mark as favorite"
                               }
-                              onClick={() => void toggleFavorite(tab)}
+                              onClick={() => void toggleFavorite(tab, group.id)}
                             >
                               <FlagIcon filled={!!tab.isFavorite} />
                             </button>
