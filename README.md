@@ -25,6 +25,64 @@ npm run dev
 npm run build
 ```
 
+### Task Buttons (Cursor / VS Code)
+
+Run npm scripts from a button in the status bar using the [Task Buttons](https://marketplace.visualstudio.com/items?itemName=spencerwmiles.vscode-task-buttons) extension.
+
+#### Install
+
+**Extensions UI:** `Cmd+Shift+X` → search **Task Buttons** → Install
+
+**Command line:**
+
+```bash
+cursor --install-extension spencerwmiles.vscode-task-buttons
+```
+
+Reload the window after install (`Cmd+Shift+P` → **Developer: Reload Window**).
+
+#### Configure
+
+This repo includes workspace config under `.vscode/`:
+
+- **`.vscode/tasks.json`** — defines VS Code tasks (currently `build` → `npm run build`)
+- **`.vscode/settings.json`** — maps tasks to status bar buttons via `VsCodeTaskButtons.tasks`
+
+To add another script, add a task to `tasks.json` and a matching button in `settings.json`. The `"task"` value must match the task `"label"` exactly.
+
+**`tasks.json` example:**
+
+```json
+{
+  "label": "dev",
+  "type": "npm",
+  "script": "dev",
+  "isBackground": true,
+  "problemMatcher": [],
+  "presentation": { "reveal": "always", "panel": "dedicated" }
+}
+```
+
+**`settings.json` example:**
+
+```json
+{
+  "label": "$(play) Dev",
+  "task": "dev",
+  "tooltip": "npm run dev"
+}
+```
+
+Use `isBackground: true` for long-running watch tasks like `npm run dev`.
+
+#### Use
+
+1. Open this project folder in Cursor or VS Code
+2. Look for the **Build** button in the bottom status bar
+3. Click it to run `npm run build` — output appears in the integrated terminal
+
+You can also run tasks from the Command Palette: **Tasks: Run Task**.
+
 ## Project structure
 
 ```

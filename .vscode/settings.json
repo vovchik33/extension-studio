@@ -1,0 +1,9 @@
+{
+  "VsCodeTaskButtons.tasks": [
+    {
+      "label": "$(package) Build",
+      "task": "build",
+      "tooltip": "npm run build"
+    }
+  ]
+}
