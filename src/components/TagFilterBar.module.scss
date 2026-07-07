@@ -1,3 +1,24 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.popup {
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f5f9;
+  background-color: #f8fafc99;
+  --edge-fade-color: rgb(248 250 252 / 95%);
+}
+
+.options {
+  padding: 8px 0;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #f1f5f9;
+  --edge-fade-color: rgb(255 255 255 / 100%);
+}
+
 .bar {
   display: flex;
   align-items: center;
@@ -20,16 +41,33 @@
   }
 }
 
-.popup {
-  padding: 8px 16px;
-  border-bottom: 1px solid #f1f5f9;
-  background-color: #f8fafc99;
+.barPopup {
+  padding-inline: 16px;
 }
 
-.options {
-  padding: 8px 0;
-  margin-bottom: 16px;
-  border-bottom: 1px solid #f1f5f9;
+.edgeFade {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 28px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 1;
+}
+
+.edgeFadeVisible {
+  opacity: 1;
+}
+
+.edgeFadeLeft {
+  left: 0;
+  background: linear-gradient(to right, var(--edge-fade-color), transparent);
+}
+
+.edgeFadeRight {
+  right: 0;
+  background: linear-gradient(to left, var(--edge-fade-color), transparent);
 }
 
 .tagBtn {

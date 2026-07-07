@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import styles from "./TagFilterBar.module.scss";
 import { cn } from "../utils/cn";
 
@@ -7,6 +7,11 @@ interface TagFilterBarProps {
   selectedTags: string[];
   onToggle: (tag: string) => void;
   variant?: "popup" | "options";
+}
+
+interface EdgeFadeState {
+  left: boolean;
+  right: boolean;
 }
 
 function getNeighborPeekPx(container: HTMLElement): number {
@@ -96,7 +101,37 @@ export function TagFilterBar({
 }: TagFilterBarProps) {
   const barRef = useRef<HTMLDivElement>(null);
   const lastClickedButtonRef = useRef<HTMLButtonElement | null>(null);
+  const [edgeFades, setEdgeFades] = useState<EdgeFadeState>({ left: false, right: false });
   const tagBtnClass = variant === "popup" ? styles.popupTagBtn : styles.optionsTagBtn;
+
+  const updateEdgeFades = useCallback(() => {
+    const bar = barRef.current;
+    if (!bar) return;
+
+    const canScroll = bar.scrollWidth > bar.clientWidth + 1;
+    const maxScroll = bar.scrollWidth - bar.clientWidth;
+
+    setEdgeFades({
+      left: canScroll && bar.scrollLeft > 1,
+      right: canScroll && bar.scrollLeft < maxScroll - 1,
+    });
+  }, []);
+
+  useEffect(() => {
+    const bar = barRef.current;
+    if (!bar) return;
+
+    updateEdgeFades();
+    bar.addEventListener("scroll", updateEdgeFades, { passive: true });
+
+    const resizeObserver = new ResizeObserver(updateEdgeFades);
+    resizeObserver.observe(bar);
+
+    return () => {
+      bar.removeEventListener("scroll", updateEdgeFades);
+      resizeObserver.disconnect();
+    };
+  }, [tags, updateEdgeFades]);
 
   useEffect(() => {
     const bar = barRef.current;
@@ -137,23 +172,33 @@ export function TagFilterBar({
   );
 
   return (
-    <div
-      ref={barRef}
-      className={cn(styles.bar, variant === "popup" ? styles.popup : styles.options)}
-    >
-      {tags.map((tag) => {
-        const isSelected = selectedTags.includes(tag);
-        return (
-          <button
-            key={tag}
-            type="button"
-            className={cn(tagBtnClass, isSelected && styles.active)}
-            onClick={(event) => handleTagClick(tag, event.currentTarget)}
-          >
-            {tag === "All" ? "#All" : `#${tag}`}
-          </button>
-        );
-      })}
+    <div className={cn(styles.wrapper, variant === "popup" ? styles.popup : styles.options)}>
+      <div
+        ref={barRef}
+        className={cn(styles.bar, variant === "popup" && styles.barPopup)}
+      >
+        {tags.map((tag) => {
+          const isSelected = selectedTags.includes(tag);
+          return (
+            <button
+              key={tag}
+              type="button"
+              className={cn(tagBtnClass, isSelected && styles.active)}
+              onClick={(event) => handleTagClick(tag, event.currentTarget)}
+            >
+              {tag === "All" ? "#All" : `#${tag}`}
+            </button>
+          );
+        })}
+      </div>
+      <div
+        className={cn(styles.edgeFade, styles.edgeFadeLeft, edgeFades.left && styles.edgeFadeVisible)}
+        aria-hidden
+      />
+      <div
+        className={cn(styles.edgeFade, styles.edgeFadeRight, edgeFades.right && styles.edgeFadeVisible)}
+        aria-hidden
+      />
     </div>
   );
 }
