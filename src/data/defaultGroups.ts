@@ -90,7 +90,7 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
     ],
     tags: ["Personal", "Entertainment", "video", "music", "song", "movie", "playlist", "watch", "stream", "listen", "audio"],
     active: true,
-    color: "#F59E0B"
+    color: "#f50a0a"
   },
   {
     id: "group-productivity",
