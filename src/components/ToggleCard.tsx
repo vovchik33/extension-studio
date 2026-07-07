@@ -16,7 +16,12 @@ export function ToggleCard({ title, description, checked, onChange }: ToggleCard
           <p className={styles.description}>{description}</p>
         </div>
         <label className={styles.switch}>
-          <input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} />
+          <input
+            type="checkbox"
+            className={styles.input}
+            checked={checked}
+            onChange={(e) => onChange(e.target.checked)}
+          />
           <span className={styles.slider} />
         </label>
       </div>

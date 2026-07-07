@@ -177,27 +177,14 @@
     color: $color-slate-600;
   }
 
-  &.addTabBtn {
-    border: 1px solid $color-slate-200;
-    width: 28px;
-    height: 28px;
-
-    &:hover {
-      background-color: #f5f3ff;
-      color: $color-indigo-600;
-    }
+  &.addTabBtn:hover {
+    background-color: #f5f3ff;
+    color: $color-indigo-600;
   }
 
-  &.removeTabBtn {
-    border: 1px solid $color-slate-200;
-    width: 28px;
-    height: 28px;
-    color: $color-slate-500;
-
-    &:hover {
-      background-color: $color-slate-100;
-      color: $color-red-500;
-    }
+  &.removeTabBtn:hover {
+    background-color: #fef2f2;
+    color: $color-red-500;
   }
 
   &.closeBtn:hover {

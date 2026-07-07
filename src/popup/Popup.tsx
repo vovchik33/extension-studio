@@ -4,6 +4,7 @@ import { useStorageSync } from "../hooks/useStorageSync";
 import type { DisplayTab, DomainGroup, FavoriteTab } from "../types";
 import { cn } from "../utils/cn";
 import { getCombinedGroupTabs, getGroupTabs } from "../utils/groupTabs";
+import { getEffectiveDomainGroups } from "../utils/defaultGroupsPolicy";
 import { collectUniqueTags, filterGroupsByTags, FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "../utils/specialGroups";
 import { getStorageData, setStorageData } from "../utils/storage";
 import styles from "./Popup.module.scss";
@@ -15,6 +16,7 @@ export function Popup() {
   const [favorites, setFavorites] = useState<FavoriteTab[]>([]);
   const [manualOverrides, setManualOverrides] = useState<ManualOverrides>({});
   const [tagMatchEnabled, setTagMatchEnabled] = useState(true);
+  const [defaultGroupsEnabled, setDefaultGroupsEnabled] = useState(true);
   const [tabs, setTabs] = useState<chrome.tabs.Tab[]>([]);
   const [currentTab, setCurrentTab] = useState<chrome.tabs.Tab | undefined>();
   const [selectedTags, setSelectedTags] = useState<string[]>(["All"]);
@@ -24,11 +26,12 @@ export function Popup() {
   const loadData = useCallback(async () => {
     try {
       setError(null);
-      const [groups, favs, overrides, tagMatch, allTabs, activeTab] = await Promise.all([
+      const [groups, favs, overrides, tagMatch, defaultGroups, allTabs, activeTab] = await Promise.all([
         getStorageData<DomainGroup[]>("domainGroups", []),
         getStorageData<FavoriteTab[]>("favorite_tabs", []),
         getStorageData<ManualOverrides>("manualOverrides", {}),
         getStorageData("tagMatchEnabled", true),
+        getStorageData("defaultGroupsEnabled", true),
         chrome.tabs.query({ windowType: "normal" }),
         chrome.tabs.query({ active: true, currentWindow: true }).then((t) => t[0]),
       ]);
@@ -37,6 +40,7 @@ export function Popup() {
       setFavorites(favs);
       setManualOverrides(overrides);
       setTagMatchEnabled(tagMatch);
+      setDefaultGroupsEnabled(defaultGroups);
       setTabs(allTabs);
       setCurrentTab(activeTab);
     } catch (err) {
@@ -49,11 +53,15 @@ export function Popup() {
     void loadData();
   }, [loadData]);
 
-  useStorageSync(["domainGroups", "manualOverrides", "favorite_tabs", "tagMatchEnabled"], loadData);
+  useStorageSync(
+    ["domainGroups", "manualOverrides", "favorite_tabs", "tagMatchEnabled", "defaultGroupsEnabled"],
+    loadData
+  );
 
-  const activeGroups = domainGroups.filter((g) => g.active);
+  const effectiveGroups = getEffectiveDomainGroups(domainGroups, defaultGroupsEnabled);
+  const activeGroups = effectiveGroups.filter((g) => g.active);
   const allTags = collectUniqueTags(activeGroups);
-  const filteredGroups = filterGroupsByTags(domainGroups, selectedTags);
+  const filteredGroups = filterGroupsByTags(effectiveGroups, selectedTags);
 
   const handleTagToggle = (tag: string) => {
     setSelectedTags((prev) => toggleSelectedTag(prev, tag));
@@ -290,7 +298,6 @@ export function Popup() {
                               ? "Add current tab to group"
                               : "No active tab selected"
                         }
-                        style={undefined}
                         onClick={(e) => {
                           e.stopPropagation();
                           if (isCurrentTabInGroup) {

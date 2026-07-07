@@ -1,5 +1,6 @@
 import { DEFAULT_GROUPS } from "./data/defaultGroups";
-import { DEFAULT_AUTO_GROUP_ENABLED, DEFAULT_SYNC_CODE, DEFAULT_TAG_MATCH_ENABLED, SYNC_URL } from "./config";
+import { DEFAULT_AUTO_GROUP_ENABLED, DEFAULT_GROUPS_ENABLED, DEFAULT_SYNC_CODE, DEFAULT_TAG_MATCH_ENABLED, SYNC_URL } from "./config";
+import { getEffectiveDomainGroups } from "./utils/defaultGroupsPolicy";
 import { tabMatchesGroup } from "./matchTabToGroup";
 import type { DomainGroup } from "./types";
 
@@ -39,6 +40,11 @@ chrome.runtime.onInstalled.addListener(async () => {
   if (existingTagMatch === null) {
     await setStorageData("tagMatchEnabled", DEFAULT_TAG_MATCH_ENABLED);
   }
+
+  const existingDefaultGroups = await getStorageData("defaultGroupsEnabled", null);
+  if (existingDefaultGroups === null) {
+    await setStorageData("defaultGroupsEnabled", DEFAULT_GROUPS_ENABLED);
+  }
 });
 
 async function organizeTabsIntoWindows(): Promise<void> {
@@ -48,6 +54,8 @@ async function organizeTabsIntoWindows(): Promise<void> {
   const manualOverrides = await getStorageData<Record<string, string | string[]>>("manualOverrides", {});
   const groupWindowMappings = await getStorageData<Record<string, number>>("groupWindowMappings", {});
   const tagMatchEnabled = await getStorageData("tagMatchEnabled", DEFAULT_TAG_MATCH_ENABLED);
+  const defaultGroupsEnabled = await getStorageData("defaultGroupsEnabled", DEFAULT_GROUPS_ENABLED);
+  const effectiveGroups = getEffectiveDomainGroups(groups, defaultGroupsEnabled);
 
   const tabs = await chrome.tabs.query({ windowType: "normal" });
   const userTabs = tabs.filter(
@@ -56,7 +64,7 @@ async function organizeTabsIntoWindows(): Promise<void> {
 
   const movedTabIds = new Set<number>();
 
-  for (const group of groups) {
+  for (const group of effectiveGroups) {
     if (!group.active) continue;
 
     const matchingTabs = userTabs.filter((tab) => {

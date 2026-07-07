@@ -4,6 +4,7 @@ import { ToggleCard } from "../components/ToggleCard";
 import { useStorageSync } from "../hooks/useStorageSync";
 import type { DomainGroup, GroupFormState } from "../types";
 import { cn } from "../utils/cn";
+import { getEffectiveDomainGroups } from "../utils/defaultGroupsPolicy";
 import { collectUniqueTags } from "../utils/specialGroups";
 import { getStorageData, setStorageData } from "../utils/storage";
 import styles from "./Options.module.scss";
@@ -23,18 +24,21 @@ export function Options() {
   const [form, setForm] = useState<GroupFormState>(EMPTY_FORM);
   const [autoGroupEnabled, setAutoGroupEnabled] = useState(false);
   const [tagMatchEnabled, setTagMatchEnabled] = useState(true);
+  const [defaultGroupsEnabled, setDefaultGroupsEnabled] = useState(true);
   const [syncStatus, setSyncStatus] = useState("Status: Ready for backup / restore.");
 
   const loadSettings = useCallback(async () => {
-    const [groups, autoGroup, tagMatch] = await Promise.all([
+    const [groups, autoGroup, tagMatch, defaultGroups] = await Promise.all([
       getStorageData<DomainGroup[]>("domainGroups", []),
       getStorageData("autoGroupEnabled", false),
       getStorageData("tagMatchEnabled", true),
+      getStorageData("defaultGroupsEnabled", true),
     ]);
 
     setDomainGroups(groups);
     setAutoGroupEnabled(autoGroup);
     setTagMatchEnabled(tagMatch);
+    setDefaultGroupsEnabled(defaultGroups);
 
     if (form.editId) {
       const editing = groups.find((g) => g.id === form.editId);
@@ -52,9 +56,10 @@ export function Options() {
     void loadSettings();
   }, [loadSettings]);
 
-  useStorageSync(["domainGroups"], loadSettings);
+  useStorageSync(["domainGroups", "defaultGroupsEnabled"], loadSettings);
 
-  const allTags = collectUniqueTags(domainGroups);
+  const effectiveGroups = getEffectiveDomainGroups(domainGroups, defaultGroupsEnabled);
+  const allTags = collectUniqueTags(effectiveGroups);
   const nameDuplicate =
     form.name.trim() !== "" &&
     domainGroups.some(
@@ -63,8 +68,8 @@ export function Options() {
     );
 
   const filteredGroups = selectedTags.includes("All")
-    ? domainGroups
-    : domainGroups.filter((g) => g.tags?.some((t) => selectedTags.includes(t)));
+    ? effectiveGroups
+    : effectiveGroups.filter((g) => g.tags?.some((t) => selectedTags.includes(t)));
 
   const handleTagToggle = (tag: string) => {
     setSelectedTags((prev) => toggleSelectedTag(prev, tag));
@@ -387,6 +392,15 @@ export function Options() {
               )}
             </div>
           </div>
+
+          <ToggleCard
+            title="Use Default Groups"
+            description="When enabled, all preset groups and their default domains are used. When disabled, preset groups are hidden unless you add custom domains to them; only your added domains apply."
+            checked={defaultGroupsEnabled}
+            onChange={(checked) =>
+              void setStorageData("defaultGroupsEnabled", checked).then(loadSettings)
+            }
+          />
 
           <ToggleCard
             title="Auto-Group Newly Opened Tabs"
