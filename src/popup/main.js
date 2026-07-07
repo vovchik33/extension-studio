@@ -580,4 +580,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   loadAndCountTabs();
+
+  chrome.storage.onChanged.addListener((changes, areaName) => {
+    if (areaName !== "sync" || !changes.domainGroups) return;
+    loadAndCountTabs();
+  });
 });

@@ -73,6 +73,18 @@ document.addEventListener("DOMContentLoaded", async () => {
     renderTagsBar(allUniqueTags);
 
     renderGroups();
+    syncEditFormIfOpen();
+  }
+
+  function syncEditFormIfOpen() {
+    const editId = editIdInput?.value;
+    if (!editId) return;
+
+    const group = domainGroups.find((g) => g.id === editId);
+    if (!group) return;
+
+    domainsInput.value = group.domains.join(", ");
+    tagsInput.value = group.tags ? group.tags.join(", ") : "";
   }
 
   // Render horizontal tags bar
@@ -368,4 +380,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 
   loadSettings();
+
+  chrome.storage.onChanged.addListener((changes, areaName) => {
+    if (areaName !== "sync" || !changes.domainGroups) return;
+    loadSettings();
+  });
 });
