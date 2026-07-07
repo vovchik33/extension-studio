@@ -19,6 +19,29 @@ npm run dev
 4. Select the `dist/` folder
 5. After code changes, click the extension's **reload** button on `chrome://extensions` (or use an extension reloader)
 
+**Important:** Always load the `dist/` folder, not the project root. The built service worker lives in `dist/` only.
+
+#### Troubleshooting: `tabs.sendMessage` / `background.js` errors
+
+If you see an error like:
+
+```
+Error in invocation of tabs.sendMessage(...): No matching signature
+at listener (chrome-extension://.../background.js:9:15)
+```
+
+Chrome is almost certainly running an **old cached service worker** from before the Vite/React migration (when a separate `extension/background.js` existed). The current `src/background.ts` does not use `tabs.sendMessage`.
+
+Fix:
+
+1. Open `chrome://extensions`
+2. **Remove** Tabs Flow Pro completely (don't just reload)
+3. Run `npm run build`
+4. **Load unpacked** again and select the `dist/` folder
+5. On the extension card, click **Service worker** → confirm no errors in the console
+
+If the error persists, check that you don't have a second copy of the extension loaded from another folder.
+
 ### Production build
 
 ```bash

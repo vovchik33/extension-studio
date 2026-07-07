@@ -35,13 +35,14 @@ export function filterGroupsByTags(
   domainGroups: DomainGroup[],
   selectedTags: string[]
 ): DomainGroup[] {
-  const allGroupsList = [FAVORITE_GROUP, UNKNOWN_GROUP, ...domainGroups];
+  const activeDomainGroups = domainGroups.filter((g) => g.active);
+  const allGroupsList = [FAVORITE_GROUP, UNKNOWN_GROUP, ...activeDomainGroups];
 
   if (selectedTags.includes("All")) {
     return allGroupsList;
   }
 
-  const filteredStandard = domainGroups.filter(
+  const filteredStandard = activeDomainGroups.filter(
     (g) => g.tags && g.tags.some((t) => selectedTags.includes(t))
   );
   return [FAVORITE_GROUP, UNKNOWN_GROUP, ...filteredStandard];

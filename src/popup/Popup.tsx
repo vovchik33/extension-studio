@@ -51,7 +51,8 @@ export function Popup() {
 
   useStorageSync(["domainGroups", "manualOverrides", "favorite_tabs", "tagMatchEnabled"], loadData);
 
-  const allTags = collectUniqueTags(domainGroups);
+  const activeGroups = domainGroups.filter((g) => g.active);
+  const allTags = collectUniqueTags(activeGroups);
   const filteredGroups = filterGroupsByTags(domainGroups, selectedTags);
 
   const handleTagToggle = (tag: string) => {

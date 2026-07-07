@@ -102,7 +102,8 @@ async function organizeTabsIntoWindows(): Promise<void> {
       if (windowExists && targetWindowId) {
         const tabsToMove = matchingTabs.filter((t) => t.windowId !== targetWindowId);
         if (tabsToMove.length > 0) {
-          const ids = tabsToMove.map((t) => t.id!).filter(Boolean);
+          const ids = tabsToMove.map((t) => t.id).filter((id): id is number => typeof id === "number");
+          if (ids.length === 0) continue;
           try {
             await chrome.tabs.move(ids, { windowId: targetWindowId, index: -1 });
           } catch (err) {
@@ -120,8 +121,13 @@ async function organizeTabsIntoWindows(): Promise<void> {
             await setStorageData("groupWindowMappings", groupWindowMappings);
 
             if (matchingTabs.length > 1) {
-              const otherTabIds = matchingTabs.slice(1).map((t) => t.id!).filter(Boolean);
-              await chrome.tabs.move(otherTabIds, { windowId: newWindow.id, index: -1 });
+              const otherTabIds = matchingTabs
+                .slice(1)
+                .map((t) => t.id)
+                .filter((id): id is number => typeof id === "number");
+              if (otherTabIds.length > 0) {
+                await chrome.tabs.move(otherTabIds, { windowId: newWindow.id, index: -1 });
+              }
             }
           }
         } catch (err) {
