@@ -1,0 +1,76 @@
+@use "../styles/tokens" as *;
+
+.card {
+  background: #ffffff;
+  border: 1px solid $color-slate-100;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  margin-bottom: 24px;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text {
+  padding-right: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: $color-slate-700;
+}
+
+.description {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: $color-slate-500;
+  line-height: 1.4;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 22px;
+
+  input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+
+    &:checked + .slider {
+      background-color: $color-indigo-600;
+
+      &::before {
+        transform: translateX(18px);
+      }
+    }
+  }
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #cbd5e1;
+  transition: 0.3s;
+  border-radius: 34px;
+
+  &::before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.3s;
+    border-radius: 50%;
+  }
+}

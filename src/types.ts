@@ -6,3 +6,31 @@ export interface DomainGroup {
   active: boolean;
   color?: string;
 }
+
+export interface FavoriteTab {
+  url: string;
+  title: string;
+  domain: string;
+  favIconUrl: string;
+  groupId: string | null;
+}
+
+export interface DisplayTab {
+  id: number | string;
+  title: string;
+  url: string;
+  favIconUrl?: string;
+  active?: boolean;
+  isFavorite?: boolean;
+  isOpen: boolean;
+  windowId?: number;
+}
+
+export interface GroupFormState {
+  editId: string;
+  name: string;
+  domains: string;
+  tags: string;
+  color: string;
+  active: boolean;
+}

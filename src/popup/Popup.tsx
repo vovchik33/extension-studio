@@ -1,0 +1,520 @@
+import { useCallback, useEffect, useState } from "react";
+import { TagFilterBar, toggleSelectedTag } from "../components/TagFilterBar";
+import { useStorageSync } from "../hooks/useStorageSync";
+import type { DisplayTab, DomainGroup, FavoriteTab } from "../types";
+import { cn } from "../utils/cn";
+import { getCombinedGroupTabs, getGroupTabs } from "../utils/groupTabs";
+import { collectUniqueTags, filterGroupsByTags, FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "../utils/specialGroups";
+import { getStorageData, setStorageData } from "../utils/storage";
+import styles from "./Popup.module.scss";
+
+type ManualOverrides = Record<string, string | string[]>;
+
+export function Popup() {
+  const [domainGroups, setDomainGroups] = useState<DomainGroup[]>([]);
+  const [favorites, setFavorites] = useState<FavoriteTab[]>([]);
+  const [manualOverrides, setManualOverrides] = useState<ManualOverrides>({});
+  const [tagMatchEnabled, setTagMatchEnabled] = useState(true);
+  const [tabs, setTabs] = useState<chrome.tabs.Tab[]>([]);
+  const [currentTab, setCurrentTab] = useState<chrome.tabs.Tab | undefined>();
+  const [selectedTags, setSelectedTags] = useState<string[]>(["All"]);
+  const [expandedGroupId, setExpandedGroupId] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  const loadData = useCallback(async () => {
+    try {
+      setError(null);
+      const [groups, favs, overrides, tagMatch, allTabs, activeTab] = await Promise.all([
+        getStorageData<DomainGroup[]>("domainGroups", []),
+        getStorageData<FavoriteTab[]>("favorite_tabs", []),
+        getStorageData<ManualOverrides>("manualOverrides", {}),
+        getStorageData("tagMatchEnabled", true),
+        chrome.tabs.query({ windowType: "normal" }),
+        chrome.tabs.query({ active: true, currentWindow: true }).then((t) => t[0]),
+      ]);
+
+      setDomainGroups(groups);
+      setFavorites(favs);
+      setManualOverrides(overrides);
+      setTagMatchEnabled(tagMatch);
+      setTabs(allTabs);
+      setCurrentTab(activeTab);
+    } catch (err) {
+      console.error(err);
+      setError("Error listing groups.");
+    }
+  }, []);
+
+  useEffect(() => {
+    void loadData();
+  }, [loadData]);
+
+  useStorageSync(["domainGroups", "manualOverrides", "favorite_tabs", "tagMatchEnabled"], loadData);
+
+  const allTags = collectUniqueTags(domainGroups);
+  const filteredGroups = filterGroupsByTags(domainGroups, selectedTags);
+
+  const handleTagToggle = (tag: string) => {
+    setSelectedTags((prev) => toggleSelectedTag(prev, tag));
+  };
+
+  const handleTabClick = async (tab: DisplayTab) => {
+    if (!tab.isOpen) {
+      await chrome.tabs.create({ url: tab.url });
+    } else if (typeof tab.id === "number") {
+      await chrome.tabs.update(tab.id, { active: true });
+      if (tab.windowId) {
+        await chrome.windows.update(tab.windowId, { focused: true });
+      }
+    }
+    await loadData();
+  };
+
+  const toggleFavorite = async (tab: DisplayTab) => {
+    let nextFavorites = await getStorageData<FavoriteTab[]>("favorite_tabs", []);
+    const isFav = nextFavorites.some((f) => f.url === tab.url);
+
+    if (isFav) {
+      nextFavorites = nextFavorites.filter((f) => f.url !== tab.url);
+    } else {
+      let domain = "unknown";
+      try {
+        domain = new URL(tab.url).hostname;
+      } catch {
+        // ignore invalid URL
+      }
+      nextFavorites.push({
+        url: tab.url,
+        title: tab.title || tab.url,
+        domain,
+        favIconUrl: tab.favIconUrl || "",
+        groupId: FAVORITE_GROUP_ID,
+      });
+    }
+
+    await setStorageData("favorite_tabs", nextFavorites);
+    await loadData();
+  };
+
+  const handleAddCurrentTabToGroup = async (group: DomainGroup) => {
+    if (!currentTab?.url) return;
+
+    try {
+      const overrides = await getStorageData<ManualOverrides>("manualOverrides", {});
+      const currentVal = overrides[currentTab.url];
+      let currentArr = Array.isArray(currentVal) ? currentVal : currentVal ? [currentVal] : [];
+      if (!currentArr.includes(group.id)) {
+        currentArr = [...currentArr, group.id].filter((id) => id !== "none");
+      }
+      overrides[currentTab.url] = currentArr;
+      await setStorageData("manualOverrides", overrides);
+
+      const domainToAdd = new URL(currentTab.url).hostname.toLowerCase();
+      const nextGroups = domainGroups.map((g) => {
+        if (g.id === group.id && !g.domains.includes(domainToAdd)) {
+          return { ...g, domains: [...g.domains, domainToAdd] };
+        }
+        return g;
+      });
+
+      await setStorageData("domainGroups", nextGroups);
+      await loadData();
+    } catch (e) {
+      console.error(e);
+    }
+  };
+
+  const handleRemoveCurrentTabFromGroup = async (group: DomainGroup) => {
+    if (!currentTab?.url) return;
+
+    try {
+      const overrides = await getStorageData<ManualOverrides>("manualOverrides", {});
+      const currentVal = overrides[currentTab.url];
+      let currentArr = Array.isArray(currentVal) ? currentVal : currentVal ? [currentVal] : [];
+      currentArr = currentArr.filter((id) => id !== group.id);
+      if (currentArr.length === 0) currentArr = ["none"];
+      overrides[currentTab.url] = currentArr;
+      await setStorageData("manualOverrides", overrides);
+
+      const domainToRemove = new URL(currentTab.url).hostname.toLowerCase();
+      const nextGroups = domainGroups.map((g) => {
+        if (g.id === group.id) {
+          return {
+            ...g,
+            domains: g.domains.filter((d) => d.trim().toLowerCase() !== domainToRemove),
+          };
+        }
+        return g;
+      });
+
+      await setStorageData("domainGroups", nextGroups);
+      await loadData();
+    } catch (e) {
+      console.error(e);
+    }
+  };
+
+  const handleCloseGroupTabs = async (groupTabsList: chrome.tabs.Tab[]) => {
+    const ids = groupTabsList.map((t) => t.id).filter((id): id is number => id !== undefined);
+    if (ids.length > 0) {
+      await chrome.tabs.remove(ids);
+      await loadData();
+    }
+  };
+
+  const handleFocusGroupTabs = async (groupTabsList: chrome.tabs.Tab[]) => {
+    const tabIds = groupTabsList.map((t) => t.id).filter((id): id is number => id !== undefined);
+    if (tabIds.length === 0) return;
+
+    try {
+      const newWindow = await chrome.windows.create({ tabId: tabIds[0] });
+      if (tabIds.length > 1 && newWindow.id) {
+        await chrome.tabs.move(tabIds.slice(1), { windowId: newWindow.id, index: -1 });
+      }
+      await loadData();
+    } catch (err) {
+      console.error("Error moving group tabs to separate window:", err);
+    }
+  };
+
+  const mergeWindows = async () => {
+    const allWindows = await chrome.windows.getAll({ populate: true });
+    const currentWindow = await chrome.windows.getCurrent();
+    const tabIdsToMove: number[] = [];
+
+    allWindows.forEach((win) => {
+      if (win.id === currentWindow.id || !win.tabs) return;
+      win.tabs.forEach((tab) => {
+        if (tab.id) tabIdsToMove.push(tab.id);
+      });
+    });
+
+    if (tabIdsToMove.length > 0 && currentWindow.id) {
+      await chrome.tabs.move(tabIdsToMove, { windowId: currentWindow.id, index: -1 });
+      await loadData();
+    }
+  };
+
+  const closeAllTabs = async () => {
+    const windowTabs = await chrome.tabs.query({ currentWindow: true });
+    await chrome.tabs.create({ url: "chrome://newtab" });
+    const ids = windowTabs.map((t) => t.id).filter((id): id is number => id !== undefined);
+    await chrome.tabs.remove(ids);
+    await loadData();
+  };
+
+  return (
+    <div className={styles.container}>
+      <div className={styles.header}>
+        <div className={styles.headerTitleContainer}>
+          <div className={styles.headerIconBadge}>
+            <LayersIcon />
+          </div>
+          <h1 className={styles.title}>Tabs Flow Pro</h1>
+        </div>
+        <button
+          type="button"
+          className={styles.settingsBtn}
+          title="Options"
+          onClick={() => chrome.runtime.openOptionsPage()}
+        >
+          <SettingsIcon />
+        </button>
+      </div>
+
+      <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="popup" />
+
+      <div className={styles.groupList}>
+        {error ? (
+          <div className={styles.emptyState}>{error}</div>
+        ) : filteredGroups.length === 0 ? (
+          <div className={styles.emptyState}>No matching groups.</div>
+        ) : (
+          filteredGroups.map((group) => {
+            const groupTabsList = getGroupTabs(
+              group,
+              tabs,
+              favorites,
+              filteredGroups,
+              manualOverrides,
+              tagMatchEnabled
+            );
+            const combinedTabsList = getCombinedGroupTabs(
+              group,
+              tabs,
+              favorites,
+              filteredGroups,
+              manualOverrides,
+              tagMatchEnabled
+            );
+            const isExpanded = expandedGroupId === group.id;
+            const isCurrentTabInGroup = currentTab
+              ? groupTabsList.some((t) => t.id === currentTab.id)
+              : false;
+            const color = group.color || "#8b5cf6";
+            const isSpecialGroup =
+              group.id === UNKNOWN_GROUP_ID || group.id === FAVORITE_GROUP_ID;
+
+            return (
+              <div key={group.id} className={styles.groupContainer}>
+                <div className={styles.groupRow}>
+                  <button
+                    type="button"
+                    className={styles.groupLeftBtn}
+                    title={isExpanded ? "Collapse Tabs" : "Expand Tabs"}
+                    onClick={() => setExpandedGroupId(isExpanded ? null : group.id)}
+                  >
+                    <span className={styles.groupColorDot} style={{ backgroundColor: color }} />
+                    <span className={cn(styles.groupName, isCurrentTabInGroup && styles.activeTabInGroup)}>
+                      {group.name}
+                    </span>
+                    <span className={cn(styles.groupCount, isCurrentTabInGroup && styles.activeTabInGroup)}>
+                      ({groupTabsList.length})
+                    </span>
+                  </button>
+
+                  <div className={styles.groupActions}>
+                    {!isSpecialGroup && (
+                      <button
+                        type="button"
+                        className={cn(
+                          styles.rowActionBtn,
+                          isCurrentTabInGroup ? styles.removeTabBtn : styles.addTabBtn,
+                          !currentTab && !isCurrentTabInGroup && styles.disabledBtn
+                        )}
+                        title={
+                          isCurrentTabInGroup
+                            ? "Remove current tab from group"
+                            : currentTab
+                              ? "Add current tab to group"
+                              : "No active tab selected"
+                        }
+                        style={undefined}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          if (isCurrentTabInGroup) {
+                            void handleRemoveCurrentTabFromGroup(group);
+                          } else if (currentTab) {
+                            void handleAddCurrentTabToGroup(group);
+                          }
+                        }}
+                      >
+                        {isCurrentTabInGroup ? <MinusIcon /> : <PlusIcon />}
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      className={cn(styles.rowActionBtn, styles.closeBtn)}
+                      title="Close Tabs in Group"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        void handleCloseGroupTabs(groupTabsList);
+                      }}
+                    >
+                      <CloseIcon />
+                    </button>
+                    <button
+                      type="button"
+                      className={cn(styles.rowActionBtn, styles.focusBtn)}
+                      title="Move Group Tabs to Separate Window"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        void handleFocusGroupTabs(groupTabsList);
+                      }}
+                    >
+                      <FocusIcon />
+                    </button>
+                  </div>
+                </div>
+
+                {isExpanded && (
+                  <div className={styles.expandedTabsList}>
+                    {combinedTabsList.length === 0 ? (
+                      <div className={cn(styles.emptyState, styles.compact)}>No tabs in this group.</div>
+                    ) : (
+                      combinedTabsList.map((tab) => (
+                        <div key={String(tab.id)} className={styles.expandedTabItem}>
+                          <div className={styles.tabInfoLeft}>
+                            <img
+                              className={styles.tabFavicon}
+                              src={
+                                tab.favIconUrl ||
+                                `https://www.google.com/s2/favicons?sz=64&domain=${
+                                  tab.url ? new URL(tab.url).hostname : "about:blank"
+                                }`
+                              }
+                              alt=""
+                              onError={(e) => {
+                                (e.target as HTMLImageElement).src =
+                                  "https://www.google.com/s2/favicons?sz=64&domain=about:blank";
+                              }}
+                            />
+                            <button
+                              type="button"
+                              className={cn(
+                                styles.tabTitleBtn,
+                                tab.active && styles.activeTab,
+                                !tab.isOpen && styles.closedTab
+                              )}
+                              title={
+                                tab.isOpen
+                                  ? "Activate Tab and Window"
+                                  : "Restore / Open favorite link in active window"
+                              }
+                              onClick={() => void handleTabClick(tab)}
+                            >
+                              {tab.title}
+                              {!tab.isOpen && <span className={styles.closedLabel}>(closed)</span>}
+                            </button>
+                          </div>
+                          <div className={styles.tabActions}>
+                            <button
+                              type="button"
+                              className={styles.tabFlagBtn}
+                              title={
+                                tab.isFavorite
+                                  ? "Unflag / Unmark as favorite"
+                                  : "Flag / Mark as favorite"
+                              }
+                              onClick={() => void toggleFavorite(tab)}
+                            >
+                              <FlagIcon filled={!!tab.isFavorite} />
+                            </button>
+                            <button
+                              type="button"
+                              className={styles.tabCloseBtn}
+                              disabled={!tab.isOpen}
+                              title={tab.isOpen ? "Close Tab" : "Tab is closed"}
+                              onClick={() => {
+                                if (tab.isOpen && typeof tab.id === "number") {
+                                  void chrome.tabs.remove(tab.id).then(loadData);
+                                }
+                              }}
+                            >
+                              <SmallCloseIcon />
+                            </button>
+                          </div>
+                        </div>
+                      ))
+                    )}
+                  </div>
+                )}
+              </div>
+            );
+          })
+        )}
+      </div>
+
+      <div className={styles.footer}>
+        <div className={styles.footerButtonsGrid}>
+          <button
+            type="button"
+            className={cn(styles.footerBtn, styles.footerBtnMerge)}
+            title="Merge all tabs from all windows into a single window"
+            onClick={() => void mergeWindows()}
+          >
+            <LayersIcon />
+            <span>Merge Tabs</span>
+          </button>
+          <button
+            type="button"
+            className={cn(styles.footerBtn, styles.footerBtnClose)}
+            title="Close all open tabs"
+            onClick={() => void closeAllTabs()}
+          >
+            <TrashIcon />
+            <span>Close All</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function LayersIcon() {
+  return (
+    <svg className={styles.iconSm} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+      <path d="m12 3-10 5 10 5 10-5-10-5Z" />
+      <path d="m2 17 10 5 10-5" />
+      <path d="m2 12 10 5 10-5" />
+    </svg>
+  );
+}
+
+function SettingsIcon() {
+  return (
+    <svg className={styles.iconMd} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <circle cx="12" cy="12" r="3" />
+      <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+    </svg>
+  );
+}
+
+function PlusIcon() {
+  return (
+    <svg className={styles.iconSm} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+      <line x1="12" y1="5" x2="12" y2="19" />
+      <line x1="5" y1="12" x2="19" y2="12" />
+    </svg>
+  );
+}
+
+function MinusIcon() {
+  return (
+    <svg className={styles.iconSm} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
+      <line x1="5" y1="12" x2="19" y2="12" />
+    </svg>
+  );
+}
+
+function CloseIcon() {
+  return (
+    <svg className={styles.iconSm} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <line x1="18" y1="6" x2="6" y2="18" />
+      <line x1="6" y1="6" x2="18" y2="18" />
+    </svg>
+  );
+}
+
+function FocusIcon() {
+  return (
+    <svg className={styles.iconSm} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <line x1="7" y1="17" x2="17" y2="7" />
+      <polyline points="7 7 17 7 17 17" />
+    </svg>
+  );
+}
+
+function FlagIcon({ filled }: { filled: boolean }) {
+  return (
+    <svg
+      className={cn(styles.iconSm, filled ? styles.flagIconFilled : styles.flagIconEmpty)}
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+      strokeWidth="2"
+    >
+      <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+      <line x1="4" y1="22" x2="4" y2="15" />
+    </svg>
+  );
+}
+
+function SmallCloseIcon() {
+  return (
+    <svg className={styles.iconXs} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <line x1="18" y1="6" x2="6" y2="18" />
+      <line x1="6" y1="6" x2="18" y2="18" />
+    </svg>
+  );
+}
+
+function TrashIcon() {
+  return (
+    <svg className={styles.iconSm} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <polyline points="3 6 5 6 21 6" />
+      <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+      <line x1="10" y1="11" x2="10" y2="17" />
+      <line x1="14" y1="11" x2="14" y2="17" />
+    </svg>
+  );
+}
