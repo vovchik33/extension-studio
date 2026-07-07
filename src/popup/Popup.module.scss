@@ -7,13 +7,22 @@
   width: 330px;
   background-color: #ffffff;
   color: #1f2937;
+  box-sizing: border-box;
+}
+
+:global(*),
+:global(*::before),
+:global(*::after) {
+  box-sizing: inherit;
 }
 
 .container {
   width: 330px;
+  max-width: 100%;
   background-color: #ffffff;
   display: flex;
   flex-direction: column;
+  overflow-x: hidden;
 }
 
 .header {
