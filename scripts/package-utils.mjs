@@ -1,5 +1,5 @@
 import { execSync } from "node:child_process";
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -72,6 +72,41 @@ export function packageDist(version, releaseMajor = false) {
 
   console.log(`\nRelease v${version} packaged: releases/${zipName}`);
   return zipName;
+}
+
+export function releaseZipRelativePath(zipName) {
+  return `releases/${zipName}`;
+}
+
+export function commitReleaseZip(zipName, version, { rebuild = false } = {}) {
+  const zipPath = releaseZipRelativePath(zipName);
+  run(`git add "${zipPath}"`);
+  const message = rebuild ? `Rebuild release v${version}` : `Add release v${version}`;
+  run(`git commit -m "${message}"`);
+  console.log(`Committed: ${message}`);
+}
+
+export function removeReleaseZip(version) {
+  const candidates = [
+    zipFileName(version, false),
+    zipFileName(version, true),
+  ];
+  const uniqueNames = [...new Set(candidates)];
+
+  for (const zipName of uniqueNames) {
+    const zipPath = join(root, "releases", zipName);
+    if (!existsSync(zipPath)) continue;
+
+    try {
+      run(`git rm -f "${releaseZipRelativePath(zipName)}"`);
+    } catch {
+      unlinkSync(zipPath);
+    }
+    console.log(`Removed release zip: releases/${zipName}`);
+    return zipName;
+  }
+
+  return null;
 }
 
 export function getSortedTags() {

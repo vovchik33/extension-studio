@@ -1,5 +1,6 @@
 import {
   assertCleanWorkingTree,
+  commitReleaseZip,
   packageDist,
   readJson,
   run,
@@ -24,4 +25,5 @@ run("git add package.json package-lock.json manifest.json");
 run(`git commit -m "Release v${version}"`);
 run(`git tag v${version}`);
 
-packageDist(version, bumpType === "major");
+const zipName = packageDist(version, bumpType === "major");
+commitReleaseZip(zipName, version);

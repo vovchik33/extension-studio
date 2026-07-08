@@ -1,4 +1,5 @@
 import {
+  commitReleaseZip,
   getSortedTags,
   packageDist,
   run,
@@ -21,7 +22,8 @@ run(`git tag -d ${lastTag}`);
 
 console.log(`Rebuilding package for v${version}...`);
 syncVersionFiles(version);
-packageDist(version);
+const zipName = packageDist(version);
+commitReleaseZip(zipName, version, { rebuild: true });
 
 console.log(`Recreating tag: ${lastTag}`);
 run(`git tag ${lastTag}`);
