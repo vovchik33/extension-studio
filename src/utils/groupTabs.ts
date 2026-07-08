@@ -9,8 +9,7 @@ export function getGroupTabs(
   tabs: chrome.tabs.Tab[],
   favorites: FavoriteTab[],
   filteredGroups: DomainGroup[],
-  manualOverrides: ManualOverrides,
-  tagMatchEnabled: boolean
+  manualOverrides: ManualOverrides
 ): chrome.tabs.Tab[] {
   const eligibleTabs = tabs.filter(
     (t) => t.url && !t.url.startsWith("chrome://") && !t.url.startsWith("chrome-extension://")
@@ -38,7 +37,7 @@ export function getGroupTabs(
 
       return !otherFilteredGroups.some((og) => {
         try {
-          return tabMatchesGroup(tab.url!, tab.title || "", og, { tagMatchEnabled });
+          return tabMatchesGroup(tab.url!, tab.title || "", og);
         } catch {
           return false;
         }
@@ -56,7 +55,7 @@ export function getGroupTabs(
         if (hasManualAssignments) return false;
       }
 
-      return tabMatchesGroup(tab.url!, tab.title || "", group, { tagMatchEnabled });
+      return tabMatchesGroup(tab.url!, tab.title || "", group);
     } catch {
       return false;
     }
@@ -68,17 +67,9 @@ export function getCombinedGroupTabs(
   tabs: chrome.tabs.Tab[],
   favorites: FavoriteTab[],
   filteredGroups: DomainGroup[],
-  manualOverrides: ManualOverrides,
-  tagMatchEnabled: boolean
+  manualOverrides: ManualOverrides
 ): DisplayTab[] {
-  const openTabs = getGroupTabs(
-    group,
-    tabs,
-    favorites,
-    filteredGroups,
-    manualOverrides,
-    tagMatchEnabled
-  );
+  const openTabs = getGroupTabs(group, tabs, favorites, filteredGroups, manualOverrides);
 
   const openTabsWithFavInfo: DisplayTab[] = openTabs.map((ot) => ({
     id: ot.id!,
@@ -93,14 +84,9 @@ export function getCombinedGroupTabs(
 
   const closedFavorites: DisplayTab[] = favorites
     .filter((f) => !openTabs.some((ot) => ot.url === f.url))
-    .filter((f) => closedFavoriteBelongsToGroup(
-      f,
-      group,
-      favorites,
-      filteredGroups,
-      manualOverrides,
-      tagMatchEnabled
-    ))
+    .filter((f) =>
+      closedFavoriteBelongsToGroup(f, group, favorites, filteredGroups, manualOverrides)
+    )
     .map((f) => ({
       id: `fav-${f.url}`,
       title: f.title,
@@ -119,8 +105,7 @@ function closedFavoriteBelongsToGroup(
   group: DomainGroup,
   favorites: FavoriteTab[],
   filteredGroups: DomainGroup[],
-  manualOverrides: ManualOverrides,
-  tagMatchEnabled: boolean
+  manualOverrides: ManualOverrides
 ): boolean {
   if (group.id === FAVORITE_GROUP_ID) {
     return true;
@@ -132,13 +117,6 @@ function closedFavoriteBelongsToGroup(
 
   const syntheticTab = { url: favorite.url, title: favorite.title } as chrome.tabs.Tab;
   return (
-    getGroupTabs(
-      group,
-      [syntheticTab],
-      favorites,
-      filteredGroups,
-      manualOverrides,
-      tagMatchEnabled
-    ).length > 0
+    getGroupTabs(group, [syntheticTab], favorites, filteredGroups, manualOverrides).length > 0
   );
 }

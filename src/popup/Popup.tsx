@@ -16,7 +16,6 @@ export function Popup() {
   const [domainGroups, setDomainGroups] = useState<DomainGroup[]>([]);
   const [favorites, setFavorites] = useState<FavoriteTab[]>([]);
   const [manualOverrides, setManualOverrides] = useState<ManualOverrides>({});
-  const [tagMatchEnabled, setTagMatchEnabled] = useState(true);
   const [defaultGroupsEnabled, setDefaultGroupsEnabled] = useState(true);
   const [tabs, setTabs] = useState<chrome.tabs.Tab[]>([]);
   const [currentTab, setCurrentTab] = useState<chrome.tabs.Tab | undefined>();
@@ -27,11 +26,10 @@ export function Popup() {
   const loadData = useCallback(async () => {
     try {
       setError(null);
-      const [groups, favs, overrides, tagMatch, defaultGroups, allTabs, activeTab] = await Promise.all([
+      const [groups, favs, overrides, defaultGroups, allTabs, activeTab] = await Promise.all([
         getStorageData<DomainGroup[]>("domainGroups", []),
         getFavoriteTabs(),
         getStorageData<ManualOverrides>("manualOverrides", {}),
-        getStorageData("tagMatchEnabled", true),
         getStorageData("defaultGroupsEnabled", true),
         chrome.tabs.query({ windowType: "normal" }),
         chrome.tabs.query({ active: true, currentWindow: true }).then((t) => t[0]),
@@ -40,7 +38,6 @@ export function Popup() {
       setDomainGroups(groups);
       setFavorites(favs);
       setManualOverrides(overrides);
-      setTagMatchEnabled(tagMatch);
       setDefaultGroupsEnabled(defaultGroups);
       setTabs(allTabs);
       setCurrentTab(activeTab);
@@ -69,10 +66,6 @@ export function Popup() {
       }
       if ("manualOverrides" in changes) {
         setManualOverrides((changes.manualOverrides.newValue as ManualOverrides) ?? {});
-        needsTabRefresh = true;
-      }
-      if ("tagMatchEnabled" in changes) {
-        setTagMatchEnabled((changes.tagMatchEnabled.newValue as boolean) ?? true);
         needsTabRefresh = true;
       }
       if ("defaultGroupsEnabled" in changes) {
@@ -342,16 +335,14 @@ export function Popup() {
               tabs,
               favorites,
               filteredGroups,
-              manualOverrides,
-              tagMatchEnabled
+              manualOverrides
             );
             const combinedTabsList = getCombinedGroupTabs(
               group,
               tabs,
               favorites,
               filteredGroups,
-              manualOverrides,
-              tagMatchEnabled
+              manualOverrides
             );
             const isExpanded = expandedGroupId === group.id;
             const isCurrentTabInGroup = currentTab

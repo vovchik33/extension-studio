@@ -8,11 +8,10 @@ import { mapHexToTabGroupColor } from "./tabGroupColors";
 type ManualOverrides = Record<string, string | string[]>;
 
 export async function organizeTabsIntoBrowserGroups(): Promise<void> {
-  const [groups, manualOverrides, tagMatchEnabled, defaultGroupsEnabled, selectedTags, favorites] =
+  const [groups, manualOverrides, defaultGroupsEnabled, selectedTags, favorites] =
     await Promise.all([
       getStorageData<DomainGroup[]>("domainGroups", []),
       getStorageData<ManualOverrides>("manualOverrides", {}),
-      getStorageData("tagMatchEnabled", true),
       getStorageData("defaultGroupsEnabled", true),
       getStorageData<string[]>("popupSelectedTags", ["all"]),
       getFavoriteTabs(),
@@ -39,8 +38,7 @@ export async function organizeTabsIntoBrowserGroups(): Promise<void> {
       windowTabs,
       favorites,
       filteredGroups,
-      manualOverrides,
-      tagMatchEnabled
+      manualOverrides
     ).filter((tab) => tab.id !== undefined && !assignedTabIds.has(tab.id));
 
     if (matchingTabs.length === 0) continue;

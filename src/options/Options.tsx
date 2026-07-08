@@ -52,23 +52,17 @@ export function Options() {
   const [domainGroups, setDomainGroups] = useState<DomainGroup[]>([]);
   const [selectedTags, setSelectedTags] = useState<string[]>(["all"]);
   const [form, setForm] = useState<GroupFormState>(EMPTY_FORM);
-  const [autoGroupEnabled, setAutoGroupEnabled] = useState(false);
-  const [tagMatchEnabled, setTagMatchEnabled] = useState(true);
   const [defaultGroupsEnabled, setDefaultGroupsEnabled] = useState(true);
   const [syncStatus, setSyncStatus] = useState("Status: Ready for backup / restore.");
   const [includeFavoritesInBackup, setIncludeFavoritesInBackup] = useState(false);
 
   const loadSettings = useCallback(async () => {
-    const [groups, autoGroup, tagMatch, defaultGroups] = await Promise.all([
+    const [groups, defaultGroups] = await Promise.all([
       getStorageData<DomainGroup[]>("domainGroups", []),
-      getStorageData("autoGroupEnabled", false),
-      getStorageData("tagMatchEnabled", true),
       getStorageData("defaultGroupsEnabled", true),
     ]);
 
     setDomainGroups(groups);
-    setAutoGroupEnabled(autoGroup);
-    setTagMatchEnabled(tagMatch);
     setDefaultGroupsEnabled(defaultGroups);
   }, []);
 
@@ -353,8 +347,7 @@ export function Options() {
       <div className={styles.headerSection}>
         <h1>Tabs Combiner Pro Settings</h1>
         <div className={styles.headerDesc}>
-          Configure matching domains and tags. Tags classify tabs by URL or page title. Changes
-          apply in real-time!
+          Define domain groups with matching domains and tags.
         </div>
       </div>
 
@@ -583,39 +576,6 @@ export function Options() {
             }
           />
 
-          <ToggleCard
-            title="Auto-Group Newly Opened Tabs"
-            description="When enabled, the browser organizes your new tabs in real-time as they complete loading."
-            checked={autoGroupEnabled}
-            onChange={(checked) => void setStorageData("autoGroupEnabled", checked).then(loadSettings)}
-          />
-
-          <ToggleCard
-            title="Match Tabs by Tags"
-            description="When enabled, tags are also matched against the tab title and hostname. When disabled, only domain rules are used."
-            checked={tagMatchEnabled}
-            onChange={(checked) => void setStorageData("tagMatchEnabled", checked).then(loadSettings)}
-          />
-
-          <div className={styles.card}>
-            <div className={styles.cardTitle}>
-              Keyboard Shortcuts
-            </div>
-            <ul className={styles.shortcutList}>
-              <li>
-                <kbd>Ctrl+Shift+G</kbd> (Mac: <kbd>⌘+Shift+G</kbd>)<br />
-                <span className={styles.shortcutHint}>Group tabs in the current window into Chrome tab groups using your active tag filters.</span>
-              </li>
-              <li style={{ marginTop: 12 }}>
-                <kbd>Ctrl+Shift+Y</kbd> (Mac: <kbd>⌘+Shift+Y</kbd>)<br />
-                <span className={styles.shortcutHint}>Instantly sync settings and groups to the cloud.</span>
-              </li>
-            </ul>
-            <p className={styles.shortcutFooter}>
-              To customize these shortcuts, go to:<br />
-              <strong className={styles.shortcutFooterStrong}>chrome://extensions/shortcuts</strong>
-            </p>
-          </div>
         </div>
       </div>
     </div>

@@ -1,17 +1,11 @@
 import type { DomainGroup } from "./types";
 import { normalizeTag } from "./utils/tags";
 
-export interface TabMatchOptions {
-  tagMatchEnabled?: boolean;
-}
-
 export function tabMatchesGroup(
   tabUrl: string,
   tabTitle: string,
-  group: DomainGroup,
-  options: TabMatchOptions = {}
+  group: DomainGroup
 ): boolean {
-  const { tagMatchEnabled = true } = options;
   const host = new URL(tabUrl).hostname.toLowerCase();
   const title = tabTitle.toLowerCase();
 
@@ -23,10 +17,6 @@ export function tabMatchesGroup(
     }
     return host.includes(cleanD) || cleanD.includes(host);
   });
-
-  if (!tagMatchEnabled) {
-    return domainMatch;
-  }
 
   const tagMatch =
     group.tags &&

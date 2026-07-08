@@ -15,20 +15,9 @@
   color: $color-slate-900;
 }
 
-:global(kbd) {
-  background-color: $color-slate-100;
-  border: 1px solid $color-slate-200;
-  border-radius: 6px;
-  padding: 2px 6px;
-  font-size: 11px;
-  font-family: monospace;
-  font-weight: bold;
-  color: $color-slate-700;
-}
-
 .wrapper {
   max-width: 1200px;
-  margin: 40px auto;
+  margin: 10px auto;
   padding: 0 24px;
 }
 
@@ -62,7 +51,7 @@
   border-radius: 12px;
   padding: 24px;
   box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
-  margin-bottom: 24px;
+  margin-bottom: 0;
 }
 
 .cardTitle {
@@ -268,8 +257,8 @@
   border: 1px solid $color-slate-100;
   background: white;
   border-radius: 12px;
-  padding: 16px;
-  margin-bottom: 12px;
+  padding: 8px 16px;
+  margin-bottom: 4px;
   transition: all 0.15s;
 
   &:hover {
@@ -349,37 +338,6 @@
 .groupRowActions {
   display: flex;
   gap: 6px;
-}
-
-.shortcutList {
-  font-size: 13px;
-  color: $color-slate-600;
-  padding-left: 20px;
-  margin: 0;
-
-  li {
-    margin-bottom: 12px;
-  }
-}
-
-.shortcutHint {
-  font-size: 12px;
-  color: $color-slate-500;
-  display: inline-block;
-  margin-top: 4px;
-}
-
-.shortcutFooter {
-  font-size: 11px;
-  color: $color-slate-500;
-  margin-top: 16px;
-  line-height: 1.4;
-  border-top: 1px solid $color-slate-100;
-  padding-top: 12px;
-}
-
-.shortcutFooterStrong {
-  color: $color-slate-600;
 }
 
 .syncStatus {

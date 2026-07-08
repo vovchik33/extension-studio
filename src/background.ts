@@ -1,9 +1,7 @@
 import { DEFAULT_GROUPS } from "./data/defaultGroups";
 import {
-  DEFAULT_AUTO_GROUP_ENABLED,
   DEFAULT_GROUPS_ENABLED,
   DEFAULT_SYNC_CODE,
-  DEFAULT_TAG_MATCH_ENABLED,
   SYNC_URL,
 } from "./config";
 import type { DomainGroup } from "./types";
@@ -34,16 +32,6 @@ chrome.runtime.onInstalled.addListener(async () => {
   const existingSyncCode = await getStorageData("syncCode", null);
   if (!existingSyncCode) {
     await setStorageData("syncCode", DEFAULT_SYNC_CODE);
-  }
-
-  const existingAutoGroup = await getStorageData("autoGroupEnabled", null);
-  if (existingAutoGroup === null) {
-    await setStorageData("autoGroupEnabled", DEFAULT_AUTO_GROUP_ENABLED);
-  }
-
-  const existingTagMatch = await getStorageData("tagMatchEnabled", null);
-  if (existingTagMatch === null) {
-    await setStorageData("tagMatchEnabled", DEFAULT_TAG_MATCH_ENABLED);
   }
 
   const existingDefaultGroups = await getStorageData("defaultGroupsEnabled", null);
