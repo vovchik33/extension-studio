@@ -220,7 +220,7 @@ export function Options() {
           <GridIcon />
         </div>
         <div>
-          <h1>Tabs Flow Pro Settings</h1>
+          <h1>Tabs Combiner Pro Settings</h1>
           <div className={styles.headerDesc}>
             Configure matching domains and tags. Tags classify tabs by URL or page title. Changes
             apply in real-time!

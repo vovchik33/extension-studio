@@ -1,4 +1,4 @@
-# Tabs Flow Pro — Chrome Extension
+# Tabs Combiner Pro — Chrome Extension
 
 Organize Chrome tabs into separate windows by domain and keyword rules.
 
@@ -35,7 +35,7 @@ Chrome is almost certainly running an **old cached service worker** from before 
 Fix:
 
 1. Open `chrome://extensions`
-2. **Remove** Tabs Flow Pro completely (don't just reload)
+2. **Remove** Tabs Combiner Pro completely (don't just reload)
 3. Run `npm run build`
 4. **Load unpacked** again and select the `dist/` folder
 5. On the extension card, click **Service worker** → confirm no errors in the console

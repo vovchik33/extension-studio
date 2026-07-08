@@ -269,10 +269,7 @@ export function Popup() {
       <div className={styles.chrome}>
         <div className={styles.header}>
           <div className={styles.headerTitleContainer}>
-            <div className={styles.headerIconBadge}>
-              <LayersIcon />
-            </div>
-            <h1 className={styles.title}>Tabs Flow Pro</h1>
+            <h1 className={styles.title}>Tabs Combiner Pro</h1>
           </div>
           <button
             type="button"

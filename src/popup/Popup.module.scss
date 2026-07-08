@@ -47,17 +47,6 @@
 .headerTitleContainer {
   display: flex;
   align-items: center;
-  gap: 8px;
-}
-
-.headerIconBadge {
-  padding: 4px;
-  background-color: #eef2ff;
-  color: $color-indigo-600;
-  border-radius: 6px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .title {
