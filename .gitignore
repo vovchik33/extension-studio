@@ -4,7 +4,8 @@ node_modules/
 # Build output
 dist/
 build/
-releases/
+releases/*
+!releases/*.zip
 
 # Vite
 .vite/
