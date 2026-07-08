@@ -1,12 +1,17 @@
 import { useEffect } from "react";
+import type { StorageArea } from "../utils/storage";
 
-export function useStorageSync(keys: string[], onChange: () => void): void {
+export function useStorageSync(
+  keys: string[],
+  onChange: () => void,
+  area: StorageArea = "sync"
+): void {
   useEffect(() => {
     const listener: Parameters<typeof chrome.storage.onChanged.addListener>[0] = (
       changes,
       areaName
     ) => {
-      if (areaName !== "sync") return;
+      if (areaName !== area) return;
       if (keys.some((key) => key in changes)) {
         onChange();
       }
@@ -14,5 +19,5 @@ export function useStorageSync(keys: string[], onChange: () => void): void {
 
     chrome.storage.onChanged.addListener(listener);
     return () => chrome.storage.onChanged.removeListener(listener);
-  }, [keys, onChange]);
+  }, [area, keys, onChange]);
 }

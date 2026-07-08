@@ -6,7 +6,7 @@ import { cn } from "../utils/cn";
 import { getCombinedGroupTabs, getGroupTabs } from "../utils/groupTabs";
 import { getEffectiveDomainGroups } from "../utils/defaultGroupsPolicy";
 import { collectUniqueTags, filterGroupsByTags, FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "../utils/specialGroups";
-import { getStorageData, setStorageData } from "../utils/storage";
+import { getFavoriteTabs, getStorageData, setFavoriteTabs, setStorageData } from "../utils/storage";
 import styles from "./Popup.module.scss";
 
 type ManualOverrides = Record<string, string | string[]>;
@@ -28,7 +28,7 @@ export function Popup() {
       setError(null);
       const [groups, favs, overrides, tagMatch, defaultGroups, allTabs, activeTab] = await Promise.all([
         getStorageData<DomainGroup[]>("domainGroups", []),
-        getStorageData<FavoriteTab[]>("favorite_tabs", []),
+        getFavoriteTabs(),
         getStorageData<ManualOverrides>("manualOverrides", {}),
         getStorageData("tagMatchEnabled", true),
         getStorageData("defaultGroupsEnabled", true),
@@ -60,9 +60,11 @@ export function Popup() {
   }, []);
 
   useStorageSync(
-    ["domainGroups", "manualOverrides", "favorite_tabs", "tagMatchEnabled", "defaultGroupsEnabled"],
+    ["domainGroups", "manualOverrides", "tagMatchEnabled", "defaultGroupsEnabled"],
     loadData
   );
+
+  useStorageSync(["favorite_tabs"], loadData, "local");
 
   useStorageSync(["popupSelectedTags"], () => {
     void getStorageData<string[]>("popupSelectedTags", ["All"]).then((saved) => {
@@ -113,7 +115,7 @@ export function Popup() {
   };
 
   const toggleFavorite = async (tab: DisplayTab, groupId: string) => {
-    let nextFavorites = await getStorageData<FavoriteTab[]>("favorite_tabs", []);
+    let nextFavorites = await getFavoriteTabs();
     const isFav = nextFavorites.some((f) => f.url === tab.url);
 
     if (isFav) {
@@ -134,7 +136,7 @@ export function Popup() {
       });
     }
 
-    await setStorageData("favorite_tabs", nextFavorites);
+    await setFavoriteTabs(nextFavorites);
     await loadData();
   };
 
