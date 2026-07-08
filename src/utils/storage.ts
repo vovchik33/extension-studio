@@ -32,25 +32,30 @@ export function setStorageData<T>(
   });
 }
 
+function removeStorageKey(key: string, area: StorageArea): Promise<void> {
+  return new Promise((resolve) => {
+    getStorageArea(area).remove(key, () => resolve());
+  });
+}
+
 export async function getFavoriteTabs(): Promise<FavoriteTab[]> {
-  const localFavorites = await getStorageData<FavoriteTab[]>(FAVORITE_TABS_KEY, [], "local");
-  if (localFavorites.length > 0) {
-    return localFavorites;
+  const syncedFavorites = await getStorageData<FavoriteTab[]>(FAVORITE_TABS_KEY, [], "sync");
+  if (syncedFavorites.length > 0) {
+    return syncedFavorites;
   }
 
-  const syncedFavorites = await getStorageData<FavoriteTab[]>(FAVORITE_TABS_KEY, [], "sync");
-  if (syncedFavorites.length === 0) {
+  const localFavorites = await getStorageData<FavoriteTab[]>(FAVORITE_TABS_KEY, [], "local");
+  if (localFavorites.length === 0) {
     return [];
   }
 
-  await setStorageData(FAVORITE_TABS_KEY, syncedFavorites, "local");
-  await new Promise<void>((resolve) => {
-    chrome.storage.sync.remove(FAVORITE_TABS_KEY, () => resolve());
-  });
+  await setStorageData(FAVORITE_TABS_KEY, localFavorites, "sync");
+  await removeStorageKey(FAVORITE_TABS_KEY, "local");
 
-  return syncedFavorites;
+  return localFavorites;
 }
 
-export function setFavoriteTabs(favorites: FavoriteTab[]): Promise<void> {
-  return setStorageData(FAVORITE_TABS_KEY, favorites, "local");
+export async function setFavoriteTabs(favorites: FavoriteTab[]): Promise<void> {
+  await setStorageData(FAVORITE_TABS_KEY, favorites, "sync");
+  await removeStorageKey(FAVORITE_TABS_KEY, "local");
 }

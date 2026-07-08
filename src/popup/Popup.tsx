@@ -88,7 +88,7 @@ export function Popup() {
     });
   }, []);
 
-  useStorageSync(["favorite_tabs"], loadData, "local");
+  useStorageSync(["favorite_tabs"], loadData);
 
   useStorageSync(["popupSelectedTags"], () => {
     void getStorageData<string[]>("popupSelectedTags", ["all"]).then((saved) => {
