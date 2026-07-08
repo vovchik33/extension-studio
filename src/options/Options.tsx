@@ -604,7 +604,7 @@ export function Options() {
             <ul className={styles.shortcutList}>
               <li>
                 <kbd>Ctrl+Shift+G</kbd> (Mac: <kbd>⌘+Shift+G</kbd>)<br />
-                <span className={styles.shortcutHint}>Quickly group all opened tabs in the current window.</span>
+                <span className={styles.shortcutHint}>Group tabs in the current window into Chrome tab groups using your active tag filters.</span>
               </li>
               <li style={{ marginTop: 12 }}>
                 <kbd>Ctrl+Shift+Y</kbd> (Mac: <kbd>⌘+Shift+Y</kbd>)<br />

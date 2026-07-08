@@ -3,7 +3,7 @@
   "name": "Tabs Combiner Pro",
   "version": "1.0.0",
   "description": "Organize opened tabs automatically by moving them into separate windows based on domain and tag categories.",
-  "permissions": ["tabs", "storage", "commands"],
+  "permissions": ["tabs", "tabGroups", "storage", "commands"],
   "icons": {
     "16": "icon16.png",
     "48": "icon48.png",
@@ -28,7 +28,7 @@
         "default": "Ctrl+Shift+G",
         "mac": "MacCtrl+Shift+G"
       },
-      "description": "Organize open tabs into separate category windows"
+      "description": "Group open tabs in the current window into Chrome tab groups by category"
     },
     "sync-cloud": {
       "suggested_key": {
