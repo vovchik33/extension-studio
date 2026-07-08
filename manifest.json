@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Tabs Combiner Pro",
-  "version": "1.1.0",
+  "version": "1.0.0",
   "description": "Organize opened tabs automatically by moving them into separate windows based on domain and tag categories.",
   "permissions": [
     "tabs",
