@@ -4,6 +4,17 @@ import { normalizeTag, normalizeTags } from "./tags";
 
 const presetGroupById = new Map(DEFAULT_GROUPS.map((group) => [group.id, group]));
 
+export function cloneDefaultGroups(): DomainGroup[] {
+  return DEFAULT_GROUPS.map((group) => ({
+    id: group.id,
+    name: group.name,
+    domains: [...group.domains],
+    tags: [...group.tags],
+    active: group.active,
+    color: group.color,
+  }));
+}
+
 export interface GroupFieldUpdates {
   name: string;
   domains: string[];
@@ -151,4 +162,36 @@ export function getOptionsVisibleGroups(
   }
 
   return groups.filter((group) => hasPresetCustomizations(group));
+}
+
+function flattenGroupForBackup(group: DomainGroup, fallback?: DomainGroup): DomainGroup {
+  return {
+    id: group.id,
+    name: group.name,
+    domains: [...(group.domains.length > 0 ? group.domains : (fallback?.domains ?? []))],
+    tags: normalizeTags(group.tags.length > 0 ? group.tags : (fallback?.tags ?? [])),
+    active: group.active,
+    color: group.color,
+  };
+}
+
+/** Full self-contained groups for backup — defaults included with merged domains/tags. */
+export function exportGroupsForBackup(groups: DomainGroup[]): DomainGroup[] {
+  const storageById = new Map(groups.map((group) => [group.id, group]));
+  const exported: DomainGroup[] = [];
+  const exportedIds = new Set<string>();
+
+  for (const preset of DEFAULT_GROUPS) {
+    const stored = storageById.get(preset.id);
+    exported.push(flattenGroupForBackup(stored ?? preset, preset));
+    exportedIds.add(preset.id);
+  }
+
+  for (const group of groups) {
+    if (exportedIds.has(group.id)) continue;
+    exported.push(flattenGroupForBackup(group));
+    exportedIds.add(group.id);
+  }
+
+  return exported;
 }

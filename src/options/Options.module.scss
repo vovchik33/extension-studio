@@ -33,22 +33,9 @@
 }
 
 .headerSection {
-  display: flex;
-  align-items: center;
-  gap: 12px;
   border-bottom: 1px solid $color-slate-100;
   padding-bottom: 20px;
   margin-bottom: 24px;
-}
-
-.headerIcon {
-  padding: 10px;
-  background-color: #e0e7ff;
-  color: $color-indigo-600;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .headerDesc {
@@ -86,11 +73,16 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-top: 0;
-  margin-bottom: 16px;
+  margin-bottom: 0;
   color: $color-slate-500;
+}
+
+.cardTitleRow {
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
 }
 
 .formGroup {
@@ -205,6 +197,18 @@
 
   &:hover {
     background-color: $color-slate-200;
+  }
+}
+
+.btnGrey {
+  composes: btn;
+  background-color: $color-slate-200;
+  color: $color-slate-600;
+  border: 1px solid $color-slate-400;
+
+  &:hover {
+    background-color: $color-slate-400;
+    color: $color-slate-700;
   }
 }
 
@@ -408,6 +412,13 @@
   margin-bottom: 16px;
 }
 
+.backupOption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
 .backupActions {
   display: flex;
   gap: 8px;
@@ -422,16 +433,4 @@
   border: 1px solid #fde68a;
   padding: 2px 6px;
   border-radius: 4px;
-}
-
-.iconIndigo {
-  color: $color-indigo-600;
-}
-
-.iconGreen {
-  color: $color-emerald-600;
-}
-
-.iconMuted {
-  color: $color-slate-500;
 }

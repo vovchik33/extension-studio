@@ -2,17 +2,19 @@ import { type FormEvent, useCallback, useEffect, useState } from "react";
 import { TagFilterBar, toggleSelectedTag } from "../components/TagFilterBar";
 import { ToggleCard } from "../components/ToggleCard";
 import { useStorageSync } from "../hooks/useStorageSync";
-import type { DomainGroup, GroupFormState } from "../types";
+import type { DomainGroup, FavoriteTab, GroupFormState } from "../types";
 import { cn } from "../utils/cn";
 import {
   applyGroupFormChanges,
+  cloneDefaultGroups,
+  exportGroupsForBackup,
   getEditableGroupFields,
   getOptionsVisibleGroups,
   getVisibleGroupFields,
 } from "../utils/defaultGroupsPolicy";
 import { collectUniqueTags } from "../utils/specialGroups";
 import { getFilterTags, isAllTagsSelected, normalizeTags, tagInList } from "../utils/tags";
-import { getStorageData, setStorageData } from "../utils/storage";
+import { getFavoriteTabs, getStorageData, setFavoriteTabs, setStorageData } from "../utils/storage";
 import styles from "./Options.module.scss";
 
 const EMPTY_FORM: GroupFormState = {
@@ -54,6 +56,7 @@ export function Options() {
   const [tagMatchEnabled, setTagMatchEnabled] = useState(true);
   const [defaultGroupsEnabled, setDefaultGroupsEnabled] = useState(true);
   const [syncStatus, setSyncStatus] = useState("Status: Ready for backup / restore.");
+  const [includeFavoritesInBackup, setIncludeFavoritesInBackup] = useState(false);
 
   const loadSettings = useCallback(async () => {
     const [groups, autoGroup, tagMatch, defaultGroups] = await Promise.all([
@@ -188,16 +191,43 @@ export function Options() {
     await loadSettings();
   };
 
+  const resetGroupsToDefaults = async () => {
+    if (
+      !confirm(
+        "Reset all domain groups to defaults? This removes custom groups, custom domains/tags, and turns on Use Default Groups."
+      )
+    ) {
+      return;
+    }
+
+    await Promise.all([
+      setStorageData("domainGroups", cloneDefaultGroups()),
+      setStorageData("defaultGroupsEnabled", true),
+    ]);
+
+    resetForm();
+    setSelectedTags(["all"]);
+    await loadSettings();
+  };
+
   const toggleGroupActive = async (id: string, active: boolean) => {
     const nextGroups = domainGroups.map((g) => (g.id === id ? { ...g, active } : g));
     await setStorageData("domainGroups", nextGroups);
     await loadSettings();
   };
 
-  const backupGroups = () => {
+  const backupGroups = async () => {
     setSyncStatus("Generating backup JSON file...");
     try {
-      const jsonString = JSON.stringify({ domainGroups }, null, 2);
+      const payload: { domainGroups: DomainGroup[]; favoriteTabs?: FavoriteTab[] } = {
+        domainGroups: exportGroupsForBackup(domainGroups),
+      };
+
+      if (includeFavoritesInBackup) {
+        payload.favoriteTabs = await getFavoriteTabs();
+      }
+
+      const jsonString = JSON.stringify(payload, null, 2);
       const blob = new Blob([jsonString], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
@@ -208,7 +238,13 @@ export function Options() {
       link.click();
       document.body.removeChild(link);
       URL.revokeObjectURL(url);
-      setSyncStatus(`Status: Backup file tab_groups_${dateStr}.json downloaded.`);
+
+      const favoriteCount = payload.favoriteTabs?.length ?? 0;
+      const favoriteNote =
+        includeFavoritesInBackup && favoriteCount > 0
+          ? ` (includes ${favoriteCount} favorite link${favoriteCount === 1 ? "" : "s"})`
+          : "";
+      setSyncStatus(`Status: Backup file tab_groups_${dateStr}.json downloaded${favoriteNote}.`);
     } catch (err) {
       console.error(err);
       setSyncStatus("Status: Failed to generate backup file.");
@@ -245,8 +281,25 @@ export function Options() {
             return;
           }
 
-          await setStorageData("domainGroups", restored);
-          setSyncStatus(`Status: Restored successfully! Loaded ${restored.length} groups.`);
+          await setStorageData("domainGroups", restored.map((group) => ({
+            id: group.id,
+            name: group.name,
+            domains: [...group.domains],
+            tags: [...(group.tags ?? [])],
+            active: group.active,
+            color: group.color,
+          })));
+
+          let favoriteNote = "";
+          if (Array.isArray(data.favoriteTabs)) {
+            await setFavoriteTabs(data.favoriteTabs);
+            const favoriteCount = data.favoriteTabs.length;
+            if (favoriteCount > 0) {
+              favoriteNote = ` Restored ${favoriteCount} favorite link${favoriteCount === 1 ? "" : "s"}.`;
+            }
+          }
+
+          setSyncStatus(`Status: Restored successfully! Loaded ${restored.length} groups.${favoriteNote}`);
           await loadSettings();
         } catch {
           setSyncStatus("Status: Restore failed. Invalid JSON.");
@@ -262,15 +315,10 @@ export function Options() {
   return (
     <div className={styles.wrapper}>
       <div className={styles.headerSection}>
-        <div className={styles.headerIcon}>
-          <GridIcon />
-        </div>
-        <div>
-          <h1>Tabs Combiner Pro Settings</h1>
-          <div className={styles.headerDesc}>
-            Configure matching domains and tags. Tags classify tabs by URL or page title. Changes
-            apply in real-time!
-          </div>
+        <h1>Tabs Combiner Pro Settings</h1>
+        <div className={styles.headerDesc}>
+          Configure matching domains and tags. Tags classify tabs by URL or page title. Changes
+          apply in real-time!
         </div>
       </div>
 
@@ -278,7 +326,6 @@ export function Options() {
         <div>
           <div className={styles.card}>
             <div className={styles.cardTitle}>
-              <DollarIcon />
               {form.editId ? `Edit Group: ${form.name}` : "Create Domains Group"}
             </div>
             <form key={form.editId || "new-group"} onSubmit={(e) => void handleSubmit(e)}>
@@ -369,15 +416,26 @@ export function Options() {
 
           <div className={styles.card}>
             <div className={styles.cardTitle}>
-              <DownloadIcon />
               Local File Backup & Restore
             </div>
             <p className={styles.backupDesc}>
               Export your configured domain groups as a JSON file, or restore your configuration by
               selecting a previously saved JSON file.
             </p>
+            <div className={styles.backupOption}>
+              <input
+                id="backup-favorites"
+                type="checkbox"
+                className={styles.checkbox}
+                checked={includeFavoritesInBackup}
+                onChange={(e) => setIncludeFavoritesInBackup(e.target.checked)}
+              />
+              <label htmlFor="backup-favorites" className={cn(styles.label, styles.checkboxLabel)}>
+                Save favorite links
+              </label>
+            </div>
             <div className={styles.backupActions}>
-              <button type="button" className={cn(styles.btnSuccess, styles.btnFlex, styles.btnCompact)} onClick={backupGroups}>
+              <button type="button" className={cn(styles.btnSuccess, styles.btnFlex, styles.btnCompact)} onClick={() => void backupGroups()}>
                 Save Backup File
               </button>
               <button type="button" className={cn(styles.btnDark, styles.btnFlex, styles.btnCompact)} onClick={restoreGroups}>
@@ -390,9 +448,17 @@ export function Options() {
 
         <div>
           <div className={styles.card}>
-            <div className={styles.cardTitle}>
-              <ListIcon />
-              Configured Domain Groups
+            <div className={styles.cardTitleRow}>
+              <div className={styles.cardTitle}>
+                Configured Domain Groups
+              </div>
+              <button
+                type="button"
+                className={cn(styles.btnGrey, styles.btnSmall)}
+                onClick={() => void resetGroupsToDefaults()}
+              >
+                Reset to Defaults
+              </button>
             </div>
             <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="options" />
             <div className={styles.groupsList}>
@@ -476,7 +542,6 @@ export function Options() {
 
           <div className={styles.card}>
             <div className={styles.cardTitle}>
-              <KeyboardIcon />
               Keyboard Shortcuts
             </div>
             <ul className={styles.shortcutList}>
@@ -497,58 +562,6 @@ export function Options() {
         </div>
       </div>
     </div>
-  );
-}
-
-function GridIcon() {
-  return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-      <rect x="3" y="3" width="18" height="18" rx="2" />
-      <line x1="9" y1="3" x2="9" y2="21" />
-      <line x1="15" y1="3" x2="15" y2="21" />
-      <line x1="3" y1="9" x2="21" y2="9" />
-      <line x1="3" y1="15" x2="21" y2="15" />
-    </svg>
-  );
-}
-
-function DollarIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={styles.iconIndigo}>
-      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-    </svg>
-  );
-}
-
-function DownloadIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={styles.iconGreen}>
-      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-      <polyline points="7 10 12 15 17 10" />
-      <line x1="12" y1="15" x2="12" y2="3" />
-    </svg>
-  );
-}
-
-function ListIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={styles.iconIndigo}>
-      <line x1="8" y1="6" x2="21" y2="6" />
-      <line x1="8" y1="12" x2="21" y2="12" />
-      <line x1="8" y1="18" x2="21" y2="18" />
-      <line x1="3" y1="6" x2="3.01" y2="6" />
-      <line x1="3" y1="12" x2="3.01" y2="12" />
-      <line x1="3" y1="18" x2="3.01" y2="18" />
-    </svg>
-  );
-}
-
-function KeyboardIcon() {
-  return (
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className={styles.iconMuted}>
-      <rect x="2" y="4" width="20" height="16" rx="2" />
-      <path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M18 12h.01M10 12h8" />
-    </svg>
   );
 }
 
