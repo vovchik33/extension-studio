@@ -1,7 +1,7 @@
 {
   "name": "tabs-combiner-pro",
   "private": true,
-  "version": "1.1.0",
+  "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite build --watch",
@@ -10,7 +10,10 @@
     "lint": "tsc --noEmit",
     "package:build:patch": "node scripts/package-build.mjs patch",
     "package:build:minor": "node scripts/package-build.mjs minor",
-    "package:build:major": "node scripts/package-build.mjs major"
+    "package:build:major": "node scripts/package-build.mjs major",
+    "package:rebuild": "node scripts/package-rebuild.mjs",
+    "package:tag:remove": "node scripts/package-tag-remove.mjs",
+    "package:versions": "node scripts/package-versions.mjs"
   },
   "devDependencies": {
     "@crxjs/vite-plugin": "^2.3.0",
