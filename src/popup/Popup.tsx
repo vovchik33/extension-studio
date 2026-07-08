@@ -413,11 +413,7 @@ export function Popup() {
                                 tab.active && styles.activeTab,
                                 !tab.isOpen && styles.closedTab
                               )}
-                              title={
-                                tab.isOpen
-                                  ? "Activate Tab and Window"
-                                  : "Restore / Open favorite link in active window"
-                              }
+                              title={tab.url}
                               onClick={() => void handleTabClick(tab)}
                             >
                               {tab.title}
