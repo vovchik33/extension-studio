@@ -13,6 +13,7 @@ if (tags.length === 0) {
 }
 
 const lastTag = tags[tags.length - 1];
+const removedVersion = tagVersion(lastTag);
 const previousTag = tags.length > 1 ? tags[tags.length - 2] : null;
 const previousVersion = previousTag ? tagVersion(previousTag) : "0.0.0";
 
@@ -21,10 +22,13 @@ run(`git tag -d ${lastTag}`);
 
 syncVersionFiles(previousVersion);
 
+run("git add package.json package-lock.json manifest.json");
+run(`git commit -m "Revert Release v${removedVersion}"`);
+
 if (previousTag) {
   console.log(`Version reverted to ${previousVersion} (from ${previousTag})`);
 } else {
   console.log(`Version reverted to ${previousVersion} (no previous tag)`);
 }
 
-console.log("Version files updated. Commit the changes if needed.");
+console.log(`Committed: Revert Release v${removedVersion}`);
