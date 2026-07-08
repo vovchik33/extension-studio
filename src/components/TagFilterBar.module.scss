@@ -1,7 +1,6 @@
 @use "../styles/tokens" as *;
 
 .wrapper {
-  position: relative;
   flex-shrink: 0;
   width: 100%;
   min-width: 0;
@@ -12,69 +11,30 @@
   padding: 4px 0;
   border-bottom: 1px solid #f1f5f9;
   background-color: #f8fafc99;
-  --edge-fade-color: rgb(248 250 252 / 95%);
 }
 
 .options {
   padding: 8px 20px 8px 18px;
   margin-bottom: 16px;
   border-bottom: 1px solid #f1f5f9;
-  --edge-fade-color: rgb(255 255 255 / 100%);
 }
 
 .bar {
   display: flex;
   align-items: center;
-  flex-wrap: nowrap;
-  gap: 2px;
+  flex-wrap: wrap;
+  gap: 4px 2px;
   width: 100%;
   min-width: 0;
   max-width: 100%;
   box-sizing: border-box;
-  overflow-x: auto;
-  overflow-y: hidden;
-  overscroll-behavior-x: contain;
-  scroll-behavior: smooth;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-
-  &::-webkit-scrollbar {
-    display: none;
-  }
 }
 
 .barPopup {
   padding-inline: 12px;
 }
 
-.edgeFade {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 28px;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.2s ease;
-  z-index: 1;
-}
-
-.edgeFadeVisible {
-  opacity: 1;
-}
-
-.edgeFadeLeft {
-  left: 0;
-  background: linear-gradient(to right, var(--edge-fade-color), transparent);
-}
-
-.edgeFadeRight {
-  right: 0;
-  background: linear-gradient(to left, var(--edge-fade-color), transparent);
-}
-
 .tagBtn {
-  flex-shrink: 0;
   font-family: $font-family-ui;
   border-radius: 9999px;
   font-weight: 400;
