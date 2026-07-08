@@ -399,6 +399,27 @@
   padding-right: 4px;
 }
 
+.groupsToolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-left: 18px;
+  padding-right: 20px;
+}
+
+.groupsToolbarSelect {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: $color-slate-600;
+  cursor: pointer;
+  user-select: none;
+}
+
 .emptyMessage {
   color: $color-slate-500;
   font-size: 13px;

@@ -1,4 +1,4 @@
-import { type FormEvent, useCallback, useEffect, useState } from "react";
+import { type FormEvent, useCallback, useEffect, useRef, useState } from "react";
 import { TagFilterBar, toggleSelectedTag } from "../components/TagFilterBar";
 import { ToggleCard } from "../components/ToggleCard";
 import { useStorageSync } from "../hooks/useStorageSync";
@@ -130,6 +130,18 @@ export function Options() {
         return tags.some((tag) => tagInList(tag, filterTags));
       });
 
+  const allFilteredGroupsActive =
+    filteredGroups.length > 0 && filteredGroups.every((group) => group.active);
+  const someFilteredGroupsActive = filteredGroups.some((group) => group.active);
+  const selectAllRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (selectAllRef.current) {
+      selectAllRef.current.indeterminate =
+        someFilteredGroupsActive && !allFilteredGroupsActive;
+    }
+  }, [someFilteredGroupsActive, allFilteredGroupsActive, filteredGroups]);
+
   const handleTagToggle = (tag: string) => {
     setSelectedTags((prev) => toggleSelectedTag(prev, tag));
   };
@@ -213,6 +225,30 @@ export function Options() {
   const toggleGroupActive = async (id: string, active: boolean) => {
     const nextGroups = domainGroups.map((g) => (g.id === id ? { ...g, active } : g));
     await setStorageData("domainGroups", nextGroups);
+    await loadSettings();
+  };
+
+  const toggleAllFilteredGroupsActive = async (active: boolean) => {
+    const filteredIds = new Set(filteredGroups.map((group) => group.id));
+    const nextGroups = domainGroups.map((group) =>
+      filteredIds.has(group.id) ? { ...group, active } : group
+    );
+    await setStorageData("domainGroups", nextGroups);
+    await loadSettings();
+  };
+
+  const removeAllGroups = async () => {
+    if (
+      !confirm(
+        "Delete all domain groups? This deletes every group and cannot be undone."
+      )
+    ) {
+      return;
+    }
+
+    await setStorageData("domainGroups", []);
+    resetForm();
+    setSelectedTags(["all"]);
     await loadSettings();
   };
 
@@ -461,6 +497,27 @@ export function Options() {
               </button>
             </div>
             <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="options" />
+            {filteredGroups.length > 0 && (
+              <div className={styles.groupsToolbar}>
+                <label className={styles.groupsToolbarSelect}>
+                  <input
+                    ref={selectAllRef}
+                    type="checkbox"
+                    className={styles.groupCheckbox}
+                    checked={allFilteredGroupsActive}
+                    onChange={(e) => void toggleAllFilteredGroupsActive(e.target.checked)}
+                  />
+                  Active All
+                </label>
+                <button
+                  type="button"
+                  className={cn(styles.btnDanger, styles.btnSmall)}
+                  onClick={() => void removeAllGroups()}
+                >
+                  Delete All
+                </button>
+              </div>
+            )}
             <div className={styles.groupsList}>
               {domainGroups.length === 0 ? (
                 <div className={styles.emptyMessage}>No groups configured. Add one above!</div>
