@@ -1,4 +1,5 @@
 import type { DomainGroup } from "./types";
+import { normalizeTag } from "./utils/tags";
 
 export interface TabMatchOptions {
   tagMatchEnabled?: boolean;
@@ -30,7 +31,7 @@ export function tabMatchesGroup(
   const tagMatch =
     group.tags &&
     group.tags.some((tag) => {
-      const cleanTag = tag.trim().toLowerCase();
+      const cleanTag = normalizeTag(tag);
       return cleanTag && (title.includes(cleanTag) || host.includes(cleanTag));
     });
 

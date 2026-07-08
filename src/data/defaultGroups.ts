@@ -18,7 +18,7 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "tensorflow.org", "pytorch.org", "paperswithcode.com", "together.ai",
       "mistral.ai", "cursor.com"
     ],
-    tags: ["Work", "Research", "ai", "gpt", "llm", "claude", "openai", "gemini", "model", "neural", "deep learning"],
+    tags: ["work", "research", "ai", "gpt", "llm", "claude", "openai", "gemini", "model", "neural", "deep learning"],
     active: true,
     color: "#8B5CF6"
   },
@@ -31,7 +31,7 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "behance.com", "ui8.net", "unsplash.com", "pexels.com", "pixabay.com",
       "esotericsoftware.com"
     ],
-    tags: ["Work", "Creative", "design", "figma", "sketch", "canvas", "art", "ui", "ux", "vector", "illustration"],
+    tags: ["work", "creative", "design", "figma", "sketch", "canvas", "art", "ui", "ux", "vector", "illustration"],
     active: true,
     color: "#EC4899"
   },
@@ -45,7 +45,7 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "cloud.google.com", "vercel.com", "netlify.com", "heroku.com", "circleci.com",
       "jenkins.io", "travis-ci.com", "codecov.io", "sonarqube.org", "roblox.com"
     ],
-    tags: ["Work", "Tech", "git", "code", "repo", "npm", "server", "deploy", "build", "cloud", "stack", "docker"],
+    tags: ["work", "tech", "git", "code", "repo", "npm", "server", "deploy", "build", "cloud", "stack", "docker"],
     active: true,
     color: "#3B82F6"
   },
@@ -56,7 +56,7 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "drive.google.com", "dropbox.com", "onedrive.com", "icloud.com", "box.com",
       "mega.nz", "pcloud.com", "mediafire.com"
     ],
-    tags: ["Work", "Home", "drive", "cloud", "sync", "backup", "folder", "storage", "dropbox"],
+    tags: ["work", "home", "drive", "cloud", "sync", "backup", "folder", "storage", "dropbox"],
     active: true,
     color: "#06B6D4"
   },
@@ -67,7 +67,7 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "paypal.com", "stripe.com", "visa.com", "mastercard.com", "americanexpress.com",
       "coinbase.com", "binance.com", "robinhood.com", "schwab.com", "fidelity.com"
     ],
-    tags: ["Personal", "Finance", "bank", "pay", "finance", "crypto", "trade", "card", "wallet", "invoice", "money"],
+    tags: ["personal", "finance", "bank", "pay", "finance", "crypto", "trade", "card", "wallet", "invoice", "money"],
     active: true,
     color: "#10B981"
   },
@@ -77,7 +77,7 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
     domains: [
       "google.com", "google.co.uk", "google.bg", "google.com.ua"
     ],
-    tags: ["Personal", "google", "search", "gmail", "maps"],
+    tags: ["personal", "google", "search", "gmail", "maps"],
     active: true,
     color: "#EF4444"
   },
@@ -88,7 +88,7 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "spotify.com", "youtube.com", "apple.com/music", "soundcloud.com", "pandora.com",
       "deezer.com", "tidal.com", "bandcamp.com", "kinogo.luxury"
     ],
-    tags: ["Personal", "Entertainment", "video", "music", "song", "movie", "playlist", "watch", "stream", "listen", "audio"],
+    tags: ["personal", "entertainment", "video", "music", "song", "movie", "playlist", "watch", "stream", "listen", "audio"],
     active: true,
     color: "#f50a0a"
   },
@@ -100,7 +100,7 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
       "notion.so", "trello.com", "asana.com", "monday.com", "slack.com", "zoom.us",
       "webex.com", "microsoftteams.com"
     ],
-    tags: ["Work", "Tools", "notion", "sheets", "doc", "slide", "slack", "zoom", "teams", "board", "task", "project"],
+    tags: ["work", "tools", "notion", "sheets", "doc", "slide", "slack", "zoom", "teams", "board", "task", "project"],
     active: true,
     color: "#14B8A6"
   }

@@ -5,6 +5,9 @@ export interface DomainGroup {
   tags: string[];
   active: boolean;
   color?: string;
+  /** User overrides when default groups are disabled (preset groups only). */
+  customDomains?: string[];
+  customTags?: string[];
 }
 
 export interface FavoriteTab {

@@ -6,18 +6,21 @@ export function useStorageSync(
   onChange: () => void,
   area: StorageArea = "sync"
 ): void {
+  const keysKey = keys.join("\0");
+
   useEffect(() => {
+    const watchedKeys = keysKey.split("\0");
     const listener: Parameters<typeof chrome.storage.onChanged.addListener>[0] = (
       changes,
       areaName
     ) => {
       if (areaName !== area) return;
-      if (keys.some((key) => key in changes)) {
+      if (watchedKeys.some((key) => key in changes)) {
         onChange();
       }
     };
 
     chrome.storage.onChanged.addListener(listener);
     return () => chrome.storage.onChanged.removeListener(listener);
-  }, [area, keys, onChange]);
+  }, [area, keysKey, onChange]);
 }

@@ -7,6 +7,7 @@ import { getCombinedGroupTabs, getGroupTabs } from "../utils/groupTabs";
 import { getEffectiveDomainGroups } from "../utils/defaultGroupsPolicy";
 import { collectUniqueTags, filterGroupsByTags, FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "../utils/specialGroups";
 import { getFavoriteTabs, getStorageData, setFavoriteTabs, setStorageData } from "../utils/storage";
+import { getFilterTags, isAllTagsSelected, normalizeSelectedTags, tagExistsInList } from "../utils/tags";
 import styles from "./Popup.module.scss";
 
 type ManualOverrides = Record<string, string | string[]>;
@@ -19,7 +20,7 @@ export function Popup() {
   const [defaultGroupsEnabled, setDefaultGroupsEnabled] = useState(true);
   const [tabs, setTabs] = useState<chrome.tabs.Tab[]>([]);
   const [currentTab, setCurrentTab] = useState<chrome.tabs.Tab | undefined>();
-  const [selectedTags, setSelectedTags] = useState<string[]>(["All"]);
+  const [selectedTags, setSelectedTags] = useState<string[]>(["all"]);
   const [expandedGroupId, setExpandedGroupId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -54,21 +55,51 @@ export function Popup() {
   }, [loadData]);
 
   useEffect(() => {
-    void getStorageData<string[]>("popupSelectedTags", ["All"]).then((saved) => {
-      setSelectedTags(saved.length > 0 ? saved : ["All"]);
-    });
+    const listener: Parameters<typeof chrome.storage.onChanged.addListener>[0] = (
+      changes,
+      areaName
+    ) => {
+      if (areaName !== "sync") return;
+
+      let needsTabRefresh = false;
+
+      if ("domainGroups" in changes) {
+        setDomainGroups((changes.domainGroups.newValue as DomainGroup[]) ?? []);
+        needsTabRefresh = true;
+      }
+      if ("manualOverrides" in changes) {
+        setManualOverrides((changes.manualOverrides.newValue as ManualOverrides) ?? {});
+        needsTabRefresh = true;
+      }
+      if ("tagMatchEnabled" in changes) {
+        setTagMatchEnabled((changes.tagMatchEnabled.newValue as boolean) ?? true);
+        needsTabRefresh = true;
+      }
+      if ("defaultGroupsEnabled" in changes) {
+        setDefaultGroupsEnabled((changes.defaultGroupsEnabled.newValue as boolean) ?? true);
+        needsTabRefresh = true;
+      }
+
+      if (needsTabRefresh) {
+        void chrome.tabs.query({ windowType: "normal" }).then(setTabs);
+      }
+    };
+
+    chrome.storage.onChanged.addListener(listener);
+    return () => chrome.storage.onChanged.removeListener(listener);
   }, []);
 
-  useStorageSync(
-    ["domainGroups", "manualOverrides", "tagMatchEnabled", "defaultGroupsEnabled"],
-    loadData
-  );
+  useEffect(() => {
+    void getStorageData<string[]>("popupSelectedTags", ["all"]).then((saved) => {
+      setSelectedTags(normalizeSelectedTags(saved));
+    });
+  }, []);
 
   useStorageSync(["favorite_tabs"], loadData, "local");
 
   useStorageSync(["popupSelectedTags"], () => {
-    void getStorageData<string[]>("popupSelectedTags", ["All"]).then((saved) => {
-      setSelectedTags(saved.length > 0 ? saved : ["All"]);
+    void getStorageData<string[]>("popupSelectedTags", ["all"]).then((saved) => {
+      setSelectedTags(normalizeSelectedTags(saved));
     });
   });
 
@@ -78,12 +109,26 @@ export function Popup() {
 
   useEffect(() => {
     setSelectedTags((prev) => {
-      if (prev.includes("All")) return prev;
+      const normalized = normalizeSelectedTags(prev);
 
-      const valid = prev.filter((tag) => allTags.includes(tag));
-      if (valid.length === prev.length) return prev;
+      if (isAllTagsSelected(normalized)) {
+        const next = ["all"];
+        if (prev.length === 1 && prev[0] === "all") return prev;
+        void setStorageData("popupSelectedTags", next);
+        return next;
+      }
 
-      const next = valid.length > 0 ? valid : ["All"];
+      const valid = getFilterTags(normalized).filter((tag) => tagExistsInList(tag, allTags));
+      const next = valid.length === 0 ? ["all"] : valid;
+      const prevFilters = getFilterTags(normalizeSelectedTags(prev));
+
+      if (
+        next.length === prevFilters.length &&
+        next.every((tag, index) => tag === prevFilters[index])
+      ) {
+        return prev;
+      }
+
       void setStorageData("popupSelectedTags", next);
       return next;
     });

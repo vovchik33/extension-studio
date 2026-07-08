@@ -4,8 +4,14 @@ import { ToggleCard } from "../components/ToggleCard";
 import { useStorageSync } from "../hooks/useStorageSync";
 import type { DomainGroup, GroupFormState } from "../types";
 import { cn } from "../utils/cn";
-import { getEffectiveDomainGroups } from "../utils/defaultGroupsPolicy";
+import {
+  applyGroupFormChanges,
+  getEditableGroupFields,
+  getOptionsVisibleGroups,
+  getVisibleGroupFields,
+} from "../utils/defaultGroupsPolicy";
 import { collectUniqueTags } from "../utils/specialGroups";
+import { getFilterTags, isAllTagsSelected, normalizeTags, tagInList } from "../utils/tags";
 import { getStorageData, setStorageData } from "../utils/storage";
 import styles from "./Options.module.scss";
 
@@ -18,9 +24,31 @@ const EMPTY_FORM: GroupFormState = {
   active: true,
 };
 
+function createEmptyForm(): GroupFormState {
+  return { ...EMPTY_FORM };
+}
+
+function parseGroupFormFields(form: GroupFormState) {
+  return {
+    name: form.name.trim(),
+    domains: form.domains
+      .split(",")
+      .map((d) => d.trim())
+      .filter(Boolean),
+    tags: normalizeTags(
+      form.tags
+        .split(",")
+        .map((t) => t.trim())
+        .filter(Boolean)
+    ),
+    color: form.color,
+    active: form.active,
+  };
+}
+
 export function Options() {
   const [domainGroups, setDomainGroups] = useState<DomainGroup[]>([]);
-  const [selectedTags, setSelectedTags] = useState<string[]>(["All"]);
+  const [selectedTags, setSelectedTags] = useState<string[]>(["all"]);
   const [form, setForm] = useState<GroupFormState>(EMPTY_FORM);
   const [autoGroupEnabled, setAutoGroupEnabled] = useState(false);
   const [tagMatchEnabled, setTagMatchEnabled] = useState(true);
@@ -39,18 +67,26 @@ export function Options() {
     setAutoGroupEnabled(autoGroup);
     setTagMatchEnabled(tagMatch);
     setDefaultGroupsEnabled(defaultGroups);
+  }, []);
 
-    if (form.editId) {
-      const editing = groups.find((g) => g.id === form.editId);
-      if (editing) {
-        setForm((prev) => ({
-          ...prev,
-          domains: editing.domains.join(", "),
-          tags: editing.tags?.join(", ") ?? "",
-        }));
-      }
-    }
-  }, [form.editId]);
+  const persistEditingGroup = useCallback(async (draft: GroupFormState) => {
+    if (!draft.editId || !draft.name.trim()) return;
+
+    const groups = await getStorageData<DomainGroup[]>("domainGroups", []);
+    const hasDuplicate = groups.some(
+      (g) =>
+        g.name.trim().toLowerCase() === draft.name.trim().toLowerCase() && g.id !== draft.editId
+    );
+    if (hasDuplicate) return;
+
+    const fields = parseGroupFormFields(draft);
+    const defaultGroups = await getStorageData("defaultGroupsEnabled", true);
+    const nextGroups = groups.map((g) =>
+      g.id === draft.editId ? applyGroupFormChanges(g, fields, defaultGroups) : g
+    );
+    await setStorageData("domainGroups", nextGroups);
+    setDomainGroups(nextGroups);
+  }, []);
 
   useEffect(() => {
     void loadSettings();
@@ -58,8 +94,14 @@ export function Options() {
 
   useStorageSync(["domainGroups", "defaultGroupsEnabled"], loadSettings);
 
-  const effectiveGroups = getEffectiveDomainGroups(domainGroups, defaultGroupsEnabled);
-  const allTags = collectUniqueTags(effectiveGroups);
+  const optionsGroups = getOptionsVisibleGroups(domainGroups, defaultGroupsEnabled);
+  const activeGroups = optionsGroups.filter((group) => group.active);
+  const allTags = collectUniqueTags(
+    activeGroups.map((group) => ({
+      ...group,
+      tags: getVisibleGroupFields(group, defaultGroupsEnabled).tags,
+    }))
+  );
   const nameDuplicate =
     form.name.trim() !== "" &&
     domainGroups.some(
@@ -67,16 +109,30 @@ export function Options() {
         g.name.trim().toLowerCase() === form.name.trim().toLowerCase() && g.id !== form.editId
     );
 
-  const filteredGroups = selectedTags.includes("All")
-    ? effectiveGroups
-    : effectiveGroups.filter((g) => g.tags?.some((t) => selectedTags.includes(t)));
+  useEffect(() => {
+    if (!form.editId || !form.name.trim() || nameDuplicate) return;
+
+    const timeoutId = window.setTimeout(() => {
+      void persistEditingGroup(form);
+    }, 400);
+
+    return () => window.clearTimeout(timeoutId);
+  }, [form, nameDuplicate, persistEditingGroup]);
+
+  const filteredGroups = isAllTagsSelected(selectedTags)
+    ? optionsGroups
+    : optionsGroups.filter((group) => {
+        const { tags } = getVisibleGroupFields(group, defaultGroupsEnabled);
+        const filterTags = getFilterTags(selectedTags);
+        return tags.some((tag) => tagInList(tag, filterTags));
+      });
 
   const handleTagToggle = (tag: string) => {
     setSelectedTags((prev) => toggleSelectedTag(prev, tag));
   };
 
   const resetForm = () => {
-    setForm(EMPTY_FORM);
+    setForm(createEmptyForm());
   };
 
   const handleSubmit = async (e: FormEvent) => {
@@ -87,50 +143,40 @@ export function Options() {
       return;
     }
 
-    const domains = form.domains
-      .split(",")
-      .map((d) => d.trim())
-      .filter(Boolean);
-    const tags = form.tags
-      .split(",")
-      .map((t) => t.trim())
-      .filter(Boolean);
-
+    const fields = parseGroupFormFields(form);
     let nextGroups: DomainGroup[];
 
     if (form.editId) {
       nextGroups = domainGroups.map((g) =>
-        g.id === form.editId
-          ? { ...g, name: form.name.trim(), domains, tags, color: form.color, active: form.active }
-          : g
+        g.id === form.editId ? applyGroupFormChanges(g, fields, defaultGroupsEnabled) : g
       );
     } else {
       nextGroups = [
         ...domainGroups,
         {
           id: `group-${Date.now()}`,
-          name: form.name.trim(),
-          domains,
-          tags,
-          color: form.color,
-          active: form.active,
+          ...fields,
+          tags: normalizeTags(fields.tags),
         },
       ];
     }
 
     await setStorageData("domainGroups", nextGroups);
+    setDomainGroups(nextGroups);
     resetForm();
-    await loadSettings();
   };
 
   const editGroup = (group: DomainGroup) => {
+    const storedGroup = domainGroups.find((g) => g.id === group.id) ?? group;
+    const { domains, tags } = getEditableGroupFields(storedGroup, defaultGroupsEnabled);
+
     setForm({
-      editId: group.id,
-      name: group.name,
-      domains: group.domains.join(", "),
-      tags: group.tags?.join(", ") ?? "",
-      color: group.color || "#4f46e5",
-      active: group.active,
+      editId: storedGroup.id,
+      name: storedGroup.name,
+      domains: domains.join(", "),
+      tags: tags.join(", "),
+      color: storedGroup.color || "#4f46e5",
+      active: storedGroup.active,
     });
   };
 
@@ -235,7 +281,7 @@ export function Options() {
               <DollarIcon />
               {form.editId ? `Edit Group: ${form.name}` : "Create Domains Group"}
             </div>
-            <form onSubmit={(e) => void handleSubmit(e)}>
+            <form key={form.editId || "new-group"} onSubmit={(e) => void handleSubmit(e)}>
               <div className={styles.formGroup}>
                 <div className={styles.labelRow}>
                   <label htmlFor="group-name" className={cn(styles.label, styles.labelInline)}>
@@ -352,10 +398,16 @@ export function Options() {
             <div className={styles.groupsList}>
               {domainGroups.length === 0 ? (
                 <div className={styles.emptyMessage}>No groups configured. Add one above!</div>
+              ) : optionsGroups.length === 0 ? (
+                <div className={styles.emptyMessage}>
+                  No custom groups yet. Turn on Use Default Groups to see presets, or add a new group above.
+                </div>
               ) : filteredGroups.length === 0 ? (
                 <div className={styles.emptyMessage}>No groups match the selected tag filters.</div>
               ) : (
-                filteredGroups.map((group) => (
+                filteredGroups.map((group) => {
+                  const { domains, tags } = getVisibleGroupFields(group, defaultGroupsEnabled);
+                  return (
                   <div key={group.id} className={cn(styles.groupRow, !group.active && styles.inactive)}>
                     <div className={styles.groupHeader}>
                       <div className={styles.groupTitleArea}>
@@ -378,24 +430,30 @@ export function Options() {
                       </div>
                     </div>
                     <div className={styles.groupDesc}>
-                      <strong>Domains:</strong> {group.domains.join(", ")}
+                      <strong>Domains:</strong>{" "}
+                      {domains.length > 0 ? domains.join(", ") : "—"}
                     </div>
                     <div className={styles.tagContainer}>
-                      {(group.tags || []).map((t) => (
-                        <span key={t} className={styles.tag}>
-                          #{t}
-                        </span>
-                      ))}
+                      {tags.length > 0 ? (
+                        tags.map((t) => (
+                          <span key={t} className={styles.tag}>
+                            #{t}
+                          </span>
+                        ))
+                      ) : (
+                        <span className={styles.tagMuted}>No custom tags</span>
+                      )}
                     </div>
                   </div>
-                ))
+                  );
+                })
               )}
             </div>
           </div>
 
           <ToggleCard
             title="Use Default Groups"
-            description="When enabled, all preset groups and their default domains are used. When disabled, preset groups are hidden unless you add custom domains to them; only your added domains apply."
+            description="When enabled, all preset groups and their built-in domains and tags are shown and used. When disabled, unchanged preset groups are hidden and only your custom domains and tags apply."
             checked={defaultGroupsEnabled}
             onChange={(checked) =>
               void setStorageData("defaultGroupsEnabled", checked).then(loadSettings)

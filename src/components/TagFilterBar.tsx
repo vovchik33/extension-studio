@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import styles from "./TagFilterBar.module.scss";
 import { cn } from "../utils/cn";
+import { isAllTagsSelected, normalizeTag, tagInList } from "../utils/tags";
 
 interface TagFilterBarProps {
   tags: string[];
@@ -178,7 +179,8 @@ export function TagFilterBar({
         className={cn(styles.bar, variant === "popup" && styles.barPopup)}
       >
         {tags.map((tag) => {
-          const isSelected = selectedTags.includes(tag);
+          const isSelected =
+            tag === "all" ? isAllTagsSelected(selectedTags) : tagInList(tag, selectedTags);
           return (
             <button
               key={tag}
@@ -186,7 +188,7 @@ export function TagFilterBar({
               className={cn(tagBtnClass, isSelected && styles.active)}
               onClick={(event) => handleTagClick(tag, event.currentTarget)}
             >
-              {tag === "All" ? "#All" : `#${tag}`}
+              #{tag}
             </button>
           );
         })}
@@ -204,16 +206,15 @@ export function TagFilterBar({
 }
 
 export function toggleSelectedTag(selectedTags: string[], tag: string): string[] {
-  if (tag === "All") return ["All"];
+  if (normalizeTag(tag) === "all") return ["all"];
 
-  if (selectedTags.includes("All")) {
-    return [tag];
+  const normalizedTag = normalizeTag(tag);
+  const filterTags = selectedTags.filter((t) => normalizeTag(t) !== "all");
+
+  if (filterTags.some((t) => normalizeTag(t) === normalizedTag)) {
+    const next = filterTags.filter((t) => normalizeTag(t) !== normalizedTag);
+    return next.length === 0 ? ["all"] : next;
   }
 
-  if (selectedTags.includes(tag)) {
-    const next = selectedTags.filter((t) => t !== tag);
-    return next.length === 0 ? ["All"] : next;
-  }
-
-  return [...selectedTags, tag];
+  return [...filterTags, normalizedTag];
 }

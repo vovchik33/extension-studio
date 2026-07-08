@@ -334,6 +334,12 @@
   border: 1px solid #e0e7ff;
 }
 
+.tagMuted {
+  color: $color-slate-400;
+  font-size: 11px;
+  font-style: italic;
+}
+
 .groupRowActions {
   display: flex;
   gap: 6px;

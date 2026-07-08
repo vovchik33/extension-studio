@@ -1,7 +1,16 @@
 import { DEFAULT_GROUPS } from "../data/defaultGroups";
 import type { DomainGroup } from "../types";
+import { normalizeTag, normalizeTags } from "./tags";
 
 const presetGroupById = new Map(DEFAULT_GROUPS.map((group) => [group.id, group]));
+
+export interface GroupFieldUpdates {
+  name: string;
+  domains: string[];
+  tags: string[];
+  color?: string;
+  active: boolean;
+}
 
 export function isPresetGroupId(groupId: string): boolean {
   return presetGroupById.has(groupId);
@@ -21,7 +30,119 @@ export function getUserAddedDomains(group: DomainGroup): string[] {
   return group.domains.filter((domain) => !presetDomains.has(normalizeDomain(domain)));
 }
 
+export function getUserAddedTags(group: DomainGroup): string[] {
+  const preset = presetGroupById.get(group.id);
+  if (!preset) {
+    return normalizeTags(group.tags ?? []);
+  }
+
+  const presetTags = new Set((preset.tags ?? []).map(normalizeTag));
+  return normalizeTags((group.tags ?? []).filter((tag) => !presetTags.has(normalizeTag(tag))));
+}
+
+/** Domains/tags shown in options and used for matching when defaults are toggled. */
+export function getVisibleGroupFields(
+  group: DomainGroup,
+  defaultGroupsEnabled: boolean
+): { domains: string[]; tags: string[] } {
+  if (!isPresetGroupId(group.id) || defaultGroupsEnabled) {
+    return {
+      domains: group.domains,
+      tags: normalizeTags(group.tags ?? []),
+    };
+  }
+
+  return {
+    domains: group.customDomains ?? getUserAddedDomains(group),
+    tags: normalizeTags(group.customTags ?? getUserAddedTags(group)),
+  };
+}
+
+export function getEditableGroupFields(
+  group: DomainGroup,
+  defaultGroupsEnabled: boolean
+): { domains: string[]; tags: string[] } {
+  return getVisibleGroupFields(group, defaultGroupsEnabled);
+}
+
+export function applyGroupFormChanges(
+  existingGroup: DomainGroup,
+  fields: GroupFieldUpdates,
+  defaultGroupsEnabled: boolean
+): DomainGroup {
+  const normalizedTags = normalizeTags(fields.tags);
+
+  if (!isPresetGroupId(existingGroup.id) || defaultGroupsEnabled) {
+    return { ...existingGroup, ...fields, tags: normalizedTags };
+  }
+
+  const preset = presetGroupById.get(existingGroup.id);
+  if (!preset) {
+    return { ...existingGroup, ...fields, tags: normalizedTags };
+  }
+
+  const customDomains = fields.domains;
+  const customTags = normalizedTags;
+  const presetDomainSet = new Set(preset.domains.map(normalizeDomain));
+  const presetTagSet = new Set((preset.tags ?? []).map(normalizeTag));
+
+  const mergedDomains = [
+    ...preset.domains,
+    ...customDomains.filter((domain) => !presetDomainSet.has(normalizeDomain(domain))),
+  ];
+  const mergedTags = normalizeTags([
+    ...(preset.tags ?? []),
+    ...customTags.filter((tag) => !presetTagSet.has(normalizeTag(tag))),
+  ]);
+
+  return {
+    ...existingGroup,
+    name: fields.name,
+    color: fields.color,
+    active: fields.active,
+    domains: mergedDomains,
+    tags: mergedTags,
+    customDomains,
+    customTags,
+  };
+}
+
 export function getEffectiveDomainGroups(
+  groups: DomainGroup[],
+  defaultGroupsEnabled: boolean
+): DomainGroup[] {
+  if (defaultGroupsEnabled) {
+    return groups.map((group) => ({
+      ...group,
+      tags: normalizeTags(group.tags ?? []),
+    }));
+  }
+
+  return groups.flatMap((group) => {
+    if (!isPresetGroupId(group.id)) {
+      return [{ ...group, tags: normalizeTags(group.tags ?? []) }];
+    }
+
+    const { domains, tags } = getVisibleGroupFields(group, false);
+    if (domains.length === 0 && tags.length === 0) {
+      return [];
+    }
+
+    return [{ ...group, domains, tags }];
+  });
+}
+
+export function hasPresetCustomizations(group: DomainGroup): boolean {
+  if (!isPresetGroupId(group.id)) {
+    return true;
+  }
+
+  const { domains, tags } = getVisibleGroupFields(group, false);
+  return domains.length > 0 || tags.length > 0;
+}
+
+/** Groups shown in options when default groups may be disabled. */
+export function getOptionsVisibleGroups(
   groups: DomainGroup[],
   defaultGroupsEnabled: boolean
 ): DomainGroup[] {
@@ -29,16 +150,5 @@ export function getEffectiveDomainGroups(
     return groups;
   }
 
-  return groups.flatMap((group) => {
-    if (!isPresetGroupId(group.id)) {
-      return [group];
-    }
-
-    const userDomains = getUserAddedDomains(group);
-    if (userDomains.length === 0) {
-      return [];
-    }
-
-    return [{ ...group, domains: userDomains, tags: [] }];
-  });
+  return groups.filter((group) => hasPresetCustomizations(group));
 }
