@@ -103,5 +103,18 @@ export const DEFAULT_GROUPS: DomainGroup[] = [
     tags: ["work"],
     active: true,
     color: "#14B8A6"
+  },
+  {
+    id: "group-travel",
+    name: "Travel",
+    domains: [
+      "booking.com", "airbnb.com", "expedia.com", "kayak.com", "skyscanner.com",
+      "tripadvisor.com", "hotels.com", "vrbo.com", "agoda.com", "hopper.com",
+      "flights.google.com", "google.com/travel", "united.com", "delta.com",
+      "americanairlines.com", "southwest.com", "ryanair.com", "easyjet.com"
+    ],
+    tags: ["personal", "travel"],
+    active: true,
+    color: "#F59E0B"
   }
 ];
