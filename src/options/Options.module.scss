@@ -34,8 +34,6 @@
 
 .headerSection {
   border-bottom: 1px solid $color-slate-100;
-  padding-bottom: 20px;
-  margin-bottom: 24px;
 }
 
 .headerDesc {
@@ -73,8 +71,12 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-top: 0;
-  margin-bottom: 0;
+  margin-bottom: 16px;
   color: $color-slate-500;
+}
+
+.cardTitleRow .cardTitle {
+  margin-bottom: 0;
 }
 
 .cardTitleRow {
