@@ -53,21 +53,51 @@ export function Popup() {
     void loadData();
   }, [loadData]);
 
+  useEffect(() => {
+    void getStorageData<string[]>("popupSelectedTags", ["All"]).then((saved) => {
+      setSelectedTags(saved.length > 0 ? saved : ["All"]);
+    });
+  }, []);
+
   useStorageSync(
     ["domainGroups", "manualOverrides", "favorite_tabs", "tagMatchEnabled", "defaultGroupsEnabled"],
     loadData
   );
 
+  useStorageSync(["popupSelectedTags"], () => {
+    void getStorageData<string[]>("popupSelectedTags", ["All"]).then((saved) => {
+      setSelectedTags(saved.length > 0 ? saved : ["All"]);
+    });
+  });
+
   const effectiveGroups = getEffectiveDomainGroups(domainGroups, defaultGroupsEnabled);
   const activeGroups = effectiveGroups.filter((g) => g.active);
   const allTags = collectUniqueTags(activeGroups);
+
+  useEffect(() => {
+    setSelectedTags((prev) => {
+      if (prev.includes("All")) return prev;
+
+      const valid = prev.filter((tag) => allTags.includes(tag));
+      if (valid.length === prev.length) return prev;
+
+      const next = valid.length > 0 ? valid : ["All"];
+      void setStorageData("popupSelectedTags", next);
+      return next;
+    });
+  }, [allTags]);
+
   const filteredGroups = filterGroupsByTags(effectiveGroups, selectedTags);
   const isCurrentTabFavorite = Boolean(
     currentTab?.url && favorites.some((f) => f.url === currentTab.url)
   );
 
   const handleTagToggle = (tag: string) => {
-    setSelectedTags((prev) => toggleSelectedTag(prev, tag));
+    setSelectedTags((prev) => {
+      const next = toggleSelectedTag(prev, tag);
+      void setStorageData("popupSelectedTags", next);
+      return next;
+    });
   };
 
   const handleTabClick = async (tab: DisplayTab) => {
