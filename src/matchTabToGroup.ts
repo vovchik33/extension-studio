@@ -25,5 +25,5 @@ export function tabMatchesGroup(
       return cleanTag && (title.includes(cleanTag) || host.includes(cleanTag));
     });
 
-  return domainMatch || tagMatch;
+  return domainMatch; // || tagMatch; it shouldn't match tag only domain
 }
