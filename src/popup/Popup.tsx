@@ -4,6 +4,7 @@ import { useStorageSync } from "../hooks/useStorageSync";
 import type { DisplayTab, DomainGroup, FavoriteTab } from "../types";
 import { cn } from "../utils/cn";
 import { getCombinedGroupTabs, getGroupTabs } from "../utils/groupTabs";
+import { createWindowWithTabs, moveTabsToWindow } from "../utils/moveTabsToWindow";
 import { getEffectiveDomainGroups } from "../utils/defaultGroupsPolicy";
 import { collectUniqueTags, filterGroupsByTags, FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "../utils/specialGroups";
 import { getFavoriteTabs, getStorageData, setFavoriteTabs, setStorageData } from "../utils/storage";
@@ -261,15 +262,20 @@ export function Popup() {
     }
   };
 
-  const handleFocusGroupTabs = async (groupTabsList: chrome.tabs.Tab[]) => {
-    const tabIds = groupTabsList.map((t) => t.id).filter((id): id is number => id !== undefined);
-    if (tabIds.length === 0) return;
-
+  const handleFocusGroupTabs = async (group: DomainGroup) => {
     try {
-      const newWindow = await chrome.windows.create({ tabId: tabIds[0] });
-      if (tabIds.length > 1 && newWindow.id) {
-        await chrome.tabs.move(tabIds.slice(1), { windowId: newWindow.id, index: -1 });
-      }
+      const allTabs = await chrome.tabs.query({ windowType: "normal" });
+      const groupTabsList = getGroupTabs(
+        group,
+        allTabs,
+        favorites,
+        filteredGroups,
+        manualOverrides
+      );
+      const tabIds = groupTabsList.map((t) => t.id).filter((id): id is number => id !== undefined);
+      if (tabIds.length === 0) return;
+
+      await createWindowWithTabs(tabIds);
       await loadData();
     } catch (err) {
       console.error("Error moving group tabs to separate window:", err);
@@ -289,7 +295,7 @@ export function Popup() {
     });
 
     if (tabIdsToMove.length > 0 && currentWindow.id) {
-      await chrome.tabs.move(tabIdsToMove, { windowId: currentWindow.id, index: -1 });
+      await moveTabsToWindow(tabIdsToMove, currentWindow.id);
       await loadData();
     }
   };
@@ -441,7 +447,7 @@ export function Popup() {
                       title="Move Group Tabs to Separate Window"
                       onClick={(e) => {
                         e.stopPropagation();
-                        void handleFocusGroupTabs(groupTabsList);
+                        void handleFocusGroupTabs(group);
                       }}
                     >
                       <FocusIcon />
