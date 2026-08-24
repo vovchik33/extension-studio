@@ -4,6 +4,27 @@ import { FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "./specialGroups";
 
 type ManualOverrides = Record<string, string | string[]>;
 
+function getVisibleStandardGroupIds(filteredGroups: DomainGroup[]): Set<string> {
+  return new Set(
+    filteredGroups
+      .filter((g) => g.id !== UNKNOWN_GROUP_ID && g.id !== FAVORITE_GROUP_ID)
+      .map((g) => g.id)
+  );
+}
+
+/** Manual overrides pointing at tag-filtered-out groups are ignored for assignment. */
+function getVisibleOverrideGroupIds(
+  overrideGroupId: string | string[] | undefined,
+  visibleStandardGroupIds: Set<string>
+): string[] {
+  if (!overrideGroupId) return [];
+
+  const arr = Array.isArray(overrideGroupId) ? overrideGroupId : [overrideGroupId];
+  return arr.filter(
+    (id) => id === UNKNOWN_GROUP_ID || id === "none" || visibleStandardGroupIds.has(id)
+  );
+}
+
 export function getGroupTabs(
   group: DomainGroup,
   tabs: chrome.tabs.Tab[],
@@ -20,19 +41,24 @@ export function getGroupTabs(
   }
 
   if (group.id === UNKNOWN_GROUP_ID) {
+    const visibleStandardGroupIds = getVisibleStandardGroupIds(filteredGroups);
     const otherFilteredGroups = filteredGroups.filter(
       (g) => g.id !== UNKNOWN_GROUP_ID && g.id !== FAVORITE_GROUP_ID
     );
 
     return eligibleTabs.filter((tab) => {
-      const overrideGroupId = manualOverrides[tab.url!];
-      if (overrideGroupId) {
-        const arr = Array.isArray(overrideGroupId) ? overrideGroupId : [overrideGroupId];
-        const hasExplicitOtherGroups = arr.some(
+      const visibleOverrides = getVisibleOverrideGroupIds(
+        manualOverrides[tab.url!],
+        visibleStandardGroupIds
+      );
+      if (visibleOverrides.length > 0) {
+        const hasExplicitVisibleGroups = visibleOverrides.some(
           (id) => id !== UNKNOWN_GROUP_ID && id !== "none"
         );
-        if (hasExplicitOtherGroups) return false;
-        if (arr.includes(UNKNOWN_GROUP_ID) || arr.includes("none")) return true;
+        if (hasExplicitVisibleGroups) return false;
+        if (visibleOverrides.includes(UNKNOWN_GROUP_ID) || visibleOverrides.includes("none")) {
+          return true;
+        }
       }
 
       return !otherFilteredGroups.some((og) => {
@@ -45,13 +71,17 @@ export function getGroupTabs(
     });
   }
 
+  const visibleStandardGroupIds = getVisibleStandardGroupIds(filteredGroups);
+
   return eligibleTabs.filter((tab) => {
     try {
-      const overrideGroupId = manualOverrides[tab.url!];
-      if (overrideGroupId) {
-        const arr = Array.isArray(overrideGroupId) ? overrideGroupId : [overrideGroupId];
-        if (arr.includes(group.id)) return true;
-        const hasManualAssignments = arr.some((id) => id !== UNKNOWN_GROUP_ID);
+      const visibleOverrides = getVisibleOverrideGroupIds(
+        manualOverrides[tab.url!],
+        visibleStandardGroupIds
+      );
+      if (visibleOverrides.length > 0) {
+        if (visibleOverrides.includes(group.id)) return true;
+        const hasManualAssignments = visibleOverrides.some((id) => id !== UNKNOWN_GROUP_ID);
         if (hasManualAssignments) return false;
       }
 
