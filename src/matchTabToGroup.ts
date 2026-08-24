@@ -1,5 +1,40 @@
 import type { DomainGroup } from "./types";
-import { normalizeTag } from "./utils/tags";
+
+function normalizeDomainPattern(domain: string): string {
+  const trimmed = domain.trim().toLowerCase();
+  if (!trimmed) return "";
+
+  if (trimmed.startsWith("*.")) {
+    return trimmed;
+  }
+
+  try {
+    if (trimmed.includes("://") || trimmed.startsWith("//")) {
+      const withScheme = trimmed.includes("://") ? trimmed : `https:${trimmed}`;
+      return new URL(withScheme).hostname;
+    }
+
+    if (trimmed.includes("/")) {
+      return new URL(`https://${trimmed}`).hostname;
+    }
+  } catch {
+    // keep trimmed value for substring matching
+  }
+
+  return trimmed;
+}
+
+function hostMatchesDomain(host: string, domainPattern: string): boolean {
+  const cleanD = normalizeDomainPattern(domainPattern);
+  if (!cleanD) return false;
+
+  if (cleanD.startsWith("*.")) {
+    const suffix = cleanD.substring(2);
+    return host === suffix || host.endsWith(`.${suffix}`);
+  }
+
+  return host === cleanD || host.endsWith(`.${cleanD}`) || host.includes(cleanD) || cleanD.includes(host);
+}
 
 export function tabMatchesGroup(
   tabUrl: string,
@@ -7,23 +42,8 @@ export function tabMatchesGroup(
   group: DomainGroup
 ): boolean {
   const host = new URL(tabUrl).hostname.toLowerCase();
-  const title = tabTitle.toLowerCase();
 
-  const domainMatch = group.domains.some((d) => {
-    const cleanD = d.trim().toLowerCase();
-    if (cleanD.startsWith("*.")) {
-      const suffix = cleanD.substring(2);
-      return host.endsWith(suffix) || host === suffix;
-    }
-    return host.includes(cleanD) || cleanD.includes(host);
-  });
+  const domainMatch = group.domains.some((d) => hostMatchesDomain(host, d));
 
-  const tagMatch =
-    group.tags &&
-    group.tags.some((tag) => {
-      const cleanTag = normalizeTag(tag);
-      return cleanTag && (title.includes(cleanTag) || host.includes(cleanTag));
-    });
-
-  return domainMatch; // || tagMatch; it shouldn't match tag only domain
+  return domainMatch;
 }

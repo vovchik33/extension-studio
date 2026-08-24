@@ -4,7 +4,7 @@ import { useStorageSync } from "../hooks/useStorageSync";
 import type { DisplayTab, DomainGroup, FavoriteTab } from "../types";
 import { cn } from "../utils/cn";
 import { getCombinedGroupTabs, getGroupTabs } from "../utils/groupTabs";
-import { createWindowWithTabs, moveTabsToWindow } from "../utils/moveTabsToWindow";
+import { moveTabsToWindow } from "../utils/moveTabsToWindow";
 import { getEffectiveDomainGroups } from "../utils/defaultGroupsPolicy";
 import { collectUniqueTags, filterGroupsByTags, FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "../utils/specialGroups";
 import { getFavoriteTabs, getStorageData, setFavoriteTabs, setStorageData } from "../utils/storage";
@@ -264,18 +264,10 @@ export function Popup() {
 
   const handleFocusGroupTabs = async (group: DomainGroup) => {
     try {
-      const allTabs = await chrome.tabs.query({ windowType: "normal" });
-      const groupTabsList = getGroupTabs(
-        group,
-        allTabs,
-        favorites,
-        filteredGroups,
-        manualOverrides
-      );
-      const tabIds = groupTabsList.map((t) => t.id).filter((id): id is number => id !== undefined);
-      if (tabIds.length === 0) return;
-
-      await createWindowWithTabs(tabIds);
+      await chrome.runtime.sendMessage({
+        action: "focus-group-in-window",
+        groupId: group.id,
+      });
       await loadData();
     } catch (err) {
       console.error("Error moving group tabs to separate window:", err);

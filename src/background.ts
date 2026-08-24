@@ -5,6 +5,7 @@ import {
   SYNC_URL,
 } from "./config";
 import type { DomainGroup } from "./types";
+import { focusGroupInNewWindow } from "./utils/focusGroupInNewWindow";
 import { organizeTabsIntoBrowserGroups } from "./utils/organizeBrowserTabGroups";
 
 async function getStorageData<T>(key: string, defaultValue: T): Promise<T> {
@@ -70,9 +71,21 @@ async function performCloudSync(syncCode: string): Promise<void> {
   }
 }
 
-chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
+chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   if (message.action === "group-tabs" || message.action === "organize-tabs") {
     organizeTabsIntoBrowserGroups()
+      .then(() => {
+        sendResponse({ success: true });
+      })
+      .catch((err: Error) => {
+        console.error(err);
+        sendResponse({ success: false, error: err.message });
+      });
+    return true;
+  }
+
+  if (message.action === "focus-group-in-window" && message.groupId) {
+    focusGroupInNewWindow(message.groupId, sender.tab?.windowId)
       .then(() => {
         sendResponse({ success: true });
       })
