@@ -7,30 +7,6 @@ const NEW_TAB_URL_PREFIXES = [
   "chrome://new-tab",
 ];
 
-function normalizeDomainPattern(domain: string): string {
-  const trimmed = domain.trim().toLowerCase();
-  if (!trimmed) return "";
-
-  if (trimmed.startsWith("*.")) {
-    return trimmed;
-  }
-
-  try {
-    if (trimmed.includes("://") || trimmed.startsWith("//")) {
-      const withScheme = trimmed.includes("://") ? trimmed : `https:${trimmed}`;
-      return new URL(withScheme).hostname;
-    }
-
-    if (trimmed.includes("/")) {
-      return new URL(`https://${trimmed}`).hostname;
-    }
-  } catch {
-    // keep trimmed value for substring matching
-  }
-
-  return trimmed;
-}
-
 function isNewTabDomainPattern(domain: string): boolean {
   const d = domain.trim().toLowerCase();
   return (
@@ -51,22 +27,64 @@ export function isEmptyOrNewTabUrl(url: string | undefined): boolean {
   return NEW_TAB_URL_PREFIXES.some((prefix) => lower.startsWith(prefix));
 }
 
-function hostMatchesDomain(host: string, domainPattern: string): boolean {
-  const cleanD = normalizeDomainPattern(domainPattern);
-  if (!cleanD) return false;
+/** Patterns like google.com/travel — match URL path, not the host alone. */
+function isPathDomainPattern(domain: string): boolean {
+  const trimmed = domain.trim().toLowerCase();
+  if (!trimmed) return false;
 
-  if (cleanD.startsWith("*.")) {
-    const suffix = cleanD.substring(2);
+  if (trimmed.includes("://") || trimmed.startsWith("//")) {
+    try {
+      const withScheme = trimmed.includes("://") ? trimmed : `https:${trimmed}`;
+      return new URL(withScheme).pathname.replace(/\/$/, "").length > 0;
+    } catch {
+      return false;
+    }
+  }
+
+  const slashIndex = trimmed.indexOf("/");
+  return slashIndex > 0 && slashIndex < trimmed.length - 1;
+}
+
+function normalizeHostPattern(domain: string): string {
+  const trimmed = domain.trim().toLowerCase();
+  if (!trimmed) return "";
+
+  if (trimmed.startsWith("*.")) {
+    return trimmed;
+  }
+
+  if (isPathDomainPattern(trimmed)) {
+    return "";
+  }
+
+  try {
+    if (trimmed.includes("://") || trimmed.startsWith("//")) {
+      const withScheme = trimmed.includes("://") ? trimmed : `https:${trimmed}`;
+      return new URL(withScheme).hostname;
+    }
+  } catch {
+    // keep trimmed value
+  }
+
+  return trimmed;
+}
+
+function hostMatchesDomain(host: string, domainPattern: string): boolean {
+  const cleanHost = normalizeHostPattern(domainPattern);
+  if (!cleanHost) return false;
+
+  if (cleanHost.startsWith("*.")) {
+    const suffix = cleanHost.substring(2);
     return host === suffix || host.endsWith(`.${suffix}`);
   }
 
-  return host === cleanD || host.endsWith(`.${cleanD}`);
+  return host === cleanHost || host.endsWith(`.${cleanHost}`);
 }
 
-function urlMatchesDomainPattern(tabUrl: string, domainPattern: string): boolean {
-  const cleanD = normalizeDomainPattern(domainPattern);
-  if (!cleanD) return false;
-  return tabUrl.toLowerCase().includes(cleanD);
+function urlMatchesPathPattern(tabUrl: string, domainPattern: string): boolean {
+  const pattern = domainPattern.trim().toLowerCase();
+  if (!pattern) return false;
+  return tabUrl.toLowerCase().includes(pattern);
 }
 
 export function tabMatchesGroup(
@@ -85,9 +103,10 @@ export function tabMatchesGroup(
   const lowerUrl = tabUrl.toLowerCase();
   const host = new URL(tabUrl).hostname.toLowerCase();
 
-  const domainMatch = group.domains.some(
-    (d) => hostMatchesDomain(host, d) || urlMatchesDomainPattern(lowerUrl, d)
-  );
-
-  return domainMatch;
+  return group.domains.some((d) => {
+    if (isPathDomainPattern(d)) {
+      return urlMatchesPathPattern(lowerUrl, d);
+    }
+    return hostMatchesDomain(host, d);
+  });
 }
