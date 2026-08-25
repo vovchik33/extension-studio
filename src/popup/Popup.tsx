@@ -129,6 +129,7 @@ export function Popup() {
   }, [allTags]);
 
   const filteredGroups = filterGroupsByTags(effectiveGroups, selectedTags);
+  const openTabsCount = tabs.length;
   const isCurrentTabFavorite = Boolean(
     currentTab?.url && favorites.some((f) => f.url === currentTab.url)
   );
@@ -531,7 +532,7 @@ export function Popup() {
             onClick={() => void mergeWindows()}
           >
             <LayersIcon />
-            <span>Merge Tabs</span>
+            <span>Merge Tabs ({openTabsCount})</span>
           </button>
           <button
             type="button"
