@@ -24,7 +24,7 @@ export async function focusGroupInNewWindow(
 
   const effectiveGroups = getEffectiveDomainGroups(groups, defaultGroupsEnabled);
   const filteredGroups = filterGroupsByTags(effectiveGroups, normalizeSelectedTags(selectedTags));
-  const group = effectiveGroups.find((g) => g.id === groupId);
+  const group = filteredGroups.find((g) => g.id === groupId);
 
   if (!group) {
     throw new Error(`Group not found: ${groupId}`);
