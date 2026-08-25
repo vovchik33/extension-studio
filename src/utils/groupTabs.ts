@@ -1,4 +1,4 @@
-import { tabMatchesGroup } from "../matchTabToGroup";
+import { groupHasNewTabDomain, tabMatchesGroup } from "../matchTabToGroup";
 import type { DisplayTab, DomainGroup, FavoriteTab } from "../types";
 import { FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "./specialGroups";
 
@@ -8,13 +8,68 @@ function getTabUrl(tab: chrome.tabs.Tab): string | undefined {
   return tab.url || tab.pendingUrl;
 }
 
-function isEligibleTab(tab: chrome.tabs.Tab): boolean {
+/** Normal http(s) pages — excluded from domain groups, but may appear in Unknown. */
+function isWebTab(tab: chrome.tabs.Tab): boolean {
   const url = getTabUrl(tab);
   return Boolean(
     url &&
       !url.startsWith("chrome://") &&
       !url.startsWith("chrome-extension://")
   );
+}
+
+function isBrowserInternalOrEmptyTab(tab: chrome.tabs.Tab): boolean {
+  const url = getTabUrl(tab);
+  if (!url) return true;
+  return url.startsWith("chrome://") || url.startsWith("chrome-extension://");
+}
+
+function tabBelongsToUnknownGroup(
+  tab: chrome.tabs.Tab,
+  otherFilteredGroups: DomainGroup[],
+  visibleStandardGroupIds: Set<string>,
+  manualOverrides: ManualOverrides
+): boolean {
+  const tabUrl = getTabUrl(tab);
+
+  if (tabUrl) {
+    const visibleOverrides = getVisibleOverrideGroupIds(
+      manualOverrides[tabUrl],
+      visibleStandardGroupIds
+    );
+    if (visibleOverrides.length > 0) {
+      if (visibleOverrides.includes(UNKNOWN_GROUP_ID)) return true;
+      const hasExplicitVisibleGroups = visibleOverrides.some(
+        (id) => id !== UNKNOWN_GROUP_ID && id !== "none"
+      );
+      if (hasExplicitVisibleGroups) return false;
+    }
+  }
+
+  if (isBrowserInternalOrEmptyTab(tab)) {
+    const matchesOtherGroup = otherFilteredGroups.some((og) => {
+      try {
+        if (!tabUrl) return groupHasNewTabDomain(og);
+        return tabMatchesGroup(tabUrl, tab.title || "", og);
+      } catch {
+        return false;
+      }
+    });
+    if (matchesOtherGroup) return false;
+    return true;
+  }
+
+  if (!tabUrl || !isWebTab(tab)) {
+    return false;
+  }
+
+  return !otherFilteredGroups.some((og) => {
+    try {
+      return tabMatchesGroup(tabUrl, tab.title || "", og);
+    } catch {
+      return false;
+    }
+  });
 }
 
 function overrideIncludesGroup(
@@ -54,10 +109,8 @@ export function getGroupTabs(
   filteredGroups: DomainGroup[],
   manualOverrides: ManualOverrides
 ): chrome.tabs.Tab[] {
-  const eligibleTabs = tabs.filter(isEligibleTab);
-
   if (group.id === FAVORITE_GROUP_ID) {
-    return eligibleTabs.filter((tab) => favorites.some((f) => f.url === tab.url));
+    return tabs.filter(isWebTab).filter((tab) => favorites.some((f) => f.url === tab.url));
   }
 
   if (group.id === UNKNOWN_GROUP_ID) {
@@ -66,49 +119,33 @@ export function getGroupTabs(
       (g) => g.id !== UNKNOWN_GROUP_ID && g.id !== FAVORITE_GROUP_ID
     );
 
-    return eligibleTabs.filter((tab) => {
-      const tabUrl = getTabUrl(tab);
-      if (!tabUrl) return false;
-
-      const visibleOverrides = getVisibleOverrideGroupIds(
-        manualOverrides[tabUrl],
-        visibleStandardGroupIds
-      );
-      if (visibleOverrides.length > 0) {
-        const hasExplicitVisibleGroups = visibleOverrides.some(
-          (id) => id !== UNKNOWN_GROUP_ID && id !== "none"
-        );
-        if (hasExplicitVisibleGroups) return false;
-        if (visibleOverrides.includes(UNKNOWN_GROUP_ID) || visibleOverrides.includes("none")) {
-          return true;
-        }
-      }
-
-      return !otherFilteredGroups.some((og) => {
-        try {
-          return tabMatchesGroup(tabUrl, tab.title || "", og);
-        } catch {
-          return false;
-        }
-      });
-    });
+    return tabs.filter((tab) =>
+      tabBelongsToUnknownGroup(tab, otherFilteredGroups, visibleStandardGroupIds, manualOverrides)
+    );
   }
 
   const visibleStandardGroupIds = getVisibleStandardGroupIds(filteredGroups);
 
-  return eligibleTabs.filter((tab) => {
+  return tabs.filter((tab) => {
     const tabUrl = getTabUrl(tab);
-    if (!tabUrl) return false;
 
     try {
-      const visibleOverrides = getVisibleOverrideGroupIds(
-        manualOverrides[tabUrl],
-        visibleStandardGroupIds
-      );
-      if (visibleOverrides.length > 0) {
-        if (visibleOverrides.includes(group.id)) return true;
-        const hasManualAssignments = visibleOverrides.some((id) => id !== UNKNOWN_GROUP_ID);
-        if (hasManualAssignments) return false;
+      if (tabUrl) {
+        const visibleOverrides = getVisibleOverrideGroupIds(
+          manualOverrides[tabUrl],
+          visibleStandardGroupIds
+        );
+        if (visibleOverrides.length > 0) {
+          if (visibleOverrides.includes(group.id)) return true;
+          const assignedToOtherGroup = visibleOverrides.some(
+            (id) => id !== UNKNOWN_GROUP_ID && id !== "none"
+          );
+          if (assignedToOtherGroup) return false;
+        }
+      }
+
+      if (!tabUrl) {
+        return groupHasNewTabDomain(group);
       }
 
       return tabMatchesGroup(tabUrl, tab.title || "", group);
@@ -116,6 +153,24 @@ export function getGroupTabs(
       return false;
     }
   });
+}
+
+function tabMatchesGroupForMove(tab: chrome.tabs.Tab, group: DomainGroup, manualOverrides: ManualOverrides): boolean {
+  const tabUrl = getTabUrl(tab);
+
+  if (tabUrl && overrideIncludesGroup(manualOverrides[tabUrl], group.id)) {
+    return true;
+  }
+
+  if (!tabUrl) {
+    return groupHasNewTabDomain(group);
+  }
+
+  try {
+    return tabMatchesGroup(tabUrl, tab.title || "", group);
+  } catch {
+    return false;
+  }
 }
 
 /** Open tabs to move into a new window — matches all group domains; other overrides do not exclude. */
@@ -130,20 +185,7 @@ export function getGroupTabsForWindowMove(
     return getGroupTabs(group, tabs, favorites, filteredGroups, manualOverrides);
   }
 
-  return tabs.filter((tab) => {
-    const tabUrl = getTabUrl(tab);
-    if (!isEligibleTab(tab) || !tabUrl) return false;
-
-    if (overrideIncludesGroup(manualOverrides[tabUrl], group.id)) {
-      return true;
-    }
-
-    try {
-      return tabMatchesGroup(tabUrl, tab.title || "", group);
-    } catch {
-      return false;
-    }
-  });
+  return tabs.filter((tab) => tabMatchesGroupForMove(tab, group, manualOverrides));
 }
 
 export function getCombinedGroupTabs(
@@ -157,8 +199,8 @@ export function getCombinedGroupTabs(
 
   const openTabsWithFavInfo: DisplayTab[] = openTabs.map((ot) => ({
     id: ot.id!,
-    title: ot.title || ot.url || "",
-    url: ot.url!,
+    title: ot.title || getTabUrl(ot) || "New Tab",
+    url: getTabUrl(ot) || "",
     favIconUrl: ot.favIconUrl,
     active: ot.active,
     isFavorite: favorites.some((f) => f.url === ot.url),

@@ -53,6 +53,34 @@ export function Popup() {
   }, [loadData]);
 
   useEffect(() => {
+    let refreshTimeout: ReturnType<typeof setTimeout> | undefined;
+
+    const refreshTabs = () => {
+      if (refreshTimeout) clearTimeout(refreshTimeout);
+      refreshTimeout = setTimeout(() => {
+        void chrome.tabs.query({ windowType: "normal" }).then(setTabs);
+      }, 200);
+    };
+
+    chrome.tabs.onCreated.addListener(refreshTabs);
+    chrome.tabs.onRemoved.addListener(refreshTabs);
+    chrome.tabs.onUpdated.addListener(refreshTabs);
+    chrome.tabs.onMoved.addListener(refreshTabs);
+    chrome.tabs.onAttached.addListener(refreshTabs);
+    chrome.tabs.onDetached.addListener(refreshTabs);
+
+    return () => {
+      if (refreshTimeout) clearTimeout(refreshTimeout);
+      chrome.tabs.onCreated.removeListener(refreshTabs);
+      chrome.tabs.onRemoved.removeListener(refreshTabs);
+      chrome.tabs.onUpdated.removeListener(refreshTabs);
+      chrome.tabs.onMoved.removeListener(refreshTabs);
+      chrome.tabs.onAttached.removeListener(refreshTabs);
+      chrome.tabs.onDetached.removeListener(refreshTabs);
+    };
+  }, []);
+
+  useEffect(() => {
     const listener: Parameters<typeof chrome.storage.onChanged.addListener>[0] = (
       changes,
       areaName
