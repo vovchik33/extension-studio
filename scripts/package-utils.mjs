@@ -49,7 +49,7 @@ export function syncVersionFiles(version) {
 }
 
 export function zipFileName(version, releaseMajor = false) {
-  const baseName = "tabs-combiner-pro";
+  const baseName = "tabs-groups-pro";
   if (releaseMajor) {
     const major = version.split(".")[0];
     return `${baseName}_v${major}.0.0.zip`;

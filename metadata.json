@@ -1,5 +1,5 @@
 {
-  "name": "Tabs Combiner Pro",
+  "name": "Tabs Groups Pro",
   "description": "An interactive playground, simulator, and exporter for a Chrome Extension that automatically organizes tabs into separate windows by domain and keywords, supports custom tags, local JSON backup & restore, and keyboard shortcuts.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

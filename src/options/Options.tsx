@@ -345,7 +345,7 @@ export function Options() {
   return (
     <div className={styles.wrapper}>
       <div className={styles.headerSection}>
-        <h1>Tabs Combiner Pro Settings</h1>
+        <h1>Tabs Groups Pro Settings</h1>
         <div className={styles.headerDesc}>
           Define domain groups with matching domains and tags.
         </div>

@@ -334,7 +334,7 @@ export function Popup() {
       <div className={styles.chrome}>
         <div className={styles.header}>
           <div className={styles.headerTitleContainer}>
-            <h1 className={styles.title}>Tabs Combiner Pro</h1>
+            <h1 className={styles.title}>Tabs Groups Pro</h1>
           </div>
           <button
             type="button"
