@@ -53,3 +53,27 @@ export function tagExistsInList(tag: string, list: string[]): boolean {
 export function tagInList(tag: string, list: string[]): boolean {
   return tagExistsInList(tag, list);
 }
+
+export function parseCommaSeparatedTags(value: string): string[] {
+  return normalizeTags(
+    value
+      .split(",")
+      .map((t) => t.trim())
+      .filter(Boolean)
+  );
+}
+
+export function formatCommaSeparatedTags(tags: string[]): string {
+  return normalizeTags(tags).join(", ");
+}
+
+export function toggleTagInList(tags: string[], tag: string): string[] {
+  const normalizedTag = normalizeTag(tag);
+  if (!normalizedTag) return tags;
+
+  if (tagInList(tag, tags)) {
+    return tags.filter((t) => normalizeTag(t) !== normalizedTag);
+  }
+
+  return [...tags, normalizedTag];
+}

@@ -6,7 +6,7 @@ interface TagFilterBarProps {
   tags: string[];
   selectedTags: string[];
   onToggle: (tag: string) => void;
-  variant?: "popup" | "options";
+  variant?: "popup" | "options" | "form";
 }
 
 export function TagFilterBar({
@@ -15,10 +15,20 @@ export function TagFilterBar({
   onToggle,
   variant = "popup",
 }: TagFilterBarProps) {
-  const tagBtnClass = variant === "popup" ? styles.popupTagBtn : styles.optionsTagBtn;
+  const tagBtnClass =
+    variant === "popup"
+      ? styles.popupTagBtn
+      : variant === "form"
+        ? styles.formTagBtn
+        : styles.optionsTagBtn;
 
   return (
-    <div className={cn(styles.wrapper, variant === "popup" ? styles.popup : styles.options)}>
+    <div
+      className={cn(
+        styles.wrapper,
+        variant === "popup" ? styles.popup : variant === "form" ? styles.form : styles.options
+      )}
+    >
       <div className={cn(styles.bar, variant === "popup" && styles.barPopup)}>
         {tags.map((tag) => {
           const isSelected =

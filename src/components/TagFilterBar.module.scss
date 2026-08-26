@@ -19,6 +19,12 @@
   border-bottom: 1px solid #f1f5f9;
 }
 
+.form {
+  padding: 0 0 8px;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
 .bar {
   display: flex;
   align-items: center;
@@ -69,4 +75,11 @@
   padding: 3px 6px;
   font-size: 11px;
   background-color: #f8fafc;
+}
+
+.formTagBtn {
+  composes: tagBtn;
+  padding: 3px 6px;
+  font-size: 11px;
+  background-color: #ffffff;
 }

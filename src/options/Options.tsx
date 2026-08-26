@@ -13,7 +13,7 @@ import {
   getVisibleGroupFields,
 } from "../utils/defaultGroupsPolicy";
 import { collectUniqueTags } from "../utils/specialGroups";
-import { getFilterTags, isAllTagsSelected, normalizeTags, tagInList } from "../utils/tags";
+import { getFilterTags, isAllTagsSelected, normalizeTags, parseCommaSeparatedTags, formatCommaSeparatedTags, toggleTagInList, tagInList } from "../utils/tags";
 import { getFavoriteTabs, getStorageData, setFavoriteTabs, setStorageData } from "../utils/storage";
 import styles from "./Options.module.scss";
 
@@ -37,12 +37,7 @@ function parseGroupFormFields(form: GroupFormState) {
       .split(",")
       .map((d) => d.trim())
       .filter(Boolean),
-    tags: normalizeTags(
-      form.tags
-        .split(",")
-        .map((t) => t.trim())
-        .filter(Boolean)
-    ),
+    tags: parseCommaSeparatedTags(form.tags),
     color: form.color,
     active: form.active,
   };
@@ -99,6 +94,8 @@ export function Options() {
       tags: getVisibleGroupFields(group, defaultGroupsEnabled).tags,
     }))
   );
+  const formTagOptions = allTags.filter((tag) => tag !== "all");
+  const formSelectedTags = parseCommaSeparatedTags(form.tags);
   const nameDuplicate =
     form.name.trim() !== "" &&
     domainGroups.some(
@@ -138,6 +135,13 @@ export function Options() {
 
   const handleTagToggle = (tag: string) => {
     setSelectedTags((prev) => toggleSelectedTag(prev, tag));
+  };
+
+  const handleFormTagToggle = (tag: string) => {
+    setForm((prev) => ({
+      ...prev,
+      tags: formatCommaSeparatedTags(toggleTagInList(parseCommaSeparatedTags(prev.tags), tag)),
+    }));
   };
 
   const resetForm = () => {
@@ -393,6 +397,14 @@ export function Options() {
                 <label htmlFor="group-tags" className={styles.label}>
                   Tags (comma-separated — matches domains and page titles)
                 </label>
+                {formTagOptions.length > 0 && (
+                  <TagFilterBar
+                    tags={formTagOptions}
+                    selectedTags={formSelectedTags}
+                    onToggle={handleFormTagToggle}
+                    variant="form"
+                  />
+                )}
                 <input
                   id="group-tags"
                   type="text"
