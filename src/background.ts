@@ -5,6 +5,7 @@ import {
   SYNC_URL,
 } from "./config";
 import type { DomainGroup } from "./types";
+import { closeAllTabsInWindow } from "./utils/closeAllTabsInWindow";
 import { focusGroupInNewWindow } from "./utils/focusGroupInNewWindow";
 import { organizeTabsIntoBrowserGroups } from "./utils/organizeBrowserTabGroups";
 
@@ -86,6 +87,18 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
 
   if (message.action === "focus-group-in-window" && message.groupId) {
     focusGroupInNewWindow(message.groupId, sender.tab?.windowId)
+      .then(() => {
+        sendResponse({ success: true });
+      })
+      .catch((err: Error) => {
+        console.error(err);
+        sendResponse({ success: false, error: err.message });
+      });
+    return true;
+  }
+
+  if (message.action === "close-all-tabs" && typeof message.windowId === "number") {
+    closeAllTabsInWindow(message.windowId)
       .then(() => {
         sendResponse({ success: true });
       })

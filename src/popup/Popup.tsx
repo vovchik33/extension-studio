@@ -322,11 +322,18 @@ export function Popup() {
   };
 
   const closeAllTabs = async () => {
-    const windowTabs = await chrome.tabs.query({ currentWindow: true });
-    await chrome.tabs.create({ url: "chrome://newtab" });
-    const ids = windowTabs.map((t) => t.id).filter((id): id is number => id !== undefined);
-    await chrome.tabs.remove(ids);
-    await loadData();
+    try {
+      const currentWindow = await chrome.windows.getCurrent();
+      if (!currentWindow.id) return;
+
+      await chrome.runtime.sendMessage({
+        action: "close-all-tabs",
+        windowId: currentWindow.id,
+      });
+      await loadData();
+    } catch (err) {
+      console.error("Error closing all tabs:", err);
+    }
   };
 
   return (
