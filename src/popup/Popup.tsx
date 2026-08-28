@@ -321,16 +321,18 @@ export function Popup() {
     }
   };
 
-  const closeAllTabs = async () => {
+  const closeAllTabsHandler = async () => {
     try {
-      const currentWindow = await chrome.windows.getCurrent();
-      if (!currentWindow.id) return;
+      if (currentTab?.windowId === undefined) return;
 
-      await chrome.runtime.sendMessage({
+      const response = await chrome.runtime.sendMessage({
         action: "close-all-tabs",
-        windowId: currentWindow.id,
+        windowId: currentTab.windowId,
       });
-      await loadData();
+
+      if (!response?.success) {
+        throw new Error(response?.error || "Failed to close tabs");
+      }
     } catch (err) {
       console.error("Error closing all tabs:", err);
     }
@@ -572,8 +574,8 @@ export function Popup() {
           <button
             type="button"
             className={cn(styles.footerBtn, styles.footerBtnClose)}
-            title="Close all open tabs"
-            onClick={() => void closeAllTabs()}
+            title="Close all open tabs in every window"
+            onClick={() => void closeAllTabsHandler()}
           >
             <TrashIcon />
             <span>Close All</span>

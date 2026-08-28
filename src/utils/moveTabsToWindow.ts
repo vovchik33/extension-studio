@@ -1,5 +1,15 @@
-async function prepareTabsForCrossWindowMove(tabIds: number[]): Promise<void> {
-  const tabs = await Promise.all(tabIds.map((id) => chrome.tabs.get(id)));
+export async function prepareTabsForCrossWindowMove(tabIds: number[]): Promise<void> {
+  const tabs = (
+    await Promise.all(
+      tabIds.map(async (id) => {
+        try {
+          return await chrome.tabs.get(id);
+        } catch {
+          return null;
+        }
+      })
+    )
+  ).filter((tab): tab is chrome.tabs.Tab => tab !== null && tab.id !== undefined);
 
   const groupedIds = tabs
     .filter((tab) => tab.id && tab.groupId !== chrome.tabGroups.TAB_GROUP_ID_NONE)

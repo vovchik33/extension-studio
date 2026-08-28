@@ -5,7 +5,7 @@ import {
   SYNC_URL,
 } from "./config";
 import type { DomainGroup } from "./types";
-import { closeAllTabsInWindow } from "./utils/closeAllTabsInWindow";
+import { closeAllTabs } from "./utils/closeAllTabs";
 import { focusGroupInNewWindow } from "./utils/focusGroupInNewWindow";
 import { organizeTabsIntoBrowserGroups } from "./utils/organizeBrowserTabGroups";
 
@@ -98,7 +98,7 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
 
   if (message.action === "close-all-tabs" && typeof message.windowId === "number") {
-    closeAllTabsInWindow(message.windowId)
+    closeAllTabs(message.windowId)
       .then(() => {
         sendResponse({ success: true });
       })
