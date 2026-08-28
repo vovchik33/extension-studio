@@ -78,7 +78,12 @@ function hostMatchesDomain(host: string, domainPattern: string): boolean {
     return host === suffix || host.endsWith(`.${suffix}`);
   }
 
-  return host === cleanHost || host.endsWith(`.${cleanHost}`);
+  const normalizedHost = host.startsWith("www.") ? host.substring(4) : host;
+  const normalizedPattern = cleanHost.startsWith("www.")
+    ? cleanHost.substring(4)
+    : cleanHost;
+
+  return normalizedHost === normalizedPattern;
 }
 
 function urlMatchesPathPattern(tabUrl: string, domainPattern: string): boolean {

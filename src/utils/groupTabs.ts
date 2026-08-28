@@ -137,10 +137,6 @@ export function getGroupTabs(
         );
         if (visibleOverrides.length > 0) {
           if (visibleOverrides.includes(group.id)) return true;
-          const assignedToOtherGroup = visibleOverrides.some(
-            (id) => id !== UNKNOWN_GROUP_ID && id !== "none"
-          );
-          if (assignedToOtherGroup) return false;
         }
       }
 
