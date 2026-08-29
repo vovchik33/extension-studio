@@ -1,0 +1,16 @@
+---
+description: Core architecture, workflow, and contribution rules for this extension
+alwaysApply: true
+---
+
+# Project instructions
+
+Before changing this repository:
+
+1. Read and follow `/AGENTS.md`; it is the canonical AI guidance.
+2. Use `/README.md` for setup, architecture, testing, packaging, and publishing.
+3. Prefer existing patterns and minimal changes.
+4. Run `npm run lint` and `npm run build` after implementation changes.
+5. Do not run release scripts or create commits unless explicitly requested.
+
+If another instruction conflicts with `AGENTS.md`, follow the more specific user instruction and mention the conflict.
