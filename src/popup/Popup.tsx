@@ -13,6 +13,24 @@ import styles from "./Popup.module.scss";
 
 type ManualOverrides = Record<string, string | string[]>;
 
+const isStandaloneWindow =
+  new URLSearchParams(window.location.search).get("standalone") === "1";
+
+async function getActiveBrowserTab(): Promise<chrome.tabs.Tab | undefined> {
+  if (!isStandaloneWindow) {
+    return chrome.tabs.query({ active: true, currentWindow: true }).then((tabs) => tabs[0]);
+  }
+
+  const browserWindow = await chrome.windows.getLastFocused({
+    windowTypes: ["normal"],
+  });
+  if (browserWindow.id === undefined) return undefined;
+
+  return chrome.tabs
+    .query({ active: true, windowId: browserWindow.id })
+    .then((tabs) => tabs[0]);
+}
+
 export function Popup() {
   const [domainGroups, setDomainGroups] = useState<DomainGroup[]>([]);
   const [favorites, setFavorites] = useState<FavoriteTab[]>([]);
@@ -33,7 +51,7 @@ export function Popup() {
         getStorageData<ManualOverrides>("manualOverrides", {}),
         getStorageData("defaultGroupsEnabled", true),
         chrome.tabs.query({ windowType: "normal" }),
-        chrome.tabs.query({ active: true, currentWindow: true }).then((t) => t[0]),
+        getActiveBrowserTab(),
       ]);
 
       setDomainGroups(groups);
@@ -338,6 +356,16 @@ export function Popup() {
     }
   };
 
+  const openInSeparateWindow = async () => {
+    await chrome.windows.create({
+      url: `${chrome.runtime.getURL("src/popup/index.html")}?standalone=1`,
+      type: "popup",
+      width: 400,
+      height: 600,
+      focused: true,
+    });
+  };
+
   return (
     <div className={styles.container}>
       <div className={styles.chrome}>
@@ -345,14 +373,26 @@ export function Popup() {
           <div className={styles.headerTitleContainer}>
             <h1 className={styles.title}>Tabs Groups Pro</h1>
           </div>
-          <button
-            type="button"
-            className={styles.settingsBtn}
-            title="Options"
-            onClick={() => chrome.runtime.openOptionsPage()}
-          >
-            <SettingsIcon />
-          </button>
+          <div className={styles.headerActions}>
+            <button
+              type="button"
+              className={styles.settingsBtn}
+              title="Options"
+              aria-label="Options"
+              onClick={() => chrome.runtime.openOptionsPage()}
+            >
+              <SettingsIcon />
+            </button>
+            <button
+              type="button"
+              className={styles.settingsBtn}
+              title="Open in separate window"
+              aria-label="Open in separate window"
+              onClick={() => void openInSeparateWindow()}
+            >
+              <OpenWindowIcon />
+            </button>
+          </div>
         </div>
 
         <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="popup" />
@@ -601,6 +641,16 @@ function SettingsIcon() {
     <svg className={styles.iconMd} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
       <circle cx="12" cy="12" r="3" />
       <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+    </svg>
+  );
+}
+
+function OpenWindowIcon() {
+  return (
+    <svg className={styles.iconMd} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <rect x="3" y="5" width="16" height="16" rx="2" />
+      <path d="M14 3h7v7" />
+      <path d="m21 3-9 9" />
     </svg>
   );
 }

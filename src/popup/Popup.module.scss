@@ -4,7 +4,8 @@
   font-family: $font-family;
   margin: 0;
   padding: 0;
-  width: 330px;
+  width: 100%;
+  min-width: 400px;
   background-color: #ffffff;
   color: #1f2937;
   box-sizing: border-box;
@@ -17,8 +18,8 @@
 }
 
 .container {
-  width: 330px;
-  max-width: 100%;
+  width: 100%;
+  min-width: 400px;
   background-color: #ffffff;
   display: flex;
   flex-direction: column;
@@ -47,6 +48,12 @@
 .headerTitleContainer {
   display: flex;
   align-items: center;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
 }
 
 .title {
