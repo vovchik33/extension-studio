@@ -93,6 +93,36 @@
   }
 }
 
+.updateNotice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 12px;
+  border-bottom: 1px solid #c7d2fe;
+  background-color: #eef2ff;
+  color: $color-slate-700;
+  font-size: 11px;
+}
+
+.updateNoticeClose {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: $color-slate-500;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #e0e7ff;
+    color: $color-slate-700;
+  }
+}
+
 .groupList {
   display: flex;
   flex-direction: column;

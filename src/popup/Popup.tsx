@@ -1,7 +1,12 @@
 import { useCallback, useEffect, useState } from "react";
 import { TagFilterBar, toggleSelectedTag } from "../components/TagFilterBar";
 import { useStorageSync } from "../hooks/useStorageSync";
-import type { DisplayTab, DomainGroup, FavoriteTab } from "../types";
+import type {
+  DisplayTab,
+  DomainGroup,
+  ExtensionUpdateNotice,
+  FavoriteTab,
+} from "../types";
 import { cn } from "../utils/cn";
 import { getCombinedGroupTabs, getGroupTabs } from "../utils/groupTabs";
 import { moveTabsToWindow } from "../utils/moveTabsToWindow";
@@ -40,6 +45,7 @@ export function Popup() {
   const [currentTab, setCurrentTab] = useState<chrome.tabs.Tab | undefined>();
   const [selectedTags, setSelectedTags] = useState<string[]>(["all"]);
   const [expandedGroupId, setExpandedGroupId] = useState<string | null>(null);
+  const [updateNotice, setUpdateNotice] = useState<ExtensionUpdateNotice | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const loadData = useCallback(async () => {
@@ -69,6 +75,25 @@ export function Popup() {
   useEffect(() => {
     void loadData();
   }, [loadData]);
+
+  useEffect(() => {
+    void chrome.storage.local.get("updateNotice").then((result) => {
+      setUpdateNotice((result.updateNotice as ExtensionUpdateNotice | undefined) ?? null);
+    });
+
+    const listener: Parameters<typeof chrome.storage.onChanged.addListener>[0] = (
+      changes,
+      areaName
+    ) => {
+      if (areaName !== "local" || !changes.updateNotice) return;
+      setUpdateNotice(
+        (changes.updateNotice.newValue as ExtensionUpdateNotice | undefined) ?? null
+      );
+    };
+
+    chrome.storage.onChanged.addListener(listener);
+    return () => chrome.storage.onChanged.removeListener(listener);
+  }, []);
 
   useEffect(() => {
     let refreshTimeout: ReturnType<typeof setTimeout> | undefined;
@@ -367,6 +392,14 @@ export function Popup() {
     window.close();
   };
 
+  const dismissUpdateNotice = async () => {
+    await Promise.all([
+      chrome.storage.local.remove("updateNotice"),
+      chrome.action.setBadgeText({ text: "" }),
+    ]);
+    setUpdateNotice(null);
+  };
+
   return (
     <div className={cn(styles.container, isStandaloneWindow && styles.containerStandalone)}>
       <div className={styles.chrome}>
@@ -395,6 +428,24 @@ export function Popup() {
             </button>
           </div>
         </div>
+
+        {updateNotice && (
+          <div className={styles.updateNotice} role="status">
+            <div>
+              <strong>Updated to v{updateNotice.currentVersion}</strong>
+              <span> from v{updateNotice.previousVersion}</span>
+            </div>
+            <button
+              type="button"
+              className={styles.updateNoticeClose}
+              title="Dismiss update notification"
+              aria-label="Dismiss update notification"
+              onClick={() => void dismissUpdateNotice()}
+            >
+              <SmallCloseIcon />
+            </button>
+          </div>
+        )}
 
         <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="popup" />
       </div>

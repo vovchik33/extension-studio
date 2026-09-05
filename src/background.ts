@@ -4,7 +4,7 @@ import {
   DEFAULT_SYNC_CODE,
   SYNC_URL,
 } from "./config";
-import type { DomainGroup } from "./types";
+import type { DomainGroup, ExtensionUpdateNotice } from "./types";
 import { closeAllTabs } from "./utils/closeAllTabs";
 import { focusGroupInNewWindow } from "./utils/focusGroupInNewWindow";
 import { organizeTabsIntoBrowserGroups } from "./utils/organizeBrowserTabGroups";
@@ -25,7 +25,7 @@ async function setStorageData<T>(key: string, value: T): Promise<void> {
   });
 }
 
-chrome.runtime.onInstalled.addListener(async () => {
+chrome.runtime.onInstalled.addListener(async (details) => {
   const existingGroups = await getStorageData<DomainGroup[] | null>("domainGroups", null);
   if (!existingGroups || existingGroups.length === 0) {
     await setStorageData("domainGroups", DEFAULT_GROUPS);
@@ -39,6 +39,17 @@ chrome.runtime.onInstalled.addListener(async () => {
   const existingDefaultGroups = await getStorageData("defaultGroupsEnabled", null);
   if (existingDefaultGroups === null) {
     await setStorageData("defaultGroupsEnabled", DEFAULT_GROUPS_ENABLED);
+  }
+
+  if (details.reason === "update" && details.previousVersion) {
+    const updateNotice: ExtensionUpdateNotice = {
+      previousVersion: details.previousVersion,
+      currentVersion: chrome.runtime.getManifest().version,
+    };
+
+    await chrome.storage.local.set({ updateNotice });
+    await chrome.action.setBadgeBackgroundColor({ color: "#4f46e5" });
+    await chrome.action.setBadgeText({ text: "NEW" });
   }
 });
 

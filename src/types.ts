@@ -29,6 +29,11 @@ export interface DisplayTab {
   windowId?: number;
 }
 
+export interface ExtensionUpdateNotice {
+  previousVersion: string;
+  currentVersion: string;
+}
+
 export interface GroupFormState {
   editId: string;
   name: string;
