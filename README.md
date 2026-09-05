@@ -1,6 +1,6 @@
 # Tabs Groups Pro — Chrome Extension Boilerplate
 
-A production-ready Chrome Manifest V3 extension built with React, TypeScript, Vite, CRXJS, and SCSS modules. The current app organizes tabs by domain and tags, while the repository can also be reused as a starting point for other extensions.
+A production-ready Chrome Manifest V3 extension built with React, TypeScript, Vite, CRXJS, and SCSS modules. The current app assigns tabs through domain, path, new-tab, and manual rules; tags filter which groups are visible. The repository can also be reused as a starting point for other extensions.
 
 ## Prerequisites
 
@@ -12,6 +12,8 @@ A production-ready Chrome Manifest V3 extension built with React, TypeScript, Vi
 - A Chrome Web Store developer account for publishing
 
 ## Start a new extension from this boilerplate
+
+For an AI-assisted setup, fill in and submit the reusable prompt in [`REQUEST.md`](REQUEST.md).
 
 ```bash
 git clone <repository-url> my-extension
@@ -112,6 +114,8 @@ manifest.json
 ├── src/hooks/                     Chrome storage synchronization hooks
 ├── src/data/                      Built-in extension data
 ├── src/utils/                     Browser, storage, grouping, and tag logic
+├── src/styles/_tokens.scss        Shared SCSS design tokens
+├── src/matchTabToGroup.ts         Domain, path, and new-tab matching
 ├── src/config.ts                  Build-time environment configuration
 ├── src/types.ts                   Shared TypeScript types
 ├── public/                        Icons and Chrome Web Store artwork
@@ -128,18 +132,93 @@ manifest.json
 - UI surfaces use `chrome.runtime.sendMessage` for operations that must continue after the popup closes.
 - Asynchronous `chrome.runtime.onMessage` handlers must return `true` so `sendResponse` remains valid.
 
+### Popup modes
+
+The same React popup has two runtime modes:
+
+- The toolbar action popup resolves the active tab with `currentWindow: true`. Its group list is capped at 450px and scrolls.
+- The detached window opens `src/popup/index.html?standalone=1` through `chrome.windows.create()`. It is 400×600px, fills the available height, and resolves the active tab from the last focused normal browser window.
+- Clicking **Open in separate window** creates the detached window and closes the toolbar popup.
+- The detached window is a Chrome `"popup"` window, so it is excluded from queries using `windowType: "normal"`.
+
+When adding a new action, do not assume `chrome.windows.getCurrent()` means the user's normal browser window in detached mode. Resolve a normal window or pass the intended `windowId`.
+
+### Background messages and commands
+
+`src/background.ts` registers listeners at module startup. Its message contract is:
+
+- `group-tabs` or legacy alias `organize-tabs` → organize tabs into Chrome tab groups.
+- `focus-group-in-window` with `groupId` → move that group's tabs into a focused window.
+- `close-all-tabs` with `windowId` → preserve the triggering window with one empty tab and remove every other normal window.
+
+Manifest commands:
+
+- `group-tabs` (`Ctrl+Shift+G`, `MacCtrl+Shift+G`) reorganizes the last focused normal window. Existing Chrome tab groups are removed first; each tab is assigned to the first matching visible group.
+- `sync-cloud` (`Ctrl+Shift+Y`, `MacCtrl+Shift+Y`) posts `domainGroups` to `${VITE_SYNC_URL}/api/sync/backup` when both the URL and `syncCode` exist.
+
+The `organize-tabs` alias exists in code for compatibility but is not declared in `manifest.json`.
+
 ### Data and storage
 
-Settings use `chrome.storage.sync`. Important keys include:
+Synced settings:
 
-- `domainGroups`
-- `defaultGroupsEnabled`
-- `manualOverrides`
-- `popupSelectedTags`
-- `favorite_tabs`
-- `syncCode`
+- `domainGroups` — stored preset/custom group definitions.
+- `defaultGroupsEnabled` — whether built-in fields are visible and effective.
+- `manualOverrides` — exact tab URL to one or more manually selected group IDs.
+- `popupSelectedTags` — persisted group-filter selection.
+- `favorite_tabs` — favorite links; legacy local data is migrated to sync once.
+- `syncCode` — identifier used by optional cloud backup.
 
-`src/background.ts` seeds required defaults on first installation. `src/hooks/useStorageSync.ts` and storage listeners keep open UI surfaces synchronized.
+Local-only state:
+
+- `updateNotice` — previous/current version for the post-update banner.
+
+On first installation, `src/background.ts` seeds only `domainGroups`, `defaultGroupsEnabled`, and `syncCode`. `src/hooks/useStorageSync.ts` and explicit storage listeners synchronize open UI surfaces.
+
+On an installed update, the service worker stores `updateNotice` locally and shows a `NEW` action badge. Dismissing the popup banner clears both. This reports an update after Chrome installs it; it does not provide immediate notification when a Web Store release is first published.
+
+## Tabs Groups Pro behavior
+
+These rules are application-specific. Replace them when using the repository as a different extension.
+
+### Matching and tags
+
+- A normal domain matches the exact hostname, with only `www.` treated as optional.
+- `google.com` matches `google.com` and `www.google.com`, but not `chrome.google.com`.
+- `*.google.com` matches the root domain and all subdomains.
+- A rule containing a path, such as `google.com/travel`, uses URL substring matching.
+- New-tab-like rules containing `newtab`, `new-tab`, `blank`, or `empty` match supported empty/internal new-tab URLs.
+- Tags do not assign tabs and do not match page titles. They filter which groups are displayed and considered by group operations.
+
+### Presets, manual assignments, and special groups
+
+- `src/data/defaultGroups.ts` defines presets.
+- `src/utils/defaultGroupsPolicy.ts` controls their effective fields.
+- With **Use Default Groups** enabled, complete preset domains and tags are used.
+- With it disabled, unchanged presets are hidden and only user-added `customDomains` and `customTags` remain effective.
+- Manual assignments are additive to automatic matching. Adding a tab records its exact URL in `manualOverrides` and adds its hostname to the selected group.
+- Removing the final manual assignment uses the `"none"` sentinel and removes the hostname from that group.
+- Manual overrides pointing to groups hidden by the current tag filter are ignored in the visible popup assignment.
+- `Favorite` and `Unknown` are synthetic groups from `src/utils/specialGroups.ts`, not persisted standard groups.
+- `Unknown` contains unmatched web tabs and eligible internal/empty tabs.
+
+### Window operations
+
+- **Focus group** moves matching tabs into a separate focused normal window.
+- **Merge Tabs** moves tabs from other windows into the target browser window.
+- **Close All** creates one inactive replacement tab in the triggering window, removes all other normal windows, removes the old tabs, then activates the replacement.
+- Multi-step operations must remain in the service worker when changing the active tab/window could destroy the toolbar popup.
+
+### Options backup and restore
+
+- Backup downloads `{ domainGroups }` and can optionally include `favoriteTabs`.
+- Preset groups are flattened into complete, self-contained group records.
+- Restore accepts that object or a raw group array.
+- Restore does not restore `manualOverrides`, `defaultGroupsEnabled`, `popupSelectedTags`, or `syncCode`.
+- Restored group records keep `id`, `name`, `domains`, `tags`, `active`, and `color`; preset customization metadata is reconstructed by later edits rather than imported.
+- **Reset to Defaults** restores preset groups and enables **Use Default Groups**.
+
+## Development patterns
 
 ### Add a new extension feature
 
@@ -149,8 +228,39 @@ Settings use `chrome.storage.sync`. Important keys include:
 4. Put multi-step browser operations in `src/background.ts`.
 5. Add the minimum required permission or command to `manifest.json`.
 6. Register background listeners synchronously at module startup.
-7. Run `npm run lint` and `npm run build`.
-8. Reload `dist/` and manually test install, popup, options, background behavior, and persistence.
+7. Return `true` from message listeners that call `sendResponse` asynchronously.
+8. Subscribe/unsubscribe Chrome listeners inside React effects and clear timers in effect cleanup.
+9. Use shared storage helpers and `useStorageSync` instead of adding another storage pattern.
+10. Run `npm run lint` and `npm run build`.
+11. Reload `dist/` and manually test install, popup, options, background behavior, and persistence.
+
+### Reusable boilerplate versus app-specific code
+
+Keep when starting another extension:
+
+- Manifest V3, Vite, CRXJS, strict TypeScript, React entry points, and SCSS-module setup.
+- Popup/options HTML → `main.tsx` → React component structure.
+- `useStorageSync`, popup-to-worker messaging, detached popup, and post-update badge patterns.
+- Environment, build, packaging, Git LFS, AI instructions, and editor tasks.
+
+Replace or remove when business requirements differ:
+
+- Default tab groups and matching logic.
+- Favorite/Unknown groups, manual overrides, tag filtering, and tab organization.
+- Group editor, backup format, cloud sync contract, and Chrome tab-group color mapping.
+- Chrome Web Store screenshots, promotional assets, metadata, names, icons, and release ZIP prefix.
+
+### Chrome extension development notes
+
+- Request the narrowest permissions possible; permission changes require manifest review and may require updated Web Store disclosures.
+- Vite copies `public/` into `dist/`; reference public assets by their built root path.
+- Never depend on in-memory service-worker state. Manifest V3 workers suspend and restart.
+- Persist durable worker state in `chrome.storage`; register listeners at top level on every worker start.
+- Catch Chrome API failures where tabs or windows may disappear between query and mutation.
+- Keep popup rendering fast and avoid long work before first paint.
+- Remove every Chrome event listener and timer created by a React effect.
+- External resources such as the Google Fonts used by popup/options pages introduce network and offline dependencies.
+- Do not edit or commit generated `dist/` output. Release ZIPs under `releases/` are tracked through Git LFS.
 
 ## Environment variables
 
@@ -213,7 +323,11 @@ git push
 git push --tags
 ```
 
-`package:rebuild` rewrites the latest local tag around a rebuilt archive. `package:tag:remove` uses a hard reset to remove release commits and must only be used when intentionally undoing an unpublished local release.
+- `package:build:*` uses `npm version --no-git-tag-version`, then creates its own tag.
+- A major release archive is named `tabs-groups-pro_v<major>.0.0.zip`.
+- `package:rebuild` deletes and recreates the latest local tag around a `Rebuild release vX.Y.Z` archive commit.
+- `package:tag:remove` deletes the latest tag and uses `git reset --hard` to remove local release commits. Use it only to undo an unpublished local release.
+- Release ZIP files are tracked through Git LFS according to `.gitattributes`.
 
 ## Publish to the Chrome Web Store
 
