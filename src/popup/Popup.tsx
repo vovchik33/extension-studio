@@ -367,7 +367,7 @@ export function Popup() {
   };
 
   return (
-    <div className={styles.container}>
+    <div className={cn(styles.container, isStandaloneWindow && styles.containerStandalone)}>
       <div className={styles.chrome}>
         <div className={styles.header}>
           <div className={styles.headerTitleContainer}>
