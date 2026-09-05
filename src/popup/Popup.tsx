@@ -364,6 +364,7 @@ export function Popup() {
       height: 600,
       focused: true,
     });
+    window.close();
   };
 
   return (
