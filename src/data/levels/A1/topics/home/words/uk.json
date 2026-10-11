@@ -1,0 +1,122 @@
+{
+  "house": {
+    "text": "Будинок",
+    "transcription": "/budɪnˈok/"
+  },
+  "apartment": {
+    "text": "Квартира",
+    "transcription": "/ɡβart̪ˈɪra/"
+  },
+  "room": {
+    "text": "Кімната",
+    "transcription": "/kiːmnˈat̪a/"
+  },
+  "kitchen": {
+    "text": "Кухня",
+    "transcription": "/kˈuxɲa/"
+  },
+  "bathroom": {
+    "text": "Ванна кімната",
+    "transcription": "/βˈanna kiːmnˈat̪a/"
+  },
+  "bedroom": {
+    "text": "Спальня",
+    "transcription": "/spˈaʎɲa/"
+  },
+  "living_room": {
+    "text": "Вітальня",
+    "transcription": "/βiːt̪ˈaʎɲa/"
+  },
+  "door": {
+    "text": "Двері",
+    "transcription": "/dβˈɛriː/"
+  },
+  "window": {
+    "text": "Вікно",
+    "transcription": "/βˈiːkno/"
+  },
+  "wall": {
+    "text": "Стіна",
+    "transcription": "/st̪ˈiːna/"
+  },
+  "floor": {
+    "text": "Підлога",
+    "transcription": "/piːdlˈoha/"
+  },
+  "ceiling": {
+    "text": "Стеля",
+    "transcription": "/st̪ˈɛʎa/"
+  },
+  "table": {
+    "text": "Стіл",
+    "transcription": "/st̪ˈiːl/"
+  },
+  "chair": {
+    "text": "Стілець",
+    "transcription": "/st̪ˈiːlɛts/"
+  },
+  "bed": {
+    "text": "Ліжко",
+    "transcription": "/ʎˈiːʃko/"
+  },
+  "sofa": {
+    "text": "Диван",
+    "transcription": "/dˈɪβan/"
+  },
+  "wardrobe": {
+    "text": "Шафа",
+    "transcription": "/ʃˈafa/"
+  },
+  "shelf": {
+    "text": "Полиця",
+    "transcription": "/polˈɪtsja/"
+  },
+  "lamp": {
+    "text": "Лампа",
+    "transcription": "/lˈampa/"
+  },
+  "light": {
+    "text": "Світло",
+    "transcription": "/zβˈiːt̪lo/"
+  },
+  "fridge": {
+    "text": "Холодильник",
+    "transcription": "/xolodˈɪʎnɪk/"
+  },
+  "oven": {
+    "text": "Духовка",
+    "transcription": "/duxˈofka/"
+  },
+  "stove": {
+    "text": "Плита",
+    "transcription": "/plˈɪt̪a/"
+  },
+  "sink": {
+    "text": "Мийка",
+    "transcription": "/mˈɪjka/"
+  },
+  "shower": {
+    "text": "Душ",
+    "transcription": "/dˈuʃ/"
+  },
+  "toilet": {
+    "text": "Унітаз",
+    "transcription": "/uɲˈiːt̪az/"
+  },
+  "towel": {
+    "text": "Рушник",
+    "transcription": "/ruʃnˈɪk/"
+  },
+  "mirror": {
+    "text": "Дзеркало",
+    "transcription": "/dzɛrkˈalo/"
+  },
+  "cup": {
+    "text": "Чашка",
+    "transcription": "/tʃˈaʃka/"
+  },
+  "plate": {
+    "text": "Тарілка",
+    "transcription": "/t̪arˈiːlka/"
+  }
+}

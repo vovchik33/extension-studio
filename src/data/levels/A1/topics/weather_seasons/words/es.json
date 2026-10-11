@@ -1,0 +1,122 @@
+{
+  "weather": {
+    "text": "Tiempo",
+    "transcription": "/tjˈempo/"
+  },
+  "sun": {
+    "text": "Sol",
+    "transcription": "/sˈol/"
+  },
+  "rain": {
+    "text": "Lluvia",
+    "transcription": "/ʎˈuβja/"
+  },
+  "snow": {
+    "text": "Nieve",
+    "transcription": "/njˈeβe/"
+  },
+  "wind": {
+    "text": "Viento",
+    "transcription": "/bjˈɛnto/"
+  },
+  "cloud": {
+    "text": "Nube",
+    "transcription": "/nˈuβe/"
+  },
+  "sky": {
+    "text": "Cielo",
+    "transcription": "/θjˈelo/"
+  },
+  "storm": {
+    "text": "Tormenta",
+    "transcription": "/toɾmˈɛnta/"
+  },
+  "fog": {
+    "text": "Niebla",
+    "transcription": "/njˈeβla/"
+  },
+  "ice": {
+    "text": "Hielo",
+    "transcription": "/jˈelo/"
+  },
+  "temperature": {
+    "text": "Temperatura",
+    "transcription": "/tˌempeɾatˈuɾa/"
+  },
+  "degree": {
+    "text": "Grado",
+    "transcription": "/ɡɾˈaðo/"
+  },
+  "hot": {
+    "text": "Caluroso",
+    "transcription": "/kˌaluɾˈoso/"
+  },
+  "cold": {
+    "text": "Frío",
+    "transcription": "/fɾˈio/"
+  },
+  "warm": {
+    "text": "Cálido",
+    "transcription": "/kˈaliðo/"
+  },
+  "cool": {
+    "text": "Fresco",
+    "transcription": "/fɾˈesko/"
+  },
+  "sunny": {
+    "text": "Soleado",
+    "transcription": "/sˌoleˈaðo/"
+  },
+  "rainy": {
+    "text": "Lluvioso",
+    "transcription": "/ʎuβjˈoso/"
+  },
+  "snowy": {
+    "text": "Nevado",
+    "transcription": "/neβˈaðo/"
+  },
+  "windy": {
+    "text": "Ventoso",
+    "transcription": "/bentˈoso/"
+  },
+  "cloudy": {
+    "text": "Nublado",
+    "transcription": "/nuβlˈaðo/"
+  },
+  "dry": {
+    "text": "Seco",
+    "transcription": "/sˈeko/"
+  },
+  "wet": {
+    "text": "Mojado",
+    "transcription": "/moxˈaðo/"
+  },
+  "season": {
+    "text": "Estación",
+    "transcription": "/ˌestaθjˈon/"
+  },
+  "spring": {
+    "text": "Primavera",
+    "transcription": "/pɾˌimaβˈeɾa/"
+  },
+  "summer": {
+    "text": "Verano",
+    "transcription": "/beɾˈano/"
+  },
+  "autumn": {
+    "text": "Otoño",
+    "transcription": "/otˈoɲo/"
+  },
+  "winter": {
+    "text": "Invierno",
+    "transcription": "/imbjˈeɾno/"
+  },
+  "today": {
+    "text": "Hoy",
+    "transcription": "/ˈoɪ/"
+  },
+  "outside": {
+    "text": "Fuera",
+    "transcription": "/fwˈeɾa/"
+  }
+}

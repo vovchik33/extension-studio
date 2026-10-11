@@ -1,0 +1,122 @@
+{
+  "one": {
+    "text": "Едно",
+    "transcription": "/ˈedno/"
+  },
+  "two": {
+    "text": "Две",
+    "transcription": "/dvˈe/"
+  },
+  "three": {
+    "text": "Три",
+    "transcription": "/trˈiː/"
+  },
+  "four": {
+    "text": "Четири",
+    "transcription": "/tʃetˈiriː/"
+  },
+  "five": {
+    "text": "Пет",
+    "transcription": "/pˈet/"
+  },
+  "six": {
+    "text": "Шест",
+    "transcription": "/ʃˈest/"
+  },
+  "seven": {
+    "text": "Седем",
+    "transcription": "/sˈedem/"
+  },
+  "eight": {
+    "text": "Осем",
+    "transcription": "/ˈosem/"
+  },
+  "nine": {
+    "text": "Девет",
+    "transcription": "/dˈevet/"
+  },
+  "ten": {
+    "text": "Десет",
+    "transcription": "/dˈeset/"
+  },
+  "monday": {
+    "text": "Понеделник",
+    "transcription": "/pˌonedˈeɫnik/"
+  },
+  "tuesday": {
+    "text": "Вторник",
+    "transcription": "/ftˈornik/"
+  },
+  "wednesday": {
+    "text": "Сряда",
+    "transcription": "/srʲˈadɐ/"
+  },
+  "thursday": {
+    "text": "Четвъртък",
+    "transcription": "/tʃetvˈərtək/"
+  },
+  "friday": {
+    "text": "Петък",
+    "transcription": "/pˈetək/"
+  },
+  "saturday": {
+    "text": "Събота",
+    "transcription": "/səbˈotɐ/"
+  },
+  "sunday": {
+    "text": "Неделя",
+    "transcription": "/nedˈelɐ/"
+  },
+  "today": {
+    "text": "Днес",
+    "transcription": "/dnˈes/"
+  },
+  "tomorrow": {
+    "text": "Утре",
+    "transcription": "/ˈutre/"
+  },
+  "yesterday": {
+    "text": "Вчера",
+    "transcription": "/ftʃˈerɐ/"
+  },
+  "time": {
+    "text": "Време",
+    "transcription": "/vrˈeme/"
+  },
+  "hour": {
+    "text": "Час",
+    "transcription": "/tʃˈas/"
+  },
+  "minute": {
+    "text": "Минута",
+    "transcription": "/minˈutɐ/"
+  },
+  "day": {
+    "text": "Ден",
+    "transcription": "/dˈen/"
+  },
+  "week": {
+    "text": "Седмица",
+    "transcription": "/sedmˈitsɐ/"
+  },
+  "month": {
+    "text": "Месец",
+    "transcription": "/mˈesets/"
+  },
+  "year": {
+    "text": "Година",
+    "transcription": "/ɡodˈinɐ/"
+  },
+  "morning": {
+    "text": "Сутрин",
+    "transcription": "/sˈutrin/"
+  },
+  "evening": {
+    "text": "Вечер",
+    "transcription": "/vˈetʃer/"
+  },
+  "night": {
+    "text": "Нощ",
+    "transcription": "/nˈoʃt/"
+  }
+}

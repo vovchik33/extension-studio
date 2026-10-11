@@ -1,0 +1,122 @@
+{
+  "hello": {
+    "example_1": "Hola, encantado de conocerte.",
+    "example_2": "Hola, ¿cómo estás hoy?"
+  },
+  "good_morning": {
+    "example_1": "¡Buenos días! ¿Dormiste bien?",
+    "example_2": "Buenos días a todos."
+  },
+  "thank_you": {
+    "example_1": "Gracias por tu ayuda.",
+    "example_2": "Gracias por venir hoy."
+  },
+  "goodbye": {
+    "example_1": "Adiós, nos vemos mañana.",
+    "example_2": "Es hora de decir adiós."
+  },
+  "hi": {
+    "one": "¡Hola, Marcos!",
+    "two": "¡Hola! Entra."
+  },
+  "good_afternoon": {
+    "one": "Buenas tardes, señor Brown.",
+    "two": "¡Buenas tardes! ¿Puedo ayudarte?"
+  },
+  "good_evening": {
+    "one": "Buenas noches, Ana.",
+    "two": "¡Buenas noches! Siéntate, por favor."
+  },
+  "good_night": {
+    "one": "¡Buenas noches! Duerme bien.",
+    "two": "Buenas noches, hasta mañana por la mañana."
+  },
+  "please": {
+    "one": "Abre la puerta, por favor.",
+    "two": "Un café, por favor."
+  },
+  "youre_welcome": {
+    "one": "De nada, Ana.",
+    "two": "¡De nada! Me alegra ayudar."
+  },
+  "sorry": {
+    "one": "Lo siento, llego tarde.",
+    "two": "Lo siento, no entiendo."
+  },
+  "excuse_me": {
+    "one": "Disculpe, ¿dónde está la estación?",
+    "two": "Disculpe, ¿está libre este asiento?"
+  },
+  "yes": {
+    "one": "Sí, hablo inglés.",
+    "two": "Sí, esta es mi bolsa."
+  },
+  "no": {
+    "one": "No, gracias.",
+    "two": "No, no estoy cansado."
+  },
+  "okay": {
+    "one": "De acuerdo, vamos.",
+    "two": "De acuerdo, nos vemos a las seis."
+  },
+  "welcome": {
+    "one": "¡Bienvenidos a nuestra casa!",
+    "two": "¡Bienvenidos a Sofía!"
+  },
+  "name": {
+    "one": "¿Cómo te llamas?",
+    "two": "Me llamo Ana."
+  },
+  "first_name": {
+    "one": "Mi nombre de pila es Marcos.",
+    "two": "Escribe tu nombre de pila aquí, por favor."
+  },
+  "last_name": {
+    "one": "Mi apellido es Brown.",
+    "two": "¿Cuál es tu apellido?"
+  },
+  "friend": {
+    "one": "Este es mi amigo Marcos.",
+    "two": "Mi amigo vive aquí."
+  },
+  "meet": {
+    "one": "Quiero conocer a tu hermano.",
+    "two": "Conocemos a gente nueva en la escuela."
+  },
+  "nice_to_meet_you": {
+    "one": "Encantado de conocerte, Ana.",
+    "two": "Hola, Marcos. Encantado de conocerte."
+  },
+  "how_are_you": {
+    "one": "¡Hola, Ana! ¿Cómo estás?",
+    "two": "¿Cómo estás hoy?"
+  },
+  "fine": {
+    "one": "Estoy bien, gracias.",
+    "two": "Hoy estamos bien."
+  },
+  "see_you": {
+    "one": "¡Hasta luego, Ana!",
+    "two": "Nos vemos después de clase."
+  },
+  "see_you_tomorrow": {
+    "one": "Hasta mañana en la escuela.",
+    "two": "¡Adiós! Hasta mañana."
+  },
+  "im_from": {
+    "one": "Soy de Ucrania.",
+    "two": "Soy de un pueblo pequeño."
+  },
+  "speak": {
+    "one": "¿Hablas inglés?",
+    "two": "Hablo un poco de español."
+  },
+  "understand": {
+    "one": "Entiendo esta palabra.",
+    "two": "No entiendo la pregunta."
+  },
+  "repeat": {
+    "one": "Repite tu nombre, por favor.",
+    "two": "¿Puedes repetir eso despacio?"
+  }
+}

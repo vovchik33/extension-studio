@@ -1,0 +1,122 @@
+{
+  "weather": {
+    "one": "Hoy hace buen tiempo.",
+    "two": "¿Qué tiempo hace?"
+  },
+  "sun": {
+    "one": "Hoy el sol brilla mucho.",
+    "two": "Me siento al sol."
+  },
+  "rain": {
+    "one": "Hoy hay mucha lluvia.",
+    "two": "Me gusta el sonido de la lluvia."
+  },
+  "snow": {
+    "one": "Hay nieve fuera.",
+    "two": "Los niños juegan en la nieve."
+  },
+  "wind": {
+    "one": "Hoy el viento es fuerte.",
+    "two": "Puedo oír el viento."
+  },
+  "cloud": {
+    "one": "Hay una nube en el cielo.",
+    "two": "Mira esa nube blanca."
+  },
+  "sky": {
+    "one": "El cielo es azul.",
+    "two": "Mira el cielo."
+  },
+  "storm": {
+    "one": "Viene una tormenta.",
+    "two": "Nos quedamos dentro durante la tormenta."
+  },
+  "fog": {
+    "one": "Esta mañana hay niebla.",
+    "two": "No veo la carretera con la niebla."
+  },
+  "ice": {
+    "one": "Hay hielo en la carretera.",
+    "two": "Ten cuidado con el hielo."
+  },
+  "temperature": {
+    "one": "¿Qué temperatura hace hoy?",
+    "two": "La temperatura es baja."
+  },
+  "degree": {
+    "one": "Hoy hace veinte grados.",
+    "two": "La temperatura es de cinco grados."
+  },
+  "hot": {
+    "one": "Hoy es un día caluroso.",
+    "two": "Aquí el verano es caluroso."
+  },
+  "cold": {
+    "one": "Hoy es un día frío.",
+    "two": "Aquí el invierno es frío."
+  },
+  "warm": {
+    "one": "Es una tarde cálida.",
+    "two": "Este año la primavera es cálida."
+  },
+  "cool": {
+    "one": "Por la mañana hace fresco.",
+    "two": "El aire de la tarde es fresco."
+  },
+  "sunny": {
+    "one": "Es un día soleado.",
+    "two": "Mañana estará soleado."
+  },
+  "rainy": {
+    "one": "Hoy es un día lluvioso.",
+    "two": "Aquí el otoño es lluvioso."
+  },
+  "snowy": {
+    "one": "Este invierno es muy nevado.",
+    "two": "La carretera nevada es blanca."
+  },
+  "windy": {
+    "one": "Es un día ventoso.",
+    "two": "Hoy hace viento en la playa."
+  },
+  "cloudy": {
+    "one": "Hoy está nublado.",
+    "two": "Esta mañana el cielo está nublado."
+  },
+  "dry": {
+    "one": "Aquí el verano es seco.",
+    "two": "Ahora la carretera está seca."
+  },
+  "wet": {
+    "one": "La carretera está mojada.",
+    "two": "Mis zapatos están mojados por la lluvia."
+  },
+  "season": {
+    "one": "El verano es mi estación favorita.",
+    "two": "Hay cuatro estaciones en un año."
+  },
+  "spring": {
+    "one": "En primavera crecen las flores.",
+    "two": "Me gusta la primavera."
+  },
+  "summer": {
+    "one": "Nadamos en verano.",
+    "two": "Aquí el verano es caluroso."
+  },
+  "autumn": {
+    "one": "Las hojas caen en otoño.",
+    "two": "El otoño empieza en septiembre."
+  },
+  "winter": {
+    "one": "En invierno vemos nieve.",
+    "two": "El invierno es frío."
+  },
+  "today": {
+    "one": "Hoy hace sol.",
+    "two": "¿Qué tiempo hace hoy?"
+  },
+  "outside": {
+    "one": "Hace frío fuera.",
+    "two": "¿Está lloviendo fuera?"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "water": {
+    "text": "Water",
+    "transcription": "/ˈwɔːtə/"
+  },
+  "tea": {
+    "text": "Tea",
+    "transcription": "/tiː/"
+  },
+  "coffee": {
+    "text": "Coffee",
+    "transcription": "/ˈkɒfi/"
+  },
+  "milk": {
+    "text": "Milk",
+    "transcription": "/mɪlk/"
+  },
+  "juice": {
+    "text": "Juice",
+    "transcription": "/dʒuːs/"
+  },
+  "bread": {
+    "text": "Bread",
+    "transcription": "/bred/"
+  },
+  "rice": {
+    "text": "Rice",
+    "transcription": "/raɪs/"
+  },
+  "pasta": {
+    "text": "Pasta",
+    "transcription": "/ˈpæstə/"
+  },
+  "potato": {
+    "text": "Potato",
+    "transcription": "/pəˈteɪtəʊ/"
+  },
+  "egg": {
+    "text": "Egg",
+    "transcription": "/eɡ/"
+  },
+  "cheese": {
+    "text": "Cheese",
+    "transcription": "/tʃiːz/"
+  },
+  "butter": {
+    "text": "Butter",
+    "transcription": "/ˈbʌtə/"
+  },
+  "yogurt": {
+    "text": "Yogurt",
+    "transcription": "/ˈjɒɡət/"
+  },
+  "meat": {
+    "text": "Meat",
+    "transcription": "/miːt/"
+  },
+  "chicken": {
+    "text": "Chicken",
+    "transcription": "/ˈtʃɪkɪn/"
+  },
+  "fish": {
+    "text": "Fish",
+    "transcription": "/fɪʃ/"
+  },
+  "apple": {
+    "text": "Apple",
+    "transcription": "/ˈæpəl/"
+  },
+  "banana": {
+    "text": "Banana",
+    "transcription": "/bəˈnɑːnə/"
+  },
+  "orange": {
+    "text": "Orange",
+    "transcription": "/ˈɒrɪndʒ/"
+  },
+  "tomato": {
+    "text": "Tomato",
+    "transcription": "/təˈmɑːtəʊ/"
+  },
+  "carrot": {
+    "text": "Carrot",
+    "transcription": "/ˈkærət/"
+  },
+  "salad": {
+    "text": "Salad",
+    "transcription": "/ˈsæləd/"
+  },
+  "soup": {
+    "text": "Soup",
+    "transcription": "/suːp/"
+  },
+  "sandwich": {
+    "text": "Sandwich",
+    "transcription": "/ˈsænwɪdʒ/"
+  },
+  "breakfast": {
+    "text": "Breakfast",
+    "transcription": "/ˈbrekfəst/"
+  },
+  "lunch": {
+    "text": "Lunch",
+    "transcription": "/lʌntʃ/"
+  },
+  "dinner": {
+    "text": "Dinner",
+    "transcription": "/ˈdɪnə/"
+  },
+  "sugar": {
+    "text": "Sugar",
+    "transcription": "/ˈʃʊɡə/"
+  },
+  "salt": {
+    "text": "Salt",
+    "transcription": "/sɔːlt/"
+  },
+  "chocolate": {
+    "text": "Chocolate",
+    "transcription": "/ˈtʃɒklət/"
+  }
+}

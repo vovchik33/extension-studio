@@ -1,0 +1,122 @@
+{
+  "mother": {
+    "text": "Madre",
+    "transcription": "/mˈaðɾe/"
+  },
+  "father": {
+    "text": "Padre",
+    "transcription": "/pˈaðɾe/"
+  },
+  "parents": {
+    "text": "Padres",
+    "transcription": "/pˈaðɾes/"
+  },
+  "child": {
+    "text": "Niño",
+    "transcription": "/nˈiɲo/"
+  },
+  "son": {
+    "text": "Hijo",
+    "transcription": "/ˈixo/"
+  },
+  "daughter": {
+    "text": "Hija",
+    "transcription": "/ˈixa/"
+  },
+  "brother": {
+    "text": "Hermano",
+    "transcription": "/eɾmˈano/"
+  },
+  "sister": {
+    "text": "Hermana",
+    "transcription": "/eɾmˈana/"
+  },
+  "grandmother": {
+    "text": "Abuela",
+    "transcription": "/aβwˈela/"
+  },
+  "grandfather": {
+    "text": "Abuelo",
+    "transcription": "/aβwˈelo/"
+  },
+  "aunt": {
+    "text": "Tía",
+    "transcription": "/tˈia/"
+  },
+  "uncle": {
+    "text": "Tío",
+    "transcription": "/tˈio/"
+  },
+  "cousin": {
+    "text": "Primo",
+    "transcription": "/pɾˈimo/"
+  },
+  "husband": {
+    "text": "Marido",
+    "transcription": "/maɾˈiðo/"
+  },
+  "wife": {
+    "text": "Esposa",
+    "transcription": "/espˈosa/"
+  },
+  "family": {
+    "text": "Familia",
+    "transcription": "/famˈilja/"
+  },
+  "baby": {
+    "text": "Bebé",
+    "transcription": "/beβˈe/"
+  },
+  "boy": {
+    "text": "Niño",
+    "transcription": "/nˈiɲo/"
+  },
+  "girl": {
+    "text": "Niña",
+    "transcription": "/nˈiɲa/"
+  },
+  "man": {
+    "text": "Hombre",
+    "transcription": "/ˈombɾe/"
+  },
+  "woman": {
+    "text": "Mujer",
+    "transcription": "/muxˈeɾ/"
+  },
+  "person": {
+    "text": "Persona",
+    "transcription": "/peɾsˈona/"
+  },
+  "people": {
+    "text": "Personas",
+    "transcription": "/peɾsˈonas/"
+  },
+  "adult": {
+    "text": "Adulto",
+    "transcription": "/aðˈulto/"
+  },
+  "teenager": {
+    "text": "Adolescente",
+    "transcription": "/ˌaðolesθˈɛnte/"
+  },
+  "married": {
+    "text": "Casado",
+    "transcription": "/kasˈaðo/"
+  },
+  "single": {
+    "text": "Soltero",
+    "transcription": "/soltˈeɾo/"
+  },
+  "young": {
+    "text": "Joven",
+    "transcription": "/xˈoβen/"
+  },
+  "old": {
+    "text": "Viejo",
+    "transcription": "/bjˈexo/"
+  },
+  "age": {
+    "text": "Edad",
+    "transcription": "/eðˈad/"
+  }
+}

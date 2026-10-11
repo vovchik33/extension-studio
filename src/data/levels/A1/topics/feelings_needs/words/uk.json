@@ -1,0 +1,122 @@
+{
+  "happy": {
+    "text": "Щасливий",
+    "transcription": "/ʃtʃaslˈɪβɪj/"
+  },
+  "sad": {
+    "text": "Сумний",
+    "transcription": "/sˈumnɪj/"
+  },
+  "tired": {
+    "text": "Втомлений",
+    "transcription": "/ft̪omlˈɛnɪj/"
+  },
+  "hungry": {
+    "text": "Голодний",
+    "transcription": "/holˈodnɪj/"
+  },
+  "thirsty": {
+    "text": "Спраглий",
+    "transcription": "/sprˈahlɪj/"
+  },
+  "ill": {
+    "text": "Хворий",
+    "transcription": "/ɣβˈorɪj/"
+  },
+  "well": {
+    "text": "Добре",
+    "transcription": "/dˈobrɛ/"
+  },
+  "afraid": {
+    "text": "Наляканий",
+    "transcription": "/naʎakˈanɪj/"
+  },
+  "angry": {
+    "text": "Сердитий",
+    "transcription": "/sɛrdˈɪt̪ɪj/"
+  },
+  "calm": {
+    "text": "Спокійний",
+    "transcription": "/spokˈiːjnɪj/"
+  },
+  "bored": {
+    "text": "Знуджений",
+    "transcription": "/znudʒˈɛnɪj/"
+  },
+  "excited": {
+    "text": "Схвильований",
+    "transcription": "/zɣβɪʎoβˈanɪj/"
+  },
+  "worried": {
+    "text": "Стурбований",
+    "transcription": "/st̪urboβˈanɪj/"
+  },
+  "busy": {
+    "text": "Зайнятий",
+    "transcription": "/zajɲˈat̪ɪj/"
+  },
+  "free": {
+    "text": "Вільний",
+    "transcription": "/βˈiːʎnɪj/"
+  },
+  "ready": {
+    "text": "Готовий",
+    "transcription": "/hot̪ˈoβɪj/"
+  },
+  "comfortable": {
+    "text": "Зручно",
+    "transcription": "/zrˈutʃno/"
+  },
+  "uncomfortable": {
+    "text": "Незручно",
+    "transcription": "/nɛzrˈutʃno/"
+  },
+  "cold": {
+    "text": "Холодно",
+    "transcription": "/xolˈodno/"
+  },
+  "hot": {
+    "text": "Спекотно",
+    "transcription": "/spɛkˈot̪no/"
+  },
+  "need": {
+    "text": "Потребувати",
+    "transcription": "/pot̪rɪbˈuβat̪ɪ/"
+  },
+  "want": {
+    "text": "Хотіти",
+    "transcription": "/xot̪ˈiːt̪ɪ/"
+  },
+  "like": {
+    "text": "Подобатися",
+    "transcription": "/podobˈat̪ɪsja/"
+  },
+  "love": {
+    "text": "Любити",
+    "transcription": "/ʎubˈɪt̪ɪ/"
+  },
+  "hate": {
+    "text": "Ненавидіти",
+    "transcription": "/nɛnaβˈɪdiːt̪ɪ/"
+  },
+  "prefer": {
+    "text": "Віддавати перевагу",
+    "transcription": "/βiːddˈaβat̪ɪ pɛrˈɛβahu/"
+  },
+  "feel": {
+    "text": "Почуватися",
+    "transcription": "/potʃuβˈat̪ɪsja/"
+  },
+  "pain": {
+    "text": "Біль",
+    "transcription": "/bˈiːʎ/"
+  },
+  "help": {
+    "text": "Допомога",
+    "transcription": "/dopˈomoha/"
+  },
+  "problem": {
+    "text": "Проблема",
+    "transcription": "/problˈɛma/"
+  }
+}

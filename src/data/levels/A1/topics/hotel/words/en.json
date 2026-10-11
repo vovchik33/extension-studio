@@ -1,0 +1,126 @@
+{
+  "reservation": {
+    "text": "Reservation",
+    "transcription": "/ˌrezəˈveɪʃən/",
+    "cue": "📅"
+  },
+  "room": {
+    "text": "Room",
+    "transcription": "/ruːm/",
+    "cue": "🛏️"
+  },
+  "key": {
+    "text": "Key",
+    "transcription": "/kiː/",
+    "cue": "🔑"
+  },
+  "breakfast": {
+    "text": "Breakfast",
+    "transcription": "/ˈbrekfəst/",
+    "cue": "☕"
+  },
+  "hotel": {
+    "text": "Hotel",
+    "transcription": "/həʊˈtel/"
+  },
+  "reception": {
+    "text": "Reception",
+    "transcription": "/rɪˈsepʃən/"
+  },
+  "guest": {
+    "text": "Guest",
+    "transcription": "/ɡest/"
+  },
+  "receptionist": {
+    "text": "Receptionist",
+    "transcription": "/rɪˈsepʃənɪst/"
+  },
+  "single_room": {
+    "text": "Single room",
+    "transcription": "/ˈsɪŋɡəl ruːm/"
+  },
+  "double_room": {
+    "text": "Double room",
+    "transcription": "/ˈdʌbəl ruːm/"
+  },
+  "bed": {
+    "text": "Bed",
+    "transcription": "/bed/"
+  },
+  "bathroom": {
+    "text": "Bathroom",
+    "transcription": "/ˈbɑːθruːm/"
+  },
+  "shower": {
+    "text": "Shower",
+    "transcription": "/ˈʃaʊə/"
+  },
+  "towel": {
+    "text": "Towel",
+    "transcription": "/ˈtaʊəl/"
+  },
+  "soap": {
+    "text": "Soap",
+    "transcription": "/səʊp/"
+  },
+  "toilet": {
+    "text": "Toilet",
+    "transcription": "/ˈtɔɪlət/"
+  },
+  "elevator": {
+    "text": "Elevator",
+    "transcription": "/ˈelɪveɪtə/"
+  },
+  "floor": {
+    "text": "Floor",
+    "transcription": "/flɔː/"
+  },
+  "balcony": {
+    "text": "Balcony",
+    "transcription": "/ˈbælkəni/"
+  },
+  "night": {
+    "text": "Night",
+    "transcription": "/naɪt/"
+  },
+  "bill": {
+    "text": "Bill",
+    "transcription": "/bɪl/"
+  },
+  "wifi": {
+    "text": "Wi-Fi",
+    "transcription": "/ˈwaɪ faɪ/"
+  },
+  "password": {
+    "text": "Password",
+    "transcription": "/ˈpɑːswɜːd/"
+  },
+  "air_conditioning": {
+    "text": "Air conditioning",
+    "transcription": "/ˈeə kəndɪʃənɪŋ/"
+  },
+  "swimming_pool": {
+    "text": "Swimming pool",
+    "transcription": "/ˈswɪmɪŋ puːl/"
+  },
+  "restaurant": {
+    "text": "Restaurant",
+    "transcription": "/ˈrestrɒnt/"
+  },
+  "luggage": {
+    "text": "Luggage",
+    "transcription": "/ˈlʌɡɪdʒ/"
+  },
+  "stay": {
+    "text": "Stay",
+    "transcription": "/stˈeɪ/"
+  },
+  "check_in": {
+    "text": "Check in",
+    "transcription": "/tʃˈɛk ˈɪn/"
+  },
+  "check_out": {
+    "text": "Check out",
+    "transcription": "/tʃˈɛk ˈaʊt/"
+  }
+}

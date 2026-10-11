@@ -1,0 +1,122 @@
+{
+  "water": {
+    "text": "Вода",
+    "transcription": "/βˈoda/"
+  },
+  "tea": {
+    "text": "Чай",
+    "transcription": "/tʃˈaj/"
+  },
+  "coffee": {
+    "text": "Кава",
+    "transcription": "/kˈaβa/"
+  },
+  "milk": {
+    "text": "Молоко",
+    "transcription": "/molˈoko/"
+  },
+  "juice": {
+    "text": "Сік",
+    "transcription": "/sˈiːk/"
+  },
+  "bread": {
+    "text": "Хліб",
+    "transcription": "/xʎˈiːb/"
+  },
+  "rice": {
+    "text": "Рис",
+    "transcription": "/rˈɪs/"
+  },
+  "pasta": {
+    "text": "Макарони",
+    "transcription": "/makˈaronɪ/"
+  },
+  "potato": {
+    "text": "Картоплина",
+    "transcription": "/kart̪ˈoplɪna/"
+  },
+  "egg": {
+    "text": "Яйце",
+    "transcription": "/jˈajtsɛ/"
+  },
+  "cheese": {
+    "text": "Сир",
+    "transcription": "/sˈɪr/"
+  },
+  "butter": {
+    "text": "Масло",
+    "transcription": "/mˈaslo/"
+  },
+  "yogurt": {
+    "text": "Йогурт",
+    "transcription": "/johˈurt̪/"
+  },
+  "meat": {
+    "text": "М’ясо",
+    "transcription": "/mjˈaso/"
+  },
+  "chicken": {
+    "text": "Курятина",
+    "transcription": "/kurjˈat̪ɪna/"
+  },
+  "fish": {
+    "text": "Риба",
+    "transcription": "/rˈɪba/"
+  },
+  "apple": {
+    "text": "Яблуко",
+    "transcription": "/jablˈuko/"
+  },
+  "banana": {
+    "text": "Банан",
+    "transcription": "/bˈanan/"
+  },
+  "orange": {
+    "text": "Апельсин",
+    "transcription": "/apˈɛʎsɪn/"
+  },
+  "tomato": {
+    "text": "Помідор",
+    "transcription": "/pomˈiːdor/"
+  },
+  "carrot": {
+    "text": "Морквина",
+    "transcription": "/morɡβˈɪna/"
+  },
+  "salad": {
+    "text": "Салат",
+    "transcription": "/salˈat̪/"
+  },
+  "soup": {
+    "text": "Суп",
+    "transcription": "/sˈup/"
+  },
+  "sandwich": {
+    "text": "Бутерброд",
+    "transcription": "/but̪ˈɛrbrod/"
+  },
+  "breakfast": {
+    "text": "Сніданок",
+    "transcription": "/sɲiːdanˈok/"
+  },
+  "lunch": {
+    "text": "Обід",
+    "transcription": "/ˈobiːd/"
+  },
+  "dinner": {
+    "text": "Вечеря",
+    "transcription": "/βɛtʃˈɛrja/"
+  },
+  "sugar": {
+    "text": "Цукор",
+    "transcription": "/tsˈukor/"
+  },
+  "salt": {
+    "text": "Сіль",
+    "transcription": "/sˈiːʎ/"
+  },
+  "chocolate": {
+    "text": "Шоколад",
+    "transcription": "/ʃokˈolad/"
+  }
+}

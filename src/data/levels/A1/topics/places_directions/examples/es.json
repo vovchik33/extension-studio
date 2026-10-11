@@ -1,0 +1,122 @@
+{
+  "city": {
+    "one": "¿Dónde está la ciudad?",
+    "two": "Hay una ciudad cerca de aquí."
+  },
+  "town": {
+    "one": "¿Dónde está el pueblo?",
+    "two": "Hay un pueblo cerca de aquí."
+  },
+  "village": {
+    "one": "¿Dónde está la aldea?",
+    "two": "Hay una aldea cerca de aquí."
+  },
+  "street": {
+    "one": "¿Dónde está la calle?",
+    "two": "Hay una calle cerca de aquí."
+  },
+  "road": {
+    "one": "¿Dónde está la carretera?",
+    "two": "Hay una carretera cerca de aquí."
+  },
+  "square": {
+    "one": "¿Dónde está la plaza?",
+    "two": "Hay una plaza cerca de aquí."
+  },
+  "park": {
+    "one": "¿Dónde está el parque?",
+    "two": "Hay un parque cerca de aquí."
+  },
+  "bank": {
+    "one": "¿Dónde está el banco?",
+    "two": "Hay un banco cerca de aquí."
+  },
+  "hospital": {
+    "one": "¿Dónde está el hospital?",
+    "two": "Hay un hospital cerca de aquí."
+  },
+  "pharmacy": {
+    "one": "¿Dónde está la farmacia?",
+    "two": "Hay una farmacia cerca de aquí."
+  },
+  "school": {
+    "one": "¿Dónde está la escuela?",
+    "two": "Hay una escuela cerca de aquí."
+  },
+  "university": {
+    "one": "¿Dónde está la universidad?",
+    "two": "Hay una universidad cerca de aquí."
+  },
+  "restaurant": {
+    "one": "¿Dónde está el restaurante?",
+    "two": "Hay un restaurante cerca de aquí."
+  },
+  "cafe": {
+    "one": "¿Dónde está la cafetería?",
+    "two": "Hay una cafetería cerca de aquí."
+  },
+  "supermarket": {
+    "one": "¿Dónde está el supermercado?",
+    "two": "Hay un supermercado cerca de aquí."
+  },
+  "bakery": {
+    "one": "¿Dónde está la panadería?",
+    "two": "Hay una panadería cerca de aquí."
+  },
+  "post_office": {
+    "one": "¿Dónde está la oficina de correos?",
+    "two": "Hay una oficina de correos cerca de aquí."
+  },
+  "library": {
+    "one": "¿Dónde está la biblioteca?",
+    "two": "Hay una biblioteca cerca de aquí."
+  },
+  "museum": {
+    "one": "¿Dónde está el museo?",
+    "two": "Hay un museo cerca de aquí."
+  },
+  "cinema": {
+    "one": "¿Dónde está el cine?",
+    "two": "Hay un cine cerca de aquí."
+  },
+  "shop": {
+    "one": "¿Dónde está la tienda?",
+    "two": "Hay una tienda cerca de aquí."
+  },
+  "church": {
+    "one": "¿Dónde está la iglesia?",
+    "two": "Hay una iglesia cerca de aquí."
+  },
+  "station": {
+    "one": "¿Dónde está la estación?",
+    "two": "Hay una estación cerca de aquí."
+  },
+  "bridge": {
+    "one": "¿Dónde está el puente?",
+    "two": "Hay un puente cerca de aquí."
+  },
+  "corner": {
+    "one": "¿Dónde está la esquina?",
+    "two": "Hay una esquina cerca de aquí."
+  },
+  "entrance": {
+    "one": "¿Dónde está la entrada?",
+    "two": "Hay una entrada cerca de aquí."
+  },
+  "exit": {
+    "one": "¿Dónde está la salida?",
+    "two": "Hay una salida cerca de aquí."
+  },
+  "left": {
+    "one": "Gira a la izquierda aquí.",
+    "two": "La tienda está a la izquierda."
+  },
+  "right": {
+    "one": "Gira a la derecha en el banco.",
+    "two": "El hotel está a la derecha."
+  },
+  "straight_ahead": {
+    "one": "Sigue todo recto.",
+    "two": "La estación está todo recto."
+  }
+}

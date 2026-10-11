@@ -1,0 +1,126 @@
+{
+  "reservation": {
+    "text": "Бронювання",
+    "transcription": "/brɔˈnʲuʋɑnʲːɑ/",
+    "cue": "📅"
+  },
+  "room": {
+    "text": "Номер",
+    "transcription": "/ˈnɔmer/",
+    "cue": "🛏️"
+  },
+  "key": {
+    "text": "Ключ",
+    "transcription": "/klʲut͡ʃ/",
+    "cue": "🔑"
+  },
+  "breakfast": {
+    "text": "Сніданок",
+    "transcription": "/sʲnʲiˈdɑnɔk/",
+    "cue": "☕"
+  },
+  "hotel": {
+    "text": "Готель",
+    "transcription": "/hˈot̪ɛʎ/"
+  },
+  "reception": {
+    "text": "Рецепція",
+    "transcription": "/rɛtsˈɛptsiːja/"
+  },
+  "guest": {
+    "text": "Гість",
+    "transcription": "/hˈiːst/"
+  },
+  "receptionist": {
+    "text": "Адміністратор",
+    "transcription": "/admiːɲˈiːst̪rat̪or/"
+  },
+  "single_room": {
+    "text": "Одномісний номер",
+    "transcription": "/odnomˈiːsnɪj nˈomɛr/"
+  },
+  "double_room": {
+    "text": "Двомісний номер",
+    "transcription": "/dβomˈiːsnɪj nˈomɛr/"
+  },
+  "bed": {
+    "text": "Ліжко",
+    "transcription": "/ʎˈiːʃko/"
+  },
+  "bathroom": {
+    "text": "Ванна кімната",
+    "transcription": "/βˈanna kiːmnˈat̪a/"
+  },
+  "shower": {
+    "text": "Душ",
+    "transcription": "/dˈuʃ/"
+  },
+  "towel": {
+    "text": "Рушник",
+    "transcription": "/ruʃnˈɪk/"
+  },
+  "soap": {
+    "text": "Мило",
+    "transcription": "/mˈɪlo/"
+  },
+  "toilet": {
+    "text": "Унітаз",
+    "transcription": "/uɲˈiːt̪az/"
+  },
+  "elevator": {
+    "text": "Ліфт",
+    "transcription": "/ʎˈiːft̪/"
+  },
+  "floor": {
+    "text": "Поверх",
+    "transcription": "/pˈoβɛrx/"
+  },
+  "balcony": {
+    "text": "Балкон",
+    "transcription": "/bˈalkon/"
+  },
+  "night": {
+    "text": "Ніч",
+    "transcription": "/ɲˈiːtʃ/"
+  },
+  "bill": {
+    "text": "Рахунок",
+    "transcription": "/raxunˈok/"
+  },
+  "wifi": {
+    "text": "Wi-Fi",
+    "transcription": "/(en)wˈaɪfˌaɪ(uk)/"
+  },
+  "password": {
+    "text": "Пароль",
+    "transcription": "/pˈaroʎ/"
+  },
+  "air_conditioning": {
+    "text": "Кондиціонер",
+    "transcription": "/kondɪtsˈiːonɛr/"
+  },
+  "swimming_pool": {
+    "text": "Басейн",
+    "transcription": "/bˈasɛjn/"
+  },
+  "restaurant": {
+    "text": "Ресторан",
+    "transcription": "/rɛst̪ˈoran/"
+  },
+  "luggage": {
+    "text": "Багаж",
+    "transcription": "/bˈahaʒ/"
+  },
+  "stay": {
+    "text": "Зупинятися",
+    "transcription": "/zupɪɲˈat̪ɪsja/"
+  },
+  "check_in": {
+    "text": "Заселятися",
+    "transcription": "/zasɪʎˈat̪ɪsja/"
+  },
+  "check_out": {
+    "text": "Виселятися",
+    "transcription": "/βɪsɪʎˈat̪ɪsja/"
+  }
+}

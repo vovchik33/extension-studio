@@ -1,0 +1,122 @@
+{
+  "house": {
+    "text": "Casa",
+    "transcription": "/kˈasa/"
+  },
+  "apartment": {
+    "text": "Apartamento",
+    "transcription": "/ˌapaɾtamˈɛnto/"
+  },
+  "room": {
+    "text": "Habitación",
+    "transcription": "/ˌaβitaθjˈon/"
+  },
+  "kitchen": {
+    "text": "Cocina",
+    "transcription": "/koθˈina/"
+  },
+  "bathroom": {
+    "text": "Baño",
+    "transcription": "/bˈaɲo/"
+  },
+  "bedroom": {
+    "text": "Dormitorio",
+    "transcription": "/dˌoɾmitˈoɾjo/"
+  },
+  "living_room": {
+    "text": "Salón",
+    "transcription": "/salˈon/"
+  },
+  "door": {
+    "text": "Puerta",
+    "transcription": "/pwˈeɾta/"
+  },
+  "window": {
+    "text": "Ventana",
+    "transcription": "/bentˈana/"
+  },
+  "wall": {
+    "text": "Pared",
+    "transcription": "/paɾˈed/"
+  },
+  "floor": {
+    "text": "Suelo",
+    "transcription": "/swˈelo/"
+  },
+  "ceiling": {
+    "text": "Techo",
+    "transcription": "/tˈetʃo/"
+  },
+  "table": {
+    "text": "Mesa",
+    "transcription": "/mˈesa/"
+  },
+  "chair": {
+    "text": "Silla",
+    "transcription": "/sˈiʎa/"
+  },
+  "bed": {
+    "text": "Cama",
+    "transcription": "/kˈama/"
+  },
+  "sofa": {
+    "text": "Sofá",
+    "transcription": "/sofˈa/"
+  },
+  "wardrobe": {
+    "text": "Armario",
+    "transcription": "/aɾmˈaɾjo/"
+  },
+  "shelf": {
+    "text": "Estante",
+    "transcription": "/estˈante/"
+  },
+  "lamp": {
+    "text": "Lámpara",
+    "transcription": "/lˈampaɾa/"
+  },
+  "light": {
+    "text": "Luz",
+    "transcription": "/lˈuθ/"
+  },
+  "fridge": {
+    "text": "Nevera",
+    "transcription": "/neβˈeɾa/"
+  },
+  "oven": {
+    "text": "Horno",
+    "transcription": "/ˈoɾno/"
+  },
+  "stove": {
+    "text": "Cocina",
+    "transcription": "/koθˈina/"
+  },
+  "sink": {
+    "text": "Fregadero",
+    "transcription": "/fɾˌeɣaðˈeɾo/"
+  },
+  "shower": {
+    "text": "Ducha",
+    "transcription": "/dˈutʃa/"
+  },
+  "toilet": {
+    "text": "Inodoro",
+    "transcription": "/ˌinoðˈoɾo/"
+  },
+  "towel": {
+    "text": "Toalla",
+    "transcription": "/toˈaʎa/"
+  },
+  "mirror": {
+    "text": "Espejo",
+    "transcription": "/espˈexo/"
+  },
+  "cup": {
+    "text": "Taza",
+    "transcription": "/tˈaθa/"
+  },
+  "plate": {
+    "text": "Plato",
+    "transcription": "/plˈato/"
+  }
+}

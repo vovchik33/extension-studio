@@ -1,0 +1,122 @@
+{
+  "wake_up": {
+    "one": "I wake up at seven.",
+    "two": "I wake up early on Monday."
+  },
+  "get_up": {
+    "one": "I get up early.",
+    "two": "I get up at eight on Sunday."
+  },
+  "wash": {
+    "one": "I wash my hands before lunch.",
+    "two": "I wash my face."
+  },
+  "brush_teeth": {
+    "one": "I brush my teeth in the morning.",
+    "two": "I brush my teeth at night."
+  },
+  "shower": {
+    "one": "I take a shower in the morning.",
+    "two": "I take a shower after work."
+  },
+  "get_dressed": {
+    "one": "I get dressed after breakfast.",
+    "two": "I get dressed quickly."
+  },
+  "eat": {
+    "one": "I eat lunch at twelve.",
+    "two": "I eat with my family."
+  },
+  "drink": {
+    "one": "I drink water every day.",
+    "two": "I drink tea at home."
+  },
+  "have_breakfast": {
+    "one": "I have breakfast at eight.",
+    "two": "I have breakfast with Anna."
+  },
+  "cook": {
+    "one": "I cook dinner at home.",
+    "two": "I cook with my father."
+  },
+  "go": {
+    "one": "I go to school in the morning.",
+    "two": "I go home after work."
+  },
+  "walk": {
+    "one": "I walk to work every day.",
+    "two": "I walk in the park."
+  },
+  "run": {
+    "one": "I run in the park in the morning.",
+    "two": "I run with my friend."
+  },
+  "work": {
+    "one": "I work from nine to five.",
+    "two": "I work in a shop."
+  },
+  "study": {
+    "one": "I study English every day.",
+    "two": "I study at home."
+  },
+  "read": {
+    "one": "I read a book in the evening.",
+    "two": "I read the news."
+  },
+  "write": {
+    "one": "I write messages every day.",
+    "two": "I write my name here."
+  },
+  "listen": {
+    "one": "I listen to music at home.",
+    "two": "I listen to the teacher."
+  },
+  "watch": {
+    "one": "I watch television in the evening.",
+    "two": "I watch a film with Anna."
+  },
+  "clean": {
+    "one": "I clean my room on Saturday.",
+    "two": "I clean the kitchen."
+  },
+  "shop": {
+    "one": "I shop on Friday.",
+    "two": "I shop at the supermarket."
+  },
+  "sleep": {
+    "one": "I sleep at night.",
+    "two": "I sleep for eight hours."
+  },
+  "rest": {
+    "one": "I rest after work.",
+    "two": "I rest on Sunday."
+  },
+  "start": {
+    "one": "I start work at nine.",
+    "two": "I start a new book."
+  },
+  "finish": {
+    "one": "I finish work at five.",
+    "two": "I finish my homework."
+  },
+  "open": {
+    "one": "I open the window in the morning.",
+    "two": "I open the door."
+  },
+  "close": {
+    "one": "I close the shop at six.",
+    "two": "I close the window."
+  },
+  "help": {
+    "one": "I help my mother every day.",
+    "two": "I help my friend at school."
+  },
+  "wait": {
+    "one": "I wait for the bus in the morning.",
+    "two": "I wait for Anna here."
+  },
+  "exercise": {
+    "one": "I exercise in the morning.",
+    "two": "I exercise at home."
+  }
+}

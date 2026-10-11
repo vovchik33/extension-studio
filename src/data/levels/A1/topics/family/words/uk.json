@@ -1,0 +1,122 @@
+{
+  "mother": {
+    "text": "Мама",
+    "transcription": "/mˈama/"
+  },
+  "father": {
+    "text": "Тато",
+    "transcription": "/t̪ˈat̪o/"
+  },
+  "parents": {
+    "text": "Батьки",
+    "transcription": "/bˈatkɪ/"
+  },
+  "child": {
+    "text": "Дитина",
+    "transcription": "/dɪt̪ˈɪna/"
+  },
+  "son": {
+    "text": "Син",
+    "transcription": "/sˈɪn/"
+  },
+  "daughter": {
+    "text": "Донька",
+    "transcription": "/dˈoɲka/"
+  },
+  "brother": {
+    "text": "Брат",
+    "transcription": "/brˈat̪/"
+  },
+  "sister": {
+    "text": "Сестра",
+    "transcription": "/sˈɛst̪ra/"
+  },
+  "grandmother": {
+    "text": "Бабуся",
+    "transcription": "/babˈusja/"
+  },
+  "grandfather": {
+    "text": "Дідусь",
+    "transcription": "/dˈiːdus/"
+  },
+  "aunt": {
+    "text": "Тітка",
+    "transcription": "/t̪ˈiːt̪ka/"
+  },
+  "uncle": {
+    "text": "Дядько",
+    "transcription": "/djˈadko/"
+  },
+  "cousin": {
+    "text": "Двоюрідний брат",
+    "transcription": "/dβojurˈiːdnɪj brˈat̪/"
+  },
+  "husband": {
+    "text": "Чоловік",
+    "transcription": "/tʃoloβˈiːk/"
+  },
+  "wife": {
+    "text": "Дружина",
+    "transcription": "/druʒˈɪna/"
+  },
+  "family": {
+    "text": "Сім’я",
+    "transcription": "/sˈiːmja/"
+  },
+  "baby": {
+    "text": "Немовля",
+    "transcription": "/nɛmˈoβʎa/"
+  },
+  "boy": {
+    "text": "Хлопчик",
+    "transcription": "/xloptʃˈɪk/"
+  },
+  "girl": {
+    "text": "Дівчинка",
+    "transcription": "/diːftʃˈɪnka/"
+  },
+  "man": {
+    "text": "Чоловік",
+    "transcription": "/tʃoloβˈiːk/"
+  },
+  "woman": {
+    "text": "Жінка",
+    "transcription": "/ʒˈiːnka/"
+  },
+  "person": {
+    "text": "Людина",
+    "transcription": "/ʎudˈɪna/"
+  },
+  "people": {
+    "text": "Люди",
+    "transcription": "/ʎˈudɪ/"
+  },
+  "adult": {
+    "text": "Дорослий",
+    "transcription": "/dorˈoslɪj/"
+  },
+  "teenager": {
+    "text": "Підліток",
+    "transcription": "/piːdʎiːt̪ˈok/"
+  },
+  "married": {
+    "text": "Одружений",
+    "transcription": "/odruʒˈɛnɪj/"
+  },
+  "single": {
+    "text": "Неодружений",
+    "transcription": "/nɛodrˈuʒɛnɪj/"
+  },
+  "young": {
+    "text": "Молодий",
+    "transcription": "/molˈodɪj/"
+  },
+  "old": {
+    "text": "Старий",
+    "transcription": "/st̪ˈarɪj/"
+  },
+  "age": {
+    "text": "Вік",
+    "transcription": "/βˈiːk/"
+  }
+}

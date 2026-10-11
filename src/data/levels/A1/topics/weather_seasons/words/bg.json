@@ -1,0 +1,122 @@
+{
+  "weather": {
+    "text": "Време",
+    "transcription": "/vrˈeme/"
+  },
+  "sun": {
+    "text": "Слънце",
+    "transcription": "/sɫˈəntse/"
+  },
+  "rain": {
+    "text": "Дъжд",
+    "transcription": "/dˈəʃt/"
+  },
+  "snow": {
+    "text": "Сняг",
+    "transcription": "/sɲˈak/"
+  },
+  "wind": {
+    "text": "Вятър",
+    "transcription": "/vʲˈatər/"
+  },
+  "cloud": {
+    "text": "Облак",
+    "transcription": "/ˈobɫɐk/"
+  },
+  "sky": {
+    "text": "Небе",
+    "transcription": "/nˈebe/"
+  },
+  "storm": {
+    "text": "Буря",
+    "transcription": "/bˈurʲɐ/"
+  },
+  "fog": {
+    "text": "Мъгла",
+    "transcription": "/mˈəɡɫɐ/"
+  },
+  "ice": {
+    "text": "Лед",
+    "transcription": "/lˈet/"
+  },
+  "temperature": {
+    "text": "Температура",
+    "transcription": "/tˌemperatˈurɐ/"
+  },
+  "degree": {
+    "text": "Градус",
+    "transcription": "/ɡrˈadus/"
+  },
+  "hot": {
+    "text": "Горещ",
+    "transcription": "/ɡˈoreʃt/"
+  },
+  "cold": {
+    "text": "Студен",
+    "transcription": "/stˈuden/"
+  },
+  "warm": {
+    "text": "Топъл",
+    "transcription": "/tˈopəɫ/"
+  },
+  "cool": {
+    "text": "Прохладен",
+    "transcription": "/proxɫˈaden/"
+  },
+  "sunny": {
+    "text": "Слънчев",
+    "transcription": "/sɫˈəntʃef/"
+  },
+  "rainy": {
+    "text": "Дъждовен",
+    "transcription": "/dəʒdˈoven/"
+  },
+  "snowy": {
+    "text": "Снежен",
+    "transcription": "/snˈeʒen/"
+  },
+  "windy": {
+    "text": "Ветровит",
+    "transcription": "/vˌetrovˈit/"
+  },
+  "cloudy": {
+    "text": "Облачен",
+    "transcription": "/obɫˈatʃen/"
+  },
+  "dry": {
+    "text": "Сух",
+    "transcription": "/sˈux/"
+  },
+  "wet": {
+    "text": "Мокър",
+    "transcription": "/mˈokər/"
+  },
+  "season": {
+    "text": "Сезон",
+    "transcription": "/sezˈon/"
+  },
+  "spring": {
+    "text": "Пролет",
+    "transcription": "/prˈolet/"
+  },
+  "summer": {
+    "text": "Лято",
+    "transcription": "/lˈato/"
+  },
+  "autumn": {
+    "text": "Есен",
+    "transcription": "/ˈesen/"
+  },
+  "winter": {
+    "text": "Зима",
+    "transcription": "/zˈimɐ/"
+  },
+  "today": {
+    "text": "Днес",
+    "transcription": "/dnˈes/"
+  },
+  "outside": {
+    "text": "Навън",
+    "transcription": "/nˈavən/"
+  }
+}

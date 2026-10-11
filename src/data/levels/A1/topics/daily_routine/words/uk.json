@@ -1,0 +1,122 @@
+{
+  "wake_up": {
+    "text": "Прокидатися",
+    "transcription": "/prokɪdˈat̪ɪsja/"
+  },
+  "get_up": {
+    "text": "Вставати",
+    "transcription": "/fst̪aβˈat̪ɪ/"
+  },
+  "wash": {
+    "text": "Мити",
+    "transcription": "/mˈɪt̪ɪ/"
+  },
+  "brush_teeth": {
+    "text": "Чистити зуби",
+    "transcription": "/tʃɪst̪ˈɪt̪ɪ zˈubɪ/"
+  },
+  "shower": {
+    "text": "Приймати душ",
+    "transcription": "/prɪjmˈat̪ɪ dˈuʃ/"
+  },
+  "get_dressed": {
+    "text": "Одягатися",
+    "transcription": "/odjahˈat̪ɪsja/"
+  },
+  "eat": {
+    "text": "Їсти",
+    "transcription": "/jˈiːst̪ɪ/"
+  },
+  "drink": {
+    "text": "Пити",
+    "transcription": "/pˈɪt̪ɪ/"
+  },
+  "have_breakfast": {
+    "text": "Снідати",
+    "transcription": "/sɲiːdˈat̪ɪ/"
+  },
+  "cook": {
+    "text": "Готувати",
+    "transcription": "/hot̪ˈuβat̪ɪ/"
+  },
+  "go": {
+    "text": "Йти",
+    "transcription": "/jt̪ˈɪ/"
+  },
+  "walk": {
+    "text": "Ходити пішки",
+    "transcription": "/xodˈɪt̪ɪ pˈiːʃkɪ/"
+  },
+  "run": {
+    "text": "Бігати",
+    "transcription": "/biːhˈat̪ɪ/"
+  },
+  "work": {
+    "text": "Працювати",
+    "transcription": "/pratsjˈuβat̪ɪ/"
+  },
+  "study": {
+    "text": "Навчатися",
+    "transcription": "/naftʃˈat̪ɪsja/"
+  },
+  "read": {
+    "text": "Читати",
+    "transcription": "/tʃɪt̪ˈat̪ɪ/"
+  },
+  "write": {
+    "text": "Писати",
+    "transcription": "/pɪsˈat̪ɪ/"
+  },
+  "listen": {
+    "text": "Слухати",
+    "transcription": "/sluxˈat̪ɪ/"
+  },
+  "watch": {
+    "text": "Дивитися",
+    "transcription": "/dɪβˈɪt̪ɪsja/"
+  },
+  "clean": {
+    "text": "Прибирати",
+    "transcription": "/prɪbˈɪrat̪ɪ/"
+  },
+  "shop": {
+    "text": "Робити покупки",
+    "transcription": "/robˈɪt̪ɪ pokˈupkɪ/"
+  },
+  "sleep": {
+    "text": "Спати",
+    "transcription": "/spˈat̪ɪ/"
+  },
+  "rest": {
+    "text": "Відпочивати",
+    "transcription": "/βiːtpotʃˈɪβat̪ɪ/"
+  },
+  "start": {
+    "text": "Починати",
+    "transcription": "/potʃˈɪnat̪ɪ/"
+  },
+  "finish": {
+    "text": "Закінчувати",
+    "transcription": "/zakiːntʃˈuβat̪ɪ/"
+  },
+  "open": {
+    "text": "Відчиняти",
+    "transcription": "/βiːttʃˈɪɲat̪ɪ/"
+  },
+  "close": {
+    "text": "Зачиняти",
+    "transcription": "/zatʃˈɪɲat̪ɪ/"
+  },
+  "help": {
+    "text": "Допомагати",
+    "transcription": "/dopomˈahat̪ɪ/"
+  },
+  "wait": {
+    "text": "Чекати",
+    "transcription": "/tʃɛkˈat̪ɪ/"
+  },
+  "exercise": {
+    "text": "Робити вправи",
+    "transcription": "/robˈɪt̪ɪ fprˈaβɪ/"
+  }
+}

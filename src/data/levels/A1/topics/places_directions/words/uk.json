@@ -1,0 +1,122 @@
+{
+  "city": {
+    "text": "Місто",
+    "transcription": "/mˈiːst̪o/"
+  },
+  "town": {
+    "text": "Містечко",
+    "transcription": "/miːst̪ˈɛtʃko/"
+  },
+  "village": {
+    "text": "Село",
+    "transcription": "/sˈɛlo/"
+  },
+  "street": {
+    "text": "Вулиця",
+    "transcription": "/βulˈɪtsja/"
+  },
+  "road": {
+    "text": "Дорога",
+    "transcription": "/dorˈoha/"
+  },
+  "square": {
+    "text": "Площа",
+    "transcription": "/plˈoʃtʃa/"
+  },
+  "park": {
+    "text": "Парк",
+    "transcription": "/pˈark/"
+  },
+  "bank": {
+    "text": "Банк",
+    "transcription": "/bˈank/"
+  },
+  "hospital": {
+    "text": "Лікарня",
+    "transcription": "/ʎiːkˈarɲa/"
+  },
+  "pharmacy": {
+    "text": "Аптека",
+    "transcription": "/apt̪ˈɛka/"
+  },
+  "school": {
+    "text": "Школа",
+    "transcription": "/ʃkˈola/"
+  },
+  "university": {
+    "text": "Університет",
+    "transcription": "/uɲiːβˈɛrsɪt̪ɛt̪/"
+  },
+  "restaurant": {
+    "text": "Ресторан",
+    "transcription": "/rɛst̪ˈoran/"
+  },
+  "cafe": {
+    "text": "Кав’ярня",
+    "transcription": "/kaβjˈarɲa/"
+  },
+  "supermarket": {
+    "text": "Супермаркет",
+    "transcription": "/supɪrmˈarkɛt̪/"
+  },
+  "bakery": {
+    "text": "Пекарня",
+    "transcription": "/pɛkˈarɲa/"
+  },
+  "post_office": {
+    "text": "Пошта",
+    "transcription": "/pˈoʃt̪a/"
+  },
+  "library": {
+    "text": "Бібліотека",
+    "transcription": "/biːbʎiːˈot̪ɛka/"
+  },
+  "museum": {
+    "text": "Музей",
+    "transcription": "/mˈuzɛj/"
+  },
+  "cinema": {
+    "text": "Кінотеатр",
+    "transcription": "/kiːnot̪ˈɛat̪r/"
+  },
+  "shop": {
+    "text": "Магазин",
+    "transcription": "/mahˈazɪn/"
+  },
+  "church": {
+    "text": "Церква",
+    "transcription": "/tsˈɛrɡβa/"
+  },
+  "station": {
+    "text": "Вокзал",
+    "transcription": "/βˈoɡzal/"
+  },
+  "bridge": {
+    "text": "Міст",
+    "transcription": "/mˈiːst̪/"
+  },
+  "corner": {
+    "text": "Ріг",
+    "transcription": "/rˈiːh/"
+  },
+  "entrance": {
+    "text": "Вхід",
+    "transcription": "/fxˈiːd/"
+  },
+  "exit": {
+    "text": "Вихід",
+    "transcription": "/βˈɪxiːd/"
+  },
+  "left": {
+    "text": "Ліворуч",
+    "transcription": "/ʎiːβorˈutʃ/"
+  },
+  "right": {
+    "text": "Праворуч",
+    "transcription": "/praβorˈutʃ/"
+  },
+  "straight_ahead": {
+    "text": "Прямо",
+    "transcription": "/prjˈamo/"
+  }
+}

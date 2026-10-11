@@ -1,0 +1,126 @@
+{
+  "hello": {
+    "text": "Привіт",
+    "transcription": "/prɪˈʋit/",
+    "cue": "👋"
+  },
+  "good_morning": {
+    "text": "Доброго ранку",
+    "transcription": "/ˈdɔbrɔɦɔ ˈrɑnku/",
+    "cue": "🌅"
+  },
+  "thank_you": {
+    "text": "Дякую",
+    "transcription": "/ˈdʲɑkuju/",
+    "cue": "💛"
+  },
+  "goodbye": {
+    "text": "До побачення",
+    "transcription": "/dɔ pɔˈbɑt͡ʃenʲːɑ/",
+    "cue": "🧳"
+  },
+  "hi": {
+    "text": "Привіт",
+    "transcription": "/prɪβˈiːt̪/"
+  },
+  "good_afternoon": {
+    "text": "Добрий день",
+    "transcription": "/dˈobrɪj dˈɛɲ/"
+  },
+  "good_evening": {
+    "text": "Добрий вечір",
+    "transcription": "/dˈobrɪj βˈɛtʃiːr/"
+  },
+  "good_night": {
+    "text": "На добраніч",
+    "transcription": "/nˈa dobraɲˈiːtʃ/"
+  },
+  "please": {
+    "text": "Будь ласка",
+    "transcription": "/bˈud lˈaska/"
+  },
+  "youre_welcome": {
+    "text": "Нема за що",
+    "transcription": "/nˈɛma zˈa ʃtʃˈo/"
+  },
+  "sorry": {
+    "text": "Вибач",
+    "transcription": "/βɪbˈatʃ/"
+  },
+  "excuse_me": {
+    "text": "Перепрошую",
+    "transcription": "/pɛrɪprˈoʃuju/"
+  },
+  "yes": {
+    "text": "Так",
+    "transcription": "/t̪ˈak/"
+  },
+  "no": {
+    "text": "Ні",
+    "transcription": "/ɲˈiː/"
+  },
+  "okay": {
+    "text": "Добре",
+    "transcription": "/dˈobrɛ/"
+  },
+  "welcome": {
+    "text": "Ласкаво просимо",
+    "transcription": "/laskˈaβo prosˈɪmo/"
+  },
+  "name": {
+    "text": "Ім’я",
+    "transcription": "/ˈiːmja/"
+  },
+  "first_name": {
+    "text": "Ім’я",
+    "transcription": "/ˈiːmja/"
+  },
+  "last_name": {
+    "text": "Прізвище",
+    "transcription": "/priːzβˈɪʃtʃɛ/"
+  },
+  "friend": {
+    "text": "Друг",
+    "transcription": "/drˈuh/"
+  },
+  "meet": {
+    "text": "Знайомитися",
+    "transcription": "/znajomˈɪt̪ɪsja/"
+  },
+  "nice_to_meet_you": {
+    "text": "Приємно познайомитися",
+    "transcription": "/prɪjˈɛmno poznajˈomɪt̪ɪsja/"
+  },
+  "how_are_you": {
+    "text": "Як справи?",
+    "transcription": "/jˈak sprˈaβɪ/"
+  },
+  "fine": {
+    "text": "Добре",
+    "transcription": "/dˈobrɛ/"
+  },
+  "see_you": {
+    "text": "До зустрічі",
+    "transcription": "/dˈo zust̪rˈiːtʃiː/"
+  },
+  "see_you_tomorrow": {
+    "text": "До завтра",
+    "transcription": "/dˈo zˈaft̪ra/"
+  },
+  "im_from": {
+    "text": "Я з",
+    "transcription": "/jˈa z/"
+  },
+  "speak": {
+    "text": "Розмовляти",
+    "transcription": "/rozmˈoβʎat̪ɪ/"
+  },
+  "understand": {
+    "text": "Розуміти",
+    "transcription": "/rozˈumiːt̪ɪ/"
+  },
+  "repeat": {
+    "text": "Повторювати",
+    "transcription": "/poft̪orjˈuβat̪ɪ/"
+  }
+}

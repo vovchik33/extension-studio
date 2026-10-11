@@ -1,0 +1,126 @@
+{
+  "reservation": {
+    "text": "Резервация",
+    "transcription": "/rɛzɛrˈvatsijɐ/",
+    "cue": "📅"
+  },
+  "room": {
+    "text": "Стая",
+    "transcription": "/ˈstajɐ/",
+    "cue": "🛏️"
+  },
+  "key": {
+    "text": "Ключ",
+    "transcription": "/klʲutʃ/",
+    "cue": "🔑"
+  },
+  "breakfast": {
+    "text": "Закуска",
+    "transcription": "/zɐˈkuskɐ/",
+    "cue": "☕"
+  },
+  "hotel": {
+    "text": "Хотел",
+    "transcription": "/xotˈeɫ/"
+  },
+  "reception": {
+    "text": "Рецепция",
+    "transcription": "/rˌetseptsˈijɐ/"
+  },
+  "guest": {
+    "text": "Гост",
+    "transcription": "/ɡˈost/"
+  },
+  "receptionist": {
+    "text": "Рецепционист",
+    "transcription": "/rˌetseptsˌionˈist/"
+  },
+  "single_room": {
+    "text": "Единична стая",
+    "transcription": "/ˌedinˈitʃnɐ stˈajɐ/"
+  },
+  "double_room": {
+    "text": "Двойна стая",
+    "transcription": "/dvˈojnɐ stˈajɐ/"
+  },
+  "bed": {
+    "text": "Легло",
+    "transcription": "/lˈeɡɫo/"
+  },
+  "bathroom": {
+    "text": "Баня",
+    "transcription": "/bˈaɲɐ/"
+  },
+  "shower": {
+    "text": "Душ",
+    "transcription": "/dˈuʃ/"
+  },
+  "towel": {
+    "text": "Кърпа",
+    "transcription": "/kˈərpɐ/"
+  },
+  "soap": {
+    "text": "Сапун",
+    "transcription": "/sapˈun/"
+  },
+  "toilet": {
+    "text": "Тоалетна",
+    "transcription": "/tˌoalˈetnɐ/"
+  },
+  "elevator": {
+    "text": "Асансьор",
+    "transcription": "/ˌɐsanʂˈor/"
+  },
+  "floor": {
+    "text": "Етаж",
+    "transcription": "/etˈaʃ/"
+  },
+  "balcony": {
+    "text": "Балкон",
+    "transcription": "/baɫkˈon/"
+  },
+  "night": {
+    "text": "Нощ",
+    "transcription": "/nˈoʃt/"
+  },
+  "bill": {
+    "text": "Сметка",
+    "transcription": "/smˈetkɐ/"
+  },
+  "wifi": {
+    "text": "Wi-Fi",
+    "transcription": "/(en)wˈaɪfˌaɪ(bg)/"
+  },
+  "password": {
+    "text": "Парола",
+    "transcription": "/parˈoɫɐ/"
+  },
+  "air_conditioning": {
+    "text": "Климатик",
+    "transcription": "/klˌimatˈik/"
+  },
+  "swimming_pool": {
+    "text": "Басейн",
+    "transcription": "/basˈejn/"
+  },
+  "restaurant": {
+    "text": "Ресторант",
+    "transcription": "/rˌestorˈant/"
+  },
+  "luggage": {
+    "text": "Багаж",
+    "transcription": "/baɡˈaʃ/"
+  },
+  "stay": {
+    "text": "Отсядам",
+    "transcription": "/otʂˈadɐm/"
+  },
+  "check_in": {
+    "text": "Настанявам се",
+    "transcription": "/nˌɐstaɲˈavɐm se/"
+  },
+  "check_out": {
+    "text": "Освобождавам стаята",
+    "transcription": "/ˌosvoboʒdˈavɐm stajˈatɐ/"
+  }
+}

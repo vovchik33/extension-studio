@@ -1,0 +1,122 @@
+{
+  "weather": {
+    "text": "Погода",
+    "transcription": "/pohˈoda/"
+  },
+  "sun": {
+    "text": "Сонце",
+    "transcription": "/sˈontsɛ/"
+  },
+  "rain": {
+    "text": "Дощ",
+    "transcription": "/dˈoʃtʃ/"
+  },
+  "snow": {
+    "text": "Сніг",
+    "transcription": "/sɲˈiːh/"
+  },
+  "wind": {
+    "text": "Вітер",
+    "transcription": "/βˈiːt̪ɛr/"
+  },
+  "cloud": {
+    "text": "Хмара",
+    "transcription": "/xmˈara/"
+  },
+  "sky": {
+    "text": "Небо",
+    "transcription": "/nˈɛbo/"
+  },
+  "storm": {
+    "text": "Буря",
+    "transcription": "/bˈurja/"
+  },
+  "fog": {
+    "text": "Туман",
+    "transcription": "/t̪ˈuman/"
+  },
+  "ice": {
+    "text": "Лід",
+    "transcription": "/ʎˈiːd/"
+  },
+  "temperature": {
+    "text": "Температура",
+    "transcription": "/t̪ɛmpɪrˈat̪ura/"
+  },
+  "degree": {
+    "text": "Градус",
+    "transcription": "/hrˈadus/"
+  },
+  "hot": {
+    "text": "Спекотний",
+    "transcription": "/spɛkˈot̪nɪj/"
+  },
+  "cold": {
+    "text": "Холодний",
+    "transcription": "/xolˈodnɪj/"
+  },
+  "warm": {
+    "text": "Теплий",
+    "transcription": "/t̪ˈɛplɪj/"
+  },
+  "cool": {
+    "text": "Прохолодний",
+    "transcription": "/proxolˈodnɪj/"
+  },
+  "sunny": {
+    "text": "Сонячний",
+    "transcription": "/soɲˈatʃnɪj/"
+  },
+  "rainy": {
+    "text": "Дощовий",
+    "transcription": "/doʃtʃˈoβɪj/"
+  },
+  "snowy": {
+    "text": "Сніжний",
+    "transcription": "/sɲˈiːʒnɪj/"
+  },
+  "windy": {
+    "text": "Вітряний",
+    "transcription": "/βiːt̪rjˈanɪj/"
+  },
+  "cloudy": {
+    "text": "Хмарний",
+    "transcription": "/xmˈarnɪj/"
+  },
+  "dry": {
+    "text": "Сухий",
+    "transcription": "/sˈuxɪj/"
+  },
+  "wet": {
+    "text": "Мокрий",
+    "transcription": "/mˈokrɪj/"
+  },
+  "season": {
+    "text": "Пора року",
+    "transcription": "/pˈora rˈoku/"
+  },
+  "spring": {
+    "text": "Весна",
+    "transcription": "/βˈɛsna/"
+  },
+  "summer": {
+    "text": "Літо",
+    "transcription": "/ʎˈiːt̪o/"
+  },
+  "autumn": {
+    "text": "Осінь",
+    "transcription": "/ˈosiːɲ/"
+  },
+  "winter": {
+    "text": "Зима",
+    "transcription": "/zˈɪma/"
+  },
+  "today": {
+    "text": "Сьогодні",
+    "transcription": "/sʲohˈodɲiː/"
+  },
+  "outside": {
+    "text": "Надворі",
+    "transcription": "/nadβˈoriː/"
+  }
+}

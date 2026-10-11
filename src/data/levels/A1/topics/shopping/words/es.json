@@ -1,0 +1,122 @@
+{
+  "shop": {
+    "text": "Tienda",
+    "transcription": "/tjˈɛnda/"
+  },
+  "supermarket": {
+    "text": "Supermercado",
+    "transcription": "/sˌupeɾmeɾkˈaðo/"
+  },
+  "market": {
+    "text": "Mercado",
+    "transcription": "/meɾkˈaðo/"
+  },
+  "price": {
+    "text": "Precio",
+    "transcription": "/pɾˈeθjo/"
+  },
+  "money": {
+    "text": "Dinero",
+    "transcription": "/dinˈeɾo/"
+  },
+  "cash": {
+    "text": "Efectivo",
+    "transcription": "/ˌefektˈiβo/"
+  },
+  "card": {
+    "text": "Tarjeta",
+    "transcription": "/taɾxˈeta/"
+  },
+  "receipt": {
+    "text": "Recibo",
+    "transcription": "/reθˈiβo/"
+  },
+  "bag": {
+    "text": "Bolsa",
+    "transcription": "/bˈolsa/"
+  },
+  "basket": {
+    "text": "Cesta",
+    "transcription": "/θˈesta/"
+  },
+  "cart": {
+    "text": "Carrito",
+    "transcription": "/karˈito/"
+  },
+  "size": {
+    "text": "Talla",
+    "transcription": "/tˈaʎa/"
+  },
+  "clothes": {
+    "text": "Ropa",
+    "transcription": "/rˈopa/"
+  },
+  "shirt": {
+    "text": "Camisa",
+    "transcription": "/kamˈisa/"
+  },
+  "trousers": {
+    "text": "Pantalones",
+    "transcription": "/pˌantalˈones/"
+  },
+  "shoes": {
+    "text": "Zapatos",
+    "transcription": "/θapˈatos/"
+  },
+  "dress": {
+    "text": "Vestido",
+    "transcription": "/bestˈiðo/"
+  },
+  "jacket": {
+    "text": "Chaqueta",
+    "transcription": "/tʃakˈeta/"
+  },
+  "discount": {
+    "text": "Descuento",
+    "transcription": "/deskwˈɛnto/"
+  },
+  "change": {
+    "text": "Cambio",
+    "transcription": "/kˈambjo/"
+  },
+  "euro": {
+    "text": "Euro",
+    "transcription": "/ˈeʊɾo/"
+  },
+  "buy": {
+    "text": "Comprar",
+    "transcription": "/kompɾˈaɾ/"
+  },
+  "sell": {
+    "text": "Vender",
+    "transcription": "/bendˈeɾ/"
+  },
+  "pay": {
+    "text": "Pagar",
+    "transcription": "/paɣˈaɾ/"
+  },
+  "cost": {
+    "text": "Costar",
+    "transcription": "/kostˈaɾ/"
+  },
+  "cheap": {
+    "text": "Barato",
+    "transcription": "/baɾˈato/"
+  },
+  "expensive": {
+    "text": "Caro",
+    "transcription": "/kˈaɾo/"
+  },
+  "small": {
+    "text": "Pequeño",
+    "transcription": "/pekˈeɲo/"
+  },
+  "medium": {
+    "text": "Mediano",
+    "transcription": "/meðjˈano/"
+  },
+  "large": {
+    "text": "Grande",
+    "transcription": "/ɡɾˈande/"
+  }
+}

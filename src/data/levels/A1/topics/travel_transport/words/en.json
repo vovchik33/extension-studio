@@ -1,0 +1,122 @@
+{
+  "bus": {
+    "text": "Bus",
+    "transcription": "/bʌs/"
+  },
+  "train": {
+    "text": "Train",
+    "transcription": "/treɪn/"
+  },
+  "plane": {
+    "text": "Plane",
+    "transcription": "/pleɪn/"
+  },
+  "taxi": {
+    "text": "Taxi",
+    "transcription": "/ˈtæksi/"
+  },
+  "car": {
+    "text": "Car",
+    "transcription": "/kɑː/"
+  },
+  "bicycle": {
+    "text": "Bicycle",
+    "transcription": "/ˈbaɪsɪkəl/"
+  },
+  "boat": {
+    "text": "Boat",
+    "transcription": "/bəʊt/"
+  },
+  "ticket": {
+    "text": "Ticket",
+    "transcription": "/ˈtɪkɪt/"
+  },
+  "station": {
+    "text": "Station",
+    "transcription": "/ˈsteɪʃən/"
+  },
+  "airport": {
+    "text": "Airport",
+    "transcription": "/ˈeəpɔːt/"
+  },
+  "stop": {
+    "text": "Bus stop",
+    "transcription": "/ˈbʌs stɒp/"
+  },
+  "platform": {
+    "text": "Platform",
+    "transcription": "/ˈplætfɔːm/"
+  },
+  "seat": {
+    "text": "Seat",
+    "transcription": "/siːt/"
+  },
+  "journey": {
+    "text": "Journey",
+    "transcription": "/ˈdʒɜːni/"
+  },
+  "trip": {
+    "text": "Trip",
+    "transcription": "/trɪp/"
+  },
+  "suitcase": {
+    "text": "Suitcase",
+    "transcription": "/ˈsuːtkeɪs/"
+  },
+  "luggage": {
+    "text": "Luggage",
+    "transcription": "/ˈlʌɡɪdʒ/"
+  },
+  "passport": {
+    "text": "Passport",
+    "transcription": "/ˈpɑːspɔːt/"
+  },
+  "map": {
+    "text": "Map",
+    "transcription": "/mæp/"
+  },
+  "arrive": {
+    "text": "Arrive",
+    "transcription": "/ɐɹˈaɪv/"
+  },
+  "leave": {
+    "text": "Leave",
+    "transcription": "/lˈiːv/"
+  },
+  "travel": {
+    "text": "Travel",
+    "transcription": "/tɹˈavəl/"
+  },
+  "wait": {
+    "text": "Wait",
+    "transcription": "/wˈeɪt/"
+  },
+  "board": {
+    "text": "Board",
+    "transcription": "/bˈɔːd/"
+  },
+  "drive": {
+    "text": "Drive",
+    "transcription": "/dɹˈaɪv/"
+  },
+  "fly": {
+    "text": "Fly",
+    "transcription": "/flˈaɪ/"
+  },
+  "ride": {
+    "text": "Ride",
+    "transcription": "/ɹˈaɪd/"
+  },
+  "walk": {
+    "text": "Walk",
+    "transcription": "/wˈɔːk/"
+  },
+  "return": {
+    "text": "Return",
+    "transcription": "/ɹɪtˈɜːn/"
+  },
+  "late": {
+    "text": "Late",
+    "transcription": "/lˈeɪt/"
+  }
+}

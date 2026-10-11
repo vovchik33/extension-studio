@@ -1,0 +1,122 @@
+{
+  "happy": {
+    "one": "I am happy today.",
+    "two": "Are you happy?"
+  },
+  "sad": {
+    "one": "I am sad today.",
+    "two": "Are you sad?"
+  },
+  "tired": {
+    "one": "I am tired today.",
+    "two": "Are you tired?"
+  },
+  "hungry": {
+    "one": "I am hungry today.",
+    "two": "Are you hungry?"
+  },
+  "thirsty": {
+    "one": "I am thirsty today.",
+    "two": "Are you thirsty?"
+  },
+  "ill": {
+    "one": "I am ill today.",
+    "two": "Are you ill?"
+  },
+  "well": {
+    "one": "I feel well today.",
+    "two": "Are you feeling well?"
+  },
+  "afraid": {
+    "one": "I am afraid today.",
+    "two": "Are you afraid?"
+  },
+  "angry": {
+    "one": "I am angry today.",
+    "two": "Are you angry?"
+  },
+  "calm": {
+    "one": "I am calm today.",
+    "two": "Are you calm?"
+  },
+  "bored": {
+    "one": "I am bored today.",
+    "two": "Are you bored?"
+  },
+  "excited": {
+    "one": "I am excited today.",
+    "two": "Are you excited?"
+  },
+  "worried": {
+    "one": "I am worried today.",
+    "two": "Are you worried?"
+  },
+  "busy": {
+    "one": "I am busy today.",
+    "two": "Are you busy?"
+  },
+  "free": {
+    "one": "I am free today.",
+    "two": "Are you free?"
+  },
+  "ready": {
+    "one": "I am ready today.",
+    "two": "Are you ready?"
+  },
+  "comfortable": {
+    "one": "I feel comfortable here.",
+    "two": "Are you comfortable in this chair?"
+  },
+  "uncomfortable": {
+    "one": "I feel uncomfortable in these shoes.",
+    "two": "Are you uncomfortable here?"
+  },
+  "cold": {
+    "one": "I feel cold.",
+    "two": "Do you feel cold?"
+  },
+  "hot": {
+    "one": "I feel hot.",
+    "two": "Do you feel hot?"
+  },
+  "need": {
+    "one": "I need some water.",
+    "two": "Do you need help?"
+  },
+  "want": {
+    "one": "I want a cup of tea.",
+    "two": "What do you want for lunch?"
+  },
+  "like": {
+    "one": "I like this music.",
+    "two": "Do you like apples?"
+  },
+  "love": {
+    "one": "I love my family.",
+    "two": "We love this place."
+  },
+  "hate": {
+    "one": "I hate cold weather.",
+    "two": "I hate waiting."
+  },
+  "prefer": {
+    "one": "I prefer tea to coffee.",
+    "two": "Do you prefer the blue shirt?"
+  },
+  "feel": {
+    "one": "I feel better today.",
+    "two": "How do you feel?"
+  },
+  "pain": {
+    "one": "I have pain in my back.",
+    "two": "Where is the pain?"
+  },
+  "help": {
+    "one": "I need help.",
+    "two": "Thank you for your help."
+  },
+  "problem": {
+    "one": "I have a problem.",
+    "two": "What is the problem?"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "bus": {
+    "text": "Автобус",
+    "transcription": "/ˌɐftobˈus/"
+  },
+  "train": {
+    "text": "Влак",
+    "transcription": "/vɫˈak/"
+  },
+  "plane": {
+    "text": "Самолет",
+    "transcription": "/sˌɐmolˈet/"
+  },
+  "taxi": {
+    "text": "Такси",
+    "transcription": "/tˈaksiː/"
+  },
+  "car": {
+    "text": "Кола",
+    "transcription": "/kˈoɫɐ/"
+  },
+  "bicycle": {
+    "text": "Велосипед",
+    "transcription": "/vˌeɫosipˈet/"
+  },
+  "boat": {
+    "text": "Лодка",
+    "transcription": "/ɫˈotkɐ/"
+  },
+  "ticket": {
+    "text": "Билет",
+    "transcription": "/bilˈet/"
+  },
+  "station": {
+    "text": "Гара",
+    "transcription": "/ɡˈarɐ/"
+  },
+  "airport": {
+    "text": "Летище",
+    "transcription": "/letˈiʃte/"
+  },
+  "stop": {
+    "text": "Автобусна спирка",
+    "transcription": "/ˌɐftobˈusnɐ spˈirkɐ/"
+  },
+  "platform": {
+    "text": "Перон",
+    "transcription": "/perˈon/"
+  },
+  "seat": {
+    "text": "Място",
+    "transcription": "/mʲˈasto/"
+  },
+  "journey": {
+    "text": "Пътуване",
+    "transcription": "/pˌətuvˈane/"
+  },
+  "trip": {
+    "text": "Екскурзия",
+    "transcription": "/ˌekskurzˈijɐ/"
+  },
+  "suitcase": {
+    "text": "Куфар",
+    "transcription": "/kˈufɐr/"
+  },
+  "luggage": {
+    "text": "Багаж",
+    "transcription": "/baɡˈaʃ/"
+  },
+  "passport": {
+    "text": "Паспорт",
+    "transcription": "/paspˈort/"
+  },
+  "map": {
+    "text": "Карта",
+    "transcription": "/kˈartɐ/"
+  },
+  "arrive": {
+    "text": "Пристигам",
+    "transcription": "/pristˈiɡɐm/"
+  },
+  "leave": {
+    "text": "Тръгвам",
+    "transcription": "/trˈəɡvɐm/"
+  },
+  "travel": {
+    "text": "Пътувам",
+    "transcription": "/pətˈuvɐm/"
+  },
+  "wait": {
+    "text": "Чакам",
+    "transcription": "/tʃˈakɐm/"
+  },
+  "board": {
+    "text": "Качвам се",
+    "transcription": "/kˈatʃvɐm se/"
+  },
+  "drive": {
+    "text": "Шофирам",
+    "transcription": "/ʃofˈirɐm/"
+  },
+  "fly": {
+    "text": "Летя",
+    "transcription": "/lˈetʲɐ/"
+  },
+  "ride": {
+    "text": "Карам",
+    "transcription": "/kˈarɐm/"
+  },
+  "walk": {
+    "text": "Ходя пеша",
+    "transcription": "/xˈodʲɐ pˈeʃɐ/"
+  },
+  "return": {
+    "text": "Връщам се",
+    "transcription": "/vrˈəʃtɐm se/"
+  },
+  "late": {
+    "text": "Закъснял",
+    "transcription": "/zakˈəsɲɐɫ/"
+  }
+}

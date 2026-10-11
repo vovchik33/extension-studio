@@ -1,0 +1,122 @@
+{
+  "house": {
+    "one": "Where is the house?",
+    "two": "There is a house here."
+  },
+  "apartment": {
+    "one": "We live in an apartment.",
+    "two": "Our apartment has two rooms."
+  },
+  "room": {
+    "one": "We have a room at home.",
+    "two": "Look, there is a room here."
+  },
+  "kitchen": {
+    "one": "Where is the kitchen?",
+    "two": "There is a kitchen here."
+  },
+  "bathroom": {
+    "one": "This is a bathroom.",
+    "two": "There is a bathroom in our home."
+  },
+  "bedroom": {
+    "one": "We have a bedroom at home.",
+    "two": "Look, there is a bedroom here."
+  },
+  "living_room": {
+    "one": "Where is the living room?",
+    "two": "There is a living room here."
+  },
+  "door": {
+    "one": "Open the door, please.",
+    "two": "The door is closed."
+  },
+  "window": {
+    "one": "We have a window at home.",
+    "two": "Look, there is a window here."
+  },
+  "wall": {
+    "one": "Where is the wall?",
+    "two": "There is a wall here."
+  },
+  "floor": {
+    "one": "This is a floor.",
+    "two": "There is a floor in our home."
+  },
+  "ceiling": {
+    "one": "We have a ceiling at home.",
+    "two": "Look, there is a ceiling here."
+  },
+  "table": {
+    "one": "Where is the table?",
+    "two": "There is a table here."
+  },
+  "chair": {
+    "one": "This is a chair.",
+    "two": "There is a chair in our home."
+  },
+  "bed": {
+    "one": "We have a bed at home.",
+    "two": "Look, there is a bed here."
+  },
+  "sofa": {
+    "one": "Where is the sofa?",
+    "two": "There is a sofa here."
+  },
+  "wardrobe": {
+    "one": "This is a wardrobe.",
+    "two": "There is a wardrobe in our home."
+  },
+  "shelf": {
+    "one": "We have a shelf at home.",
+    "two": "Look, there is a shelf here."
+  },
+  "lamp": {
+    "one": "Where is the lamp?",
+    "two": "There is a lamp here."
+  },
+  "light": {
+    "one": "There is a lot of light in this room.",
+    "two": "I need more light to read."
+  },
+  "fridge": {
+    "one": "We have a fridge at home.",
+    "two": "Look, there is a fridge here."
+  },
+  "oven": {
+    "one": "Where is the oven?",
+    "two": "There is an oven here."
+  },
+  "stove": {
+    "one": "This is a stove.",
+    "two": "There is a stove in our home."
+  },
+  "sink": {
+    "one": "We have a sink at home.",
+    "two": "Look, there is a sink here."
+  },
+  "shower": {
+    "one": "Where is the shower?",
+    "two": "There is a shower here."
+  },
+  "toilet": {
+    "one": "This is a toilet.",
+    "two": "There is a toilet in our home."
+  },
+  "towel": {
+    "one": "We have a towel at home.",
+    "two": "Look, there is a towel here."
+  },
+  "mirror": {
+    "one": "Where is the mirror?",
+    "two": "There is a mirror here."
+  },
+  "cup": {
+    "one": "This is a cup.",
+    "two": "There is a cup in our home."
+  },
+  "plate": {
+    "one": "We have a plate at home.",
+    "two": "Look, there is a plate here."
+  }
+}

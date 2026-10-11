@@ -1,0 +1,122 @@
+{
+  "wake_up": {
+    "one": "Me despierto a las siete.",
+    "two": "Me despierto temprano el lunes."
+  },
+  "get_up": {
+    "one": "Me levanto temprano.",
+    "two": "Me levanto a las ocho el domingo."
+  },
+  "wash": {
+    "one": "Yo me lavo las manos antes de comer.",
+    "two": "Yo me lavo la cara."
+  },
+  "brush_teeth": {
+    "one": "Yo me cepillo los dientes por la mañana.",
+    "two": "Yo me cepillo los dientes por la noche."
+  },
+  "shower": {
+    "one": "Yo me ducho por la mañana.",
+    "two": "Yo me ducho después del trabajo."
+  },
+  "get_dressed": {
+    "one": "Yo me visto después de desayunar.",
+    "two": "Yo me visto rápido."
+  },
+  "eat": {
+    "one": "Yo como a las doce.",
+    "two": "Yo como con mi familia."
+  },
+  "drink": {
+    "one": "Yo bebo agua todos los días.",
+    "two": "Yo bebo té en casa."
+  },
+  "have_breakfast": {
+    "one": "Yo desayuno a las ocho.",
+    "two": "Yo desayuno con Ana."
+  },
+  "cook": {
+    "one": "Yo preparo la cena en casa.",
+    "two": "Yo cocino con mi padre."
+  },
+  "go": {
+    "one": "Yo voy a la escuela por la mañana.",
+    "two": "Yo voy a casa después del trabajo."
+  },
+  "walk": {
+    "one": "Yo voy andando al trabajo todos los días.",
+    "two": "Yo camino por el parque."
+  },
+  "run": {
+    "one": "Yo corro por el parque por la mañana.",
+    "two": "Yo corro con mi amigo."
+  },
+  "work": {
+    "one": "Yo trabajo de nueve a cinco.",
+    "two": "Yo trabajo en una tienda."
+  },
+  "study": {
+    "one": "Yo estudio inglés todos los días.",
+    "two": "Yo estudio en casa."
+  },
+  "read": {
+    "one": "Yo leo un libro por la tarde.",
+    "two": "Yo leo las noticias."
+  },
+  "write": {
+    "one": "Yo escribo mensajes todos los días.",
+    "two": "Yo escribo mi nombre aquí."
+  },
+  "listen": {
+    "one": "Yo escucho música en casa.",
+    "two": "Yo escucho al profesor."
+  },
+  "watch": {
+    "one": "Yo veo la televisión por la tarde.",
+    "two": "Yo veo una película con Ana."
+  },
+  "clean": {
+    "one": "Yo limpio mi habitación el sábado.",
+    "two": "Yo limpio la cocina."
+  },
+  "shop": {
+    "one": "Yo hago la compra el viernes.",
+    "two": "Yo hago la compra en el supermercado."
+  },
+  "sleep": {
+    "one": "Yo duermo por la noche.",
+    "two": "Yo duermo ocho horas."
+  },
+  "rest": {
+    "one": "Yo descanso después del trabajo.",
+    "two": "Yo descanso el domingo."
+  },
+  "start": {
+    "one": "Yo empiezo a trabajar a las nueve.",
+    "two": "Yo empiezo un libro nuevo."
+  },
+  "finish": {
+    "one": "Yo termino de trabajar a las cinco.",
+    "two": "Yo termino los deberes."
+  },
+  "open": {
+    "one": "Yo abro la ventana por la mañana.",
+    "two": "Yo abro la puerta."
+  },
+  "close": {
+    "one": "Yo cierro la tienda a las seis.",
+    "two": "Yo cierro la ventana."
+  },
+  "help": {
+    "one": "Yo ayudo a mi madre todos los días.",
+    "two": "Yo ayudo a mi amigo en la escuela."
+  },
+  "wait": {
+    "one": "Yo espero el autobús por la mañana.",
+    "two": "Yo espero a Ana aquí."
+  },
+  "exercise": {
+    "one": "Yo hago ejercicio por la mañana.",
+    "two": "Yo hago ejercicio en casa."
+  }
+}

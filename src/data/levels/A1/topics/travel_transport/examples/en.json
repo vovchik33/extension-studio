@@ -1,0 +1,122 @@
+{
+  "bus": {
+    "one": "Where is the bus?",
+    "two": "Here is the bus."
+  },
+  "train": {
+    "one": "Where is the train?",
+    "two": "Here is the train."
+  },
+  "plane": {
+    "one": "Where is the plane?",
+    "two": "Here is the plane."
+  },
+  "taxi": {
+    "one": "Where is the taxi?",
+    "two": "Here is the taxi."
+  },
+  "car": {
+    "one": "Where is the car?",
+    "two": "Here is the car."
+  },
+  "bicycle": {
+    "one": "Where is the bicycle?",
+    "two": "Here is the bicycle."
+  },
+  "boat": {
+    "one": "Where is the boat?",
+    "two": "Here is the boat."
+  },
+  "ticket": {
+    "one": "Where is the ticket?",
+    "two": "Here is the ticket."
+  },
+  "station": {
+    "one": "Where is the station?",
+    "two": "Here is the station."
+  },
+  "airport": {
+    "one": "Where is the airport?",
+    "two": "Here is the airport."
+  },
+  "stop": {
+    "one": "Where is the bus stop?",
+    "two": "Here is the bus stop."
+  },
+  "platform": {
+    "one": "Where is the platform?",
+    "two": "Here is the platform."
+  },
+  "seat": {
+    "one": "Where is the seat?",
+    "two": "Here is the seat."
+  },
+  "journey": {
+    "one": "The journey takes two hours.",
+    "two": "Have a good journey!"
+  },
+  "trip": {
+    "one": "We are going on a trip tomorrow.",
+    "two": "The school trip is on Friday."
+  },
+  "suitcase": {
+    "one": "Where is the suitcase?",
+    "two": "Here is the suitcase."
+  },
+  "luggage": {
+    "one": "Where is the luggage?",
+    "two": "Here is the luggage."
+  },
+  "passport": {
+    "one": "Where is the passport?",
+    "two": "Here is the passport."
+  },
+  "map": {
+    "one": "Where is the map?",
+    "two": "Here is the map."
+  },
+  "arrive": {
+    "one": "We arrive at six.",
+    "two": "When does the train arrive?"
+  },
+  "leave": {
+    "one": "We leave tomorrow.",
+    "two": "The bus leaves at eight."
+  },
+  "travel": {
+    "one": "I travel by train.",
+    "two": "We travel in summer."
+  },
+  "wait": {
+    "one": "Wait here, please.",
+    "two": "I wait for the bus."
+  },
+  "board": {
+    "one": "We board the train here.",
+    "two": "When can we board the plane?"
+  },
+  "drive": {
+    "one": "I drive to work.",
+    "two": "Can you drive?"
+  },
+  "fly": {
+    "one": "We fly to Madrid.",
+    "two": "I fly with my family."
+  },
+  "ride": {
+    "one": "I ride a bicycle.",
+    "two": "We ride our bicycles to school."
+  },
+  "walk": {
+    "one": "I walk to the station.",
+    "two": "Can we walk to the hotel?"
+  },
+  "return": {
+    "one": "We return on Sunday.",
+    "two": "When do you return home?"
+  },
+  "late": {
+    "one": "The train is late.",
+    "two": "We arrived late."
+  }
+}

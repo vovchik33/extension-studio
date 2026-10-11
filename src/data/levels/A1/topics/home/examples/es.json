@@ -1,0 +1,122 @@
+{
+  "house": {
+    "one": "¿Dónde está la casa?",
+    "two": "Aquí hay una casa."
+  },
+  "apartment": {
+    "one": "Vivimos en un apartamento.",
+    "two": "Nuestro apartamento tiene dos habitaciones."
+  },
+  "room": {
+    "one": "Tenemos una habitación en casa.",
+    "two": "Mira, aquí hay una habitación."
+  },
+  "kitchen": {
+    "one": "¿Dónde está la cocina?",
+    "two": "Aquí hay una cocina."
+  },
+  "bathroom": {
+    "one": "Esto es un baño.",
+    "two": "En nuestra casa hay un baño."
+  },
+  "bedroom": {
+    "one": "Tenemos un dormitorio en casa.",
+    "two": "Mira, aquí hay un dormitorio."
+  },
+  "living_room": {
+    "one": "¿Dónde está el salón?",
+    "two": "Aquí hay un salón."
+  },
+  "door": {
+    "one": "Abre la puerta, por favor.",
+    "two": "La puerta está cerrada."
+  },
+  "window": {
+    "one": "Tenemos una ventana en casa.",
+    "two": "Mira, aquí hay una ventana."
+  },
+  "wall": {
+    "one": "¿Dónde está la pared?",
+    "two": "Aquí hay una pared."
+  },
+  "floor": {
+    "one": "Esto es un suelo.",
+    "two": "En nuestra casa hay un suelo."
+  },
+  "ceiling": {
+    "one": "Tenemos un techo en casa.",
+    "two": "Mira, aquí hay un techo."
+  },
+  "table": {
+    "one": "¿Dónde está la mesa?",
+    "two": "Aquí hay una mesa."
+  },
+  "chair": {
+    "one": "Esto es una silla.",
+    "two": "En nuestra casa hay una silla."
+  },
+  "bed": {
+    "one": "Tenemos una cama en casa.",
+    "two": "Mira, aquí hay una cama."
+  },
+  "sofa": {
+    "one": "¿Dónde está el sofá?",
+    "two": "Aquí hay un sofá."
+  },
+  "wardrobe": {
+    "one": "Esto es un armario.",
+    "two": "En nuestra casa hay un armario."
+  },
+  "shelf": {
+    "one": "Tenemos un estante en casa.",
+    "two": "Mira, aquí hay un estante."
+  },
+  "lamp": {
+    "one": "¿Dónde está la lámpara?",
+    "two": "Aquí hay una lámpara."
+  },
+  "light": {
+    "one": "Hay mucha luz en esta habitación.",
+    "two": "Necesito más luz para leer."
+  },
+  "fridge": {
+    "one": "Tenemos una nevera en casa.",
+    "two": "Mira, aquí hay una nevera."
+  },
+  "oven": {
+    "one": "¿Dónde está el horno?",
+    "two": "Aquí hay un horno."
+  },
+  "stove": {
+    "one": "Esto es una cocina.",
+    "two": "En nuestra casa hay una cocina."
+  },
+  "sink": {
+    "one": "Tenemos un fregadero en casa.",
+    "two": "Mira, aquí hay un fregadero."
+  },
+  "shower": {
+    "one": "¿Dónde está la ducha?",
+    "two": "Aquí hay una ducha."
+  },
+  "toilet": {
+    "one": "Esto es un inodoro.",
+    "two": "En nuestra casa hay un inodoro."
+  },
+  "towel": {
+    "one": "Tenemos una toalla en casa.",
+    "two": "Mira, aquí hay una toalla."
+  },
+  "mirror": {
+    "one": "¿Dónde está el espejo?",
+    "two": "Aquí hay un espejo."
+  },
+  "cup": {
+    "one": "Esto es una taza.",
+    "two": "En nuestra casa hay una taza."
+  },
+  "plate": {
+    "one": "Tenemos un plato en casa.",
+    "two": "Mira, aquí hay un plato."
+  }
+}

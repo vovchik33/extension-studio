@@ -1,0 +1,122 @@
+{
+  "happy": {
+    "one": "Hoy estoy feliz.",
+    "two": "¿Estás feliz?"
+  },
+  "sad": {
+    "one": "Hoy estoy triste.",
+    "two": "¿Estás triste?"
+  },
+  "tired": {
+    "one": "Hoy estoy cansado.",
+    "two": "¿Estás cansado?"
+  },
+  "hungry": {
+    "one": "Hoy estoy hambriento.",
+    "two": "¿Estás hambriento?"
+  },
+  "thirsty": {
+    "one": "Hoy estoy sediento.",
+    "two": "¿Estás sediento?"
+  },
+  "ill": {
+    "one": "Hoy estoy enfermo.",
+    "two": "¿Estás enfermo?"
+  },
+  "well": {
+    "one": "Hoy me siento bien.",
+    "two": "¿Te sientes bien?"
+  },
+  "afraid": {
+    "one": "Hoy estoy asustado.",
+    "two": "¿Estás asustado?"
+  },
+  "angry": {
+    "one": "Hoy estoy enfadado.",
+    "two": "¿Estás enfadado?"
+  },
+  "calm": {
+    "one": "Hoy estoy tranquilo.",
+    "two": "¿Estás tranquilo?"
+  },
+  "bored": {
+    "one": "Hoy estoy aburrido.",
+    "two": "¿Estás aburrido?"
+  },
+  "excited": {
+    "one": "Hoy estoy emocionado.",
+    "two": "¿Estás emocionado?"
+  },
+  "worried": {
+    "one": "Hoy estoy preocupado.",
+    "two": "¿Estás preocupado?"
+  },
+  "busy": {
+    "one": "Hoy estoy ocupado.",
+    "two": "¿Estás ocupado?"
+  },
+  "free": {
+    "one": "Hoy estoy libre.",
+    "two": "¿Estás libre?"
+  },
+  "ready": {
+    "one": "Hoy estoy listo.",
+    "two": "¿Estás listo?"
+  },
+  "comfortable": {
+    "one": "Me siento cómodo aquí.",
+    "two": "¿Estás cómodo en esta silla?"
+  },
+  "uncomfortable": {
+    "one": "Me siento incómodo con estos zapatos.",
+    "two": "¿Estás incómodo aquí?"
+  },
+  "cold": {
+    "one": "Tengo frío.",
+    "two": "¿Tienes frío?"
+  },
+  "hot": {
+    "one": "Tengo calor.",
+    "two": "¿Tienes calor?"
+  },
+  "need": {
+    "one": "Necesito un poco de agua.",
+    "two": "¿Necesitas ayuda?"
+  },
+  "want": {
+    "one": "Quiero una taza de té.",
+    "two": "¿Qué quieres comer?"
+  },
+  "like": {
+    "one": "Me gusta esta música.",
+    "two": "¿Te gustan las manzanas?"
+  },
+  "love": {
+    "one": "Amo a mi familia.",
+    "two": "Nos encanta este lugar."
+  },
+  "hate": {
+    "one": "Odio el frío.",
+    "two": "Odio esperar."
+  },
+  "prefer": {
+    "one": "Prefiero el té al café.",
+    "two": "¿Prefieres la camisa azul?"
+  },
+  "feel": {
+    "one": "Hoy me siento mejor.",
+    "two": "¿Cómo te sientes?"
+  },
+  "pain": {
+    "one": "Tengo dolor de espalda.",
+    "two": "¿Dónde está el dolor?"
+  },
+  "help": {
+    "one": "Necesito ayuda.",
+    "two": "Gracias por tu ayuda."
+  },
+  "problem": {
+    "one": "Tengo un problema.",
+    "two": "¿Cuál es el problema?"
+  }
+}

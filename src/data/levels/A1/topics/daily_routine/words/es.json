@@ -1,0 +1,122 @@
+{
+  "wake_up": {
+    "text": "Despertarse",
+    "transcription": "/dˌespeɾtˈaɾse/"
+  },
+  "get_up": {
+    "text": "Levantarse",
+    "transcription": "/lˌeβantˈaɾse/"
+  },
+  "wash": {
+    "text": "Lavar",
+    "transcription": "/laβˈaɾ/"
+  },
+  "brush_teeth": {
+    "text": "Cepillarse los dientes",
+    "transcription": "/θˌepiʎˈaɾse los ðjˈɛntes/"
+  },
+  "shower": {
+    "text": "Ducharse",
+    "transcription": "/dutʃˈaɾse/"
+  },
+  "get_dressed": {
+    "text": "Vestirse",
+    "transcription": "/bestˈiɾse/"
+  },
+  "eat": {
+    "text": "Comer",
+    "transcription": "/komˈeɾ/"
+  },
+  "drink": {
+    "text": "Beber",
+    "transcription": "/beβˈeɾ/"
+  },
+  "have_breakfast": {
+    "text": "Desayunar",
+    "transcription": "/dˌesaʝunˈaɾ/"
+  },
+  "cook": {
+    "text": "Cocinar",
+    "transcription": "/kˌoθinˈaɾ/"
+  },
+  "go": {
+    "text": "Ir",
+    "transcription": "/ˈiɾ/"
+  },
+  "walk": {
+    "text": "Caminar",
+    "transcription": "/kˌaminˈaɾ/"
+  },
+  "run": {
+    "text": "Correr",
+    "transcription": "/korˈeɾ/"
+  },
+  "work": {
+    "text": "Trabajar",
+    "transcription": "/tɾˌaβaxˈaɾ/"
+  },
+  "study": {
+    "text": "Estudiar",
+    "transcription": "/ˌestuðjˈaɾ/"
+  },
+  "read": {
+    "text": "Leer",
+    "transcription": "/leˈeɾ/"
+  },
+  "write": {
+    "text": "Escribir",
+    "transcription": "/ˌeskɾiβˈiɾ/"
+  },
+  "listen": {
+    "text": "Escuchar",
+    "transcription": "/ˌeskutʃˈaɾ/"
+  },
+  "watch": {
+    "text": "Ver",
+    "transcription": "/bˈeɾ/"
+  },
+  "clean": {
+    "text": "Limpiar",
+    "transcription": "/limpjˈaɾ/"
+  },
+  "shop": {
+    "text": "Hacer la compra",
+    "transcription": "/aθˈeɾ la kˈompɾa/"
+  },
+  "sleep": {
+    "text": "Dormir",
+    "transcription": "/doɾmˈiɾ/"
+  },
+  "rest": {
+    "text": "Descansar",
+    "transcription": "/dˌeskansˈaɾ/"
+  },
+  "start": {
+    "text": "Empezar",
+    "transcription": "/ˌempeθˈaɾ/"
+  },
+  "finish": {
+    "text": "Terminar",
+    "transcription": "/tˌeɾminˈaɾ/"
+  },
+  "open": {
+    "text": "Abrir",
+    "transcription": "/aβɾˈiɾ/"
+  },
+  "close": {
+    "text": "Cerrar",
+    "transcription": "/θerˈaɾ/"
+  },
+  "help": {
+    "text": "Ayudar",
+    "transcription": "/ˌaʝuðˈaɾ/"
+  },
+  "wait": {
+    "text": "Esperar",
+    "transcription": "/ˌespeɾˈaɾ/"
+  },
+  "exercise": {
+    "text": "Hacer ejercicio",
+    "transcription": "/aθˈeɾ ˌexeɾθˈiθjo/"
+  }
+}
