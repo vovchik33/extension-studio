@@ -8,7 +8,14 @@
     "lint": "tsc --noEmit",
     "validate:data": "node scripts/validate-data.mjs",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
-    "build": "npm run validate:data && vite build"
+    "build": "npm run validate:data && vite build",
+    "clean": "rm -rf dist",
+    "package:build:patch": "node scripts/package-build.mjs patch",
+    "package:build:minor": "node scripts/package-build.mjs minor",
+    "package:build:major": "node scripts/package-build.mjs major",
+    "package:rebuild": "node scripts/package-rebuild.mjs",
+    "package:tag:remove": "node scripts/package-tag-remove.mjs",
+    "package:versions": "node scripts/package-versions.mjs"
   },
   "dependencies": {
     "react": "^19.2.7",

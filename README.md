@@ -139,3 +139,15 @@ Learning mode now presents a four-choice translation quiz. Distractors are disti
 Sidebar is the default launch view. This update switches existing installations to sidebar once; later explicit view choices remain remembered across restarts.
 
 All 360 A1 entries in each language include IPA transcription. Missing entries were filled offline with eSpeak NG 1.52.0, preserving existing transcriptions. Generated IPA is an approximate pronunciation guide and has not received a full linguistic review for stress or dialect. No phonetic engine or network request is needed by the extension. `scripts/fill-transcriptions.mjs` fills missing fields only, using an optional local `espeak-ng` authoring executable.
+
+## Release packaging
+
+The deployment commands match `tabs-groups-pro`:
+
+- `npm run clean` removes the generated `dist` folder.
+- `npm run package:build:patch`, `package:build:minor`, or `package:build:major` bumps the version, synchronizes package/lock/manifest versions, creates a release commit and tag, builds the extension, and commits its ZIP in `releases/`.
+- `npm run package:rebuild` rebuilds the latest tagged version and recreates its tag.
+- `npm run package:versions` lists release tags.
+- `npm run package:tag:remove` removes the latest release and resets local history to before that release. It uses `git reset --hard` and should only be run when you intend to discard that release.
+
+Release ZIPs are named `daily-vocab-flashcard_vX.Y.Z.zip`. Commit or stash changes before creating a release. Releases stay local until explicitly pushed or uploaded. The build retains vocabulary and UI dictionary validation.
