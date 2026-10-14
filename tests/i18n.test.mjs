@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { defaultPreferences, normalizeUiLanguage } from "../src/config.ts";
 import { createTranslator } from "../src/utils/i18n.ts";
 import { validateSystem } from "../scripts/validate-data.mjs";
 const dictionaries = Object.fromEntries(
@@ -22,7 +23,7 @@ test("all bundled UI dictionaries have matching nonempty keys and placeholders",
     4,
   );
 });
-test("native language selects translated labels, errors and count interpolation", () => {
+test("UI language selects translated labels, errors and count interpolation", () => {
   const t = createTranslator("bg", dictionaries);
   assert.equal(t("options.native"), "Моят роден език");
   assert.equal(t("toggle.translation"), "Превод");
@@ -51,4 +52,12 @@ test("missing language and key fallback remains readable", () => {
     createTranslator("bg", dictionaries)("topics.new", {}, "New topic"),
     "New topic",
   );
+});
+
+test("missing or invalid UI language defaults to English independently of learning languages", () => {
+  for (const value of [undefined, null, "fr", "__proto__", 7]) assert.equal(normalizeUiLanguage(value), "en");
+  for (const value of ["en", "uk", "bg", "es"]) assert.equal(normalizeUiLanguage(value), value);
+  assert.equal(defaultPreferences.uiLanguage, "en");
+  assert.equal(defaultPreferences.nativeLanguage, "bg");
+  assert.equal(defaultPreferences.targetLanguage, "en");
 });

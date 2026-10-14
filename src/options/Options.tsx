@@ -27,9 +27,9 @@ export function Options() {
   const [status, setStatus] = useState("");
   const [records, setRecords] = useState<Record<string, SyncedRecord>>({});
   const [syncError, setSyncError] = useState("");
-  const t = useUiLanguage(draft.nativeLanguage, "options");
+  const t = useUiLanguage(draft.uiLanguage, "options");
   useTheme(draft.theme);
-  const speech = useSpeech(voiceDraft, draft.nativeLanguage);
+  const speech = useSpeech(voiceDraft, draft.uiLanguage);
   useEffect(() => {
     if (
       !ready ||
@@ -162,6 +162,12 @@ export function Options() {
         <div>
           <section>
             <h2>{t("options.languages")}</h2>
+            <label>
+              {t("options.uiLanguage")}
+              <select aria-label={t("options.uiLanguage")} value={draft.uiLanguage} onChange={event => update("uiLanguage", event.target.value as Preferences["uiLanguage"])}>
+                {Object.entries(languageLabels).map(([code, label]) => <option key={code} value={code}>{label}</option>)}
+              </select>
+            </label>
             <div className={s.grid}>
               {(["targetLanguage", "nativeLanguage"] as const).map((key) => (
                 <label key={key}>

@@ -151,3 +151,9 @@ The deployment commands match `tabs-groups-pro`:
 - `npm run package:tag:remove` removes the latest release and resets local history to before that release. It uses `git reset --hard` and should only be run when you intend to discard that release.
 
 Release ZIPs are named `daily-vocab-flashcard_vX.Y.Z.zip`. Commit or stash changes before creating a release. Releases stay local until explicitly pushed or uploaded. The build retains vocabulary and UI dictionary validation.
+
+## Shared UI and development
+
+See [DEVELOPMENT.md](DEVELOPMENT.md) for the common styling, themes, localization, state, testing, and release conventions used by both Chrome extensions. UI language is selectable independently and defaults to English; available languages are English, Ukrainian, Bulgarian, and Spanish. Theme defaults to System.
+
+The UI-language selector is separate from the native and target vocabulary selectors. Adding this setting preserves existing learning-language pairs, speech preferences, and progress; installations without a saved UI language use English.

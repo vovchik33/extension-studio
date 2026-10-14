@@ -131,5 +131,6 @@
   "error.openPopup": "No se pudo abrir la ventana emergente. Pulsa el icono de la extensión para intentarlo de nuevo.",
   "quiz.choose": "Elige la traducción",
   "quiz.correct": "¡Correcto!",
-  "quiz.incorrect": "Traducción correcta: {word}"
+  "quiz.incorrect": "Traducción correcta: {word}",
+  "options.uiLanguage": "Idioma de la interfaz"
 }

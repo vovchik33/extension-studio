@@ -15,6 +15,7 @@ export interface Topic {
   examples: Record<string, Examples>;
 }
 export interface Preferences {
+  uiLanguage: "en" | "uk" | "bg" | "es";
   theme: Theme | "system";
   level: Level;
   nativeLanguage: string;

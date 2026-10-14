@@ -35,7 +35,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
     error,
     savePreferences,
   } = usePreferences();
-  const t = useUiLanguage(p.nativeLanguage, "popup");
+  const t = useUiLanguage(p.uiLanguage, "popup");
   useTheme(p.theme);
   const deck = useMemo(
     () => makeDeck(p),
@@ -45,7 +45,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
   const [status, setStatus] = useState("");
   const [loadedPair, setLoadedPair] = useState("");
   const [visit, setVisit] = useState(0);
-  const speech = useSpeech(voices, p.nativeLanguage);
+  const speech = useSpeech(voices, p.uiLanguage);
   const [, setAutoplayBusy] = useState(false);
   const pair = positionKey(p.nativeLanguage, p.targetLanguage, p.level);
   const index = Math.max(

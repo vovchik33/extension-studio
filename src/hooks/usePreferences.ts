@@ -1,5 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { defaultPreferences, defaultVoices } from "../config";
+import {
+  defaultPreferences,
+  defaultVoices,
+  normalizeUiLanguage,
+} from "../config";
 import type { Preferences, VoicePreferences } from "../types";
 import { getStorageData, setStorageData } from "../utils/storage";
 import { useStorageSync } from "./useStorageSync";
@@ -15,7 +19,11 @@ export function usePreferences() {
       getStorageData("voicePreferences", defaultVoices, "local"),
     ])
       .then(([p, v]) => {
-        setPreferences({ ...defaultPreferences, ...p });
+        setPreferences({
+          ...defaultPreferences,
+          ...p,
+          uiLanguage: normalizeUiLanguage(p.uiLanguage),
+        });
         setVoices({ ...defaultVoices, ...v });
         setReady(true);
       })
@@ -36,6 +44,7 @@ export function usePreferences() {
       .then(async () => {
         const current = await getStorageData("preferences", defaultPreferences);
         const updated = { ...defaultPreferences, ...current, ...p };
+        updated.uiLanguage = normalizeUiLanguage(updated.uiLanguage);
         await setStorageData("preferences", updated);
         setPreferences(updated);
       });

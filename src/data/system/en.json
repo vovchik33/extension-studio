@@ -131,5 +131,6 @@
   "error.openPopup": "Could not open the popup. Click the extension icon to try again.",
   "quiz.choose": "Choose the translation",
   "quiz.correct": "Correct!",
-  "quiz.incorrect": "Correct translation: {word}"
+  "quiz.incorrect": "Correct translation: {word}",
+  "options.uiLanguage": "UI language"
 }

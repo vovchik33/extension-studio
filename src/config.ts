@@ -23,6 +23,7 @@ export const themes: Theme[] = [
 export const defaultPreferences: Preferences = {
   level: "A1",
   theme: "system",
+  uiLanguage: "en",
   nativeLanguage: "bg",
   targetLanguage: "en",
   topics: ["greetings", "hotel"],
@@ -41,3 +42,9 @@ export const defaultVoices: VoicePreferences = {
   rate: 0.9,
   localOnly: true,
 };
+
+export function normalizeUiLanguage(value: unknown): Preferences["uiLanguage"] {
+  return typeof value === "string" && Object.hasOwn(languageLabels, value)
+    ? (value as Preferences["uiLanguage"])
+    : "en";
+}
