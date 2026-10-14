@@ -262,6 +262,15 @@ export function Popup() {
           <div className={styles.context}>{contextLabel}</div>
         </div>
         <div className={styles.headerActions}>
+          <button
+            type="button"
+            className={styles.iconButton}
+            title={t("options.heading")}
+            aria-label={t("options.heading")}
+            onClick={() => void chrome.runtime.openOptionsPage().catch(fail)}
+          >
+            <SettingsIcon />
+          </button>
           {!isStandaloneWindow && (
             <button
               type="button"
@@ -273,15 +282,6 @@ export function Popup() {
               <OpenWindowIcon />
             </button>
           )}
-          <button
-            type="button"
-            className={styles.iconButton}
-            title={t("options.heading")}
-            aria-label={t("options.heading")}
-            onClick={() => void chrome.runtime.openOptionsPage().catch(fail)}
-          >
-            <SettingsIcon />
-          </button>
         </div>
       </header>
 
