@@ -8,7 +8,7 @@ shutil.copytree(repo/'dist',preview,dirs_exist_ok=True)
 for name in ['1.html','3.html','4.html','small.html','marquee.html','store.css','mock.js']:
     shutil.copy2(source/name,preview/name)
 (preview/'assets/icons').mkdir(parents=True,exist_ok=True)
-shutil.copy2(repo/'assets/icons/tabs-groups-pro-blue-source.png',preview/'assets/icons/tabs-groups-pro-blue-source.png')
+shutil.copy2(repo/'assets/icons/tabs-groups-pro-folder-source.png',preview/'assets/icons/tabs-groups-pro-folder-source.png')
 for page in (preview/'src').rglob('*.html'):
     text=page.read_text()
     if '<script src="/mock.js"></script>' not in text:

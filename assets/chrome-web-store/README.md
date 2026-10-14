@@ -14,4 +14,4 @@ Screenshots and promotional tiles are RGB PNG files. Screenshots show the curren
 
 Requirements verified against https://developer.chrome.com/docs/webstore/images .
 
-The blue icon has been reconstructed as opaque vector artwork to remove unintended internal transparency. All icon interiors pass alpha validation.
+The active icon is now a blue folder with a teal tab and white gear, reworked to follow the original Tabs Groups Pro artwork. Its vector source produces fully opaque interiors.

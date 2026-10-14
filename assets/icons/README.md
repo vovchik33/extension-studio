@@ -1,5 +1,7 @@
 # Tabs Groups Pro icon
 
-The approved blue overlapping-card design is reconstructed as `tabs-groups-pro-blue.svg`, with opaque solid fills. This replaces the generated raster source, which had unintended translucent patches inside the front card.
+The active design is `tabs-groups-pro-folder.svg`: a blue folder with a teal tab and white gear, following `public/tabs-groups-pro.orig.png` more closely. `tabs-groups-pro-folder-source.png` is its high-resolution PNG render.
 
-`tabs-groups-pro-blue-source.png` is the high-resolution render of the SVG. Production icons in `public/` are transparent RGBA PNGs at 16, 48, and 128 pixels. The store icon uses the same artwork inset into a 128-pixel canvas. Transparency is limited to the exterior silhouette and antialiased outer edges; filled card interiors and the cream grouped-tab symbol are fully opaque.
+The previous overlapping-card design is retained in the blue SVG/PNG files for reference.
+
+Production icons in `public/` are transparent RGBA PNGs at 16, 48, and 128 pixels. The store icon uses the current folder artwork inset into a 128-pixel canvas. All card/folder interiors and symbols are fully opaque; transparency occurs only outside the silhouette and along its antialiased outer edge.
