@@ -1,0 +1,18 @@
+// Isolated sample data for store photography; never loaded into the extension build.
+const params=new URLSearchParams(location.search), listeners=[];
+const groups=[
+{id:'demo-development',name:'Development',domains:['github.com','stackoverflow.com','npmjs.com'],tags:['work','dev'],color:'#518c72',active:true},
+{id:'demo-design',name:'Design Tools',domains:['figma.com','canva.com'],tags:['work','design'],color:'#8874ac',active:true},
+{id:'demo-learning',name:'Learning',domains:['developer.chrome.com','wikipedia.org'],tags:['learning'],color:'#5387ad',active:true},
+{id:'demo-productivity',name:'Productivity',domains:['notion.so','trello.com'],tags:['work'],color:'#c6a056',active:true},
+{id:'demo-media',name:'Media',domains:['youtube.com','spotify.com'],tags:['personal','media'],color:'#b87b7b',active:true}
+];
+const sample=[['GitHub — Project workspace','https://github.com/'],['Stack Overflow — JavaScript questions','https://stackoverflow.com/'],['npm — Package documentation','https://npmjs.com/'],['Figma — Design workspace','https://figma.com/'],['Canva — Presentation ideas','https://canva.com/'],['Chrome Extensions — Documentation','https://developer.chrome.com/'],['Wikipedia — Design systems','https://wikipedia.org/'],['Notion — Weekly plan','https://notion.so/'],['Trello — Project board','https://trello.com/'],['YouTube — Learning playlist','https://youtube.com/'],['Spotify — Focus playlist','https://spotify.com/'],['Example — Reading list','https://example.com/']];
+const favicon='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><rect x="2" y="2" width="20" height="20" rx="5" fill="#7b9d90"/><path d="M7 8h10M7 12h10M7 16h6" stroke="#fff" stroke-width="2"/></svg>');
+const tabs=sample.map(([title,url],i)=>({id:i+1,title,url,windowId:1+(i%2),active:i===0,favIconUrl:favicon}));
+const favorites=[0,5,7].map(i=>({url:tabs[i].url,title:tabs[i].title,domain:new URL(tabs[i].url).hostname,favIconUrl:favicon,groupId:groups[Math.floor(i/3)]?.id??null}));
+favorites.push({url:'https://example.org/resources',title:'Saved resources — Reading list',domain:'example.org',favIconUrl:favicon,groupId:null});
+const data={domainGroups:groups,defaultGroupsEnabled:true,favorite_tabs:favorites,manualOverrides:{},popupSelectedTags:['all'],uiPreferences:{theme:params.get('theme')||'ocean',language:params.get('lang')||'en'}};
+const area=name=>({get(keys,callback){let out;if(typeof keys==='string')out={[keys]:data[keys]};else if(Array.isArray(keys))out=Object.fromEntries(keys.map(k=>[k,data[k]]));else out={...keys,...data};callback?.(out);return Promise.resolve(out);},set(values,callback){const changes={};for(const key in values)changes[key]={oldValue:data[key],newValue:values[key]};Object.assign(data,values);listeners.forEach(fn=>fn(changes,name));callback?.();return Promise.resolve();},remove(key,callback){delete data[key];callback?.();return Promise.resolve();}});
+const event={addListener(){},removeListener(){}};
+window.chrome={storage:{sync:area('sync'),local:area('local'),onChanged:{addListener(fn){listeners.push(fn)},removeListener(fn){const i=listeners.indexOf(fn);if(i>=0)listeners.splice(i,1)}}},runtime:{getManifest(){return {version:'2.0.6'}},getURL(path){return '/'+path},onMessage:event,openOptionsPage(){return Promise.resolve()},sendMessage(){return Promise.resolve({success:true})}},tabs:{query(query){return Promise.resolve(query?.active?[tabs[0]]:tabs)},onCreated:event,onUpdated:event,onRemoved:event,onActivated:event,onAttached:event,onDetached:event,onMoved:event,onReplaced:event},windows:{getLastFocused(){return Promise.resolve({id:1})},onFocusChanged:event},action:{setBadgeText(){return Promise.resolve()}}};

@@ -1,3 +1,4 @@
+import { useUi } from "../hooks/useUi";
 import { useCallback, useEffect, useState } from "react";
 import { TagFilterBar, toggleSelectedTag } from "../components/TagFilterBar";
 import { useStorageSync } from "../hooks/useStorageSync";
@@ -37,6 +38,7 @@ async function getActiveBrowserTab(): Promise<chrome.tabs.Tab | undefined> {
 }
 
 export function Popup() {
+  const { t } = useUi("popup");
   const [domainGroups, setDomainGroups] = useState<DomainGroup[]>([]);
   const [favorites, setFavorites] = useState<FavoriteTab[]>([]);
   const [manualOverrides, setManualOverrides] = useState<ManualOverrides>({});
@@ -374,7 +376,7 @@ export function Popup() {
       });
 
       if (!response?.success) {
-        throw new Error(response?.error || "Failed to close tabs");
+        throw new Error(response?.error || t("Failed to close tabs"));
       }
     } catch (err) {
       console.error("Error closing all tabs:", err);
@@ -405,41 +407,43 @@ export function Popup() {
       <div className={styles.chrome}>
         <div className={styles.header}>
           <div className={styles.headerTitleContainer}>
-            <h1 className={styles.title}>Tabs Groups Pro</h1>
+            <h1 className={styles.title}>{t("Tabs Groups Pro")}</h1>
           </div>
           <div className={styles.headerActions}>
             <button
               type="button"
               className={styles.settingsBtn}
-              title="Options"
-              aria-label="Options"
+              title={t("Options")}
+              aria-label={t("Options")}
               onClick={() => chrome.runtime.openOptionsPage()}
             >
               <SettingsIcon />
             </button>
-            <button
-              type="button"
-              className={styles.settingsBtn}
-              title="Open in separate window"
-              aria-label="Open in separate window"
-              onClick={() => void openInSeparateWindow()}
-            >
-              <OpenWindowIcon />
-            </button>
+            {!isStandaloneWindow && (
+              <button
+                type="button"
+                className={styles.settingsBtn}
+                title={t("Open in separate window")}
+                aria-label={t("Open in separate window")}
+                onClick={() => void openInSeparateWindow()}
+              >
+                <OpenWindowIcon />
+              </button>
+            )}
           </div>
         </div>
 
         {updateNotice && (
           <div className={styles.updateNotice} role="status">
             <div>
-              <strong>Updated to v{updateNotice.currentVersion}</strong>
-              <span> from v{updateNotice.previousVersion}</span>
+              <strong>{t("Updated to v{version}", {version: updateNotice.currentVersion})}</strong>
+              <span>{t(" from v{version}", {version: updateNotice.previousVersion})}</span>
             </div>
             <button
               type="button"
               className={styles.updateNoticeClose}
-              title="Dismiss update notification"
-              aria-label="Dismiss update notification"
+              title={t("Dismiss update notification")}
+              aria-label={t("Dismiss update notification")}
               onClick={() => void dismissUpdateNotice()}
             >
               <SmallCloseIcon />
@@ -453,9 +457,9 @@ export function Popup() {
       <div className={styles.scrollBody}>
         <div className={styles.groupList}>
         {error ? (
-          <div className={styles.emptyState}>{error}</div>
+          <div className={styles.emptyState}>{t(error)}</div>
         ) : filteredGroups.length === 0 ? (
-          <div className={styles.emptyState}>No matching groups.</div>
+          <div className={styles.emptyState}>{t("No matching groups.")}</div>
         ) : (
           filteredGroups.map((group) => {
             const groupTabsList = getGroupTabs(
@@ -487,12 +491,12 @@ export function Popup() {
                   <button
                     type="button"
                     className={styles.groupLeftBtn}
-                    title={isExpanded ? "Collapse Tabs" : "Expand Tabs"}
+                    title={isExpanded ? t("Collapse Tabs") : t("Expand Tabs")}
                     onClick={() => setExpandedGroupId(isExpanded ? null : group.id)}
                   >
                     <span className={styles.groupColorDot} style={{ backgroundColor: color }} />
                     <span className={cn(styles.groupName, isCurrentTabHighlighted && styles.activeTabInGroup)}>
-                      {group.name}
+                      {group.id === FAVORITE_GROUP_ID ? t("Favorite") : group.id === UNKNOWN_GROUP_ID ? t("Unknown") : group.name}
                     </span>
                     <span className={cn(styles.groupCount, isCurrentTabHighlighted && styles.activeTabInGroup)}>
                       ({groupTabsList.length})
@@ -510,10 +514,10 @@ export function Popup() {
                         )}
                         title={
                           isCurrentTabFavorite
-                            ? "Remove current tab from favorites"
+                            ? t("Remove current tab from favorites")
                             : currentTab
-                              ? "Add current tab to favorites"
-                              : "No active tab selected"
+                              ? t("Add current tab to favorites")
+                              : t("No active tab selected")
                         }
                         onClick={(e) => {
                           e.stopPropagation();
@@ -535,10 +539,10 @@ export function Popup() {
                         )}
                         title={
                           isCurrentTabInGroup
-                            ? "Remove current tab from group"
+                            ? t("Remove current tab from group")
                             : currentTab
-                              ? "Add current tab to group"
-                              : "No active tab selected"
+                              ? t("Add current tab to group")
+                              : t("No active tab selected")
                         }
                         onClick={(e) => {
                           e.stopPropagation();
@@ -555,7 +559,7 @@ export function Popup() {
                     <button
                       type="button"
                       className={cn(styles.rowActionBtn, styles.closeBtn)}
-                      title="Close Tabs in Group"
+                      title={t("Close Tabs in Group")}
                       onClick={(e) => {
                         e.stopPropagation();
                         void handleCloseGroupTabs(groupTabsList);
@@ -566,7 +570,7 @@ export function Popup() {
                     <button
                       type="button"
                       className={cn(styles.rowActionBtn, styles.focusBtn)}
-                      title="Move Group Tabs to Separate Window"
+                      title={t("Move Group Tabs to Separate Window")}
                       onClick={(e) => {
                         e.stopPropagation();
                         void handleFocusGroupTabs(group);
@@ -580,7 +584,7 @@ export function Popup() {
                 {isExpanded && (
                   <div className={styles.expandedTabsList}>
                     {combinedTabsList.length === 0 ? (
-                      <div className={cn(styles.emptyState, styles.compact)}>No tabs in this group.</div>
+                      <div className={cn(styles.emptyState, styles.compact)}>{t("No tabs in this group.")}</div>
                     ) : (
                       combinedTabsList.map((tab) => (
                         <div key={String(tab.id)} className={styles.expandedTabItem}>
@@ -610,7 +614,7 @@ export function Popup() {
                               onClick={() => void handleTabClick(tab)}
                             >
                               {tab.title}
-                              {!tab.isOpen && <span className={styles.closedLabel}>(closed)</span>}
+                              {!tab.isOpen && <span className={styles.closedLabel}>{t("(closed)")}</span>}
                             </button>
                           </div>
                           <div className={styles.tabActions}>
@@ -619,8 +623,8 @@ export function Popup() {
                               className={styles.tabFlagBtn}
                               title={
                                 tab.isFavorite
-                                  ? "Unflag / Unmark as favorite"
-                                  : "Flag / Mark as favorite"
+                                  ? t("Unflag / Unmark as favorite")
+                                  : t("Flag / Mark as favorite")
                               }
                               onClick={() => void toggleFavorite(tab, group.id)}
                             >
@@ -630,7 +634,7 @@ export function Popup() {
                               type="button"
                               className={styles.tabCloseBtn}
                               disabled={!tab.isOpen}
-                              title={tab.isOpen ? "Close Tab" : "Tab is closed"}
+                              title={tab.isOpen ? t("Close Tab") : t("Tab is closed")}
                               onClick={() => {
                                 if (tab.isOpen && typeof tab.id === "number") {
                                   void chrome.tabs.remove(tab.id).then(loadData);
@@ -657,20 +661,20 @@ export function Popup() {
           <button
             type="button"
             className={cn(styles.footerBtn, styles.footerBtnMerge)}
-            title="Merge all tabs from all windows into a single window"
+            title={t("Merge all tabs from all windows into a single window")}
             onClick={() => void mergeWindows()}
           >
             <LayersIcon />
-            <span>Merge Tabs ({openTabsCount})</span>
+            <span>{t("Merge Tabs ({count})", {count: openTabsCount})}</span>
           </button>
           <button
             type="button"
             className={cn(styles.footerBtn, styles.footerBtnClose)}
-            title="Close all open tabs in every window"
+            title={t("Close all open tabs in every window")}
             onClick={() => void closeAllTabsHandler()}
           >
             <TrashIcon />
-            <span>Close All</span>
+            <span>{t("Close All")}</span>
           </button>
         </div>
       </div>

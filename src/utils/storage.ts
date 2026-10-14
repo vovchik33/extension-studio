@@ -13,9 +13,10 @@ export function getStorageData<T>(
   defaultValue: T,
   area: StorageArea = "sync"
 ): Promise<T> {
-  return new Promise((resolve) => {
+  return new Promise((resolve, reject) => {
     getStorageArea(area).get({ [key]: defaultValue }, (result) => {
-      resolve(result[key] as T);
+      if (chrome.runtime.lastError) reject(new Error(chrome.runtime.lastError.message));
+      else resolve(result[key] as T);
     });
   });
 }
@@ -25,16 +26,20 @@ export function setStorageData<T>(
   value: T,
   area: StorageArea = "sync"
 ): Promise<void> {
-  return new Promise((resolve) => {
+  return new Promise((resolve, reject) => {
     getStorageArea(area).set({ [key]: value }, () => {
-      resolve();
+      if (chrome.runtime.lastError) reject(new Error(chrome.runtime.lastError.message));
+      else resolve();
     });
   });
 }
 
 function removeStorageKey(key: string, area: StorageArea): Promise<void> {
-  return new Promise((resolve) => {
-    getStorageArea(area).remove(key, () => resolve());
+  return new Promise((resolve, reject) => {
+    getStorageArea(area).remove(key, () => {
+      if (chrome.runtime.lastError) reject(new Error(chrome.runtime.lastError.message));
+      else resolve();
+    });
   });
 }
 

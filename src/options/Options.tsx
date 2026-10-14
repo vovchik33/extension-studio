@@ -1,3 +1,5 @@
+import { themes, languageLabels, type UiPreferences } from "../config";
+import { useUi } from "../hooks/useUi";
 import { type FormEvent, useCallback, useEffect, useRef, useState } from "react";
 import { TagFilterBar, toggleSelectedTag } from "../components/TagFilterBar";
 import { ToggleCard } from "../components/ToggleCard";
@@ -44,11 +46,14 @@ function parseGroupFormFields(form: GroupFormState) {
 }
 
 export function Options() {
+  const { t, preferences, savePreferences, ready, preferenceError } = useUi("options");
   const [domainGroups, setDomainGroups] = useState<DomainGroup[]>([]);
   const [selectedTags, setSelectedTags] = useState<string[]>(["all"]);
   const [form, setForm] = useState<GroupFormState>(EMPTY_FORM);
   const [defaultGroupsEnabled, setDefaultGroupsEnabled] = useState(true);
-  const [syncStatus, setSyncStatus] = useState("Status: Ready for backup / restore.");
+  const [syncNotice, setSyncNotice] = useState<{key: string; values?: Record<string, string | number>}>({key: "Status: Ready for backup / restore."});
+  const syncStatus = t(syncNotice.key, syncNotice.values);
+  const setSyncStatus = (key: string, values?: Record<string, string | number>) => setSyncNotice({key, values});
   const [includeFavoritesInBackup, setIncludeFavoritesInBackup] = useState(false);
 
   const loadSettings = useCallback(async () => {
@@ -152,7 +157,7 @@ export function Options() {
     e.preventDefault();
 
     if (nameDuplicate) {
-      alert("A tab group with this name already exists. Please choose a unique name.");
+      alert(t("A tab group with this name already exists. Please choose a unique name."));
       return;
     }
 
@@ -194,7 +199,7 @@ export function Options() {
   };
 
   const deleteGroup = async (id: string) => {
-    if (!confirm("Are you sure you want to delete this group?")) return;
+    if (!confirm(t("Are you sure you want to delete this group?"))) return;
     const nextGroups = domainGroups.filter((g) => g.id !== id);
     await setStorageData("domainGroups", nextGroups);
     if (form.editId === id) resetForm();
@@ -204,7 +209,7 @@ export function Options() {
   const resetGroupsToDefaults = async () => {
     if (
       !confirm(
-        "Reset all domain groups to defaults? This removes custom groups, custom domains/tags, and turns on Use Default Groups."
+        t("Reset all domain groups to defaults? This removes custom groups, custom domains/tags, and turns on Use Default Groups.")
       )
     ) {
       return;
@@ -238,7 +243,7 @@ export function Options() {
   const removeAllGroups = async () => {
     if (
       !confirm(
-        "Delete all domain groups? This deletes every group and cannot be undone."
+        t("Delete all domain groups? This deletes every group and cannot be undone.")
       )
     ) {
       return;
@@ -274,11 +279,7 @@ export function Options() {
       URL.revokeObjectURL(url);
 
       const favoriteCount = payload.favoriteTabs?.length ?? 0;
-      const favoriteNote =
-        includeFavoritesInBackup && favoriteCount > 0
-          ? ` (includes ${favoriteCount} favorite link${favoriteCount === 1 ? "" : "s"})`
-          : "";
-      setSyncStatus(`Status: Backup file tab_groups_${dateStr}.json downloaded${favoriteNote}.`);
+      setSyncStatus("Backup downloaded: {file}. Favorites: {count}.", {file: `tab_groups_${dateStr}.json`, count: favoriteCount});
     } catch (err) {
       console.error(err);
       setSyncStatus("Status: Failed to generate backup file.");
@@ -311,7 +312,7 @@ export function Options() {
 
           if (!restored) {
             setSyncStatus("Status: Restore failed. Invalid JSON structure.");
-            alert("Invalid file format. Ensure it contains a valid tab groups list.");
+            alert(t("Invalid file format. Ensure it contains a valid tab groups list."));
             return;
           }
 
@@ -324,20 +325,17 @@ export function Options() {
             color: group.color,
           })));
 
-          let favoriteNote = "";
+          let restoredFavorites = 0;
           if (Array.isArray(data.favoriteTabs)) {
             await setFavoriteTabs(data.favoriteTabs);
-            const favoriteCount = data.favoriteTabs.length;
-            if (favoriteCount > 0) {
-              favoriteNote = ` Restored ${favoriteCount} favorite link${favoriteCount === 1 ? "" : "s"}.`;
-            }
+            restoredFavorites = data.favoriteTabs.length;
           }
 
-          setSyncStatus(`Status: Restored successfully! Loaded ${restored.length} groups.${favoriteNote}`);
+          setSyncStatus("Restored {count} groups and {favorites} favorite links.", {count: restored.length, favorites: restoredFavorites});
           await loadSettings();
         } catch {
           setSyncStatus("Status: Restore failed. Invalid JSON.");
-          alert("Failed to parse JSON file.");
+          alert(t("Failed to parse JSON file."));
         }
       };
       reader.onerror = () => setSyncStatus("Status: Error reading file.");
@@ -349,31 +347,36 @@ export function Options() {
   return (
     <div className={styles.wrapper}>
       <div className={styles.headerSection}>
-        <h1>Settings</h1>
-        <div className={styles.headerDesc}>
-          Define domain groups with matching domains and tags.
-        </div>
+        <h1>{t("Settings")}</h1>
+        <div className={styles.headerDesc}>{t("Define domain groups with matching domains and tags.")}</div>
       </div>
 
+      <section className={styles.preferences} aria-label={t("Appearance & language")}>
+        <h2>{t("Appearance & language")}</h2>
+        <div className={styles.preferenceFields}>
+          <label>{t("Theme")}<select disabled={!ready} value={preferences.theme} onChange={e => savePreferences({theme: e.target.value as UiPreferences["theme"]})}>{themes.map(theme => <option key={theme} value={theme}>{t(`theme.${theme}`)}</option>)}</select></label>
+          <label>{t("Interface language")}<select disabled={!ready} value={preferences.language} onChange={e => savePreferences({language: e.target.value as UiPreferences["language"]})}>{Object.entries(languageLabels).map(([language, label]) => <option key={language} value={language}>{label}</option>)}</select></label>
+        </div>
+        <p>{t("Preferences save automatically and update all open extension pages.")}</p>
+        {preferenceError && <p role="alert">{t("Unable to save preferences. Please try again.")}</p>}
+      </section>
       <div className={styles.grid}>
         <div>
           <div className={styles.card}>
             <div className={styles.cardTitle}>
-              {form.editId ? `Edit Group: ${form.name}` : "Create Domains Group"}
+              {form.editId ? t("Edit Group: {name}", { name: form.name }) : t("Create Domains Group")}
             </div>
             <form key={form.editId || "new-group"} onSubmit={(e) => void handleSubmit(e)}>
               <div className={styles.formGroup}>
                 <div className={styles.labelRow}>
-                  <label htmlFor="group-name" className={cn(styles.label, styles.labelInline)}>
-                    Group Name
-                  </label>
-                  {nameDuplicate && <span className={styles.nameWarning}>⚠️ Name already exists</span>}
+                  <label htmlFor="group-name" className={cn(styles.label, styles.labelInline)}>{t("Group Name")}</label>
+                  {nameDuplicate && <span className={styles.nameWarning}>{t("\u26a0\ufe0f Name already exists")}</span>}
                 </div>
                 <input
                   id="group-name"
                   type="text"
                   className={cn(styles.textInput, nameDuplicate && styles.textInputWarning)}
-                  placeholder="e.g. Work Projects"
+                  placeholder={t("e.g. Work Projects")}
                   required
                   value={form.name}
                   onChange={(e) => setForm((prev) => ({ ...prev, name: e.target.value }))}
@@ -381,22 +384,18 @@ export function Options() {
               </div>
 
               <div className={styles.formGroup}>
-                <label htmlFor="group-domains" className={styles.label}>
-                  Domains (comma-separated)
-                </label>
+                <label htmlFor="group-domains" className={styles.label}>{t("Domains (comma-separated)")}</label>
                 <textarea
                   id="group-domains"
                   className={styles.textarea}
-                  placeholder="e.g. github.com, jira.com, confluence.com"
+                  placeholder={t("e.g. github.com, jira.com, confluence.com")}
                   value={form.domains}
                   onChange={(e) => setForm((prev) => ({ ...prev, domains: e.target.value }))}
                 />
               </div>
 
               <div className={styles.formGroup}>
-                <label htmlFor="group-tags" className={styles.label}>
-                  Tags (comma-separated — matches domains and page titles)
-                </label>
+                <label htmlFor="group-tags" className={styles.label}>{t("Tags (comma-separated — filter groups)")}</label>
                 {formTagOptions.length > 0 && (
                   <TagFilterBar
                     tags={formTagOptions}
@@ -409,7 +408,7 @@ export function Options() {
                   id="group-tags"
                   type="text"
                   className={styles.textInput}
-                  placeholder="e.g. Work, github, design"
+                  placeholder={t("e.g. Work, github, design")}
                   value={form.tags}
                   onChange={(e) => setForm((prev) => ({ ...prev, tags: e.target.value }))}
                 />
@@ -417,9 +416,7 @@ export function Options() {
 
               <div className={styles.formFooter}>
                 <div>
-                  <label htmlFor="group-color" className={styles.label}>
-                    Group Color
-                  </label>
+                  <label htmlFor="group-color" className={styles.label}>{t("Group Color")}</label>
                   <input
                     id="group-color"
                     type="color"
@@ -436,18 +433,16 @@ export function Options() {
                     checked={form.active}
                     onChange={(e) => setForm((prev) => ({ ...prev, active: e.target.checked }))}
                   />
-                  <label htmlFor="group-active" className={cn(styles.label, styles.checkboxLabel)}>
-                    Active Rule
-                  </label>
+                  <label htmlFor="group-active" className={cn(styles.label, styles.checkboxLabel)}>{t("Active Rule")}</label>
                 </div>
               </div>
 
               <div className={styles.formActions}>
                 <button type="submit" className={cn(styles.btn, styles.btnFlex)}>
-                  {form.editId ? "Update Group" : "Add Group"}
+                  {form.editId ? t("Update Group") : t("Add Group")}
                 </button>
                 {form.editId && (
-                  <button type="button" className={styles.btnSecondary} onClick={resetForm}>
+                  <button type="button" className={styles.btnSecondary} aria-label={t("Cancel editing")} onClick={resetForm}>
                     <CloseIcon />
                   </button>
                 )}
@@ -456,13 +451,8 @@ export function Options() {
           </div>
 
           <div className={styles.card}>
-            <div className={styles.cardTitle}>
-              Local File Backup & Restore
-            </div>
-            <p className={styles.backupDesc}>
-              Export your configured domain groups as a JSON file, or restore your configuration by
-              selecting a previously saved JSON file.
-            </p>
+            <div className={styles.cardTitle}>{t("Local File Backup & Restore")}</div>
+            <p className={styles.backupDesc}>{t("Export your configured domain groups as a JSON file, or restore your configuration by selecting a previously saved JSON file.")}</p>
             <div className={styles.backupOption}>
               <input
                 id="backup-favorites"
@@ -471,35 +461,25 @@ export function Options() {
                 checked={includeFavoritesInBackup}
                 onChange={(e) => setIncludeFavoritesInBackup(e.target.checked)}
               />
-              <label htmlFor="backup-favorites" className={cn(styles.label, styles.checkboxLabel)}>
-                Save favorite links
-              </label>
+              <label htmlFor="backup-favorites" className={cn(styles.label, styles.checkboxLabel)}>{t("Save favorite links")}</label>
             </div>
             <div className={styles.backupActions}>
-              <button type="button" className={cn(styles.btnSuccess, styles.btnFlex, styles.btnCompact)} onClick={() => void backupGroups()}>
-                Save Backup File
-              </button>
-              <button type="button" className={cn(styles.btnDark, styles.btnFlex, styles.btnCompact)} onClick={restoreGroups}>
-                Restore from File
-              </button>
+              <button type="button" className={cn(styles.btnSuccess, styles.btnFlex, styles.btnCompact)} onClick={() => void backupGroups()}>{t("Save Backup File")}</button>
+              <button type="button" className={cn(styles.btnDark, styles.btnFlex, styles.btnCompact)} onClick={restoreGroups}>{t("Restore from File")}</button>
             </div>
-            <div className={styles.syncStatus}>{syncStatus}</div>
+            <div className={styles.syncStatus}>{t(syncStatus)}</div>
           </div>
         </div>
 
         <div>
           <div className={styles.card}>
             <div className={styles.cardTitleRow}>
-              <div className={styles.cardTitle}>
-                Configured Domain Groups
-              </div>
+              <div className={styles.cardTitle}>{t("Configured Domain Groups")}</div>
               <button
                 type="button"
                 className={cn(styles.btnGrey, styles.btnSmall)}
                 onClick={() => void resetGroupsToDefaults()}
-              >
-                Reset to Defaults
-              </button>
+              >{t("Reset to Defaults")}</button>
             </div>
             <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="options" />
             {filteredGroups.length > 0 && (
@@ -511,27 +491,21 @@ export function Options() {
                     className={styles.groupCheckbox}
                     checked={allFilteredGroupsActive}
                     onChange={(e) => void toggleAllFilteredGroupsActive(e.target.checked)}
-                  />
-                  Active All
-                </label>
+                  />{t("Active All")}</label>
                 <button
                   type="button"
                   className={cn(styles.btnDanger, styles.btnSmall)}
                   onClick={() => void removeAllGroups()}
-                >
-                  Delete All
-                </button>
+                >{t("Delete All")}</button>
               </div>
             )}
             <div className={styles.groupsList}>
               {domainGroups.length === 0 ? (
-                <div className={styles.emptyMessage}>No groups configured. Add one above!</div>
+                <div className={styles.emptyMessage}>{t("No groups configured. Add one above!")}</div>
               ) : optionsGroups.length === 0 ? (
-                <div className={styles.emptyMessage}>
-                  No custom groups yet. Turn on Use Default Groups to see presets, or add a new group above.
-                </div>
+                <div className={styles.emptyMessage}>{t("No custom groups yet. Turn on Use Default Groups to see presets, or add a new group above.")}</div>
               ) : filteredGroups.length === 0 ? (
-                <div className={styles.emptyMessage}>No groups match the selected tag filters.</div>
+                <div className={styles.emptyMessage}>{t("No groups match the selected tag filters.")}</div>
               ) : (
                 filteredGroups.map((group) => {
                   const { domains, tags } = getVisibleGroupFields(group, defaultGroupsEnabled);
@@ -542,6 +516,7 @@ export function Options() {
                         <input
                           type="checkbox"
                           className={styles.groupCheckbox}
+                          aria-label={t("Active group: {name}", {name: group.name})}
                           checked={group.active}
                           onChange={(e) => void toggleGroupActive(group.id, e.target.checked)}
                         />
@@ -549,16 +524,12 @@ export function Options() {
                         <span className={styles.groupTitle}>{group.name}</span>
                       </div>
                       <div className={styles.groupRowActions}>
-                        <button type="button" className={cn(styles.btnSecondary, styles.btnSmall)} onClick={() => editGroup(group)}>
-                          Edit
-                        </button>
-                        <button type="button" className={cn(styles.btnDanger, styles.btnSmall)} onClick={() => void deleteGroup(group.id)}>
-                          Delete
-                        </button>
+                        <button type="button" className={cn(styles.btnSecondary, styles.btnSmall)} onClick={() => editGroup(group)}>{t("Edit")}</button>
+                        <button type="button" className={cn(styles.btnDanger, styles.btnSmall)} onClick={() => void deleteGroup(group.id)}>{t("Delete")}</button>
                       </div>
                     </div>
                     <div className={styles.groupDesc}>
-                      <strong>Domains:</strong>{" "}
+                      <strong>{t("Domains:")}</strong>{" "}
                       {domains.length > 0 ? domains.join(", ") : "—"}
                     </div>
                     <div className={styles.tagContainer}>
@@ -569,7 +540,7 @@ export function Options() {
                           </span>
                         ))
                       ) : (
-                        <span className={styles.tagMuted}>No custom tags</span>
+                        <span className={styles.tagMuted}>{t("No custom tags")}</span>
                       )}
                     </div>
                   </div>
@@ -580,8 +551,8 @@ export function Options() {
           </div>
 
           <ToggleCard
-            title="Use Default Groups"
-            description="When enabled, all preset groups and their built-in domains and tags are shown and used. When disabled, unchanged preset groups are hidden and only your custom domains and tags apply."
+            title={t("Use Default Groups")}
+            description={t("When enabled, all preset groups and their built-in domains and tags are shown and used. When disabled, unchanged preset groups are hidden and only your custom domains and tags apply.")}
             checked={defaultGroupsEnabled}
             onChange={(checked) =>
               void setStorageData("defaultGroupsEnabled", checked).then(loadSettings)

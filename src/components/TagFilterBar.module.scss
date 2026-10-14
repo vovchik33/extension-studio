@@ -9,14 +9,14 @@
 
 .popup {
   padding: 4px 0;
-  border-bottom: 1px solid #f1f5f9;
-  background-color: #f8fafc99;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--soft);
 }
 
 .options {
   padding: 8px 20px 8px 18px;
   margin-bottom: 16px;
-  border-bottom: 1px solid #f1f5f9;
+  border-bottom: 1px solid var(--border);
 }
 
 .form {
@@ -41,24 +41,24 @@
 }
 
 .tagBtn {
-  font-family: $font-family-ui;
+  font-family: $font-family;
   border-radius: 9999px;
   font-weight: 400;
   letter-spacing: -0.02em;
   white-space: nowrap;
   transition: all 0.15s;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--border);
   cursor: pointer;
-  color: #475569;
+  color: var(--muted);
 
   &:hover {
-    background-color: #f1f5f9;
+    background-color: var(--border);
   }
 
   &.active {
-    background-color: #4f46e5;
-    border-color: #4f46e5;
-    color: #ffffff;
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-text);
     box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   }
 }
@@ -67,19 +67,19 @@
   composes: tagBtn;
   padding: 2px 4px;
   font-size: 10px;
-  background-color: #ffffff;
+  background-color: var(--accent-text);
 }
 
 .optionsTagBtn {
   composes: tagBtn;
   padding: 3px 6px;
   font-size: 11px;
-  background-color: #f8fafc;
+  background-color: var(--soft);
 }
 
 .formTagBtn {
   composes: tagBtn;
   padding: 3px 6px;
   font-size: 11px;
-  background-color: #ffffff;
+  background-color: var(--accent-text);
 }

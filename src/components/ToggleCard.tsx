@@ -18,6 +18,7 @@ export function ToggleCard({ title, description, checked, onChange }: ToggleCard
         <label className={styles.switch}>
           <input
             type="checkbox"
+            aria-label={title}
             className={styles.input}
             checked={checked}
             onChange={(e) => onChange(e.target.checked)}

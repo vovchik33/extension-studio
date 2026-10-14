@@ -1,3 +1,4 @@
+import { useUi } from "../hooks/useUi";
 import styles from "./TagFilterBar.module.scss";
 import { cn } from "../utils/cn";
 import { isAllTagsSelected, normalizeTag, tagInList } from "../utils/tags";
@@ -15,6 +16,7 @@ export function TagFilterBar({
   onToggle,
   variant = "popup",
 }: TagFilterBarProps) {
+  const { t } = useUi(variant === "popup" ? "popup" : "options");
   const tagBtnClass =
     variant === "popup"
       ? styles.popupTagBtn
@@ -38,9 +40,10 @@ export function TagFilterBar({
               key={tag}
               type="button"
               className={cn(tagBtnClass, isSelected && styles.active)}
+              aria-pressed={isSelected}
               onClick={() => onToggle(tag)}
             >
-              #{tag}
+              #{tag === "all" ? t("All") : tag}
             </button>
           );
         })}

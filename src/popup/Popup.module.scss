@@ -6,8 +6,8 @@
   padding: 0;
   width: 100%;
   min-width: 400px;
-  background-color: #ffffff;
-  color: #1f2937;
+  background-color: var(--surface);
+  color: var(--text);
   box-sizing: border-box;
 }
 
@@ -21,7 +21,7 @@
   width: 100%;
   min-width: 400px;
   max-width: 100%;
-  background-color: #ffffff;
+  background-color: var(--surface);
   display: flex;
   flex-direction: column;
 }
@@ -53,7 +53,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 8px 16px;
-  border-bottom: 1px solid $color-slate-100;
+  border-bottom: 1px solid var(--soft);
 }
 
 .headerTitleContainer {
@@ -64,32 +64,29 @@
 .headerActions {
   display: flex;
   align-items: center;
-  gap: 2px;
+  gap: 4px;
+  flex-shrink: 0;
 }
 
 .title {
   font-size: 14.5px;
   font-weight: 700;
-  color: $color-slate-800;
+  color: var(--text);
   letter-spacing: -0.025em;
   margin: 0;
 }
 
 .settingsBtn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  color: $color-slate-400;
+  width: 28px;
+  height: 28px;
   padding: 4px;
-  border-radius: 4px;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background-color 0.15s, color 0.15s;
 
-  &:hover {
-    background-color: $color-slate-50;
-    color: $color-slate-600;
+  svg {
+    width: 17px;
+    height: 17px;
   }
 }
 
@@ -99,9 +96,9 @@
   justify-content: space-between;
   gap: 8px;
   padding: 7px 12px;
-  border-bottom: 1px solid #c7d2fe;
-  background-color: #eef2ff;
-  color: $color-slate-700;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--soft);
+  color: var(--text);
   font-size: 11px;
 }
 
@@ -114,12 +111,12 @@
   border: 0;
   border-radius: 4px;
   background: transparent;
-  color: $color-slate-500;
+  color: var(--muted);
   cursor: pointer;
 
   &:hover {
-    background-color: #e0e7ff;
-    color: $color-slate-700;
+    background-color: var(--border);
+    color: var(--text);
   }
 }
 
@@ -131,7 +128,7 @@
 .groupContainer {
   display: flex;
   flex-direction: column;
-  border-bottom: 1px solid $color-slate-100;
+  border-bottom: 1px solid var(--soft);
 }
 
 .groupRow {
@@ -142,7 +139,7 @@
   transition: background-color 0.15s;
 
   &:hover {
-    background-color: #f8fafc40;
+    background-color: var(--soft);
   }
 }
 
@@ -171,33 +168,33 @@
 }
 
 .groupName {
-  font-family: $font-family-ui;
+  font-family: $font-family;
   font-size: 12.5px;
   font-weight: 400;
-  color: $color-slate-700;
+  color: var(--text);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
   max-width: 150px;
 
   &.activeTabInGroup {
-    color: $color-blue-600;
+    color: var(--accent);
   }
 }
 
 .groupCount {
-  font-family: $font-family-ui;
+  font-family: $font-family;
   font-size: 11px;
   font-weight: 400;
   padding: 2px 6px;
   border-radius: 9999px;
-  background-color: $color-slate-100;
-  color: $color-slate-400;
+  background-color: var(--soft);
+  color: var(--muted);
   margin-left: 2px;
 
   &.activeTabInGroup {
-    background-color: #eff6ff;
-    color: $color-blue-600;
+    background-color: var(--soft);
+    color: var(--accent);
   }
 }
 
@@ -211,7 +208,7 @@
   background: none;
   border: none;
   cursor: pointer;
-  color: $color-slate-400;
+  color: var(--muted);
   border-radius: 6px;
   padding: 4px;
   display: flex;
@@ -220,35 +217,35 @@
   transition: all 0.15s;
 
   &:hover {
-    background-color: $color-slate-100;
-    color: $color-slate-600;
+    background-color: var(--soft);
+    color: var(--muted);
   }
 
   &.addTabBtn:hover {
-    background-color: #f5f3ff;
-    color: $color-indigo-600;
+    background-color: var(--soft);
+    color: var(--accent);
   }
 
   &.removeTabBtn:hover {
-    background-color: #fef2f2;
-    color: $color-red-500;
+    background-color: var(--soft);
+    color: var(--error);
   }
 
   &.closeBtn:hover {
-    background-color: #fef2f2;
-    color: $color-red-500;
+    background-color: var(--soft);
+    color: var(--error);
   }
 
   &.focusBtn:hover {
-    background-color: #f0fdf4;
-    color: #10b981;
+    background-color: var(--soft);
+    color: var(--accent);
   }
 }
 
 .expandedTabsList {
-  background-color: #f8fafc40;
+  background-color: var(--soft);
   padding: 4px 16px 8px;
-  border-top: 1px solid #f1f5f940;
+  border-top: 1px solid var(--soft);
   display: flex;
   flex-direction: column;
   gap: 4px;
@@ -280,14 +277,14 @@
 }
 
 .tabTitleBtn {
-  font-family: $font-family-ui;
+  font-family: $font-family;
   background: none;
   border: none;
   padding: 0;
   text-align: left;
   font-size: 10.5px;
   font-weight: 400;
-  color: $color-slate-600;
+  color: var(--muted);
   cursor: pointer;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -296,22 +293,22 @@
   transition: color 0.15s;
 
   &:hover {
-    color: $color-slate-800;
+    color: var(--text);
   }
 
   &.activeTab {
-    color: $color-indigo-600;
+    color: var(--accent);
   }
 
   &.closedTab {
-    color: $color-slate-400;
+    color: var(--muted);
   }
 }
 
 .closedLabel {
-  font-family: $font-family-ui;
+  font-family: $font-family;
   font-size: 9px;
-  color: $color-slate-400;
+  color: var(--muted);
   font-style: italic;
   font-weight: 400;
   margin-left: 2px;
@@ -335,7 +332,7 @@
   transition: background-color 0.15s;
 
   &:hover {
-    background-color: $color-slate-100;
+    background-color: var(--soft);
   }
 }
 
@@ -348,12 +345,12 @@
   align-items: center;
   justify-content: center;
   border-radius: 4px;
-  color: $color-slate-400;
+  color: var(--muted);
   transition: all 0.15s;
 
   &:hover:not(:disabled) {
-    background-color: $color-slate-100;
-    color: $color-red-500;
+    background-color: var(--soft);
+    color: var(--error);
   }
 
   &:disabled {
@@ -364,9 +361,9 @@
 
 .footer {
   flex-shrink: 0;
-  background-color: $color-slate-50;
+  background-color: var(--soft);
   padding: 12px 16px;
-  border-top: 1px solid $color-slate-100;
+  border-top: 1px solid var(--soft);
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -379,7 +376,7 @@
 }
 
 .footerBtn {
-  font-family: $font-family-ui;
+  font-family: $font-family;
   border: 1px solid transparent;
   border-radius: 6px;
   padding: 6px 10px;
@@ -394,31 +391,31 @@
 }
 
 .footerBtnMerge {
-  background-color: #f5f3ff;
-  border-color: #c7d2fe;
-  color: $color-indigo-600;
+  background-color: var(--soft);
+  border-color: var(--border);
+  color: var(--accent);
 
   &:hover {
-    background-color: #ede9fe;
-    border-color: #a5b4fc;
+    background-color: var(--soft);
+    border-color: var(--border);
   }
 }
 
 .footerBtnClose {
-  background-color: #fef2f2;
-  border-color: #fecaca;
-  color: $color-red-600;
+  background-color: var(--soft);
+  border-color: var(--soft);
+  color: var(--error);
 
   &:hover {
-    background-color: #fee2e2;
-    border-color: #fca5a5;
+    background-color: var(--soft);
+    border-color: var(--soft);
   }
 }
 
 .emptyState {
   padding: 24px 16px;
   text-align: center;
-  color: $color-slate-400;
+  color: var(--muted);
   font-size: 11px;
   font-style: italic;
 
@@ -447,11 +444,24 @@
 }
 
 .flagIconFilled {
-  color: $color-indigo-600;
-  fill: #818cf8;
+  color: var(--accent);
+  fill: var(--accent);
 }
 
 .flagIconEmpty {
-  color: #cbd5e1;
+  color: var(--muted);
   fill: none;
 }
+
+.header { padding: 12px 16px; }
+.title { font-size: 16px; }
+.groupRow { min-height: 36px; }
+.groupName { font-size: 13px; max-width: 210px; }
+.rowActionBtn { padding: 6px; }
+.footerBtn { font-size: 12px; min-height: 36px; border-radius: 8px; white-space: normal; }
+.footerBtnMerge { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+.footerBtnMerge:hover { background: var(--accent); filter: brightness(0.95); }
+.footerBtnClose { color: var(--error); border-color: var(--border); }
+.flagIconFilled { fill: var(--accent); }
+.flagIconEmpty { color: var(--muted); }
+.rowActionBtn.focusBtn:hover { color: var(--accent); }
