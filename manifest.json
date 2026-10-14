@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Daily Vocabulary Flashcard",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Practice topic-based vocabulary with translations, pronunciation, voice playback, and synced learning progress.",
   "minimum_chrome_version": "127",
   "permissions": [
