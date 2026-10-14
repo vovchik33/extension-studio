@@ -1,3 +1,4 @@
+import { AppError } from "./errors";
 import type { WindowBounds } from "../types";
 
 export interface DisplayWindowContext {
@@ -24,7 +25,10 @@ function windowBounds(win: chrome.windows.Window): WindowBounds | null {
   };
 }
 
-function intersectionArea(a: WindowBounds, b: chrome.system.display.Bounds): number {
+function intersectionArea(
+  a: WindowBounds,
+  b: chrome.system.display.Bounds,
+): number {
   const left = Math.max(a.left, b.left);
   const top = Math.max(a.top, b.top);
   const right = Math.min(a.left + a.width, b.left + b.width);
@@ -34,7 +38,7 @@ function intersectionArea(a: WindowBounds, b: chrome.system.display.Bounds): num
 
 export function findDisplayForWindow(
   win: chrome.windows.Window,
-  displays: chrome.system.display.DisplayUnitInfo[]
+  displays: chrome.system.display.DisplayUnitInfo[],
 ): chrome.system.display.DisplayUnitInfo | undefined {
   const bounds = windowBounds(win);
   if (!bounds) {
@@ -71,7 +75,7 @@ export function findDisplayForWindow(
 }
 
 export function displayWorkArea(
-  display: chrome.system.display.DisplayUnitInfo
+  display: chrome.system.display.DisplayUnitInfo,
 ): WindowBounds {
   return {
     left: display.workArea.left,
@@ -83,7 +87,7 @@ export function displayWorkArea(
 
 function sortWindows(
   windows: chrome.windows.Window[],
-  activeWindowId: number | undefined
+  activeWindowId: number | undefined,
 ): chrome.windows.Window[] {
   return [...windows].sort((a, b) => {
     if (a.id === activeWindowId) return -1;
@@ -104,16 +108,16 @@ export async function getDisplayWindowContext(): Promise<DisplayWindowContext> {
   ]);
 
   if (activeWindow.id === undefined) {
-    throw new Error("No active browser window found.");
+    throw new AppError("noWindow");
   }
 
   const display = findDisplayForWindow(activeWindow, displays);
   if (!display) {
-    throw new Error("No display information is available.");
+    throw new AppError("noDisplay");
   }
 
   const displayWindows = windows.filter(
-    (win) => findDisplayForWindow(win, displays)?.id === display.id
+    (win) => findDisplayForWindow(win, displays)?.id === display.id,
   );
 
   return {

@@ -1,21 +1,91 @@
-$font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-$color-slate-50: #f8fafc;
-$color-slate-100: #f1f5f9;
-$color-slate-200: #e2e8f0;
-$color-slate-400: #94a3b8;
-$color-slate-500: #64748b;
-$color-slate-600: #475569;
-$color-slate-700: #334155;
-$color-slate-800: #1e293b;
-$color-slate-900: #0f172a;
-$color-indigo-50: #eef2ff;
-$color-indigo-100: #e0e7ff;
-$color-indigo-300: #a5b4fc;
-$color-indigo-600: #4f46e5;
-$color-indigo-700: #4338ca;
-$color-green-50: #f0fdf4;
-$color-green-700: #15803d;
-$color-amber-50: #fffbeb;
-$color-amber-700: #b45309;
-$color-red-50: #fef2f2;
-$color-red-700: #b91c1c;
+$font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+@mixin light {
+  color-scheme: light;
+  --background: #f5f4ef;
+  --surface: #fffef9;
+  --text: #263b33;
+  --muted: #607166;
+  --border: #dedfd5;
+  --accent: #315d47;
+  --accent-text: #fff;
+  --soft: #e9eee2;
+  --error: #a53732;
+}
+@mixin dark-grass {
+  color-scheme: dark;
+  --background: #171e1b;
+  --surface: #202b24;
+  --text: #e6eee3;
+  --muted: #a4b3a8;
+  --border: #39483d;
+  --accent: #b7d9ad;
+  --accent-text: #1a3022;
+  --soft: #2e3e32;
+  --error: #ffaaa1;
+}
+@mixin dark {
+  color-scheme: dark;
+  --background: #1c1c1e;
+  --surface: #28282b;
+  --text: #efeff1;
+  --muted: #b5b5bb;
+  --border: #45454b;
+  --accent: #d2d2d8;
+  --accent-text: #252528;
+  --soft: #36363b;
+  --error: #ffaaa1;
+}
+@mixin theme {
+  @include light;
+  @media (prefers-color-scheme: dark) {
+    &:not([data-theme]),
+    &[data-theme="system"] {
+      @include dark;
+    }
+  }
+  &[data-theme="light"] {
+    @include light;
+  }
+  &[data-theme="dark"] {
+    @include dark;
+  }
+  &[data-theme="dark-grass"] {
+    @include dark-grass;
+  }
+  &[data-theme="sage"] {
+    color-scheme: light;
+    --background: #eaf0e7;
+    --surface: #f7faf3;
+    --text: #283d2c;
+    --muted: #596b57;
+    --border: #cad6c3;
+    --accent: #3e663f;
+    --accent-text: #fff;
+    --soft: #dce8d5;
+    --error: #a53732;
+  }
+  &[data-theme="ocean"] {
+    color-scheme: light;
+    --background: #eaf2f6;
+    --surface: #f8fcff;
+    --text: #223e50;
+    --muted: #536c7c;
+    --border: #c8dae5;
+    --accent: #236784;
+    --accent-text: #fff;
+    --soft: #dcecf3;
+    --error: #a53732;
+  }
+  &[data-theme="lavender"] {
+    color-scheme: light;
+    --background: #f0edf7;
+    --surface: #fcfaff;
+    --text: #3f3453;
+    --muted: #70627e;
+    --border: #dad0e8;
+    --accent: #715093;
+    --accent-text: #fff;
+    --soft: #e8dff2;
+    --error: #a53732;
+  }
+}

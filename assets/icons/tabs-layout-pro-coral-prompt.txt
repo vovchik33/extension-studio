@@ -1,0 +1,8 @@
+Generated with the built-in image_gen tool.
+Style reference: Daily Vocabulary Flashcard public/icon128.png.
+
+Use case: logo-brand. Create one polished Chrome extension icon for Tabs Layout Pro, square composition. The attached Daily Vocabulary icon is a STYLE REFERENCE only: match its flat friendly rounded-card shapes, slightly offset backing card, bold warm cream outlines, calm muted colors, generous silhouette and minimal detail. Replace all letterforms with a window-layout symbol. No letters, no words, no browser toolbar dots, no gradient, no 3D, no shadows, no surrounding board or captions. Main rounded square occupies about 78% of the canvas, offset backing card about 8% to upper left, transparent canvas outside icon. Thick simple shapes legible at 16px.
+
+Soft peach backing card (#E9B39F), muted terracotta rose front card (#AE665B), warm cream outlines (#FFF7E8). Inside the front card, show a single small rounded window outline with four clean right-angle positioning corner marks outside that inner window. Clear simple window-arrangement symbol, maintain boldness and spare composition.
+
+Production exports: original RGBA image resized directly with Lanczos sampling to 16×16, 48×48, and 128×128 PNGs, preserving transparency.

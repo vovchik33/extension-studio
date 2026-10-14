@@ -1,3 +1,4 @@
+import { AppError } from "./errors";
 import { createDefaultLayoutSettings } from "../data/defaultLayouts";
 import type {
   LayoutMargins,
@@ -34,42 +35,42 @@ function readNumber(value: unknown, fallback: number): number {
 
 export function normalizeMargins(
   value: unknown,
-  fallback: LayoutMargins = createDefaultLayoutSettings().margins
+  fallback: LayoutMargins = createDefaultLayoutSettings().margins,
 ): LayoutMargins {
   const margins = isRecord(value) ? value : {};
   return {
     top: clampInteger(
       readNumber(margins.top, fallback.top),
       GRID_LIMITS.margin.min,
-      GRID_LIMITS.margin.max
+      GRID_LIMITS.margin.max,
     ),
     right: clampInteger(
       readNumber(margins.right, fallback.right),
       GRID_LIMITS.margin.min,
-      GRID_LIMITS.margin.max
+      GRID_LIMITS.margin.max,
     ),
     bottom: clampInteger(
       readNumber(margins.bottom, fallback.bottom),
       GRID_LIMITS.margin.min,
-      GRID_LIMITS.margin.max
+      GRID_LIMITS.margin.max,
     ),
     left: clampInteger(
       readNumber(margins.left, fallback.left),
       GRID_LIMITS.margin.min,
-      GRID_LIMITS.margin.max
+      GRID_LIMITS.margin.max,
     ),
   };
 }
 
 function parsePosition(value: unknown, label: string): NormalizedPosition {
   if (!isRecord(value)) {
-    throw new Error(`${label} must be an object.`);
+    throw new AppError("invalidObject", { label });
   }
 
   const keys = ["top", "left", "width", "height"] as const;
   for (const key of keys) {
     if (typeof value[key] !== "number" || !Number.isFinite(value[key])) {
-      throw new Error(`${label}.${key} must be a finite number.`);
+      throw new AppError("finiteNumber", { label: `${label}.${key}` });
     }
   }
 
@@ -80,22 +81,25 @@ function parsePosition(value: unknown, label: string): NormalizedPosition {
     height: value.height as number,
   };
   if (position.top < 0 || position.left < 0) {
-    throw new Error(`${label}.top and ${label}.left must be at least 0.`);
+    throw new AppError("positionStart", { label });
   }
   if (position.width <= 0 || position.height <= 0) {
-    throw new Error(`${label}.width and ${label}.height must be greater than 0.`);
+    throw new AppError("positionSize", { label });
   }
   if (
     position.left + position.width > 1 + POSITION_EPSILON ||
     position.top + position.height > 1 + POSITION_EPSILON
   ) {
-    throw new Error(`${label} must remain inside the normalized 0–1 area.`);
+    throw new AppError("positionArea", { label });
   }
 
   return position;
 }
 
-function positionsOverlap(a: NormalizedPosition, b: NormalizedPosition): boolean {
+function positionsOverlap(
+  a: NormalizedPosition,
+  b: NormalizedPosition,
+): boolean {
   return (
     a.left < b.left + b.width - POSITION_EPSILON &&
     a.left + a.width > b.left + POSITION_EPSILON &&
@@ -110,7 +114,7 @@ export function layoutHasOverlaps(layout: WindowLayout): boolean {
       if (
         positionsOverlap(
           layout.windows[first].position,
-          layout.windows[second].position
+          layout.windows[second].position,
         )
       ) {
         return true;
@@ -124,7 +128,7 @@ function rangesOverlap(
   firstStart: number,
   firstEnd: number,
   secondStart: number,
-  secondEnd: number
+  secondEnd: number,
 ): boolean {
   return (
     firstStart < secondEnd - POSITION_EPSILON &&
@@ -135,7 +139,7 @@ function rangesOverlap(
 function hasSharedEdge(
   positions: NormalizedPosition[],
   index: number,
-  edge: "top" | "right" | "bottom" | "left"
+  edge: "top" | "right" | "bottom" | "left",
 ): boolean {
   const position = positions[index];
   return positions.some((candidate, candidateIndex) => {
@@ -145,16 +149,14 @@ function hasSharedEdge(
       const boundary =
         edge === "left" ? position.left : position.left + position.width;
       const candidateBoundary =
-        edge === "left"
-          ? candidate.left + candidate.width
-          : candidate.left;
+        edge === "left" ? candidate.left + candidate.width : candidate.left;
       return (
         Math.abs(boundary - candidateBoundary) <= POSITION_EPSILON &&
         rangesOverlap(
           position.top,
           position.top + position.height,
           candidate.top,
-          candidate.top + candidate.height
+          candidate.top + candidate.height,
         )
       );
     }
@@ -169,7 +171,7 @@ function hasSharedEdge(
         position.left,
         position.left + position.width,
         candidate.left,
-        candidate.left + candidate.width
+        candidate.left + candidate.width,
       )
     );
   });
@@ -177,32 +179,33 @@ function hasSharedEdge(
 
 export function parseLayoutCollection(value: unknown): WindowLayout[] {
   if (!Array.isArray(value)) {
-    throw new Error("Layout configuration must be a JSON array.");
+    throw new AppError("layoutArray");
   }
   if (
     value.length < GRID_LIMITS.layouts.min ||
     value.length > GRID_LIMITS.layouts.max
   ) {
-    throw new Error(
-      `Layout configuration must contain ${GRID_LIMITS.layouts.min}–${GRID_LIMITS.layouts.max} layouts.`
-    );
+    throw new AppError("layoutCount", {
+      min: GRID_LIMITS.layouts.min,
+      max: GRID_LIMITS.layouts.max,
+    });
   }
 
   const ids = new Set<string>();
   let totalWindows = 0;
   return value.map((candidate, layoutIndex) => {
-    const label = `Layout ${layoutIndex + 1}`;
+    const label = `layouts[${layoutIndex}]`;
     if (!isRecord(candidate)) {
-      throw new Error(`${label} must be an object.`);
+      throw new AppError("invalidObject", { label });
     }
     if (
       typeof candidate.id !== "string" ||
       !/^[a-z0-9][a-z0-9._-]{0,63}$/i.test(candidate.id)
     ) {
-      throw new Error(`${label}.id must be a valid identifier of 1–64 characters.`);
+      throw new AppError("layoutId", { label });
     }
     if (ids.has(candidate.id)) {
-      throw new Error(`Duplicate layout id: ${candidate.id}`);
+      throw new AppError("duplicateId", { id: candidate.id });
     }
     ids.add(candidate.id);
 
@@ -211,26 +214,28 @@ export function parseLayoutCollection(value: unknown): WindowLayout[] {
       candidate.windows.length < GRID_LIMITS.windowsPerLayout.min ||
       candidate.windows.length > GRID_LIMITS.windowsPerLayout.max
     ) {
-      throw new Error(
-        `${label}.windows must contain ${GRID_LIMITS.windowsPerLayout.min}–${GRID_LIMITS.windowsPerLayout.max} entries.`
-      );
+      throw new AppError("windowCount", {
+        label,
+        min: GRID_LIMITS.windowsPerLayout.min,
+        max: GRID_LIMITS.windowsPerLayout.max,
+      });
     }
 
     totalWindows += candidate.windows.length;
     if (totalWindows > GRID_LIMITS.totalWindows) {
-      throw new Error(
-        `Layout configuration may contain at most ${GRID_LIMITS.totalWindows} window entries.`
-      );
+      throw new AppError("totalWindows", { max: GRID_LIMITS.totalWindows });
     }
 
     const windows = candidate.windows.map((windowCandidate, windowIndex) => {
       if (!isRecord(windowCandidate)) {
-        throw new Error(`${label}.windows[${windowIndex}] must be an object.`);
+        throw new AppError("invalidObject", {
+          label: `${label}.windows[${windowIndex}]`,
+        });
       }
       return {
         position: parsePosition(
           windowCandidate.position,
-          `${label}.windows[${windowIndex}].position`
+          `${label}.windows[${windowIndex}].position`,
         ),
       };
     });
@@ -261,7 +266,7 @@ export function normalizeLayoutSettings(value: unknown): LayoutSettings {
   const normalizedGap = clampInteger(
     readNumber(value.gap, readNumber(legacyCustomLayout?.gap, defaults.gap)),
     GRID_LIMITS.gap.min,
-    GRID_LIMITS.gap.max
+    GRID_LIMITS.gap.max,
   );
   const applyGap =
     typeof value.applyGap === "boolean"
@@ -269,19 +274,17 @@ export function normalizeLayoutSettings(value: unknown): LayoutSettings {
       : legacyCustomLayout !== undefined
         ? true
         : defaults.applyGap;
-  const gap = applyGap ? normalizedGap : 0;
+  const gap = normalizedGap;
   const applyMargins =
     typeof value.applyMargins === "boolean"
       ? value.applyMargins
       : legacyCustomLayout !== undefined
         ? true
         : defaults.applyMargins;
-  const margins = applyMargins
-    ? normalizeMargins(
-        value.margins ?? legacyCustomLayout?.margins,
-        defaults.margins
-      )
-    : { top: 0, right: 0, bottom: 0, left: 0 };
+  const margins = normalizeMargins(
+    value.margins ?? legacyCustomLayout?.margins,
+    defaults.margins,
+  );
   const selectedLayoutId =
     typeof value.selectedLayoutId === "string" &&
     layouts.some((layout) => layout.id === value.selectedLayoutId)
@@ -305,13 +308,14 @@ function roundNormalized(value: number): number {
 export function captureLayoutWindows(
   workArea: WindowBounds,
   windowBounds: WindowBounds[],
-  margins: LayoutMargins
+  margins: LayoutMargins,
 ): WindowLayout["windows"] {
   const safeMargins = normalizeMargins(margins);
   const availableWidth = workArea.width - safeMargins.left - safeMargins.right;
-  const availableHeight = workArea.height - safeMargins.top - safeMargins.bottom;
+  const availableHeight =
+    workArea.height - safeMargins.top - safeMargins.bottom;
   if (availableWidth <= 0 || availableHeight <= 0) {
-    throw new Error("The configured margins do not fit inside the active display.");
+    throw new AppError("margins");
   }
 
   const originLeft = workArea.left + safeMargins.left;
@@ -325,16 +329,18 @@ export function captureLayoutWindows(
     const right = Math.min(areaRight, bounds.left + bounds.width);
     const bottom = Math.min(areaBottom, bounds.top + bounds.height);
     if (right <= left || bottom <= top) {
-      throw new Error(
-        `Window ${index + 1} is outside the configured layout area.`
-      );
+      throw new AppError("outsideArea", { index: index + 1 });
     }
 
     const normalizedTop = roundNormalized((top - originTop) / availableHeight);
-    const normalizedLeft = roundNormalized((left - originLeft) / availableWidth);
-    const normalizedRight = roundNormalized((right - originLeft) / availableWidth);
+    const normalizedLeft = roundNormalized(
+      (left - originLeft) / availableWidth,
+    );
+    const normalizedRight = roundNormalized(
+      (right - originLeft) / availableWidth,
+    );
     const normalizedBottom = roundNormalized(
-      (bottom - originTop) / availableHeight
+      (bottom - originTop) / availableHeight,
     );
     return {
       position: {
@@ -351,16 +357,15 @@ export function calculateLayoutSlots(
   workArea: WindowBounds,
   layout: WindowLayout,
   gap: number,
-  margins: LayoutMargins
+  margins: LayoutMargins,
 ): WindowBounds[] {
   const safeGap = clampInteger(gap, GRID_LIMITS.gap.min, GRID_LIMITS.gap.max);
   const safeMargins = normalizeMargins(margins);
   const availableWidth = workArea.width - safeMargins.left - safeMargins.right;
-  const availableHeight = workArea.height - safeMargins.top - safeMargins.bottom;
+  const availableHeight =
+    workArea.height - safeMargins.top - safeMargins.bottom;
   if (availableWidth <= 0 || availableHeight <= 0) {
-    throw new Error(
-      "The configured margins do not fit inside the active display."
-    );
+    throw new AppError("margins");
   }
 
   const originLeft = workArea.left + safeMargins.left;
@@ -375,11 +380,14 @@ export function calculateLayoutSlots(
     const rawLeft = originLeft + Math.round(position.left * availableWidth);
     const rawTop = originTop + Math.round(position.top * availableHeight);
     const rawRight = originLeft + Math.round(normalizedRight * availableWidth);
-    const rawBottom = originTop + Math.round(normalizedBottom * availableHeight);
+    const rawBottom =
+      originTop + Math.round(normalizedBottom * availableHeight);
     const leftInset = hasSharedEdge(positions, index, "left") ? beforeGap : 0;
     const topInset = hasSharedEdge(positions, index, "top") ? beforeGap : 0;
     const rightInset = hasSharedEdge(positions, index, "right") ? afterGap : 0;
-    const bottomInset = hasSharedEdge(positions, index, "bottom") ? afterGap : 0;
+    const bottomInset = hasSharedEdge(positions, index, "bottom")
+      ? afterGap
+      : 0;
     const bounds = {
       left: rawLeft + leftInset,
       top: rawTop + topInset,
@@ -388,9 +396,7 @@ export function calculateLayoutSlots(
     };
 
     if (bounds.width < MIN_WINDOW_WIDTH || bounds.height < MIN_WINDOW_HEIGHT) {
-      throw new Error(
-        `${layout.id} window ${index + 1} is too small for the active display, gap, and margins.`
-      );
+      throw new AppError("smallSlot", { id: layout.id, index: index + 1 });
     }
     return bounds;
   });

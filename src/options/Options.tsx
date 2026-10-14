@@ -8,6 +8,8 @@ import {
 } from "react";
 import { createDefaultLayoutSettings } from "../data/defaultLayouts";
 import { useStorageSync } from "../hooks/useStorageSync";
+import { useUi } from "../hooks/useUi";
+import { languageLabels, themes } from "../config";
 import type { LayoutMargins, LayoutSettings } from "../types";
 import {
   GRID_LIMITS,
@@ -15,343 +17,437 @@ import {
   normalizeLayoutSettings,
   parseLayoutCollection,
 } from "../utils/gridLayout";
-import { getStorageData, setStorageData } from "../utils/storage";
+import { getStorageData } from "../utils/storage";
+import {
+  LAYOUT_SETTINGS_KEY,
+  fieldValue,
+  overlaySettings,
+  type SettingsField,
+} from "../utils/settings";
+import { request } from "../utils/messages";
+import { AppError } from "../utils/errors";
 import styles from "./Options.module.scss";
-
-const LAYOUT_SETTINGS_KEY = "layoutSettings";
 const STORAGE_KEYS = [LAYOUT_SETTINGS_KEY];
-
-interface ArrangeResponse {
-  success: boolean;
-  error?: string;
-}
-
-function cloneDefaultSettings(): LayoutSettings {
-  return createDefaultLayoutSettings();
-}
-
 export function Options() {
-  const [settings, setSettings] = useState<LayoutSettings>(cloneDefaultSettings);
-  const [status, setStatus] = useState("Settings are synchronized through Chrome.");
-  const isDirtyRef = useRef(false);
+  const {
+    preferences,
+    ready,
+    savePreferences,
+    t,
+    status,
+    setStatus,
+    fail,
+    failAfterSave,
+  } = useUi("options");
+  const [settings, setSettings] = useState(createDefaultLayoutSettings);
+  const base = useRef(createDefaultLayoutSettings());
+  const dirty = useRef(new Set<SettingsField>());
+  const restoring = useRef(false);
+  const loadSequence = useRef(0);
+  const [loaded, setLoaded] = useState(false);
+  const [conflict, setConflict] = useState(false);
+  const [busy, setBusy] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
-
   const loadSettings = useCallback(async () => {
-    if (isDirtyRef.current) return;
-
+    if (restoring.current) return false;
+    const sequence = ++loadSequence.current;
     try {
-      const saved = await getStorageData<unknown>(
-        LAYOUT_SETTINGS_KEY,
-        createDefaultLayoutSettings()
+      const current = normalizeLayoutSettings(
+        await getStorageData<unknown>(
+          LAYOUT_SETTINGS_KEY,
+          createDefaultLayoutSettings(),
+        ),
       );
-      setSettings(normalizeLayoutSettings(saved));
+      if (restoring.current || sequence !== loadSequence.current) return false;
+      const changed = [...dirty.current].some(
+        (field) =>
+          JSON.stringify(fieldValue(current, field)) !==
+          JSON.stringify(fieldValue(base.current, field)),
+      );
+      if (changed) setConflict(true);
+      setSettings((draft) =>
+        overlaySettings(current, draft, [...dirty.current]),
+      );
+      // Refresh untouched comparison values while retaining the baseline of dirty fields.
+      base.current = overlaySettings(current, base.current, [...dirty.current]);
+      setLoaded(true);
+      return true;
     } catch (error) {
-      setStatus(error instanceof Error ? error.message : "Could not load settings.");
+      fail(error);
+      return false;
     }
-  }, []);
-
+  }, [fail]);
   useEffect(() => {
     void loadSettings();
   }, [loadSettings]);
   useStorageSync(STORAGE_KEYS, loadSettings);
-
+  function mark(...fields: SettingsField[]) {
+    fields.forEach((field) => dirty.current.add(field));
+    setStatus("status.unsaved");
+  }
   const updateApplyGap = (applyGap: boolean) => {
-    isDirtyRef.current = true;
-    setSettings((current) => ({
-      ...current,
-      applyGap,
-      gap: applyGap ? current.gap : 0,
-    }));
-    setStatus("Unsaved changes.");
+    mark("applyGap");
+    setSettings((current) => ({ ...current, applyGap }));
   };
-
   const updateGap = (gap: number) => {
-    isDirtyRef.current = true;
-    setSettings((current) => ({
-      ...current,
-      gap,
-    }));
-    setStatus("Unsaved changes.");
+    mark("gap");
+    setSettings((current) => ({ ...current, gap }));
   };
-
-  const updateMargin = (edge: keyof LayoutMargins, value: number) => {
-    isDirtyRef.current = true;
-    setSettings((current) => ({
-      ...current,
-      margins: {
-        ...current.margins,
-        [edge]: value,
-      },
-    }));
-    setStatus("Unsaved changes.");
-  };
-
   const updateApplyMargins = (applyMargins: boolean) => {
-    isDirtyRef.current = true;
+    mark("applyMargins");
+    setSettings((current) => ({ ...current, applyMargins }));
+  };
+  const updateMargin = (edge: keyof LayoutMargins, value: number) => {
+    mark(`margins.${edge}`);
     setSettings((current) => ({
       ...current,
-      applyMargins,
-      margins: applyMargins
-        ? current.margins
-        : { top: 0, right: 0, bottom: 0, left: 0 },
+      margins: { ...current.margins, [edge]: value },
     }));
-    setStatus("Unsaved changes.");
   };
-
-  const saveSettings = async (event: FormEvent) => {
+  async function applySettings(event: FormEvent) {
     event.preventDefault();
-    const normalized = normalizeLayoutSettings(settings);
+    if (busy || !loaded) return;
+    restoring.current = true;
+    ++loadSequence.current;
+    setBusy(true);
     try {
-      await setStorageData(LAYOUT_SETTINGS_KEY, normalized);
+      const result = await request({
+        action: "apply-settings",
+        base: base.current,
+        draft: settings,
+        fields: [...dirty.current],
+      });
+      dirty.current.clear();
+      base.current = result.settings;
+      setSettings(result.settings);
+      setConflict(false);
+      if (result.error) failAfterSave(result.error);
+      else
+        setStatus(
+          result.arrangement
+            ? "status.settingsApplied"
+            : "status.savedNoLayouts",
+        );
     } catch (error) {
-      setStatus(error instanceof Error ? error.message : "Could not save settings.");
-      return;
+      if (error instanceof AppError && error.code === "conflict") {
+        try {
+          const current = normalizeLayoutSettings(
+            await getStorageData<unknown>(
+              LAYOUT_SETTINGS_KEY,
+              createDefaultLayoutSettings(),
+            ),
+          );
+          setSettings((draft) =>
+            overlaySettings(current, draft, [...dirty.current]),
+          );
+          base.current = current;
+          setConflict(false);
+          setStatus("status.conflictReview");
+        } catch (refreshError) {
+          setConflict(true);
+          fail(refreshError);
+        }
+      } else fail(error);
+    } finally {
+      restoring.current = false;
+      setBusy(false);
+      void loadSettings();
     }
-
-    isDirtyRef.current = false;
-    setSettings(normalized);
-    if (normalized.selectedLayoutId === "") {
-      setStatus("Settings saved.");
-      return;
-    }
-
+  }
+  function resetSpacing() {
+    if (busy || !loaded) return;
+    const defaults = createDefaultLayoutSettings();
+    mark(
+      "applyGap",
+      "gap",
+      "applyMargins",
+      "margins.top",
+      "margins.right",
+      "margins.bottom",
+      "margins.left",
+    );
+    setSettings((current) => ({
+      ...current,
+      gap: defaults.gap,
+      margins: defaults.margins,
+      applyGap: false,
+      applyMargins: false,
+    }));
+    setStatus("status.spacingReset");
+  }
+  async function restoreDefaultLayouts() {
+    if (busy || !loaded) return;
+    restoring.current = true;
+    ++loadSequence.current;
+    setBusy(true);
     try {
-      const response = (await chrome.runtime.sendMessage({
-        action: "arrange-windows",
-        layoutId: normalized.selectedLayoutId,
-        preserveWindowSlots: true,
-        settings: normalized,
-      })) as ArrangeResponse;
+      const saved = await request({ action: "restore-layouts" });
+      dirty.current.delete("layouts");
+      dirty.current.delete("selectedLayoutId");
+      const remaining = [...dirty.current];
+      const hasConflict = remaining.some(
+        (field) =>
+          JSON.stringify(fieldValue(saved, field)) !==
+          JSON.stringify(fieldValue(base.current, field)),
+      );
+      setSettings(overlaySettings(saved, settings, remaining));
+      base.current = overlaySettings(saved, base.current, remaining);
+      setConflict(hasConflict);
       setStatus(
-        response.success
-          ? "Settings saved and layout applied."
-          : `Settings saved, but layout could not be applied: ${
-              response.error ?? "Unknown error."
-            }`
+        remaining.length ? "status.restoredWithDraft" : "status.restored",
       );
     } catch (error) {
-      setStatus(
-        `Settings saved, but layout could not be applied: ${
-          error instanceof Error ? error.message : "Unknown error."
-        }`
-      );
+      fail(error);
+    } finally {
+      restoring.current = false;
+      setBusy(false);
+      void loadSettings();
     }
-  };
-
-  const restoreDefaultLayouts = async () => {
-    const defaults = cloneDefaultSettings();
-    const restored = {
-      ...settings,
-      selectedLayoutId: defaults.selectedLayoutId,
-      layouts: defaults.layouts,
-    };
-    try {
-      await setStorageData(LAYOUT_SETTINGS_KEY, restored);
-      isDirtyRef.current = false;
-      setSettings(restored);
-      setStatus("Default layouts restored.");
-    } catch (error) {
-      setStatus(
-        error instanceof Error
-          ? error.message
-          : "Could not restore default layouts."
-      );
-    }
-  };
-
+  }
   const exportLayouts = () => {
-    const blob = new Blob([`${JSON.stringify(settings.layouts, null, 2)}\n`], {
-      type: "application/json",
-    });
-    const url = URL.createObjectURL(blob);
+    const url = URL.createObjectURL(
+      new Blob([`${JSON.stringify(settings.layouts, null, 2)}\n`], {
+        type: "application/json",
+      }),
+    );
     const link = document.createElement("a");
     link.href = url;
     link.download = "tabs-layout-pro-layouts.json";
     link.click();
-    URL.revokeObjectURL(url);
-    setStatus(`Exported ${settings.layouts.length} layouts.`);
+    setTimeout(() => URL.revokeObjectURL(url), 0);
+    setStatus("status.exported", { count: settings.layouts.length });
   };
-
-  const importLayouts = async (event: ChangeEvent<HTMLInputElement>) => {
+  async function importLayouts(event: ChangeEvent<HTMLInputElement>) {
     const file = event.target.files?.[0];
     event.target.value = "";
     if (!file) return;
-
     try {
-      const layouts = parseLayoutCollection(JSON.parse(await file.text()));
-      const overlappingLayoutCount = layouts.filter(layoutHasOverlaps).length;
-      isDirtyRef.current = true;
+      let value: unknown;
+      try {
+        value = JSON.parse(await file.text());
+      } catch (error) {
+        if (error instanceof SyntaxError) throw new AppError("invalidJson");
+        throw error;
+      }
+      const layouts = parseLayoutCollection(value);
+      const overlaps = layouts.filter(layoutHasOverlaps).length;
+      mark("layouts", "selectedLayoutId");
       setSettings((current) => ({
         ...current,
         layouts,
         selectedLayoutId: layouts.some(
-          (layout) => layout.id === current.selectedLayoutId
+          (layout) => layout.id === current.selectedLayoutId,
         )
           ? current.selectedLayoutId
           : (layouts[0]?.id ?? ""),
       }));
-      setStatus(
-        `Imported ${layouts.length} layouts. ` +
-          (overlappingLayoutCount > 0
-            ? `Warning: ${overlappingLayoutCount} contain overlapping windows. `
-            : "") +
-          "Save to apply changes."
-      );
+      setStatus("status.imported", { count: layouts.length, overlaps });
     } catch (error) {
-      setStatus(
-        error instanceof Error ? `Import failed: ${error.message}` : "Import failed."
-      );
+      fail(error);
     }
-  };
-
+  }
   return (
     <main className={styles.page}>
       <header className={styles.pageHeader}>
         <div>
-          <h1>Settings</h1>
-          <p>Configure layouts and spacing used to arrange existing windows.</p>
+          <h1>{t("options.heading")}</h1>
+          <p>{t("options.subtitle")}</p>
         </div>
       </header>
 
-      <form className={styles.card} onSubmit={(event) => void saveSettings(event)}>
-        <section>
-          <h2>Default layout</h2>
+      <section className={styles.card}>
+        <h2>{t("options.appearance")}</h2>
+        <div className={styles.fieldGrid}>
           <label className={styles.field}>
-            <span>Layout used by the keyboard shortcut</span>
+            <span>{t("theme.select")}</span>
             <select
-              value={settings.selectedLayoutId}
-              onChange={(event) => {
-                isDirtyRef.current = true;
-                setSettings((current) => ({
-                  ...current,
-                  selectedLayoutId: event.target.value,
-                }));
-                setStatus("Unsaved changes.");
-              }}
+              disabled={!ready}
+              aria-label={t("theme.select")}
+              value={preferences.theme}
+              onChange={(event) =>
+                savePreferences({
+                  theme: event.target.value as typeof preferences.theme,
+                })
+              }
             >
-              {settings.layouts.length === 0 && (
-                <option value="">No layouts available</option>
-              )}
-              {settings.layouts.map((layout) => (
-                <option key={layout.id} value={layout.id}>
-                  {layout.id}
+              {themes.map((theme) => (
+                <option key={theme} value={theme}>
+                  {t(`theme.${theme}`)}
                 </option>
               ))}
             </select>
           </label>
-        </section>
-
-        <section>
-          <h2>Layout configuration</h2>
-          <p className={styles.help}>
-            Importing replaces all layouts. Changes take effect after you save settings.
-          </p>
-          <div className={styles.inlineActions}>
-            <button
-              type="button"
-              className={styles.secondaryButton}
-              onClick={exportLayouts}
+          <label className={styles.field}>
+            <span>{t("options.uiLanguage")}</span>
+            <select
+              disabled={!ready}
+              aria-label={t("options.uiLanguage")}
+              value={preferences.language}
+              onChange={(event) =>
+                savePreferences({
+                  language: event.target.value as typeof preferences.language,
+                })
+              }
             >
-              Export JSON
-            </button>
-            <button
-              type="button"
-              className={styles.secondaryButton}
-              onClick={() => fileInputRef.current?.click()}
-            >
-              Import JSON
-            </button>
-            <button
-              type="button"
-              className={styles.secondaryButton}
-              onClick={() => void restoreDefaultLayouts()}
-            >
-              Restore Defaults
-            </button>
-            <span className={styles.layoutCount}>
-              {settings.layouts.length} layout
-              {settings.layouts.length === 1 ? "" : "s"}
-            </span>
-            <input
-              ref={fileInputRef}
-              className={styles.fileInput}
-              type="file"
-              accept=".json,application/json"
-              onChange={(event) => void importLayouts(event)}
-            />
-          </div>
-        </section>
-
-        <section>
-          <h2>Spacing</h2>
-          <div className={styles.spacingHeader}>
-            <p className={styles.help}>
-              Gap and margins apply to every imported layout.
-            </p>
-            <label className={styles.toggleField}>
-              <input
-                type="checkbox"
-                checked={settings.applyGap}
-                onChange={(event) => updateApplyGap(event.target.checked)}
-              />
-              <span>Add gap</span>
-            </label>
-          </div>
-          <div className={styles.fieldGrid}>
-            <NumberField
-              label="Gap (px)"
-              value={settings.gap}
-              min={GRID_LIMITS.gap.min}
-              max={GRID_LIMITS.gap.max}
-              disabled={!settings.applyGap}
-              onChange={updateGap}
-            />
-          </div>
-        </section>
-
-        <section>
-          <h2>Screen margins</h2>
-          <div className={styles.spacingHeader}>
-            <p className={styles.help}>
-              Insets are measured from the active monitor's available work area.
-            </p>
-            <label className={styles.toggleField}>
-              <input
-                type="checkbox"
-                checked={settings.applyMargins}
-                onChange={(event) => updateApplyMargins(event.target.checked)}
-              />
-              <span>Add margins</span>
-            </label>
-          </div>
-          <div className={`${styles.fieldGrid} ${styles.marginGrid}`}>
-            {(["top", "right", "bottom", "left"] as const).map((edge) => (
-              <NumberField
-                key={edge}
-                label={`${edge[0].toUpperCase()}${edge.slice(1)} (px)`}
-                value={settings.margins[edge]}
-                min={GRID_LIMITS.margin.min}
-                max={GRID_LIMITS.margin.max}
-                disabled={!settings.applyMargins}
-                onChange={(value) => updateMargin(edge, value)}
-              />
-            ))}
-          </div>
-        </section>
-
-        <div className={styles.actions}>
-          <button type="submit" className={styles.primaryButton}>
-            Save Settings
-          </button>
-          <span className={styles.status}>{status}</span>
+              {Object.entries(languageLabels).map(([code, label]) => (
+                <option key={code} value={code}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </label>
         </div>
+      </section>
+      <form
+        className={styles.card}
+        onSubmit={(event) => void applySettings(event)}
+      >
+        <fieldset disabled={!loaded || busy} className={styles.formFields}>
+          <section>
+            <h2>{t("options.defaultLayout")}</h2>
+            <label className={styles.field}>
+              <span>{t("options.shortcutLayout")}</span>
+              <select
+                aria-label={t("options.shortcutLayout")}
+                value={settings.selectedLayoutId}
+                onChange={(event) => {
+                  mark("selectedLayoutId");
+                  setSettings((current) => ({
+                    ...current,
+                    selectedLayoutId: event.target.value,
+                  }));
+                  setStatus("status.unsaved");
+                }}
+              >
+                {settings.layouts.length === 0 && (
+                  <option value="">{t("layout.none")}</option>
+                )}
+                {settings.layouts.map((layout) => (
+                  <option key={layout.id} value={layout.id}>
+                    {layout.id}
+                  </option>
+                ))}
+              </select>
+            </label>
+          </section>
+
+          <section>
+            <h2>{t("spacing.heading")}</h2>
+            <div className={styles.spacingHeader}>
+              <p className={styles.help}>{t("spacing.hint")}</p>
+              <label className={styles.toggleField}>
+                <input
+                  type="checkbox"
+                  checked={settings.applyGap}
+                  onChange={(event) => updateApplyGap(event.target.checked)}
+                />
+                <span>{t("spacing.enableGap")}</span>
+              </label>
+            </div>
+            <div className={styles.fieldGrid}>
+              <NumberField
+                label={t("spacing.gap")}
+                value={settings.gap}
+                min={GRID_LIMITS.gap.min}
+                max={GRID_LIMITS.gap.max}
+                disabled={!settings.applyGap}
+                onChange={updateGap}
+              />
+            </div>
+          </section>
+
+          <section>
+            <h2>{t("spacing.margins")}</h2>
+            <div className={styles.spacingHeader}>
+              <p className={styles.help}>{t("spacing.marginHint")}</p>
+              <label className={styles.toggleField}>
+                <input
+                  type="checkbox"
+                  checked={settings.applyMargins}
+                  onChange={(event) => updateApplyMargins(event.target.checked)}
+                />
+                <span>{t("spacing.enableMargins")}</span>
+              </label>
+            </div>
+            <div className={`${styles.fieldGrid} ${styles.marginGrid}`}>
+              {(["top", "right", "bottom", "left"] as const).map((edge) => (
+                <NumberField
+                  key={edge}
+                  label={t(`margin.${edge}`)}
+                  value={settings.margins[edge]}
+                  min={GRID_LIMITS.margin.min}
+                  max={GRID_LIMITS.margin.max}
+                  disabled={!settings.applyMargins}
+                  onChange={(value) => updateMargin(edge, value)}
+                />
+              ))}
+            </div>
+          </section>
+
+          <div className={styles.actions}>
+            <div className={styles.actionButtons}>
+              <button type="submit" className={styles.primaryButton}>
+                {t("action.apply")}
+              </button>
+              <button
+                type="button"
+                className={styles.secondaryButton}
+                onClick={resetSpacing}
+              >
+                {t("action.reset")}
+              </button>
+            </div>
+            <span className={styles.status} role="status">
+              {conflict ? t("error.conflict") : status}
+            </span>
+          </div>
+        </fieldset>
+
+        <fieldset
+          disabled={!loaded || busy}
+          className={styles.layoutConfiguration}
+        >
+          <section>
+            <h2>{t("options.layouts")}</h2>
+            <p className={styles.help}>{t("layout.importHint")}</p>
+            <div className={styles.inlineActions}>
+              <button
+                type="button"
+                className={styles.secondaryButton}
+                onClick={() => void restoreDefaultLayouts()}
+              >
+                {t("layout.restore")}
+              </button>
+              <button
+                type="button"
+                className={styles.secondaryButton}
+                onClick={exportLayouts}
+              >
+                {t("layout.export")}
+              </button>
+              <button
+                type="button"
+                className={styles.secondaryButton}
+                onClick={() => fileInputRef.current?.click()}
+              >
+                {t("layout.import")}
+              </button>
+              <span className={styles.layoutCount}>
+                {t("layout.count", { count: settings.layouts.length })}
+              </span>
+              <input
+                ref={fileInputRef}
+                className={styles.fileInput}
+                type="file"
+                accept=".json,application/json"
+                onChange={(event) => void importLayouts(event)}
+              />
+            </div>
+          </section>
+        </fieldset>
       </form>
 
-      <aside className={styles.note}>
-        Tabs Layout Pro never creates windows. If the selected layout has fewer slots
-        than eligible windows, extra windows reuse positions starting from the first
-        slot.
-      </aside>
+      <aside className={styles.note}>{t("options.windowHint")}</aside>
     </main>
   );
 }

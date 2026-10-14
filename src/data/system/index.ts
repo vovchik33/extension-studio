@@ -1,0 +1,19 @@
+import en from "./en.json";
+import uk from "./uk.json";
+import bg from "./bg.json";
+import es from "./es.json";
+export const dictionaries: Record<string, Record<string, string>> = {
+  en,
+  uk,
+  bg,
+  es,
+};
+export function translate(language: string) {
+  return (key: string, values: Record<string, string | number> = {}) => {
+    const text =
+      dictionaries[language]?.[key] ?? en[key as keyof typeof en] ?? key;
+    return text.replace(/\{(\w+)\}/g, (placeholder, name: string) =>
+      values[name] === undefined ? placeholder : String(values[name]),
+    );
+  };
+}

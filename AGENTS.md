@@ -3,7 +3,7 @@
 ## Stack
 - Chrome Manifest V3, React, strict TypeScript, Vite/CRXJS, and SCSS modules.
 - Load and test generated `dist/`; never edit or commit it.
-- Run `npm run lint` and `npm run build` after implementation changes.
+- Run `npm run lint`, `npm test`, and `npm run build` after implementation changes.
 
 ## Architecture
 - `background.ts`: install/update lifecycle, command, and async arrangement messages.
@@ -34,3 +34,9 @@
 - Release scripts create commits, tags, and ZIP files and require explicit user approval.
 - Never run `package:tag:remove` without explicit approval; it uses `git reset --hard`.
 - Use repository commit style: `Fix:`, `Improvement:`, or `Chore:` plus an imperative summary.
+
+## Shared UI conventions
+- Follow `DEVELOPMENT.md` in this repository and its counterpart in Daily Vocabulary Flashcard.
+- Keep semantic tokens and theme palette aligned; translate UI strings, titles, errors, and accessible labels in all four dictionaries.
+- Reuse `useUi` for independent UI preferences; use typed worker requests for layout mutations. Do not write `layoutSettings` from UI components.
+- Apply saves edited settings and arranges windows in one worker operation. Reset prepares default spacing/margins with both toggles off; Apply commits the reset. Preserve disabled spacing values and merge dirty fields with conflict detection.

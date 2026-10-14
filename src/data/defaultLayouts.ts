@@ -20,3 +20,22 @@ export const DEFAULT_LAYOUT_SETTINGS: LayoutSettings = {
 export function createDefaultLayoutSettings(): LayoutSettings {
   return structuredClone(DEFAULT_LAYOUT_SETTINGS);
 }
+
+// Only the untouched original collection is upgraded. Once migrated, deletions stay deleted.
+const LEGACY_LAYOUT_IDS = [
+  "two-columns",
+  "two-rows",
+  "three-columns",
+  "quadrants",
+];
+export const LEGACY_DEFAULT_LAYOUTS = LEGACY_LAYOUT_IDS.map(
+  (id) => DEFAULT_LAYOUTS.find((layout) => layout.id === id)!,
+);
+export function upgradeLegacyDefaultLayouts(
+  settings: LayoutSettings,
+): LayoutSettings {
+  return JSON.stringify(settings.layouts) ===
+    JSON.stringify(LEGACY_DEFAULT_LAYOUTS)
+    ? { ...settings, layouts: structuredClone(DEFAULT_LAYOUTS) }
+    : settings;
+}

@@ -4,7 +4,7 @@ Arrange existing Chrome windows into clean grid layouts on the monitor containin
 
 ## Features
 
-- Built-in Two Columns, Two Rows, Three Columns, and Quadrants layouts
+- Nine built-in layouts: Full Screen, Two Columns, Two Rows, Three Columns, Wide Left, Wide Right, Main Left + Two Right, Main Right + Two Left, and Quadrants
 - Choose the current window's position, or move only it with Shift+click
 - Capture current window positions as additional custom layouts
 - Remove any layout from the popup
@@ -25,6 +25,7 @@ Arrange existing Chrome windows into clean grid layouts on the monitor containin
 ```bash
 npm install
 npm run lint
+npm test
 npm run build
 ```
 
@@ -131,9 +132,9 @@ Layouts are JSON arrays. Every window position uses normalized coordinates from 
 ]
 ```
 
-Positions are relative to the display work area after screen margins. Configured gaps are split across shared slot edges. Layout IDs must be unique and rectangles must remain inside the normalized area. Overlapping windows are allowed and reported as a warning. Import and export are available from Settings; importing replaces the complete layout collection after Save Settings.
+Positions are relative to the display work area after screen margins. Configured gaps are split across shared slot edges. Layout IDs must be unique and rectangles must remain inside the normalized area. Overlapping windows are allowed and reported as a warning. Import and export are available from Settings; importing replaces the complete layout collection after Apply.
 
-Saving settings immediately reapplies the selected layout, including updated gap and margin options. Disabling Add gap sets the gap to `0`; disabling Add margins sets all four margins to `0`.
+Apply saves edited settings and rearranges windows in one queued worker operation. Reset sets gaps and all margins to their default values and turns both toggles off; click Apply to persist and arrange using the reset values. Disabling Add gap or Add margins retains the configured values and applies zero spacing until enabled again.
 
 Before applying bounds, maximized, minimized, or fullscreen windows are changed to `"normal"`. Chrome requires moved/resized windows to remain sufficiently visible; keep positions, margins, and gaps reasonable.
 
@@ -174,6 +175,7 @@ The extension does not read page URLs or content and does not create, close, or 
 ```bash
 npm run dev
 npm run lint
+npm test
 npm run build
 npm run clean
 ```
@@ -248,3 +250,11 @@ Chrome requires every update's manifest version to be greater than the published
 ## AI agents
 
 Read `AGENTS.md` before editing. Cursor, Copilot, Claude, and Gemini adapter files point to the same canonical instructions. `REQUEST.md` contains a reusable prompt for creating another extension from this boilerplate.
+
+## Shared UI and development
+
+See [DEVELOPMENT.md](DEVELOPMENT.md) for the common styling, themes, localization, state, testing, and release conventions used by both Chrome extensions. UI language is selectable independently and defaults to English; available languages are English, Ukrainian, Bulgarian, and Spanish. Theme defaults to System.
+
+Theme and language live in the separate `uiPreferences` Chrome sync key and are excluded from layout JSON exports. The options page has one **Apply** button that saves changes and arranges windows. **Reset** resets only spacing and margins in the draft, with both toggles off; Apply commits these values. Imports remain drafts until Apply. Restore Default Layouts immediately saves all nine built-in layouts and refreshes open popup windows; other unsaved spacing edits remain drafts. Popup restore/removal/capture actions persist immediately through the worker queue. Disabling spacing preserves its saved values. On a conflicting edit, Apply leaves storage and windows unchanged, refreshes the comparison baseline while retaining your draft, and asks you to review and click Apply again. Values erased by an older version cannot be recovered automatically.
+
+The default picker shows nine layouts in a 3×3 grid. An unchanged original four-layout collection upgrades automatically on the next worker start, preserving the selected layout and spacing preferences. Customized or reduced collections remain unchanged; use Restore Default Layouts to adopt the nine built-ins. A local migration marker prevents intentional later deletions from being restored automatically.

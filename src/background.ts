@@ -1,4 +1,15 @@
-import { createDefaultLayoutSettings } from "./data/defaultLayouts";
+import {
+  createQueue,
+  mergeSettings,
+  LAYOUT_SETTINGS_KEY,
+} from "./utils/settings";
+import type { Request, Response } from "./utils/messages";
+import { errorInfo } from "./utils/errors";
+import { AppError } from "./utils/errors";
+import {
+  createDefaultLayoutSettings,
+  upgradeLegacyDefaultLayouts,
+} from "./data/defaultLayouts";
 import type {
   ExtensionUpdateNotice,
   WindowBounds,
@@ -21,63 +32,59 @@ import {
 } from "./utils/displayBounds";
 import { getStorageData, setStorageData } from "./utils/storage";
 
-const LAYOUT_SETTINGS_KEY = "layoutSettings";
-let arrangementQueue: Promise<void> = Promise.resolve();
-
-function applyLayout(
-  layoutId?: string,
-  preserveWindowSlots = false,
-  settingsOverride?: unknown
-) {
-  const operation = arrangementQueue.then(async () => {
-    const settings = normalizeLayoutSettings(
-      settingsOverride ??
-        (await getStorageData<unknown>(
-          LAYOUT_SETTINGS_KEY,
-          createDefaultLayoutSettings()
-        ))
+const enqueue = createQueue();
+const DEFAULT_LAYOUTS_VERSION = 2;
+async function loadLayoutSettings() {
+  const saved = await getStorageData<unknown | null>(LAYOUT_SETTINGS_KEY, null);
+  let settings = normalizeLayoutSettings(saved);
+  const version = await getStorageData("defaultLayoutsVersion", 0, "local");
+  if (version < DEFAULT_LAYOUTS_VERSION) {
+    const upgraded = upgradeLegacyDefaultLayouts(settings);
+    if (saved === null || upgraded !== settings)
+      await setStorageData(LAYOUT_SETTINGS_KEY, upgraded);
+    settings = upgraded;
+    await setStorageData(
+      "defaultLayoutsVersion",
+      DEFAULT_LAYOUTS_VERSION,
+      "local",
     );
+  } else if (saved === null) {
+    await setStorageData(LAYOUT_SETTINGS_KEY, settings);
+  }
+  return settings;
+}
+
+function applyLayout(layoutId?: string, preserveWindowSlots = false) {
+  return enqueue(async () => {
+    const settings = await loadLayoutSettings();
     return arrangeWindows(settings, layoutId, preserveWindowSlots);
   });
-
-  arrangementQueue = operation.then(
-    () => undefined,
-    () => undefined
-  );
-  return operation;
 }
 
 function applyLayoutSlot(
   layoutId: string,
   slotIndex: number,
-  moveOnlyCurrent: boolean
+  moveOnlyCurrent: boolean,
 ) {
-  const operation = arrangementQueue.then(async () => {
-    const savedSettings = await getStorageData<unknown>(
-      LAYOUT_SETTINGS_KEY,
-      createDefaultLayoutSettings()
-    );
-    const settings = normalizeLayoutSettings(savedSettings);
+  return enqueue(async () => {
+    const settings = await loadLayoutSettings();
     return moveOnlyCurrent
       ? moveActiveWindowToSlot(settings, layoutId, slotIndex)
       : arrangeWindowsWithActiveSlot(settings, layoutId, slotIndex);
   });
-
-  arrangementQueue = operation.then(
-    () => undefined,
-    () => undefined
-  );
-  return operation;
 }
 
-function getWindowBounds(win: chrome.windows.Window, index: number): WindowBounds {
+function getWindowBounds(
+  win: chrome.windows.Window,
+  index: number,
+): WindowBounds {
   if (
     win.left === undefined ||
     win.top === undefined ||
     win.width === undefined ||
     win.height === undefined
   ) {
-    throw new Error(`Window ${index + 1} has no available bounds.`);
+    throw new AppError("bounds", { index: index + 1 });
   }
   return {
     left: win.left,
@@ -88,23 +95,21 @@ function getWindowBounds(win: chrome.windows.Window, index: number): WindowBound
 }
 
 function captureCurrentLayout() {
-  const operation = arrangementQueue.then(async () => {
-    const savedSettings = await getStorageData<unknown>(
-      LAYOUT_SETTINGS_KEY,
-      createDefaultLayoutSettings()
-    );
-    const settings = normalizeLayoutSettings(savedSettings);
+  return enqueue(async () => {
+    const settings = await loadLayoutSettings();
     const context = await getDisplayWindowContext();
     const windows = captureLayoutWindows(
       displayWorkArea(context.display),
       context.windows.map(getWindowBounds),
       settings.applyMargins
         ? settings.margins
-        : { top: 0, right: 0, bottom: 0, left: 0 }
+        : { top: 0, right: 0, bottom: 0, left: 0 },
     );
 
     let suffix = 1;
-    while (settings.layouts.some((layout) => layout.id === `custom-${suffix}`)) {
+    while (
+      settings.layouts.some((layout) => layout.id === `custom-${suffix}`)
+    ) {
       suffix += 1;
     }
     const layout: WindowLayout = {
@@ -122,33 +127,22 @@ function captureCurrentLayout() {
       hasOverlaps: layoutHasOverlaps(layout),
     };
   });
-
-  arrangementQueue = operation.then(
-    () => undefined,
-    () => undefined
-  );
-  return operation;
 }
 
-chrome.runtime.onInstalled.addListener(async (details) => {
-  const existingSettings = await getStorageData<unknown | null>(
-    LAYOUT_SETTINGS_KEY,
-    null
-  );
-  await setStorageData(
-    LAYOUT_SETTINGS_KEY,
-    normalizeLayoutSettings(existingSettings)
-  );
+chrome.runtime.onInstalled.addListener((details) => {
+  void enqueue(async () => {
+    await setStorageData(LAYOUT_SETTINGS_KEY, await loadLayoutSettings());
 
-  if (details.reason === "update" && details.previousVersion) {
-    const updateNotice: ExtensionUpdateNotice = {
-      previousVersion: details.previousVersion,
-      currentVersion: chrome.runtime.getManifest().version,
-    };
-    await chrome.storage.local.set({ updateNotice });
-    await chrome.action.setBadgeBackgroundColor({ color: "#4f46e5" });
-    await chrome.action.setBadgeText({ text: "NEW" });
-  }
+    if (details.reason === "update" && details.previousVersion) {
+      const updateNotice: ExtensionUpdateNotice = {
+        previousVersion: details.previousVersion,
+        currentVersion: chrome.runtime.getManifest().version,
+      };
+      await chrome.storage.local.set({ updateNotice });
+      await chrome.action.setBadgeBackgroundColor({ color: "#4f46e5" });
+      await chrome.action.setBadgeText({ text: "NEW" });
+    }
+  }).catch((error) => console.error("Install failed", error));
 });
 
 chrome.commands.onCommand.addListener(async (command) => {
@@ -161,33 +155,128 @@ chrome.commands.onCommand.addListener(async (command) => {
   }
 });
 
-chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
-  const operation =
-    message.action === "arrange-windows"
-      ? applyLayout(
-          typeof message.layoutId === "string" ? message.layoutId : undefined,
-          message.preserveWindowSlots === true,
-          message.settings
-        )
-      : message.action === "arrange-layout-slot" &&
-          typeof message.layoutId === "string" &&
-          typeof message.slotIndex === "number"
-        ? applyLayoutSlot(
-            message.layoutId,
-            message.slotIndex,
-            message.moveOnlyCurrent === true
-          )
-      : message.action === "capture-layout"
-        ? captureCurrentLayout()
-        : undefined;
-  if (!operation) return;
-
-  operation
-    .then((result) => sendResponse({ success: true, result }))
-    .catch((error: Error) => {
-      console.error("Window layout operation failed:", error);
-      sendResponse({ success: false, error: error.message });
+async function mutateSettings(message: Request) {
+  const current = await loadLayoutSettings();
+  let next = current;
+  switch (message.action) {
+    case "select-layout":
+      if (!current.layouts.some((layout) => layout.id === message.layoutId))
+        throw new AppError("unknownLayout", { id: message.layoutId });
+      next = { ...current, selectedLayoutId: message.layoutId };
+      break;
+    case "remove-layout":
+      next = normalizeLayoutSettings({
+        ...current,
+        layouts: current.layouts.filter(
+          (layout) => layout.id !== message.layoutId,
+        ),
+      });
+      break;
+    case "restore-layouts": {
+      const defaults = createDefaultLayoutSettings();
+      next = {
+        ...current,
+        layouts: defaults.layouts,
+        selectedLayoutId: defaults.selectedLayoutId,
+      };
+      break;
+    }
+    case "update-settings": {
+      const allowed = new Set([
+        "selectedLayoutId",
+        "layouts",
+        "applyGap",
+        "gap",
+        "applyMargins",
+        "margins.top",
+        "margins.right",
+        "margins.bottom",
+        "margins.left",
+      ]);
+      if (
+        !Array.isArray(message.fields) ||
+        message.fields.some((field) => !allowed.has(field))
+      )
+        throw new AppError("unexpected");
+      next = mergeSettings(
+        current,
+        message.base,
+        message.draft,
+        message.fields,
+      );
+      break;
+    }
+    default:
+      throw new AppError("unexpected");
+  }
+  await setStorageData(LAYOUT_SETTINGS_KEY, next);
+  return next;
+}
+function applyEditedSettings(
+  message: Extract<Request, { action: "update-settings" | "apply-settings" }>,
+) {
+  return enqueue(async () => {
+    const settings = await mutateSettings({
+      ...message,
+      action: "update-settings",
     });
+    if (!settings.selectedLayoutId) return { settings };
+    try {
+      const arrangement = await arrangeWindows(
+        settings,
+        settings.selectedLayoutId,
+        true,
+      );
+      return { settings, arrangement };
+    } catch (error) {
+      return { settings, error: errorInfo(error) };
+    }
+  });
+}
 
-  return true;
-});
+chrome.runtime.onMessage.addListener(
+  (
+    message: Request,
+    sender,
+    sendResponse: (response: Response<unknown>) => void,
+  ) => {
+    if (
+      sender.id !== chrome.runtime.id ||
+      !message ||
+      typeof message !== "object"
+    )
+      return;
+    const operation =
+      message.action === "apply-settings"
+        ? applyEditedSettings(message)
+        : message.action === "arrange-windows"
+          ? applyLayout(message.layoutId, message.preserveWindowSlots === true)
+          : message.action === "arrange-layout-slot"
+            ? applyLayoutSlot(
+                message.layoutId,
+                message.slotIndex,
+                message.moveOnlyCurrent === true,
+              )
+            : message.action === "capture-layout"
+              ? captureCurrentLayout()
+              : [
+                    "select-layout",
+                    "remove-layout",
+                    "restore-layouts",
+                    "update-settings",
+                  ].includes(message.action)
+                ? enqueue(() => mutateSettings(message))
+                : undefined;
+    if (!operation) return;
+    operation
+      .then((result) => sendResponse({ success: true, result }))
+      .catch((error) =>
+        sendResponse({ success: false, error: errorInfo(error) }),
+      );
+    return true;
+  },
+);
+
+void enqueue(loadLayoutSettings).catch((error) =>
+  console.error("Default layout initialization failed", error),
+);

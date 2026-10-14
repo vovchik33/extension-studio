@@ -1,8 +1,10 @@
+import { useUi } from "../hooks/useUi";
+import { errorInfo, type ErrorInfo } from "../utils/errors";
+import { request, selectThenApply } from "../utils/messages";
 import { useCallback, useEffect, useState } from "react";
 import { createDefaultLayoutSettings } from "../data/defaultLayouts";
 import { useStorageSync } from "../hooks/useStorageSync";
 import type {
-  ArrangeWindowsResult,
   ExtensionUpdateNotice,
   LayoutSettings,
   WindowLayout,
@@ -10,7 +12,7 @@ import type {
 import { cn } from "../utils/cn";
 import { getDisplayWindowContext } from "../utils/displayBounds";
 import { normalizeLayoutSettings } from "../utils/gridLayout";
-import { getStorageData, setStorageData } from "../utils/storage";
+import { getStorageData } from "../utils/storage";
 import styles from "./Popup.module.scss";
 
 const LAYOUT_SETTINGS_KEY = "layoutSettings";
@@ -18,46 +20,45 @@ const STORAGE_KEYS = [LAYOUT_SETTINGS_KEY];
 const isStandaloneWindow =
   new URLSearchParams(window.location.search).get("standalone") === "1";
 
-interface ArrangeResponse {
-  success: boolean;
-  result?: ArrangeWindowsResult;
-  error?: string;
-}
-
-interface CaptureResponse {
-  success: boolean;
-  result?: {
-    layout: WindowLayout;
-    hasOverlaps: boolean;
-  };
-  error?: string;
-}
-
 function cloneDefaultSettings(): LayoutSettings {
   return createDefaultLayoutSettings();
 }
 
 export function Popup() {
-  const [settings, setSettings] = useState<LayoutSettings>(cloneDefaultSettings);
-  const [contextLabel, setContextLabel] = useState("Finding active display…");
-  const [status, setStatus] = useState("Choose a layout for existing windows.");
+  const { t, status, setStatus, fail, ready } = useUi("popup");
+
+  const [settings, setSettings] =
+    useState<LayoutSettings>(cloneDefaultSettings);
+  const [settingsReady, setSettingsReady] = useState(false);
+  const [context, setContext] = useState<{
+    name: string;
+    count: number;
+  } | null>(null);
+  const [contextError, setContextError] = useState<ErrorInfo | null>(null);
+  const contextLabel = contextError
+    ? t(`error.${contextError.code}`, contextError.params)
+    : context
+      ? t("context.windows", context)
+      : t("context.loading");
   const [statusKind, setStatusKind] = useState<
     "idle" | "success" | "warning" | "error"
   >("idle");
   const [isApplying, setIsApplying] = useState(false);
   const [isCapturing, setIsCapturing] = useState(false);
   const [isMovingWindow, setIsMovingWindow] = useState(false);
-  const [updateNotice, setUpdateNotice] = useState<ExtensionUpdateNotice | null>(null);
+  const [updateNotice, setUpdateNotice] =
+    useState<ExtensionUpdateNotice | null>(null);
 
   const loadSettings = useCallback(async () => {
     try {
       const saved = await getStorageData<unknown>(
         LAYOUT_SETTINGS_KEY,
-        createDefaultLayoutSettings()
+        createDefaultLayoutSettings(),
       );
       setSettings(normalizeLayoutSettings(saved));
+      setSettingsReady(true);
     } catch (error) {
-      setStatus(error instanceof Error ? error.message : "Could not load settings.");
+      fail(error);
       setStatusKind("error");
     }
   }, []);
@@ -67,9 +68,10 @@ export function Popup() {
       const context = await getDisplayWindowContext();
       const displayName = context.display.name || context.display.id;
       const count = context.windows.length;
-      setContextLabel(`${displayName} · ${count} window${count === 1 ? "" : "s"}`);
+      setContext({ name: displayName, count });
+      setContextError(null);
     } catch (error) {
-      setContextLabel(error instanceof Error ? error.message : "No active display");
+      setContextError(errorInfo(error));
     }
   }, []);
 
@@ -96,17 +98,22 @@ export function Popup() {
   }, [loadContext]);
 
   useEffect(() => {
-    void chrome.storage.local.get("updateNotice").then((result) => {
-      setUpdateNotice((result.updateNotice as ExtensionUpdateNotice | undefined) ?? null);
-    });
+    void chrome.storage.local
+      .get("updateNotice")
+      .then((result) => {
+        setUpdateNotice(
+          (result.updateNotice as ExtensionUpdateNotice | undefined) ?? null,
+        );
+      })
+      .catch(fail);
 
-    const listener: Parameters<typeof chrome.storage.onChanged.addListener>[0] = (
-      changes,
-      areaName
-    ) => {
+    const listener: Parameters<
+      typeof chrome.storage.onChanged.addListener
+    >[0] = (changes, areaName) => {
       if (areaName !== "local" || !changes.updateNotice) return;
       setUpdateNotice(
-        (changes.updateNotice.newValue as ExtensionUpdateNotice | undefined) ?? null
+        (changes.updateNotice.newValue as ExtensionUpdateNotice | undefined) ??
+          null,
       );
     };
 
@@ -115,59 +122,25 @@ export function Popup() {
   }, []);
 
   const selectLayout = async (layoutId: string) => {
-    const previous = settings;
-    const next = { ...settings, selectedLayoutId: layoutId };
-    setSettings(next);
-    try {
-      await setStorageData(LAYOUT_SETTINGS_KEY, next);
-    } catch (error) {
-      setSettings(previous);
-      setStatus(error instanceof Error ? error.message : "Could not save layout.");
-      setStatusKind("error");
-    }
+    setSettings(await request({ action: "select-layout", layoutId }));
   };
-
   const removeLayout = async (layoutId: string) => {
-    const previous = settings;
-    const layouts = settings.layouts.filter((layout) => layout.id !== layoutId);
-    const next = {
-      ...settings,
-      layouts,
-      selectedLayoutId:
-        settings.selectedLayoutId === layoutId
-          ? (layouts[0]?.id ?? "")
-          : settings.selectedLayoutId,
-    };
-    setSettings(next);
     try {
-      await setStorageData(LAYOUT_SETTINGS_KEY, next);
-      setStatus("Layout removed.");
+      setSettings(await request({ action: "remove-layout", layoutId }));
+      setStatus("status.removed");
       setStatusKind("success");
     } catch (error) {
-      setSettings(previous);
-      setStatus(error instanceof Error ? error.message : "Could not remove layout.");
+      fail(error);
       setStatusKind("error");
     }
   };
-
   const restoreDefaultLayouts = async () => {
-    const defaults = createDefaultLayoutSettings();
-    const restored = {
-      ...settings,
-      selectedLayoutId: defaults.selectedLayoutId,
-      layouts: defaults.layouts,
-    };
     try {
-      await setStorageData(LAYOUT_SETTINGS_KEY, restored);
-      setSettings(restored);
-      setStatus("Default layouts restored.");
+      setSettings(await request({ action: "restore-layouts" }));
+      setStatus("status.restored");
       setStatusKind("success");
     } catch (error) {
-      setStatus(
-        error instanceof Error
-          ? error.message
-          : "Could not restore default layouts."
-      );
+      fail(error);
       setStatusKind("error");
     }
   };
@@ -175,31 +148,28 @@ export function Popup() {
   const applyLayout = async (layoutId: string) => {
     setIsApplying(true);
     setStatusKind("idle");
-    setStatus("Arranging windows…");
+    setStatus("status.arranging");
 
     try {
       const preserveWindowSlots = settings.selectedLayoutId === layoutId;
-      await selectLayout(layoutId);
-      const response = (await chrome.runtime.sendMessage({
-        action: "arrange-windows",
-        layoutId,
-        preserveWindowSlots,
-      })) as ArrangeResponse;
-
-      if (!response.success || !response.result) {
-        throw new Error(response.error || "Layout could not be applied.");
-      }
-
-      const { arrangedCount, eligibleCount, displayName } = response.result;
-      const extraCount = eligibleCount - arrangedCount;
-      setStatus(
-        `Arranged ${arrangedCount} window${arrangedCount === 1 ? "" : "s"} on ${displayName}` +
-          (extraCount > 0 ? `; ${extraCount} extra left unchanged.` : ".")
+      await selectThenApply(
+        () => selectLayout(layoutId),
+        async () => {
+          const result = await request({
+            action: "arrange-windows",
+            layoutId,
+            preserveWindowSlots,
+          });
+          setStatus("status.arranged", {
+            count: result.arrangedCount,
+            name: result.displayName,
+          });
+        },
       );
       setStatusKind("success");
       await loadContext();
     } catch (error) {
-      setStatus(error instanceof Error ? error.message : "Layout could not be applied.");
+      fail(error);
       setStatusKind("error");
     } finally {
       setIsApplying(false);
@@ -209,39 +179,31 @@ export function Popup() {
   const arrangeLayoutSlot = async (
     layoutId: string,
     slotIndex: number,
-    moveOnlyCurrent: boolean
+    moveOnlyCurrent: boolean,
   ) => {
     setIsMovingWindow(true);
     setStatusKind("idle");
-    setStatus(moveOnlyCurrent ? "Moving current window…" : "Arranging windows…");
+    setStatus(moveOnlyCurrent ? "status.moving" : "status.arranging");
 
     try {
       if (!moveOnlyCurrent) {
         await selectLayout(layoutId);
       }
-      const response = (await chrome.runtime.sendMessage({
+      const result = await request({
         action: "arrange-layout-slot",
         layoutId,
         slotIndex,
         moveOnlyCurrent,
-      })) as ArrangeResponse;
-      if (!response.success || !response.result) {
-        throw new Error(response.error || "Current window could not be moved.");
-      }
-
-      setStatus(
-        moveOnlyCurrent
-          ? `Moved current window to position ${slotIndex + 1} on ${response.result.displayName}.`
-          : `Arranged ${response.result.arrangedCount} window` +
-            (response.result.arrangedCount === 1 ? "" : "s") +
-            ` with the current window in position ${slotIndex + 1}.`
-      );
+      });
+      setStatus(moveOnlyCurrent ? "status.moved" : "status.arrangedSlot", {
+        count: result.arrangedCount,
+        index: slotIndex + 1,
+        name: result.displayName,
+      });
       setStatusKind("success");
       await loadContext();
     } catch (error) {
-      setStatus(
-        error instanceof Error ? error.message : "Current window could not be moved."
-      );
+      fail(error);
       setStatusKind("error");
     } finally {
       setIsMovingWindow(false);
@@ -251,28 +213,20 @@ export function Popup() {
   const addCustomLayout = async () => {
     setIsCapturing(true);
     setStatusKind("idle");
-    setStatus("Capturing current window positions…");
+    setStatus("status.capturing");
 
     try {
-      const response = (await chrome.runtime.sendMessage({
+      const { layout, hasOverlaps } = await request({
         action: "capture-layout",
-      })) as CaptureResponse;
-      if (!response.success || !response.result) {
-        throw new Error(response.error || "Current layout could not be saved.");
-      }
-
+      });
       await loadSettings();
-      const { layout, hasOverlaps } = response.result;
-      setStatus(
-        `Saved ${layout.id} with ${layout.windows.length} window` +
-          (layout.windows.length === 1 ? "." : "s.") +
-          (hasOverlaps ? " Warning: some window positions overlap." : "")
-      );
+      setStatus(hasOverlaps ? "status.capturedOverlaps" : "status.captured", {
+        id: layout.id,
+        count: layout.windows.length,
+      });
       setStatusKind(hasOverlaps ? "warning" : "success");
     } catch (error) {
-      setStatus(
-        error instanceof Error ? error.message : "Current layout could not be saved."
-      );
+      fail(error);
       setStatusKind("error");
     } finally {
       setIsCapturing(false);
@@ -299,10 +253,12 @@ export function Popup() {
   };
 
   return (
-    <div className={cn(styles.container, isStandaloneWindow && styles.standalone)}>
+    <div
+      className={cn(styles.container, isStandaloneWindow && styles.standalone)}
+    >
       <header className={styles.header}>
         <div>
-          <h1>Tabs Layout Pro</h1>
+          <h1>{t("app.name")}</h1>
           <div className={styles.context}>{contextLabel}</div>
         </div>
         <div className={styles.headerActions}>
@@ -310,9 +266,9 @@ export function Popup() {
             <button
               type="button"
               className={styles.iconButton}
-              title="Open in separate window"
-              aria-label="Open in separate window"
-              onClick={() => void openInSeparateWindow()}
+              title={t("action.detach")}
+              aria-label={t("action.detach")}
+              onClick={() => void openInSeparateWindow().catch(fail)}
             >
               <OpenWindowIcon />
             </button>
@@ -320,9 +276,9 @@ export function Popup() {
           <button
             type="button"
             className={styles.iconButton}
-            title="Settings"
-            aria-label="Settings"
-            onClick={() => chrome.runtime.openOptionsPage()}
+            title={t("options.heading")}
+            aria-label={t("options.heading")}
+            onClick={() => void chrome.runtime.openOptionsPage().catch(fail)}
           >
             <SettingsIcon />
           </button>
@@ -332,14 +288,16 @@ export function Popup() {
       {updateNotice && (
         <div className={styles.updateNotice} role="status">
           <span>
-            Updated from v{updateNotice.previousVersion} to{" "}
-            <strong>v{updateNotice.currentVersion}</strong>
+            {t("update.notice", {
+              previous: updateNotice.previousVersion,
+              current: updateNotice.currentVersion,
+            })}
           </span>
           <button
             type="button"
             className={styles.noticeClose}
-            aria-label="Dismiss update notification"
-            onClick={() => void dismissUpdateNotice()}
+            aria-label={t("update.dismiss")}
+            onClick={() => void dismissUpdateNotice().catch(fail)}
           >
             ×
           </button>
@@ -347,10 +305,21 @@ export function Popup() {
       )}
 
       <main className={styles.content}>
+        <p
+          role="status"
+          className={cn(
+            styles.status,
+            statusKind === "success" && styles.statusSuccess,
+            statusKind === "warning" && styles.statusWarning,
+            statusKind === "error" && styles.statusError,
+          )}
+        >
+          {status}
+        </p>
         <div
           className={cn(
             styles.layoutGrid,
-            settings.layouts.length > 6 && styles.layoutGridDense
+            settings.layouts.length > 6 && styles.layoutGridDense,
           )}
         >
           {settings.layouts.map((layout) => (
@@ -359,37 +328,37 @@ export function Popup() {
                 className={cn(
                   styles.layoutCard,
                   settings.selectedLayoutId === layout.id &&
-                    styles.layoutCardSelected
+                    styles.layoutCardSelected,
                 )}
-                role="button"
-                tabIndex={isApplying || isCapturing || isMovingWindow ? -1 : 0}
-                aria-disabled={isApplying || isCapturing || isMovingWindow}
-                onClick={() => {
-                  if (!isApplying && !isCapturing && !isMovingWindow) {
-                    void applyLayout(layout.id);
-                  }
-                }}
-                onKeyDown={(event) => {
-                  if (
-                    event.target === event.currentTarget &&
-                    (event.key === "Enter" || event.key === " ") &&
-                    !isApplying &&
-                    !isCapturing &&
-                    !isMovingWindow
-                  ) {
-                    event.preventDefault();
-                    void applyLayout(layout.id);
-                  }
-                }}
               >
+                <button
+                  type="button"
+                  className={styles.layoutApply}
+                  aria-label={t("layout.apply", { id: layout.id })}
+                  disabled={
+                    !ready ||
+                    !settingsReady ||
+                    isApplying ||
+                    isCapturing ||
+                    isMovingWindow
+                  }
+                  onClick={() => void applyLayout(layout.id)}
+                />
                 <LayoutPreview
+                  t={t}
                   layout={layout}
-                  disabled={isApplying || isCapturing || isMovingWindow}
+                  disabled={
+                    !ready ||
+                    !settingsReady ||
+                    isApplying ||
+                    isCapturing ||
+                    isMovingWindow
+                  }
                   onSelectSlot={(slotIndex, moveOnlyCurrent) =>
                     void arrangeLayoutSlot(
                       layout.id,
                       slotIndex,
-                      moveOnlyCurrent
+                      moveOnlyCurrent,
                     )
                   }
                 />
@@ -397,8 +366,15 @@ export function Popup() {
               <button
                 type="button"
                 className={styles.removeLayoutButton}
-                aria-label={`Remove ${layout.id}`}
-                title={`Remove ${layout.id}`}
+                disabled={
+                  !ready ||
+                  !settingsReady ||
+                  isApplying ||
+                  isCapturing ||
+                  isMovingWindow
+                }
+                aria-label={t("layout.remove", { id: layout.id })}
+                title={t("layout.remove", { id: layout.id })}
                 onClick={(event) => {
                   event.stopPropagation();
                   void removeLayout(layout.id);
@@ -410,15 +386,14 @@ export function Popup() {
           ))}
           {settings.layouts.length === 0 && (
             <div className={styles.emptyLayouts}>
-              <span>
-                No layouts. Capture the current windows or import a configuration.
-              </span>
+              <span>{t("layout.empty")}</span>
               <button
                 type="button"
                 className={styles.emptyRestoreButton}
+                disabled={!ready || !settingsReady}
                 onClick={() => void restoreDefaultLayouts()}
               >
-                Restore Defaults
+                {t("layout.restore")}
               </button>
             </div>
           )}
@@ -428,22 +403,17 @@ export function Popup() {
           <button
             type="button"
             className={styles.addCustomButton}
-            disabled={isCapturing || isApplying || isMovingWindow}
+            disabled={
+              !ready ||
+              !settingsReady ||
+              isCapturing ||
+              isApplying ||
+              isMovingWindow
+            }
             onClick={() => void addCustomLayout()}
           >
-            {isCapturing ? "Saving…" : "Add Current"}
+            {t(isCapturing ? "status.saving" : "layout.capture")}
           </button>
-        </div>
-
-        <div
-          className={cn(
-            styles.status,
-            statusKind === "success" && styles.statusSuccess,
-            statusKind === "warning" && styles.statusWarning,
-            statusKind === "error" && styles.statusError
-          )}
-        >
-          {status}
         </div>
       </main>
     </div>
@@ -451,12 +421,18 @@ export function Popup() {
 }
 
 interface LayoutPreviewProps {
+  t: ReturnType<typeof useUi>["t"];
   layout: WindowLayout;
   disabled: boolean;
   onSelectSlot: (slotIndex: number, moveOnlyCurrent: boolean) => void;
 }
 
-function LayoutPreview({ layout, disabled, onSelectSlot }: LayoutPreviewProps) {
+function LayoutPreview({
+  t,
+  layout,
+  disabled,
+  onSelectSlot,
+}: LayoutPreviewProps) {
   return (
     <div className={styles.preview}>
       {layout.windows.map(({ position }, index) => (
@@ -465,8 +441,11 @@ function LayoutPreview({ layout, disabled, onSelectSlot }: LayoutPreviewProps) {
           type="button"
           className={styles.previewSlot}
           disabled={disabled}
-          aria-label={`Arrange ${layout.id} with current window in position ${index + 1}; Shift click moves only the current window`}
-          title={`Click to arrange all; Shift+click to move only current window`}
+          aria-label={t("layout.slotLabel", {
+            id: layout.id,
+            index: index + 1,
+          })}
+          title={t("layout.slotHint")}
           onClick={(event) => {
             event.stopPropagation();
             onSelectSlot(index, event.shiftKey);
@@ -485,16 +464,38 @@ function LayoutPreview({ layout, disabled, onSelectSlot }: LayoutPreviewProps) {
 
 function SettingsIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-      <circle cx="12" cy="12" r="3" />
-      <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5v.2a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.1A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3 1.7 1.7 0 0 0 1-1.5V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1.1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8 1.7 1.7 0 0 0 1.5 1h.2a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z" />
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path d="m9 3-.6 2.5-2.2 1.3L3.7 6l-2 3.4 1.9 1.7v2.6l-1.9 1.7 2 3.4 2.5-.8 2.2 1.3L9 22h4l.6-2.7 2.2-1.3 2.5.8 2-3.4-1.9-1.7v-2.6l1.9-1.7-2-3.4-2.5.8-2.2-1.3L13 3Z" />
+      <circle cx="11" cy="12.5" r="3" />
     </svg>
   );
 }
 
 function OpenWindowIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.7"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+    >
       <rect x="3" y="5" width="16" height="16" rx="2" />
       <path d="M14 3h7v7M21 3l-9 9" />
     </svg>
