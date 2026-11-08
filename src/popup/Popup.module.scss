@@ -1,5 +1,9 @@
 @use "../styles/tokens" as *;
 
+:global(html) {
+  overflow: hidden;
+}
+
 :global(body) {
   font-family: $font-family;
   margin: 0;
@@ -9,6 +13,7 @@
   background-color: var(--surface);
   color: var(--text);
   box-sizing: border-box;
+  overflow: hidden;
 }
 
 :global(*),
@@ -18,15 +23,20 @@
 }
 
 .container {
-  width: 100%;
+  position: relative;
+  width: 400px;
   min-width: 400px;
-  max-width: 100%;
+  max-width: 400px;
+  max-height: 600px;
+  overflow: hidden;
   background-color: var(--surface);
   display: flex;
   flex-direction: column;
 }
 
 .containerStandalone {
+  width: 100%;
+  max-width: none;
   height: 100vh;
   max-height: 100vh;
 
@@ -43,9 +53,38 @@
 .scrollBody {
   flex-shrink: 1;
   min-height: 0;
-  max-height: 450px;
   overflow-x: hidden;
   overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+.scrollThumb {
+  position: absolute;
+  top: 0;
+  right: 2px;
+  width: 8px;
+  height: 0;
+  border-radius: 999px;
+  background: var(--muted);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity 160ms ease;
+
+  &.scrolling {
+    opacity: 0.7;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
 }
 
 .header {
@@ -57,6 +96,8 @@
 }
 
 .headerTitleContainer {
+  min-width: 0;
+  flex: 1;
   display: flex;
   align-items: center;
 }
@@ -69,6 +110,9 @@
 }
 
 .title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   font-size: 14.5px;
   font-weight: 700;
   color: var(--text);
@@ -132,6 +176,8 @@
 }
 
 .groupRow {
+  min-width: 0;
+  gap: 8px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -144,6 +190,7 @@
 }
 
 .groupLeftBtn {
+  flex: 1;
   background: none;
   border: none;
   display: flex;
@@ -183,6 +230,7 @@
 }
 
 .groupCount {
+  flex-shrink: 0;
   font-family: $font-family;
   font-size: 11px;
   font-weight: 400;
@@ -199,6 +247,7 @@
 }
 
 .groupActions {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   gap: 4px;
@@ -252,6 +301,7 @@
 }
 
 .expandedTabItem {
+  min-width: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -277,6 +327,7 @@
 }
 
 .tabTitleBtn {
+  min-width: 0;
   font-family: $font-family;
   background: none;
   border: none;
@@ -315,6 +366,7 @@
 }
 
 .tabActions {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   gap: 6px;
@@ -371,7 +423,7 @@
 
 .footerButtonsGrid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
 }
 

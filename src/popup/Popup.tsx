@@ -1,5 +1,5 @@
 import { useUi } from "../hooks/useUi";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { TagFilterBar, toggleSelectedTag } from "../components/TagFilterBar";
 import { useStorageSync } from "../hooks/useStorageSync";
 import type {
@@ -49,6 +49,52 @@ export function Popup() {
   const [expandedGroupId, setExpandedGroupId] = useState<string | null>(null);
   const [updateNotice, setUpdateNotice] = useState<ExtensionUpdateNotice | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [isScrolling, setIsScrolling] = useState(false);
+  const scrollIdleTimeout = useRef<number | undefined>(undefined);
+  const scrollBodyRef = useRef<HTMLDivElement>(null);
+  const groupListRef = useRef<HTMLDivElement>(null);
+  const scrollThumbRef = useRef<HTMLDivElement>(null);
+
+  const updateScrollThumb = useCallback(() => {
+    const list = scrollBodyRef.current;
+    const thumb = scrollThumbRef.current;
+    if (!list || !thumb) return;
+
+    const trackHeight = Math.max(0, list.clientHeight - 4);
+    const scrollRange = list.scrollHeight - list.clientHeight;
+    if (scrollRange <= 0 || trackHeight === 0) {
+      thumb.style.height = "0px";
+      return;
+    }
+
+    const thumbHeight = Math.min(
+      trackHeight,
+      Math.max(24, (trackHeight * list.clientHeight) / list.scrollHeight),
+    );
+    const scrollProgress = Math.max(0, Math.min(1, list.scrollTop / scrollRange));
+    const top = list.offsetTop + 2 + (trackHeight - thumbHeight) * scrollProgress;
+    thumb.style.height = `${thumbHeight}px`;
+    thumb.style.transform = `translateY(${top}px)`;
+  }, []);
+
+  const handleListScroll = useCallback(() => {
+    updateScrollThumb();
+    setIsScrolling(true);
+    window.clearTimeout(scrollIdleTimeout.current);
+    scrollIdleTimeout.current = window.setTimeout(() => setIsScrolling(false), 800);
+  }, [updateScrollThumb]);
+
+  useEffect(() => {
+    const observer = new ResizeObserver(updateScrollThumb);
+    if (scrollBodyRef.current) observer.observe(scrollBodyRef.current);
+    if (groupListRef.current) observer.observe(groupListRef.current);
+    updateScrollThumb();
+
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(scrollIdleTimeout.current);
+    };
+  }, [updateScrollThumb]);
 
   const loadData = useCallback(async () => {
     try {
@@ -454,8 +500,12 @@ export function Popup() {
         <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="popup" />
       </div>
 
-      <div className={styles.scrollBody}>
-        <div className={styles.groupList}>
+      <div
+        ref={scrollBodyRef}
+        className={styles.scrollBody}
+        onScroll={handleListScroll}
+      >
+        <div ref={groupListRef} className={styles.groupList}>
         {error ? (
           <div className={styles.emptyState}>{t(error)}</div>
         ) : filteredGroups.length === 0 ? (
@@ -613,7 +663,7 @@ export function Popup() {
                               title={tab.url}
                               onClick={() => void handleTabClick(tab)}
                             >
-                              {tab.title}
+                              {tab.title || tab.url}
                               {!tab.isOpen && <span className={styles.closedLabel}>{t("(closed)")}</span>}
                             </button>
                           </div>
@@ -655,6 +705,12 @@ export function Popup() {
         )}
         </div>
       </div>
+
+      <div
+        ref={scrollThumbRef}
+        className={cn(styles.scrollThumb, isScrolling && styles.scrolling)}
+        aria-hidden="true"
+      />
 
       <div className={styles.footer}>
         <div className={styles.footerButtonsGrid}>
