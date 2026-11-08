@@ -4,7 +4,7 @@ Tabs Groups Pro uses the Tabs Layout Pro theme palette, semantic tokens, typogra
 
 - Keep global resets and focus styles in `src/styles/global.scss`, and theme palettes in `src/styles/_tokens.scss`.
 - Offer System (default), Light, Dark, Dark Grass, Sage, Ocean, and Lavender. System follows the operating system color scheme.
-- Offer English (default), Ukrainian, Bulgarian, Spanish, and Romanian. Translate interface labels, tooltips, confirmations, errors, and status messages in `src/data/system/`; preserve dictionary keys and named interpolation parameters.
+- Offer English (default), Ukrainian, Bulgarian, Spanish, Romanian, and German. Translate interface labels, tooltips, confirmations, errors, and status messages in `src/data/system/`; preserve dictionary keys and named interpolation parameters.
 - Preserve user group names, domains, tags, tab titles, and JSON field names as data.
 - Use `useUi` and the existing storage utilities for the independent sync key `uiPreferences`. Keep UI preferences out of group/favorite backups. Missing or invalid preferences normalize to the defaults.
 - Open pages react to sync storage changes; apply `data-theme`, document language, and title to toolbar, sidebar, and settings pages.

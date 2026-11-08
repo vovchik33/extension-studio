@@ -12,6 +12,7 @@ export const themes = [
   "lavender",
 ] as const;
 export const languageLabels = {
+  de: "Deutsch",
   en: "English",
   uk: "Українська",
   bg: "Български",
