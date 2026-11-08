@@ -12,6 +12,7 @@ export const languageLabels = {
   uk: "Українська",
   bg: "Български",
   es: "Español",
+  ro: "Română",
 };
 export interface UiPreferences {
   theme: (typeof themes)[number];

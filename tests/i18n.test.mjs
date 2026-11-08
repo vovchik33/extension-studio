@@ -21,6 +21,7 @@ test("every language has matching keys and interpolation parameters", () => {
       );
     }
   }
+  assert.equal(translate("ro")("layout.apply", { id: "custom-1" }), "Aplică custom-1");
   assert.equal(translate("unknown")("options.heading"), "Settings");
   assert.match(translate("uk")("layout.apply", { id: "custom-1" }), /custom-1/);
 });
@@ -37,7 +38,9 @@ test("all static UI phrases, theme labels and known errors are translated", asyn
     for (const [, key] of text.matchAll(/\b(?:t|setStatus)\("([^"]+)"/g))
       assert.ok(key in dictionaries.en, path + ": " + key);
   }
-  const { themes, normalizeUiPreferences } = await source("config.ts");
+  const { themes, languageLabels, normalizeUiPreferences } = await source("config.ts");
+  assert.deepEqual(Object.keys(languageLabels).sort(), Object.keys(dictionaries).sort());
+  assert.equal(normalizeUiPreferences({ language: "ro" }).language, "ro");
   for (const theme of themes) assert.ok("theme." + theme in dictionaries.en);
   assert.deepEqual(normalizeUiPreferences({ theme: "bad", language: "bad" }), {
     theme: "system",
