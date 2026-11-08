@@ -11,7 +11,7 @@ test('preferences normalize unsupported and missing values without losing valid 
  assert.deepEqual(config.normalizeUiPreferences({theme:'ocean',language:'invalid'}), {theme:'ocean',language:'en'});
 });
 test('all dictionaries translate every key with matching interpolation parameters', async () => {
- const dictionaries = await Promise.all(['en','uk','bg','es'].map(async language => JSON.parse(await readFile(new URL(`../src/data/system/${language}.json`, import.meta.url), 'utf8'))));
+ const dictionaries = await Promise.all(Object.keys(config.languageLabels).map(async language => JSON.parse(await readFile(new URL(`../src/data/system/${language}.json`, import.meta.url), 'utf8'))));
  const parameters = text => [...text.matchAll(/\{(\w+)\}/g)].map(match=>match[1]).sort();
  for (const dictionary of dictionaries) {
  assert.deepEqual(Object.keys(dictionary).sort(),Object.keys(dictionaries[0]).sort());

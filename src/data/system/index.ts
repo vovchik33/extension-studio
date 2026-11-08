@@ -1,4 +1,5 @@
 import en from "./en.json";
+import ro from "./ro.json";
 import uk from "./uk.json";
 import bg from "./bg.json";
 import es from "./es.json";
@@ -7,6 +8,7 @@ export const dictionaries: Record<string, Record<string, string>> = {
   uk,
   bg,
   es,
+  ro,
 };
 export function translate(language: string) {
   return (key: string, values: Record<string, string | number> = {}) => {
