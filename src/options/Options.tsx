@@ -9,7 +9,7 @@ import {
 import { createDefaultLayoutSettings } from "../data/defaultLayouts";
 import { useStorageSync } from "../hooks/useStorageSync";
 import { useUi } from "../hooks/useUi";
-import { languageLabels, themes } from "../config";
+import { languageOptions, themes } from "../config";
 import type { LayoutMargins, LayoutSettings } from "../types";
 import {
   GRID_LIMITS,
@@ -289,7 +289,7 @@ export function Options() {
                 })
               }
             >
-              {Object.entries(languageLabels).map(([code, label]) => (
+              {languageOptions.map(([code, label]) => (
                 <option key={code} value={code}>
                   {label}
                 </option>
