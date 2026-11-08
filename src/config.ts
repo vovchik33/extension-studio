@@ -17,6 +17,7 @@ export const languageLabels = {
   uk: "Українська",
   bg: "Български",
   es: "Español",
+  pl: "Polski",
   ro: "Română",
 };
 export const languageOptions = Object.entries(languageLabels).sort(([, a], [, b]) =>
