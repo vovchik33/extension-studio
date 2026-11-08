@@ -3,6 +3,7 @@ export const languageLabels: Record<string, string> = {
   en: "English",
   bg: "Български",
   es: "Español",
+  ro: "Română",
   uk: "Українська",
 };
 export const locales: Record<string, string> = {
