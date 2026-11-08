@@ -4,6 +4,7 @@ export const languageLabels: Record<string, string> = {
   en: "English",
   bg: "Български",
   es: "Español",
+  pl: "Polski",
   ro: "Română",
   uk: "Українська",
 };
