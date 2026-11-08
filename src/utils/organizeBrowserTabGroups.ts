@@ -24,7 +24,11 @@ export async function organizeTabsIntoBrowserGroups(): Promise<void> {
 
   const effectiveGroups = getEffectiveDomainGroups(groups, defaultGroupsEnabled);
   const filteredGroups = filterGroupsByTags(effectiveGroups, selectedTags);
-  const windowTabs = await chrome.tabs.query({ windowId: focusedWindow.id });
+  // Without URL access, leave existing Chrome groups untouched. Never classify
+  // redacted tabs as blank tabs or ungroup them while their category is unknown.
+  const windowTabs = (await chrome.tabs.query({ windowId: focusedWindow.id }))
+    .filter((tab) => Boolean(tab.url || tab.pendingUrl));
+  if (windowTabs.length === 0) return;
 
   await ungroupAllTabsInWindow(focusedWindow.id, windowTabs);
 

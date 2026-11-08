@@ -96,5 +96,7 @@
   "Open in sidebar": "Deschide în bara laterală",
   "Unable to open sidebar. Please try again.": "Nu s-a putut deschide bara laterală. Încearcă din nou.",
   "Open in separate window": "Deschide într-o fereastră separată",
-  "Unable to open separate window. Please try again.": "Nu s-a putut deschide fereastra separată. Încearcă din nou."
+  "Unable to open separate window. Please try again.": "Nu s-a putut deschide fereastra separată. Încearcă din nou.",
+  "Tab {id}": "Filă {id}",
+  "Open tabs are listed by ID. Domain grouping and adding favorites are unavailable.": "Filele deschise sunt afișate după ID. Gruparea după domeniu și adăugarea la favorite nu sunt disponibile."
 }

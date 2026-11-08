@@ -34,7 +34,8 @@
 - Install seeds only `domainGroups`, `defaultGroupsEnabled`, and `syncCode`. `domainGroups` stores versioned user changes, never full preset snapshots; use the shared storage helpers to resolve/write it. Preserve group/domain/tag removal lists and migrate legacy arrays without reseeding intentional deletions.
 
 ## Matching and grouping invariants
-- Manual group assignments are additive to automatic matches.
+- The current manifest omits `tabs`, host permissions, and the native grouping shortcut. Preserve saved rules/favorites, but do not assume open-tab metadata exists. Redacted tabs belong in Unknown, never in a new-tab domain group; legacy automatic grouping must leave their Chrome groups intact.
+- Manual group assignments are additive to automatic matches when URLs are available.
 - Normal domains match exactly with only `www.` optional: `google.com` matches `www.google.com`, not `chrome.google.com`.
 - Use `*.google.com` to match a root domain and all its subdomains.
 - Path rules use URL substring matching; special new-tab rules match supported blank/internal URLs.

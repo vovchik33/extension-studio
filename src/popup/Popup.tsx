@@ -264,6 +264,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
 
   const filteredGroups = filterGroupsByTags(effectiveGroups, selectedTags);
   const openTabsCount = tabs.length;
+  const hasHiddenTabMetadata = tabs.some((tab) => !tab.url && !tab.pendingUrl);
   const isCurrentTabFavorite = Boolean(
     currentTab?.url && favorites.some((f) => f.url === currentTab.url)
   );
@@ -289,6 +290,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
   };
 
   const toggleFavorite = async (tab: DisplayTab, groupId: string) => {
+    if (!tab.url) return;
     let nextFavorites = await getFavoriteTabs();
     const isFav = nextFavorites.some((f) => f.url === tab.url);
 
@@ -543,6 +545,12 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
           </div>
         )}
 
+        {hasHiddenTabMetadata && (
+          <p className={styles.metadataNotice} role="status">
+            {t("Open tabs are listed by ID. Domain grouping and adding favorites are unavailable.")}
+          </p>
+        )}
+
         <TagFilterBar tags={allTags} selectedTags={selectedTags} onToggle={handleTagToggle} variant="popup" />
       </div>
 
@@ -606,8 +614,9 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
                         className={cn(
                           styles.rowActionBtn,
                           isCurrentTabFavorite ? styles.removeTabBtn : styles.addTabBtn,
-                          !currentTab && !isCurrentTabFavorite && styles.disabledBtn
+                          !currentTab?.url && styles.disabledBtn
                         )}
+                        disabled={!currentTab?.url}
                         title={
                           isCurrentTabFavorite
                             ? t("Remove current tab from favorites")
@@ -631,8 +640,9 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
                         className={cn(
                           styles.rowActionBtn,
                           isCurrentTabInGroup ? styles.removeTabBtn : styles.addTabBtn,
-                          !currentTab && !isCurrentTabInGroup && styles.disabledBtn
+                          !currentTab?.url && styles.disabledBtn
                         )}
+                        disabled={!currentTab?.url}
                         title={
                           isCurrentTabInGroup
                             ? t("Remove current tab from group")
@@ -685,7 +695,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
                       combinedTabsList.map((tab) => (
                         <div key={String(tab.id)} className={styles.expandedTabItem}>
                           <div className={styles.tabInfoLeft}>
-                            <img
+                            {(tab.url || tab.favIconUrl) && <img
                               className={styles.tabFavicon}
                               src={
                                 tab.favIconUrl ||
@@ -698,7 +708,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
                                 (e.target as HTMLImageElement).src =
                                   "https://www.google.com/s2/favicons?sz=64&domain=about:blank";
                               }}
-                            />
+                            />}
                             <button
                               type="button"
                               className={cn(
@@ -709,7 +719,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
                               title={tab.url}
                               onClick={() => void handleTabClick(tab)}
                             >
-                              {tab.title || tab.url}
+                              {tab.title || tab.url || t("Tab {id}", {id: tab.id})}
                               {!tab.isOpen && <span className={styles.closedLabel}>{t("(closed)")}</span>}
                             </button>
                           </div>
@@ -717,6 +727,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
                             <button
                               type="button"
                               className={styles.tabFlagBtn}
+                              disabled={!tab.url}
                               title={
                                 tab.isFavorite
                                   ? t("Unflag / Unmark as favorite")

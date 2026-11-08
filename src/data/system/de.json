@@ -96,5 +96,7 @@
   "Open in sidebar": "In Seitenleiste öffnen",
   "Unable to open sidebar. Please try again.": "Seitenleiste konnte nicht geöffnet werden. Bitte versuche es erneut.",
   "Open in separate window": "In separatem Fenster öffnen",
-  "Unable to open separate window. Please try again.": "Separates Fenster konnte nicht geöffnet werden. Bitte versuche es erneut."
+  "Unable to open separate window. Please try again.": "Separates Fenster konnte nicht geöffnet werden. Bitte versuche es erneut.",
+  "Tab {id}": "Tab {id}",
+  "Open tabs are listed by ID. Domain grouping and adding favorites are unavailable.": "Offene Tabs werden anhand ihrer ID angezeigt. Die Gruppierung nach Domain und das Hinzufügen von Favoriten sind nicht verfügbar."
 }

@@ -1,9 +1,10 @@
-import { groupHasNewTabDomain, tabMatchesGroup } from "../matchTabToGroup";
+import { tabMatchesGroup } from "../matchTabToGroup";
 import type { DisplayTab, DomainGroup, FavoriteTab } from "../types";
 import { FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "./specialGroups";
 
 type ManualOverrides = Record<string, string | string[]>;
 
+// Missing URL metadata is not evidence that a tab is a blank/new tab.
 function getTabUrl(tab: chrome.tabs.Tab): string | undefined {
   return tab.url || tab.pendingUrl;
 }
@@ -49,7 +50,7 @@ function tabBelongsToUnknownGroup(
   if (isBrowserInternalOrEmptyTab(tab)) {
     const matchesOtherGroup = otherFilteredGroups.some((og) => {
       try {
-        if (!tabUrl) return groupHasNewTabDomain(og);
+        if (!tabUrl) return false;
         return tabMatchesGroup(tabUrl, tab.title || "", og);
       } catch {
         return false;
@@ -141,7 +142,7 @@ export function getGroupTabs(
       }
 
       if (!tabUrl) {
-        return groupHasNewTabDomain(group);
+        return false;
       }
 
       return tabMatchesGroup(tabUrl, tab.title || "", group);
@@ -159,7 +160,7 @@ function tabMatchesGroupForMove(tab: chrome.tabs.Tab, group: DomainGroup, manual
   }
 
   if (!tabUrl) {
-    return groupHasNewTabDomain(group);
+    return false;
   }
 
   try {
@@ -195,7 +196,7 @@ export function getCombinedGroupTabs(
 
   const openTabsWithFavInfo: DisplayTab[] = openTabs.map((ot) => ({
     id: ot.id!,
-    title: ot.title || getTabUrl(ot) || "New Tab",
+    title: ot.title || getTabUrl(ot) || "",
     url: getTabUrl(ot) || "",
     favIconUrl: ot.favIconUrl,
     active: ot.active,

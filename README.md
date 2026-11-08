@@ -1,6 +1,6 @@
 # Tabs Groups Pro — Chrome Extension Boilerplate
 
-A production-ready Chrome Manifest V3 extension built with React, TypeScript, Vite, CRXJS, and SCSS modules. The current app assigns tabs through domain, path, new-tab, and manual rules; tags filter which groups are visible. The repository can also be reused as a starting point for other extensions.
+A production-ready Chrome Manifest V3 extension built with React, TypeScript, Vite, CRXJS, and SCSS modules. The current package manages tabs by ID without the `tabs` permission or host access. Open-tab URLs, titles, and favicons are unavailable, so automatic domain grouping and adding favorites from open tabs are unavailable. Existing saved favorites can still be reopened. Domain rules remain stored for backup and compatibility. The repository can also be reused as a starting point for other extensions.
 
 ## Prerequisites
 
@@ -148,6 +148,15 @@ The same React interface is available in two surfaces:
 
 Group actions that move tabs into separate browser windows remain available.
 
+### Permission-free tab metadata behavior
+
+- The manifest requests neither `tabs` nor replacement host/optional permissions.
+- Tabs with hidden metadata appear under **Unknown** as **Tab ID**. Switching, closing, moving, merging windows, and Close All use tab IDs and remain available.
+- The popup, sidebar, and detached view explain the limitation and disable adding a tab to favorites or a domain group when its URL is unavailable.
+- Saved favorites remain intact and can be reopened or removed. Without URL access, an already-open favorite cannot be recognized and reopening it may create another tab.
+- Domain rules and URL-based manual assignments are preserved, but cannot classify tabs whose URLs Chrome hides. A missing URL is never treated as a blank/new-tab match.
+- The native grouping shortcut is removed. Legacy grouping messages leave tabs with hidden URLs and their existing Chrome groups untouched.
+
 ### Background messages and commands
 
 `src/background.ts` registers listeners at module startup. Its message contract is:
@@ -158,7 +167,7 @@ Group actions that move tabs into separate browser windows remain available.
 
 Manifest commands:
 
-- `group-tabs` (`Ctrl+Shift+G`, `MacCtrl+Shift+G`) reorganizes the last focused normal window. Existing Chrome tab groups are removed first; each tab is assigned to the first matching visible group.
+- The previous `group-tabs` shortcut is no longer declared because this package cannot read the URLs needed for domain grouping.
 - `sync-cloud` (`Ctrl+Shift+Y`, `MacCtrl+Shift+Y`) posts `domainGroups` to `${VITE_SYNC_URL}/api/sync/backup` when both the URL and `syncCode` exist.
 
 The `organize-tabs` alias exists in code for compatibility but is not declared in `manifest.json`.
@@ -184,7 +193,7 @@ On an installed update, the service worker stores `updateNotice` locally and sho
 
 ## Tabs Groups Pro behavior
 
-These rules are application-specific. Replace them when using the repository as a different extension.
+The retained matching utilities below apply only when URL metadata is supplied; the current manifest does not request access to open-tab URLs. Replace these rules when using the repository as a different extension.
 
 ### Matching and tags
 

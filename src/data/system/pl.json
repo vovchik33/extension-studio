@@ -96,5 +96,7 @@
   "Open in sidebar": "Otwórz w panelu bocznym",
   "Unable to open sidebar. Please try again.": "Nie udało się otworzyć panelu bocznego. Spróbuj ponownie.",
   "Open in separate window": "Otwórz w osobnym oknie",
-  "Unable to open separate window. Please try again.": "Nie udało się otworzyć osobnego okna. Spróbuj ponownie."
+  "Unable to open separate window. Please try again.": "Nie udało się otworzyć osobnego okna. Spróbuj ponownie.",
+  "Tab {id}": "Karta {id}",
+  "Open tabs are listed by ID. Domain grouping and adding favorites are unavailable.": "Otwarte karty są wyświetlane według ID. Grupowanie według domen i dodawanie do ulubionych są niedostępne."
 }

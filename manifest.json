@@ -2,9 +2,8 @@
   "manifest_version": 3,
   "name": "Tabs Groups Pro",
   "version": "2.0.10",
-  "description": "Organize opened tabs automatically by moving them into separate windows based on domain and tag categories.",
+  "description": "Manage open tabs and windows, merge windows, close tabs, and reopen saved favorite links.",
   "permissions": [
-    "tabs",
     "tabGroups",
     "storage",
     "commands",
@@ -29,13 +28,6 @@
     "type": "module"
   },
   "commands": {
-    "group-tabs": {
-      "suggested_key": {
-        "default": "Ctrl+Shift+G",
-        "mac": "MacCtrl+Shift+G"
-      },
-      "description": "Group open tabs in the current window into Chrome tab groups by category"
-    },
     "sync-cloud": {
       "suggested_key": {
         "default": "Ctrl+Shift+Y",
