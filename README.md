@@ -154,6 +154,6 @@ Release ZIPs are named `daily-vocab-flashcard_vX.Y.Z.zip`. Commit or stash chang
 
 ## Shared UI and development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md) for the common styling, themes, localization, state, testing, and release conventions used by both Chrome extensions. UI language is selectable independently and defaults to English; available languages are English, Ukrainian, Bulgarian, Spanish, and Romanian. Theme defaults to System.
+See [DEVELOPMENT.md](DEVELOPMENT.md) for the common styling, themes, localization, state, testing, and release conventions used by both Chrome extensions. UI language is selectable independently and defaults to English; available languages are English, Ukrainian, Bulgarian, Spanish, Romanian, and German. Theme defaults to System.
 
 The UI-language selector is separate from the native and target vocabulary selectors. Adding this setting preserves existing learning-language pairs, speech preferences, and progress; installations without a saved UI language use English.

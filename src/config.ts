@@ -1,5 +1,6 @@
 import type { Level, Preferences, Theme, VoicePreferences } from "./types";
 export const languageLabels: Record<string, string> = {
+  de: "Deutsch",
   en: "English",
   bg: "Български",
   es: "Español",
