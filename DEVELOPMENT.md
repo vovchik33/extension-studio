@@ -8,7 +8,7 @@ Tabs Layout Pro and Daily Vocabulary Flashcard stay in separate repositories. Ea
 - Both repositories use the same theme palette: System, Light, Dark, Dark Grass, Sage, Ocean, and Lavender. Default to System and honor `prefers-color-scheme` when it is selected.
 - Use `--background`, `--surface`, `--text`, `--muted`, `--border`, `--accent`, `--accent-text`, `--soft`, and `--error`; avoid fixed UI colors in feature modules. Keep visible keyboard focus and native labeled controls.
 - Match typography, control shapes, focus styles, and token names. Preserve each product's layout and domain interactions. When changing the common palette or controls, inspect the counterpart repository and apply intentional matching changes there.
-- UI language is independent from learning languages and layout data. Default to English; offer English, Ukrainian, Bulgarian, Spanish, Romanian, and German. Existing vocabulary language pairs are retained.
+- UI language is independent from learning languages and layout data. Default to English; offer English, Ukrainian, Bulgarian, Spanish, Romanian, German, and Polish. Existing vocabulary language pairs are retained.
 - Store translated UI messages under `src/data/system/`. Use stable keys, named interpolation values, English fallback, and matching dictionary keys/parameters. Translate titles, status/error messages, and accessible labels. User layout IDs and JSON property paths are data, not translated labels.
 - Set document language and `data-theme` from persisted preferences in every UI surface. Respond to storage changes from other open surfaces.
 
@@ -31,7 +31,7 @@ Keep versioning and releases independent. Release scripts may commit, tag, creat
 ## Manual acceptance checks
 
 1. Open settings and another UI surface; change theme and UI language. All open surfaces must refresh without changing domain settings.
-2. Inspect all seven themes and all six UI languages, including focus rings, disabled controls, selected states, errors, and narrow layouts.
+2. Inspect all seven themes and all seven UI languages, including focus rings, disabled controls, selected states, errors, and narrow layouts.
 3. In Tabs Layout Pro, disable/re-enable nonzero gaps/margins and verify values survive. Verify edits and Reset do not move windows or save settings until Apply; Apply must save and arrange using the edited values.
 4. Edit settings while another surface changes an unrelated field; Apply must preserve both. Change the same field elsewhere; the first Apply must stop, retain the draft, and request review before another Apply.
 5. Exercise layout capture, deletion, defaults, JSON import/export, keyboard shortcut, and selected-slot/Shift-click placement. Other monitors and non-normal window types must remain untouched.

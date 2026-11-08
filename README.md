@@ -253,7 +253,7 @@ Read `AGENTS.md` before editing. Cursor, Copilot, Claude, and Gemini adapter fil
 
 ## Shared UI and development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md) for the common styling, themes, localization, state, testing, and release conventions used by both Chrome extensions. UI language is selectable independently and defaults to English; available languages are English, Ukrainian, Bulgarian, Spanish, Romanian, and German. Theme defaults to System.
+See [DEVELOPMENT.md](DEVELOPMENT.md) for the common styling, themes, localization, state, testing, and release conventions used by both Chrome extensions. UI language is selectable independently and defaults to English; available languages are English, Ukrainian, Bulgarian, Spanish, Romanian, German, and Polish. Theme defaults to System.
 
 Theme and language live in the separate `uiPreferences` Chrome sync key and are excluded from layout JSON exports. The options page has one **Apply** button that saves changes and arranges windows. **Reset** resets only spacing and margins in the draft, with both toggles off; Apply commits these values. Imports remain drafts until Apply. Restore Default Layouts immediately saves all nine built-in layouts and refreshes open popup windows; other unsaved spacing edits remain drafts. Popup restore/removal/capture actions persist immediately through the worker queue. Disabling spacing preserves its saved values. On a conflicting edit, Apply leaves storage and windows unchanged, refreshes the comparison baseline while retaining your draft, and asks you to review and click Apply again. Values erased by an older version cannot be recovered automatically.
 

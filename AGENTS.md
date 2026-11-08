@@ -37,6 +37,6 @@
 
 ## Shared UI conventions
 - Follow `DEVELOPMENT.md` in this repository and its counterpart in Daily Vocabulary Flashcard.
-- Keep semantic tokens and theme palette aligned; translate UI strings, titles, errors, and accessible labels in all six dictionaries.
+- Keep semantic tokens and theme palette aligned; translate UI strings, titles, errors, and accessible labels in all seven dictionaries.
 - Reuse `useUi` for independent UI preferences; use typed worker requests for layout mutations. Do not write `layoutSettings` from UI components.
 - Apply saves edited settings and arranges windows in one worker operation. Reset prepares default spacing/margins with both toggles off; Apply commits the reset. Preserve disabled spacing values and merge dirty fields with conflict detection.
