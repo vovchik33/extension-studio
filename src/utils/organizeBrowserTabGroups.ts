@@ -1,7 +1,7 @@
 import type { DomainGroup } from "../types";
 import { getEffectiveDomainGroups } from "./defaultGroupsPolicy";
 import { getGroupTabs } from "./groupTabs";
-import { getFavoriteTabs } from "./storage";
+import { getFavoriteTabs, getStorageData } from "./storage";
 import { filterGroupsByTags, FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "./specialGroups";
 import { mapHexToTabGroupColor } from "./tabGroupColors";
 
@@ -88,12 +88,4 @@ async function ungroupAllTabsInWindow(
   } catch (error) {
     console.error("Error ungrouping tabs before reorganizing:", error);
   }
-}
-
-function getStorageData<T>(key: string, defaultValue: T): Promise<T> {
-  return new Promise((resolve) => {
-    chrome.storage.sync.get({ [key]: defaultValue }, (result) => {
-      resolve(result[key] as T);
-    });
-  });
 }

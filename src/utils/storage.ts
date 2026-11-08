@@ -1,4 +1,5 @@
-import type { FavoriteTab } from "../types";
+import type { DomainGroup, FavoriteTab } from "../types";
+import { decodeDomainGroups, encodeDomainGroups } from "./groupChanges";
 
 export type StorageArea = "sync" | "local";
 
@@ -8,7 +9,7 @@ function getStorageArea(area: StorageArea) {
   return area === "local" ? chrome.storage.local : chrome.storage.sync;
 }
 
-export function getStorageData<T>(
+function readStorageData<T>(
   key: string,
   defaultValue: T,
   area: StorageArea = "sync"
@@ -21,7 +22,7 @@ export function getStorageData<T>(
   });
 }
 
-export function setStorageData<T>(
+function writeStorageData<T>(
   key: string,
   value: T,
   area: StorageArea = "sync"
@@ -32,6 +33,39 @@ export function setStorageData<T>(
       else resolve();
     });
   });
+}
+
+/** All callers continue to work with complete groups; only changes cross storage. */
+export async function getStorageData<T>(
+  key: string,
+  defaultValue: T,
+  area: StorageArea = "sync"
+): Promise<T> {
+  if (key === "domainGroups" && area === "sync") {
+    const value = await readStorageData<unknown>(key, null, area);
+    return decodeDomainGroups(value) as T;
+  }
+  return readStorageData(key, defaultValue, area);
+}
+
+export async function setStorageData<T>(
+  key: string,
+  value: T,
+  area: StorageArea = "sync"
+): Promise<void> {
+  const stored = key === "domainGroups" && area === "sync"
+    ? encodeDomainGroups(value as DomainGroup[])
+    : value;
+  await writeStorageData(key, stored, area);
+}
+
+/** Replace legacy snapshots only after a successful write; never reseed deletions. */
+export async function migrateDomainGroups(): Promise<void> {
+  const value = await readStorageData<unknown>("domainGroups", null, "sync");
+  const groups = decodeDomainGroups(value);
+  if (value === null || value === undefined || Array.isArray(value)) {
+    await setStorageData("domainGroups", groups);
+  }
 }
 
 function removeStorageKey(key: string, area: StorageArea): Promise<void> {

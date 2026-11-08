@@ -167,7 +167,7 @@ The `organize-tabs` alias exists in code for compatibility but is not declared i
 
 Synced settings:
 
-- `domainGroups` — stored preset/custom group definitions.
+- `domainGroups` — versioned changes only: custom groups (`added`), per-preset domain/tag additions and removals plus edited fields (`changed`), and deleted preset IDs (`removed`). Built-in definitions remain in the extension bundle and are reconstructed on read.
 - `defaultGroupsEnabled` — whether built-in fields are visible and effective.
 - `manualOverrides` — exact tab URL to one or more manually selected group IDs.
 - `popupSelectedTags` — persisted group-filter selection.
@@ -178,7 +178,7 @@ Local-only state:
 
 - `updateNotice` — previous/current version for the post-update banner.
 
-On first installation, `src/background.ts` seeds only `domainGroups`, `defaultGroupsEnabled`, and `syncCode`. `src/hooks/useStorageSync.ts` and explicit storage listeners synchronize open UI surfaces.
+On installation/update, `src/background.ts` migrates legacy full group arrays to compact changes. Untouched presets produce an empty changes record; intentionally empty group lists remain deleted. Missing presets from the older nine-group set are preserved as deletions, while newly shipped categories become available automatically. Existing names, colors, active flags, custom domains/tags, favorites, and unrelated settings are preserved. It seeds only `domainGroups`, `defaultGroupsEnabled`, and `syncCode`. `src/hooks/useStorageSync.ts` and explicit storage listeners synchronize open UI surfaces.
 
 On an installed update, the service worker stores `updateNotice` locally and shows a `NEW` action badge. Dismissing the popup banner clears both. This reports an update after Chrome installs it; it does not provide immediate notification when a Web Store release is first published.
 
@@ -217,7 +217,7 @@ These rules are application-specific. Replace them when using the repository as 
 ### Options backup and restore
 
 - Backup downloads `{ domainGroups }` and can optionally include `favoriteTabs`.
-- Preset groups are flattened into complete, self-contained group records.
+- Backups contain complete, self-contained records for the resolved groups. Deleted groups and removed domains/tags stay absent; backup/restore never resurrects them.
 - Restore accepts that object or a raw group array.
 - Restore does not restore `manualOverrides`, `defaultGroupsEnabled`, `popupSelectedTags`, or `syncCode`.
 - Restored group records keep `id`, `name`, `domains`, `tags`, `active`, and `color`; preset customization metadata is reconstructed by later edits rather than imported.

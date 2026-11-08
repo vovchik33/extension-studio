@@ -1,4 +1,3 @@
-import { DEFAULT_GROUPS } from "./data/defaultGroups";
 import {
   DEFAULT_GROUPS_ENABLED,
   DEFAULT_SYNC_CODE,
@@ -8,28 +7,10 @@ import type { DomainGroup, ExtensionUpdateNotice } from "./types";
 import { closeAllTabs } from "./utils/closeAllTabs";
 import { focusGroupInNewWindow } from "./utils/focusGroupInNewWindow";
 import { organizeTabsIntoBrowserGroups } from "./utils/organizeBrowserTabGroups";
-
-async function getStorageData<T>(key: string, defaultValue: T): Promise<T> {
-  return new Promise((resolve) => {
-    chrome.storage.sync.get({ [key]: defaultValue }, (result) => {
-      resolve(result[key] as T);
-    });
-  });
-}
-
-async function setStorageData<T>(key: string, value: T): Promise<void> {
-  return new Promise((resolve) => {
-    chrome.storage.sync.set({ [key]: value }, () => {
-      resolve();
-    });
-  });
-}
+import { getStorageData, setStorageData, migrateDomainGroups } from "./utils/storage";
 
 chrome.runtime.onInstalled.addListener(async (details) => {
-  const existingGroups = await getStorageData<DomainGroup[] | null>("domainGroups", null);
-  if (!existingGroups || existingGroups.length === 0) {
-    await setStorageData("domainGroups", DEFAULT_GROUPS);
-  }
+  await migrateDomainGroups();
 
   const existingSyncCode = await getStorageData("syncCode", null);
   if (!existingSyncCode) {

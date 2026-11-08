@@ -31,7 +31,7 @@
 - Sync: `domainGroups`, `defaultGroupsEnabled`, `manualOverrides`, `popupSelectedTags`, `favorite_tabs`, `syncCode`.
 - Local: `updateNotice`; the worker sets it and the `NEW` badge after an installed update, and popup dismissal clears both.
 - Favorites migrate once from local to sync in `utils/storage.ts`.
-- Install seeds only `domainGroups`, `defaultGroupsEnabled`, and `syncCode`.
+- Install seeds only `domainGroups`, `defaultGroupsEnabled`, and `syncCode`. `domainGroups` stores versioned user changes, never full preset snapshots; use the shared storage helpers to resolve/write it. Preserve group/domain/tag removal lists and migrate legacy arrays without reseeding intentional deletions.
 
 ## Matching and grouping invariants
 - Manual group assignments are additive to automatic matches.

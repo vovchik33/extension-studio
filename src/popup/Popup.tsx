@@ -12,6 +12,7 @@ import { cn } from "../utils/cn";
 import { getCombinedGroupTabs, getGroupTabs } from "../utils/groupTabs";
 import { moveTabsToWindow } from "../utils/moveTabsToWindow";
 import { getEffectiveDomainGroups } from "../utils/defaultGroupsPolicy";
+import { decodeDomainGroups } from "../utils/groupChanges";
 import { collectUniqueTags, filterGroupsByTags, FAVORITE_GROUP_ID, UNKNOWN_GROUP_ID } from "../utils/specialGroups";
 import { getFavoriteTabs, getStorageData, setFavoriteTabs, setStorageData } from "../utils/storage";
 import { getFilterTags, isAllTagsSelected, normalizeSelectedTags, tagExistsInList } from "../utils/tags";
@@ -190,7 +191,12 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
       let needsTabRefresh = false;
 
       if ("domainGroups" in changes) {
-        setDomainGroups((changes.domainGroups.newValue as DomainGroup[]) ?? []);
+        try {
+          setDomainGroups(decodeDomainGroups(changes.domainGroups.newValue));
+        } catch {
+          setError("Error listing groups.");
+          return;
+        }
         needsTabRefresh = true;
       }
       if ("manualOverrides" in changes) {

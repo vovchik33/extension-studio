@@ -164,34 +164,14 @@ export function getOptionsVisibleGroups(
   return groups.filter((group) => hasPresetCustomizations(group));
 }
 
-function flattenGroupForBackup(group: DomainGroup, fallback?: DomainGroup): DomainGroup {
-  return {
+/** Full self-contained backups of resolved groups, honoring every deletion. */
+export function exportGroupsForBackup(groups: DomainGroup[]): DomainGroup[] {
+  return groups.map((group) => ({
     id: group.id,
     name: group.name,
-    domains: [...(group.domains.length > 0 ? group.domains : (fallback?.domains ?? []))],
-    tags: normalizeTags(group.tags.length > 0 ? group.tags : (fallback?.tags ?? [])),
+    domains: [...group.domains],
+    tags: normalizeTags(group.tags ?? []),
     active: group.active,
     color: group.color,
-  };
-}
-
-/** Full self-contained groups for backup — defaults included with merged domains/tags. */
-export function exportGroupsForBackup(groups: DomainGroup[]): DomainGroup[] {
-  const storageById = new Map(groups.map((group) => [group.id, group]));
-  const exported: DomainGroup[] = [];
-  const exportedIds = new Set<string>();
-
-  for (const preset of DEFAULT_GROUPS) {
-    const stored = storageById.get(preset.id);
-    exported.push(flattenGroupForBackup(stored ?? preset, preset));
-    exportedIds.add(preset.id);
-  }
-
-  for (const group of groups) {
-    if (exportedIds.has(group.id)) continue;
-    exported.push(flattenGroupForBackup(group));
-    exportedIds.add(group.id);
-  }
-
-  return exported;
+  }));
 }
