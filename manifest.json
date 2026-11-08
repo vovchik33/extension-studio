@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Tabs Groups Pro",
-  "version": "2.0.10",
+  "version": "2.0.11",
   "description": "Manage open tabs and windows, merge windows, close tabs, and reopen saved favorite links.",
   "permissions": [
     "tabGroups",
