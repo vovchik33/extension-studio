@@ -47,7 +47,6 @@
   "No groups match the selected tag filters.": "Ningún grupo coincide con las etiquetas seleccionadas.",
   "No matching groups.": "No hay grupos coincidentes.",
   "No tabs in this group.": "No hay pestañas en este grupo.",
-  "Open in separate window": "Abrir en otra ventana",
   "Options": "Configuración",
   "Preferences save automatically and update all open extension pages.": "Las preferencias se guardan automáticamente y actualizan todas las páginas abiertas de la extensión.",
   "Remove current tab from favorites": "Quitar pestaña actual de favoritos",
@@ -93,5 +92,9 @@
   "theme.dark-grass": "Hierba oscura",
   "theme.sage": "Salvia",
   "theme.ocean": "Océano",
-  "theme.lavender": "Lavanda"
+  "theme.lavender": "Lavanda",
+  "Open in sidebar": "Abrir en la barra lateral",
+  "Unable to open sidebar. Please try again.": "No se pudo abrir la barra lateral. Inténtalo de nuevo.",
+  "Open in separate window": "Abrir en otra ventana",
+  "Unable to open separate window. Please try again.": "No se pudo abrir una ventana independiente. Inténtalo de nuevo."
 }

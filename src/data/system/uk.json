@@ -47,7 +47,6 @@
   "No groups match the selected tag filters.": "Немає груп із вибраними тегами.",
   "No matching groups.": "Немає відповідних груп.",
   "No tabs in this group.": "У цій групі немає вкладок.",
-  "Open in separate window": "Відкрити в окремому вікні",
   "Options": "Налаштування",
   "Preferences save automatically and update all open extension pages.": "Параметри зберігаються автоматично й оновлюють усі відкриті сторінки розширення.",
   "Remove current tab from favorites": "Вилучити поточну вкладку з обраного",
@@ -93,5 +92,9 @@
   "theme.dark-grass": "Темна трав'яна",
   "theme.sage": "Шавлія",
   "theme.ocean": "Океан",
-  "theme.lavender": "Лаванда"
+  "theme.lavender": "Лаванда",
+  "Open in sidebar": "Відкрити на бічній панелі",
+  "Unable to open sidebar. Please try again.": "Не вдалося відкрити бічну панель. Спробуйте ще раз.",
+  "Open in separate window": "Відкрити в окремому вікні",
+  "Unable to open separate window. Please try again.": "Не вдалося відкрити окреме вікно. Спробуйте ще раз."
 }

@@ -7,7 +7,8 @@
     "tabs",
     "tabGroups",
     "storage",
-    "commands"
+    "commands",
+    "sidePanel"
   ],
   "icons": {
     "16": "icon16.png",
@@ -42,5 +43,9 @@
       },
       "description": "Sync window organization rules to cloud storage"
     }
+  },
+  "minimum_chrome_version": "116",
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
   }
 }

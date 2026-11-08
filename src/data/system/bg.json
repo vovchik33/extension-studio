@@ -47,7 +47,6 @@
   "No groups match the selected tag filters.": "Няма групи с избраните етикети.",
   "No matching groups.": "Няма съответстващи групи.",
   "No tabs in this group.": "Няма раздели в тази група.",
-  "Open in separate window": "Отвори в отделен прозорец",
   "Options": "Настройки",
   "Preferences save automatically and update all open extension pages.": "Предпочитанията се запазват автоматично и обновяват всички отворени страници на разширението.",
   "Remove current tab from favorites": "Премахни текущия раздел от любими",
@@ -93,5 +92,9 @@
   "theme.dark-grass": "Тъмна тревиста",
   "theme.sage": "Салвия",
   "theme.ocean": "Океан",
-  "theme.lavender": "Лавандула"
+  "theme.lavender": "Лавандула",
+  "Open in sidebar": "Отвори в страничната лента",
+  "Unable to open sidebar. Please try again.": "Страничната лента не може да бъде отворена. Опитайте отново.",
+  "Open in separate window": "Отвори в отделен прозорец",
+  "Unable to open separate window. Please try again.": "Не може да се отвори отделен прозорец. Опитайте отново."
 }

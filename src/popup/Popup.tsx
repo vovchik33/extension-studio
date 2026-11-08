@@ -23,13 +23,9 @@ const isStandaloneWindow =
   new URLSearchParams(window.location.search).get("standalone") === "1";
 
 async function getActiveBrowserTab(): Promise<chrome.tabs.Tab | undefined> {
-  if (!isStandaloneWindow) {
-    return chrome.tabs.query({ active: true, currentWindow: true }).then((tabs) => tabs[0]);
-  }
-
-  const browserWindow = await chrome.windows.getLastFocused({
-    windowTypes: ["normal"],
-  });
+  const browserWindow = isStandaloneWindow
+    ? await chrome.windows.getLastFocused({ windowTypes: ["normal"] })
+    : await chrome.windows.getCurrent();
   if (browserWindow.id === undefined) return undefined;
 
   return chrome.tabs
@@ -37,7 +33,7 @@ async function getActiveBrowserTab(): Promise<chrome.tabs.Tab | undefined> {
     .then((tabs) => tabs[0]);
 }
 
-export function Popup() {
+export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
   const { t } = useUi("popup");
   const [domainGroups, setDomainGroups] = useState<DomainGroup[]>([]);
   const [favorites, setFavorites] = useState<FavoriteTab[]>([]);
@@ -149,10 +145,22 @@ export function Popup() {
     const refreshTabs = () => {
       if (refreshTimeout) clearTimeout(refreshTimeout);
       refreshTimeout = setTimeout(() => {
-        void chrome.tabs.query({ windowType: "normal" }).then(setTabs);
+        void Promise.all([
+          chrome.tabs.query({ windowType: "normal" }),
+          getActiveBrowserTab(),
+        ])
+          .then(([allTabs, activeTab]) => {
+            setTabs(allTabs);
+            setCurrentTab(activeTab);
+          })
+          .catch((error) => {
+            console.error(error);
+            setError("Error listing groups.");
+          });
       }, 200);
     };
 
+    chrome.tabs.onActivated.addListener(refreshTabs);
     chrome.tabs.onCreated.addListener(refreshTabs);
     chrome.tabs.onRemoved.addListener(refreshTabs);
     chrome.tabs.onUpdated.addListener(refreshTabs);
@@ -162,6 +170,7 @@ export function Popup() {
 
     return () => {
       if (refreshTimeout) clearTimeout(refreshTimeout);
+      chrome.tabs.onActivated.removeListener(refreshTabs);
       chrome.tabs.onCreated.removeListener(refreshTabs);
       chrome.tabs.onRemoved.removeListener(refreshTabs);
       chrome.tabs.onUpdated.removeListener(refreshTabs);
@@ -429,15 +438,35 @@ export function Popup() {
     }
   };
 
-  const openInSeparateWindow = async () => {
-    await chrome.windows.create({
-      url: `${chrome.runtime.getURL("src/popup/index.html")}?standalone=1`,
-      type: "popup",
-      width: 400,
-      height: 600,
-      focused: true,
-    });
-    window.close();
+  const openInSeparateWindow = () => {
+    void chrome.windows
+      .create({
+        url: `${chrome.runtime.getURL("src/popup/index.html")}?standalone=1`,
+        type: "popup",
+        width: 400,
+        height: 600,
+        focused: true,
+      })
+      .then(() => {
+        if (!sidepanel) window.close();
+      })
+      .catch((error) => {
+        console.error(error);
+        setError("Unable to open separate window. Please try again.");
+      });
+  };
+
+  const openSidebar = () => {
+    if (currentTab?.windowId === undefined) return;
+
+    // Call directly from the click handler to preserve Chrome's user gesture.
+    void chrome.sidePanel
+      .open({ windowId: currentTab.windowId })
+      .then(() => window.close())
+      .catch((error) => {
+        console.error(error);
+        setError("Unable to open sidebar. Please try again.");
+      });
   };
 
   const dismissUpdateNotice = async () => {
@@ -449,13 +478,35 @@ export function Popup() {
   };
 
   return (
-    <div className={cn(styles.container, isStandaloneWindow && styles.containerStandalone)}>
+    <div className={cn(styles.container, (sidepanel || isStandaloneWindow) && styles.containerSidepanel)}>
       <div className={styles.chrome}>
         <div className={styles.header}>
           <div className={styles.headerTitleContainer}>
             <h1 className={styles.title}>{t("Tabs Groups Pro")}</h1>
           </div>
           <div className={styles.headerActions}>
+            {!isStandaloneWindow && (
+              <button
+                type="button"
+                className={styles.settingsBtn}
+                title={t("Open in separate window")}
+                aria-label={t("Open in separate window")}
+                onClick={openInSeparateWindow}
+              >
+                <OpenWindowIcon />
+              </button>
+            )}
+            <button
+              type="button"
+              className={cn(styles.settingsBtn, sidepanel && styles.viewActive)}
+              title={t("Open in sidebar")}
+              aria-label={t("Open in sidebar")}
+              aria-pressed={sidepanel}
+              disabled={sidepanel || currentTab?.windowId === undefined}
+              onClick={openSidebar}
+            >
+              <SidebarIcon />
+            </button>
             <button
               type="button"
               className={styles.settingsBtn}
@@ -465,17 +516,6 @@ export function Popup() {
             >
               <SettingsIcon />
             </button>
-            {!isStandaloneWindow && (
-              <button
-                type="button"
-                className={styles.settingsBtn}
-                title={t("Open in separate window")}
-                aria-label={t("Open in separate window")}
-                onClick={() => void openInSeparateWindow()}
-              >
-                <OpenWindowIcon />
-              </button>
-            )}
           </div>
         </div>
 
@@ -507,7 +547,7 @@ export function Popup() {
       >
         <div ref={groupListRef} className={styles.groupList}>
         {error ? (
-          <div className={styles.emptyState}>{t(error)}</div>
+          <div className={styles.emptyState} role="alert">{t(error)}</div>
         ) : filteredGroups.length === 0 ? (
           <div className={styles.emptyState}>{t("No matching groups.")}</div>
         ) : (
@@ -763,6 +803,16 @@ function OpenWindowIcon() {
       <rect x="3" y="5" width="16" height="16" rx="2" />
       <path d="M14 3h7v7" />
       <path d="m21 3-9 9" />
+    </svg>
+  );
+}
+
+function SidebarIcon() {
+  return (
+    <svg className={styles.iconMd} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      <rect x="3" y="4" width="18" height="16" rx="2" />
+      <path d="M15 4v16" />
+      <path d="M15 5h5v14h-5z" fill="currentColor" fillOpacity="0.2" stroke="none" />
     </svg>
   );
 }

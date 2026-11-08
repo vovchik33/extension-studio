@@ -16,6 +16,11 @@
   overflow: hidden;
 }
 
+:global(body[data-view="sidepanel"]) {
+  min-width: 280px;
+  height: 100vh;
+}
+
 :global(*),
 :global(*::before),
 :global(*::after) {
@@ -34,7 +39,8 @@
   flex-direction: column;
 }
 
-.containerStandalone {
+.containerSidepanel {
+  min-width: 280px;
   width: 100%;
   max-width: none;
   height: 100vh;
@@ -132,6 +138,13 @@
     width: 17px;
     height: 17px;
   }
+}
+
+.viewActive:disabled {
+  background: var(--soft);
+  color: var(--accent);
+  border-color: var(--accent);
+  opacity: 1;
 }
 
 .updateNotice {

@@ -105,6 +105,9 @@ manifest.json
 │   ├── main.tsx                   React mount point
 │   ├── Popup.tsx                  Primary extension UI
 │   └── Popup.module.scss
+├── src/sidepanel/
+│   ├── index.html
+│   └── main.tsx                   Persistent sidebar using the shared Popup UI
 ├── src/options/
 │   ├── index.html
 │   ├── main.tsx                   React mount point
@@ -132,16 +135,18 @@ manifest.json
 - UI surfaces use `chrome.runtime.sendMessage` for operations that must continue after the popup closes.
 - Asynchronous `chrome.runtime.onMessage` handlers must return `true` so `sendResponse` remains valid.
 
-### Popup modes
+### Popup and sidebar
 
-The same React popup has two runtime modes:
+The same React interface is available in two surfaces:
 
-- The toolbar action popup resolves the active tab with `currentWindow: true`. Its group list is capped at 450px and scrolls.
-- The detached window opens `src/popup/index.html?standalone=1` through `chrome.windows.create()`. It is 400×600px, fills the available height, and resolves the active tab from the last focused normal browser window.
-- Clicking **Open in separate window** creates the detached window and closes the toolbar popup.
-- The detached window is a Chrome `"popup"` window, so it is excluded from queries using `windowType: "normal"`.
+- The toolbar popup stays 400px wide and grows naturally with its content up to 600px. Only the groups list scrolls at that limit; its fading scroll indicator overlays the list without taking any width.
+- **Open in sidebar**, to the left of Settings, opens Chrome's built-in side panel in the current browser window and closes the toolbar popup after the panel opens successfully. Opening it requires a user click; failures are shown in the current interface.
+- `src/sidepanel/index.html` loads the shared React interface in sidebar mode, fills the panel's height, and supports widths down to 280px. Its header, filters, and footer stay fixed while the groups list scrolls.
+- The arrow button opens a separate 400×600 window. It is hidden in that window. The sidebar button stays beside it, with Settings on the right; the sidebar button is highlighted and disabled in the sidebar.
+- Active-tab queries use the interface's containing browser window, or the last focused normal browser window for a separate window. The persistent sidebar refreshes its active-tab actions on tab activation and navigation.
+- Chrome 116 or later is required to open the sidebar programmatically. The manifest declares `sidePanel` and the sidebar entry point.
 
-When adding a new action, do not assume `chrome.windows.getCurrent()` means the user's normal browser window in detached mode. Resolve a normal window or pass the intended `windowId`.
+Group actions that move tabs into separate browser windows remain available.
 
 ### Background messages and commands
 
@@ -240,7 +245,7 @@ Keep when starting another extension:
 
 - Manifest V3, Vite, CRXJS, strict TypeScript, React entry points, and SCSS-module setup.
 - Popup/options HTML → `main.tsx` → React component structure.
-- `useStorageSync`, popup-to-worker messaging, detached popup, and post-update badge patterns.
+- `useStorageSync`, popup-to-worker messaging, sidebar, and post-update badge patterns.
 - Environment, build, packaging, Git LFS, AI instructions, and editor tasks.
 
 Replace or remove when business requirements differ:

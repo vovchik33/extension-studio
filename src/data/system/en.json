@@ -47,7 +47,6 @@
   "No groups match the selected tag filters.": "No groups match the selected tag filters.",
   "No matching groups.": "No matching groups.",
   "No tabs in this group.": "No tabs in this group.",
-  "Open in separate window": "Open in separate window",
   "Options": "Options",
   "Preferences save automatically and update all open extension pages.": "Preferences save automatically and update all open extension pages.",
   "Remove current tab from favorites": "Remove current tab from favorites",
@@ -93,5 +92,9 @@
   "theme.dark-grass": "Dark Grass",
   "theme.sage": "Sage",
   "theme.ocean": "Ocean",
-  "theme.lavender": "Lavender"
+  "theme.lavender": "Lavender",
+  "Open in sidebar": "Open in sidebar",
+  "Unable to open sidebar. Please try again.": "Unable to open sidebar. Please try again.",
+  "Open in separate window": "Open in separate window",
+  "Unable to open separate window. Please try again.": "Unable to open separate window. Please try again."
 }
