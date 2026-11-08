@@ -6,6 +6,9 @@ export const languageLabels: Record<string, string> = {
   ro: "Română",
   uk: "Українська",
 };
+export const languageOptions = Object.entries(languageLabels).sort(([, a], [, b]) =>
+  a.localeCompare(b, "en"),
+);
 export const locales: Record<string, string> = {
   en: "en-US",
   bg: "bg-BG",

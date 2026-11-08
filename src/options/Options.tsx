@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { catalog, languages, makeDeck } from "../data/catalog";
-import { languageLabels, levels, themes } from "../config";
+import { languageLabels, languageOptions, levels, themes } from "../config";
 import { usePreferences } from "../hooks/usePreferences";
 import { useSpeech } from "../hooks/useSpeech";
 import { availableVoices, voiceMatches } from "../utils/speech";
@@ -165,7 +165,7 @@ export function Options() {
             <label>
               {t("options.uiLanguage")}
               <select aria-label={t("options.uiLanguage")} value={draft.uiLanguage} onChange={event => update("uiLanguage", event.target.value as Preferences["uiLanguage"])}>
-                {Object.entries(languageLabels).map(([code, label]) => <option key={code} value={code}>{label}</option>)}
+                {languageOptions.map(([code, label]) => <option key={code} value={code}>{label}</option>)}
               </select>
             </label>
             <div className={s.grid}>
@@ -186,7 +186,7 @@ export function Options() {
                       speech.stop();
                     }}
                   >
-                    {languages.map((lang) => (
+                    {[...languages].sort((a, b) => (languageLabels[a] || a).localeCompare(languageLabels[b] || b, "en")).map((lang) => (
                       <option
                         key={lang}
                         value={lang}
