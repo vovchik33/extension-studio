@@ -18,6 +18,9 @@ export const languageLabels = {
   es: "Español",
   ro: "Română",
 };
+export const languageOptions = Object.entries(languageLabels).sort(([, a], [, b]) =>
+  a.localeCompare(b, "en"),
+);
 export interface UiPreferences {
   theme: (typeof themes)[number];
   language: keyof typeof languageLabels;

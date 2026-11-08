@@ -1,4 +1,4 @@
-import { themes, languageLabels, type UiPreferences } from "../config";
+import { themes, languageOptions, type UiPreferences } from "../config";
 import { useUi } from "../hooks/useUi";
 import { type FormEvent, useCallback, useEffect, useRef, useState } from "react";
 import { TagFilterBar, toggleSelectedTag } from "../components/TagFilterBar";
@@ -355,7 +355,7 @@ export function Options() {
         <h2>{t("Appearance & language")}</h2>
         <div className={styles.preferenceFields}>
           <label>{t("Theme")}<select disabled={!ready} value={preferences.theme} onChange={e => savePreferences({theme: e.target.value as UiPreferences["theme"]})}>{themes.map(theme => <option key={theme} value={theme}>{t(`theme.${theme}`)}</option>)}</select></label>
-          <label>{t("Interface language")}<select disabled={!ready} value={preferences.language} onChange={e => savePreferences({language: e.target.value as UiPreferences["language"]})}>{Object.entries(languageLabels).map(([language, label]) => <option key={language} value={language}>{label}</option>)}</select></label>
+          <label>{t("Interface language")}<select disabled={!ready} value={preferences.language} onChange={e => savePreferences({language: e.target.value as UiPreferences["language"]})}>{languageOptions.map(([language, label]) => <option key={language} value={language}>{label}</option>)}</select></label>
         </div>
         <p>{t("Preferences save automatically and update all open extension pages.")}</p>
         {preferenceError && <p role="alert">{t("Unable to save preferences. Please try again.")}</p>}
