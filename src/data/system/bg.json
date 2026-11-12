@@ -96,7 +96,5 @@
   "Open in sidebar": "Отвори в страничната лента",
   "Unable to open sidebar. Please try again.": "Страничната лента не може да бъде отворена. Опитайте отново.",
   "Open in separate window": "Отвори в отделен прозорец",
-  "Unable to open separate window. Please try again.": "Не може да се отвори отделен прозорец. Опитайте отново.",
-  "Tab {id}": "Раздел {id}",
-  "Open tabs are listed by ID. Domain grouping and adding favorites are unavailable.": "Отворените раздели се показват по ID. Групирането по домейни и добавянето към любими не са достъпни."
+  "Unable to open separate window. Please try again.": "Не може да се отвори отделен прозорец. Опитайте отново."
 }

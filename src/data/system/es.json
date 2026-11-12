@@ -96,7 +96,5 @@
   "Open in sidebar": "Abrir en la barra lateral",
   "Unable to open sidebar. Please try again.": "No se pudo abrir la barra lateral. Inténtalo de nuevo.",
   "Open in separate window": "Abrir en otra ventana",
-  "Unable to open separate window. Please try again.": "No se pudo abrir una ventana independiente. Inténtalo de nuevo.",
-  "Tab {id}": "Pestaña {id}",
-  "Open tabs are listed by ID. Domain grouping and adding favorites are unavailable.": "Las pestañas abiertas se muestran por ID. La agrupación por dominio y la opción de añadir favoritos no están disponibles."
+  "Unable to open separate window. Please try again.": "No se pudo abrir una ventana independiente. Inténtalo de nuevo."
 }
