@@ -37,6 +37,7 @@ async function getActiveBrowserTab(): Promise<chrome.tabs.Tab | undefined> {
 export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
   const { t } = useUi("popup");
   const [domainGroups, setDomainGroups] = useState<DomainGroup[]>([]);
+  const [groupsLoaded, setGroupsLoaded] = useState(false);
   const [favorites, setFavorites] = useState<FavoriteTab[]>([]);
   const [manualOverrides, setManualOverrides] = useState<ManualOverrides>({});
   const [defaultGroupsEnabled, setDefaultGroupsEnabled] = useState(true);
@@ -111,6 +112,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
       setDefaultGroupsEnabled(defaultGroups);
       setTabs(allTabs);
       setCurrentTab(activeTab);
+      setGroupsLoaded(true);
     } catch (err) {
       console.error(err);
       setError("Error listing groups.");
@@ -236,6 +238,8 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
   const allTags = collectUniqueTags(activeGroups);
 
   useEffect(() => {
+    if (!groupsLoaded) return;
+
     setSelectedTags((prev) => {
       const normalized = normalizeSelectedTags(prev);
 
@@ -260,7 +264,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
       void setStorageData("popupSelectedTags", next);
       return next;
     });
-  }, [allTags]);
+  }, [allTags, groupsLoaded]);
 
   const filteredGroups = filterGroupsByTags(effectiveGroups, selectedTags);
   const openTabsCount = tabs.length;
