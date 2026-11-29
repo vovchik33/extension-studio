@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "Tabs Groups Pro",
+  "version": "2.0.15",
+  "description": "Organize opened tabs automatically by moving them into separate windows based on domain and tag categories.",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "storage",
+    "sidePanel"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "options_page": "src/options/index.html",
+  "background": {
+    "service_worker": "src/background.ts",
+    "type": "module"
+  },
+  "commands": {
+    "group-tabs": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+G",
+        "mac": "MacCtrl+Shift+G"
+      },
+      "description": "Group open tabs in the current window into Chrome tab groups by category"
+    },
+    "sync-cloud": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "MacCtrl+Shift+Y"
+      },
+      "description": "Sync window organization rules to cloud storage"
+    }
+  },
+  "minimum_chrome_version": "116",
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  }
+}

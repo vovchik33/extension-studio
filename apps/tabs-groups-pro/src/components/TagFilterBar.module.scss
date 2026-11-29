@@ -1,0 +1,93 @@
+@use "../styles/tokens" as *;
+
+.wrapper {
+  flex-shrink: 0;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.popup {
+  padding: 4px 0;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--soft);
+}
+
+.options {
+  padding: 8px 20px 8px 18px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.form {
+  padding: 0 0 8px;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 2px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.barPopup {
+  padding-inline: 12px;
+}
+
+.tagBtn {
+  font-family: $font-family;
+  border-radius: 9999px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  transition: all 0.15s;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  color: var(--muted);
+
+  &:hover {
+    background-color: var(--border);
+  }
+
+  &.active {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-text);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+
+    &:hover:not(:disabled) {
+      color: var(--accent);
+    }
+  }
+}
+
+.popupTagBtn {
+  composes: tagBtn;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 2px 4px;
+  font-size: 10px;
+  background-color: var(--accent-text);
+}
+
+.optionsTagBtn {
+  composes: tagBtn;
+  padding: 3px 6px;
+  font-size: 11px;
+  background-color: var(--soft);
+}
+
+.formTagBtn {
+  composes: tagBtn;
+  padding: 3px 6px;
+  font-size: 11px;
+  background-color: var(--accent-text);
+}

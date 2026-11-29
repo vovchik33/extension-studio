@@ -1,0 +1,532 @@
+@use "../styles/tokens" as *;
+
+:global(html) {
+  overflow: hidden;
+}
+
+:global(body) {
+  font-family: $font-family;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-width: 400px;
+  background-color: var(--surface);
+  color: var(--text);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+:global(body[data-view="sidepanel"]) {
+  min-width: 280px;
+  height: 100vh;
+}
+
+:global(*),
+:global(*::before),
+:global(*::after) {
+  box-sizing: inherit;
+}
+
+.container {
+  position: relative;
+  width: 400px;
+  min-width: 400px;
+  max-width: 400px;
+  max-height: 600px;
+  overflow: hidden;
+  background-color: var(--surface);
+  display: flex;
+  flex-direction: column;
+}
+
+.containerSidepanel {
+  min-width: 280px;
+  width: 100%;
+  max-width: none;
+  height: 100vh;
+  max-height: 100vh;
+
+  .scrollBody {
+    flex: 1 1 auto;
+    max-height: 100%;
+  }
+}
+
+.chrome {
+  flex-shrink: 0;
+}
+
+.scrollBody {
+  flex-shrink: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+.scrollThumb {
+  position: absolute;
+  top: 0;
+  right: 2px;
+  width: 8px;
+  height: 0;
+  border-radius: 999px;
+  background: var(--muted);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity 160ms ease;
+
+  &.scrolling {
+    opacity: 0.7;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--soft);
+}
+
+.headerTitleContainer {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.settingsBtn {
+  width: 28px;
+  height: 28px;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    width: 17px;
+    height: 17px;
+  }
+}
+
+.viewActive:disabled {
+  background: var(--soft);
+  color: var(--accent);
+  border-color: var(--accent);
+  opacity: 1;
+}
+
+.updateNotice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 12px;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--soft);
+  color: var(--text);
+  font-size: 11px;
+}
+
+.updateNoticeClose {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--border);
+    color: var(--text);
+  }
+}
+
+.groupList {
+  display: flex;
+  flex-direction: column;
+}
+
+.groupContainer {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--soft);
+}
+
+.groupRow {
+  min-width: 0;
+  gap: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.125em 16px;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: var(--soft);
+  }
+}
+
+.groupLeftBtn {
+  flex: 1;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  cursor: pointer;
+  text-align: left;
+  padding: 0;
+  transition: opacity 0.15s;
+
+  &:hover {
+    opacity: 0.85;
+  }
+}
+
+.groupColorDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.groupName {
+  font-family: $font-family;
+  font-size: 12.5px;
+  font-weight: 400;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 150px;
+
+  &.activeTabInGroup {
+    color: var(--accent);
+  }
+}
+
+.groupCount {
+  flex-shrink: 0;
+  font-family: $font-family;
+  font-size: 11px;
+  font-weight: 400;
+  padding: 2px 6px;
+  border-radius: 9999px;
+  background-color: var(--soft);
+  color: var(--muted);
+  margin-left: 2px;
+
+  &.activeTabInGroup {
+    background-color: var(--soft);
+    color: var(--accent);
+  }
+}
+
+.groupActions {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rowActionBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--muted);
+  border-radius: 6px;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+
+  &:hover {
+    background-color: var(--soft);
+    color: var(--muted);
+  }
+
+  &.addTabBtn:hover {
+    background-color: var(--soft);
+    color: var(--accent);
+  }
+
+  &.removeTabBtn:hover {
+    background-color: var(--soft);
+    color: var(--error);
+  }
+
+  &.closeBtn:hover {
+    background-color: var(--soft);
+    color: var(--error);
+  }
+
+  &.focusBtn:hover {
+    background-color: var(--soft);
+    color: var(--accent);
+  }
+}
+
+.expandedTabsList {
+  background-color: var(--soft);
+  padding: 4px 16px 8px;
+  border-top: 1px solid var(--soft);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.expandedTabItem {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  font-size: 10.5px;
+  gap: 8px;
+}
+
+.tabInfoLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+
+.tabFavicon {
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.tabTitleBtn {
+  min-width: 0;
+  font-family: $font-family;
+  background: none;
+  border: none;
+  padding: 0;
+  text-align: left;
+  font-size: 10.5px;
+  font-weight: 400;
+  color: var(--muted);
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  transition: color 0.15s;
+
+  &:hover {
+    color: var(--text);
+  }
+
+  &.activeTab {
+    color: var(--accent);
+  }
+
+  &.closedTab {
+    color: var(--muted);
+  }
+}
+
+.closedLabel {
+  font-family: $font-family;
+  font-size: 9px;
+  color: var(--muted);
+  font-style: italic;
+  font-weight: 400;
+  margin-left: 2px;
+}
+
+.tabActions {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tabFlagBtn {
+  background: none;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+
+  &:hover {
+    background-color: var(--soft);
+  }
+}
+
+.tabCloseBtn {
+  background: none;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  color: var(--muted);
+  transition: all 0.15s;
+
+  &:hover:not(:disabled) {
+    background-color: var(--soft);
+    color: var(--error);
+  }
+
+  &:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+  }
+}
+
+.footer {
+  flex-shrink: 0;
+  background-color: var(--soft);
+  padding: 12px 16px;
+  border-top: 1px solid var(--soft);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footerButtonsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.footerBtn {
+  font-family: $font-family;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.15s;
+}
+
+.footerBtnMerge {
+  background-color: var(--soft);
+  border-color: var(--border);
+  color: var(--accent);
+
+  &:hover {
+    background-color: var(--soft);
+    border-color: var(--border);
+  }
+}
+
+.footerBtnClose {
+  background-color: var(--soft);
+  border-color: var(--soft);
+  color: var(--error);
+
+  &:hover {
+    background-color: var(--soft);
+    border-color: var(--soft);
+  }
+}
+
+.emptyState {
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 11px;
+  font-style: italic;
+
+  &.compact {
+    padding: 4px 0;
+  }
+}
+
+.disabledBtn {
+  opacity: 0.3;
+}
+
+.iconSm {
+  width: 14px;
+  height: 14px;
+}
+
+.iconMd {
+  width: 16px;
+  height: 16px;
+}
+
+.iconXs {
+  width: 10px;
+  height: 10px;
+}
+
+.flagIconFilled {
+  color: var(--accent);
+  fill: var(--accent);
+}
+
+.flagIconEmpty {
+  color: var(--muted);
+  fill: none;
+}
+
+.header { padding: 12px 16px; }
+.title { font-size: 16px; }
+.groupRow { min-height: 36px; }
+.groupName { font-size: 13px; max-width: 210px; }
+.rowActionBtn { padding: 6px; }
+.footerBtn { font-size: 12px; min-height: 36px; border-radius: 8px; white-space: normal; }
+.footerBtnMerge { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+.footerBtnMerge:hover { background: var(--accent); filter: brightness(0.95); }
+.footerBtnClose { color: var(--error); border-color: var(--border); }
+.flagIconFilled { fill: var(--accent); }
+.flagIconEmpty { color: var(--muted); }
+.rowActionBtn.focusBtn:hover { color: var(--accent); }
