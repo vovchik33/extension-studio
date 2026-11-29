@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.6] - 2026-11-29
+
+- Improvement: Add extension workflows and per-app UI management
+- Chore: Build shared extension workspace and workflows
+
 ## [0.1.5] - 2026-11-29
 
 - Added 15 A2 topics and 450 cards per language pair across seven learning languages.
