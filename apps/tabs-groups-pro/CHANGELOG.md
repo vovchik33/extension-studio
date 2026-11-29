@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.0.16] - 2026-11-29
+
+- Improvement: Add extension workflows and per-app UI management
+- Chore: Build shared extension workspace and workflows
+
 ## [2.0.15] - 2026-11-26
 
 - Preserved selected tags when reopening the popup.
