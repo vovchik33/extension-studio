@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.7] - 2026-11-29
+
+- Chore: Configure Web Store draft targets
+
 ## [0.1.6] - 2026-11-29
 
 - Improvement: Add extension workflows and per-app UI management
