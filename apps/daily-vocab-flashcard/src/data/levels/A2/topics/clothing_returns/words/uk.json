@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "text": "Блузка",
+    "transcription": "/blˈuska/"
+  },
+  "sweatshirt": {
+    "text": "Світшот",
+    "transcription": "/zβiːt̪ʃˈot̪/"
+  },
+  "cardigan": {
+    "text": "Кардиган",
+    "transcription": "/kardˈɪhan/"
+  },
+  "raincoat": {
+    "text": "Дощовик",
+    "transcription": "/doʃtʃoβˈɪk/"
+  },
+  "tracksuit": {
+    "text": "Спортивний костюм",
+    "transcription": "/sport̪ˈɪβnɪj kˈost̪jum/"
+  },
+  "shorts": {
+    "text": "Шорти",
+    "transcription": "/ʃˈort̪ɪ/"
+  },
+  "swimsuit": {
+    "text": "Купальник",
+    "transcription": "/kupaʎnˈɪk/"
+  },
+  "scarf": {
+    "text": "Шарф",
+    "transcription": "/ʃˈarf/"
+  },
+  "belt": {
+    "text": "Ремінь",
+    "transcription": "/rˈɛmiːɲ/"
+  },
+  "ankle_boots": {
+    "text": "Черевики",
+    "transcription": "/tʃɛrˈɛβɪkɪ/"
+  },
+  "button": {
+    "text": "Ґудзик",
+    "transcription": "/ɡudzˈɪk/"
+  },
+  "zip": {
+    "text": "Блискавка",
+    "transcription": "/blɪskˈafka/"
+  },
+  "pocket": {
+    "text": "Кишеня",
+    "transcription": "/kɪʃˈɛɲa/"
+  },
+  "sleeve": {
+    "text": "Рукав",
+    "transcription": "/rˈukaβ/"
+  },
+  "collar": {
+    "text": "Комір",
+    "transcription": "/kˈomiːr/"
+  },
+  "hood": {
+    "text": "Капюшон",
+    "transcription": "/kapjˈuʃon/"
+  },
+  "lining": {
+    "text": "Підкладка",
+    "transcription": "/piːtklˈatka/"
+  },
+  "seam": {
+    "text": "Шов",
+    "transcription": "/ʃˈoβ/"
+  },
+  "care_label": {
+    "text": "Ярлик з догляду",
+    "transcription": "/jarlˈɪɡ z dohʎˈadu/"
+  },
+  "price_tag": {
+    "text": "Цінник",
+    "transcription": "/tsiːnnˈɪk/"
+  },
+  "fitting_room": {
+    "text": "Примірочна",
+    "transcription": "/prɪmˈiːrotʃna/"
+  },
+  "size_chart": {
+    "text": "Таблиця розмірів",
+    "transcription": "/t̪ablˈɪtsja rozmˈiːriːβ/"
+  },
+  "stock": {
+    "text": "Товар у наявності",
+    "transcription": "/t̪ˈoβar ˈu najaβnˈost̪iː/"
+  },
+  "clearance": {
+    "text": "Розпродаж залишків",
+    "transcription": "/rosprˈodaʒ zalˈɪʃkiːβ/"
+  },
+  "defect": {
+    "text": "Дефект",
+    "transcription": "/dɛfˈɛkt̪/"
+  },
+  "return_item": {
+    "text": "Повернення товару",
+    "transcription": "/poβˈɛrnɛnɲa t̪oβˈaru/"
+  },
+  "exchange": {
+    "text": "Обмін товару",
+    "transcription": "/ˈobmiːn t̪oβˈaru/"
+  },
+  "refund": {
+    "text": "Повернення грошей",
+    "transcription": "/poβˈɛrnɛnɲa hrˈoʃɛj/"
+  },
+  "store_credit": {
+    "text": "Кредит на покупки в магазині",
+    "transcription": "/krɛdˈɪt̪ nˈa pokˈupkɪ β mahazˈɪɲiː/"
+  },
+  "return_period": {
+    "text": "Термін повернення",
+    "transcription": "/t̪ˈɛrmiːn poβˈɛrnɛnɲa/"
+  }
+}

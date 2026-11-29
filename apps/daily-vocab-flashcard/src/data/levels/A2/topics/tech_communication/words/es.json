@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "text": "Cargador",
+    "transcription": "/kˌaɾɣaðˈoɾ/"
+  },
+  "battery": {
+    "text": "Batería",
+    "transcription": "/bˌateɾˈia/"
+  },
+  "screen": {
+    "text": "Pantalla",
+    "transcription": "/pantˈaʎa/"
+  },
+  "headphones": {
+    "text": "Auriculares",
+    "transcription": "/ˌaʊɾikulˈaɾes/"
+  },
+  "microphone": {
+    "text": "Micrófono",
+    "transcription": "/mikɾˈofono/"
+  },
+  "keyboard": {
+    "text": "Teclado",
+    "transcription": "/teklˈaðo/"
+  },
+  "webcam": {
+    "text": "Cámara web",
+    "transcription": "/kˈamaɾa wˈeb/"
+  },
+  "printer": {
+    "text": "Impresora",
+    "transcription": "/ˌimpɾesˈoɾa/"
+  },
+  "usb_cable": {
+    "text": "Cable USB",
+    "transcription": "/kˈaβle ˌuˌeseβˈe/"
+  },
+  "memory_card": {
+    "text": "Tarjeta de memoria",
+    "transcription": "/taɾxˈeta ðe memˈoɾja/"
+  },
+  "message": {
+    "text": "Mensaje",
+    "transcription": "/mensˈaxe/"
+  },
+  "email": {
+    "text": "Correo electrónico",
+    "transcription": "/korˈeo ˌelektɾˈoniko/"
+  },
+  "attachment": {
+    "text": "Archivo adjunto",
+    "transcription": "/aɾtʃˈiβo aðxˈunto/"
+  },
+  "link": {
+    "text": "Enlace",
+    "transcription": "/enlˈaθe/"
+  },
+  "voice_message": {
+    "text": "Mensaje de voz",
+    "transcription": "/mensˈaxe ðe βˈoθ/"
+  },
+  "video_call": {
+    "text": "Videollamada",
+    "transcription": "/bˌiðeˌoʎamˈaða/"
+  },
+  "group_chat": {
+    "text": "Chat de grupo",
+    "transcription": "/tʃˈat ðe ɣɾˈupo/"
+  },
+  "screenshot": {
+    "text": "Captura de pantalla",
+    "transcription": "/kapːtˈuɾa ðe pantˈaʎa/"
+  },
+  "username": {
+    "text": "Nombre de usuario",
+    "transcription": "/nˈombɾe ðe uswˈaɾjo/"
+  },
+  "notification": {
+    "text": "Notificación",
+    "transcription": "/nˌotifˌikaθjˈon/"
+  },
+  "log_in": {
+    "text": "Iniciar sesión",
+    "transcription": "/ˌiniθjˈaɾ sesjˈon/"
+  },
+  "log_out": {
+    "text": "Cerrar sesión",
+    "transcription": "/θerˈaɾ sesjˈon/"
+  },
+  "download": {
+    "text": "Descargar un archivo",
+    "transcription": "/dˌeskaɾɣˈaɾ ˈun aɾtʃˈiβo/"
+  },
+  "upload": {
+    "text": "Subir un archivo",
+    "transcription": "/suβˈiɾ ˈun aɾtʃˈiβo/"
+  },
+  "delete": {
+    "text": "Borrar un archivo",
+    "transcription": "/borˈaɾ ˈun aɾtʃˈiβo/"
+  },
+  "save": {
+    "text": "Guardar un documento",
+    "transcription": "/ɡwaɾðˈaɾ ˈun dˌokumˈɛnto/"
+  },
+  "forward": {
+    "text": "Reenviar un mensaje",
+    "transcription": "/rˌeembjˈaɾ ˈun mensˈaxe/"
+  },
+  "share_link": {
+    "text": "Compartir un enlace",
+    "transcription": "/kˌompaɾtˈiɾ ˈun enlˈaθe/"
+  },
+  "mute": {
+    "text": "Silenciar el micrófono",
+    "transcription": "/sˌilenθjˈaɾ el mikɾˈofono/"
+  },
+  "reset_password": {
+    "text": "Restablecer una contraseña",
+    "transcription": "/rˌestaβleθˈeɾ ˈuna kˌontɾasˈeɲa/"
+  }
+}

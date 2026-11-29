@@ -1,0 +1,302 @@
+{
+  "put_on_coat": {
+    "one": "Pune-ți un palton înainte să ieși.",
+    "two": "Cum pot să îmi pun un palton?",
+    "three": "Trebuie să îmi pun un palton înainte să ies la plimbare.",
+    "four": "Credeam că va trebui să îmi pun un palton din cauza vântului rece.",
+    "five": "Am reușit să îmi pun un palton fără să deranjez pisica.",
+    "six": "S-ar putea să trebuiască să îmi pun un palton peste costum.",
+    "seven": "Mi-ar plăcea să îmi pun un palton înainte să ies la plimbare.",
+    "eight": "Va trebui să îmi pun un palton din cauza vântului rece?"
+  },
+  "put_on_play": {
+    "one": "Școala noastră pune în scenă o piesă luna viitoare.",
+    "two": "Cum pot să pun în scenă o piesă?",
+    "three": "Trebuie să pun în scenă o piesă la centrul comunitar.",
+    "four": "Credeam că va trebui să pun în scenă o piesă cu clubul de teatru al școlii.",
+    "five": "Am reușit să pun în scenă o piesă cu un buget mic.",
+    "six": "S-ar putea să trebuiască să pun în scenă o piesă pentru un eveniment caritabil.",
+    "seven": "Mi-ar plăcea să pun în scenă o piesă la centrul comunitar.",
+    "eight": "Va trebui să pun în scenă o piesă cu clubul de teatru al școlii?"
+  },
+  "put_on_weight": {
+    "one": "A luat în greutate după ce nu a mai mers cu bicicleta.",
+    "two": "Blugii aceștia mă strâng. Am luat în greutate?",
+    "three": "Aș putea să iau în greutate în timpul iernii.",
+    "four": "Credeam că aș putea să iau în greutate după ce îmi schimb rutina.",
+    "five": "Mă întrebam dacă aș putea să iau în greutate în timp ce lucrez de acasă.",
+    "six": "Poate aș putea să iau în greutate în timpul sărbătorilor.",
+    "seven": "Îmi era teamă că aș putea să iau în greutate în timpul iernii.",
+    "eight": "Aș putea să iau în greutate după ce îmi schimb rutina?"
+  },
+  "put_on_music": {
+    "one": "Poți pune niște muzică liniștită?",
+    "two": "Cum pot să pun muzică?",
+    "three": "Trebuie să pun muzică în timp ce pregătesc cina.",
+    "four": "Credeam că va trebui să pun muzică pentru oaspeți.",
+    "five": "Am reușit să pun muzică folosind boxele noi.",
+    "six": "S-ar putea să trebuiască să pun muzică după ce copiii se culcă.",
+    "seven": "Mi-ar plăcea să pun muzică în timp ce pregătesc cina.",
+    "eight": "Va trebui să pun muzică pentru oaspeți?"
+  },
+  "put_on_accent": {
+    "one": "A imitat un accent francez pentru glumă.",
+    "two": "Cum pot să imit un accent?",
+    "three": "Trebuie să imit un accent pentru piesa școlii.",
+    "four": "Credeam că va trebui să imit un accent fără să par ridicol.",
+    "five": "Am reușit să imit un accent ca să îmi fac prietenii să râdă.",
+    "six": "S-ar putea să trebuiască să imit un accent în timpul audiției.",
+    "seven": "Mi-ar plăcea să imit un accent pentru piesa școlii.",
+    "eight": "Va trebui să imit un accent fără să par ridicol?"
+  },
+  "put_off_meeting": {
+    "one": "Am amânat întâlnirea până vineri.",
+    "two": "Cum pot să amân o întâlnire?",
+    "three": "Trebuie să amân o întâlnire până când toți sunt disponibili.",
+    "four": "Credeam că va trebui să amân o întâlnire pentru că șeful este plecat.",
+    "five": "Am reușit să amân o întâlnire fără să supăr clienții.",
+    "six": "S-ar putea să trebuiască să amân o întâlnire cu încă o săptămână.",
+    "seven": "Mi-ar plăcea să amân o întâlnire până când toți sunt disponibili.",
+    "eight": "Va trebui să amân o întâlnire pentru că șeful este plecat?"
+  },
+  "put_off_visitor": {
+    "one": "Drumul lung i-a descurajat să vină în vizită.",
+    "two": "Cum pot să descurajez pe cineva să vină în vizită?",
+    "three": "Aș putea să descurajez pe cineva să vină în vizită menționând lucrările de pe drum.",
+    "four": "Credeam că aș putea să descurajez pe cineva să vină în vizită fără să vreau.",
+    "five": "Mă întrebam dacă aș putea să descurajez pe cineva să vină în vizită exagerând durata drumului.",
+    "six": "Poate aș putea să descurajez pe cineva să vină în vizită cu un comentariu nechibzuit.",
+    "seven": "Îmi era teamă că aș putea să descurajez pe cineva să vină în vizită menționând lucrările de pe drum.",
+    "eight": "Aș putea să descurajez pe cineva să vină în vizită fără să vreau?"
+  },
+  "put_off_food": {
+    "one": "Mirosul acela neplăcut mi-a tăiat pofta de mâncare.",
+    "two": "Cum pot să tai cuiva pofta de mâncare?",
+    "three": "Aș putea să tai cuiva pofta de mâncare descriind un miros neplăcut.",
+    "four": "Credeam că aș putea să tai cuiva pofta de mâncare la masa de seară.",
+    "five": "Mă întrebam dacă aș putea să tai cuiva pofta de mâncare fără să îmi dau seama.",
+    "six": "Poate aș putea să tai cuiva pofta de mâncare cu povestea aceea.",
+    "seven": "Îmi era teamă că aș putea să tai cuiva pofta de mâncare descriind un miros neplăcut.",
+    "eight": "Aș putea să tai cuiva pofta de mâncare la masa de seară?"
+  },
+  "put_out_fire": {
+    "one": "Pompierii au stins incendiul repede.",
+    "two": "Cum pot să sting un incendiu?",
+    "three": "Trebuie să sting un incendiu înainte să se răspândească.",
+    "four": "Credeam că va trebui să sting un incendiu fără niciun ajutor.",
+    "five": "Am reușit să sting un incendiu folosind echipamentul pus la dispoziție.",
+    "six": "S-ar putea să trebuiască să sting un incendiu în timpul unui exercițiu de siguranță.",
+    "seven": "Mi-ar plăcea să sting un incendiu înainte să se răspândească.",
+    "eight": "Va trebui să sting un incendiu fără niciun ajutor?"
+  },
+  "put_out_rubbish": {
+    "one": "Scoatem pubelele pentru colectare marți seara.",
+    "two": "Cum pot să scot pubelele pentru colectare?",
+    "three": "Trebuie să scot pubelele pentru colectare înainte să vină camionul.",
+    "four": "Credeam că va trebui să scot pubelele pentru colectare în altă zi din săptămâna aceasta.",
+    "five": "Am reușit să scot pubelele pentru colectare în ciuda zăpezii.",
+    "six": "S-ar putea să trebuiască să scot pubelele pentru colectare pentru un vecin în vârstă.",
+    "seven": "Mi-ar plăcea să scot pubelele pentru colectare înainte să vină camionul.",
+    "eight": "Va trebui să scot pubelele pentru colectare în altă zi din săptămâna aceasta?"
+  },
+  "put_out_statement": {
+    "one": "Compania a publicat o declarație în această dimineață.",
+    "two": "Cum pot să public o declarație?",
+    "three": "Trebuie să public o declarație înainte de conferința de presă.",
+    "four": "Credeam că va trebui să public o declarație în numele companiei.",
+    "five": "Am reușit să public o declarație în mai multe limbi.",
+    "six": "S-ar putea să trebuiască să public o declarație după ce verific faptele.",
+    "seven": "Mi-ar plăcea să public o declarație înainte de conferința de presă.",
+    "eight": "Va trebui să public o declarație în numele companiei?"
+  },
+  "put_away_toys": {
+    "one": "Te rog să strângi jucăriile înainte de cină.",
+    "two": "Cum pot să strâng jucăriile?",
+    "three": "Trebuie să strâng jucăriile înainte să vină oaspeții.",
+    "four": "Credeam că va trebui să strâng jucăriile în cutiile potrivite.",
+    "five": "Am reușit să strâng jucăriile cu ajutorul copiilor.",
+    "six": "S-ar putea să trebuiască să strâng jucăriile fără să trezesc bebelușul.",
+    "seven": "Mi-ar plăcea să strâng jucăriile înainte să vină oaspeții.",
+    "eight": "Va trebui să strâng jucăriile în cutiile potrivite?"
+  },
+  "put_away_money": {
+    "one": "În fiecare lună pun câțiva bani deoparte pentru vacanță.",
+    "two": "Cum pot să pun bani deoparte pentru vacanță?",
+    "three": "Trebuie să pun bani deoparte pentru vacanță în fiecare lună.",
+    "four": "Credeam că va trebui să pun bani deoparte pentru vacanță chiar și cu un salariu mic.",
+    "five": "Am reușit să pun bani deoparte pentru vacanță reducând cheltuielile inutile.",
+    "six": "S-ar putea să trebuiască să pun bani deoparte pentru vacanță înainte să rezerv zborurile.",
+    "seven": "Mi-ar plăcea să pun bani deoparte pentru vacanță în fiecare lună.",
+    "eight": "Va trebui să pun bani deoparte pentru vacanță chiar și cu un salariu mic?"
+  },
+  "put_back_book": {
+    "one": "Pune cartea înapoi pe raft când termini.",
+    "two": "Cum pot să pun o carte înapoi pe raft?",
+    "three": "Trebuie să pun o carte înapoi pe raft când termin de citit.",
+    "four": "Credeam că va trebui să pun o carte înapoi pe raft la locul potrivit.",
+    "five": "Am reușit să pun o carte înapoi pe raft fără să mut celelalte cărți.",
+    "six": "S-ar putea să trebuiască să pun o carte înapoi pe raft înainte să se închidă biblioteca.",
+    "seven": "Mi-ar plăcea să pun o carte înapoi pe raft când termin de citit.",
+    "eight": "Va trebui să pun o carte înapoi pe raft la locul potrivit?"
+  },
+  "put_back_clock": {
+    "one": "Toamna dăm ceasurile înapoi cu o oră.",
+    "two": "Cum pot să dau ceasurile înapoi cu o oră?",
+    "three": "Trebuie să dau ceasurile înapoi cu o oră înainte să mă culc.",
+    "four": "Credeam că va trebui să dau ceasurile înapoi cu o oră în fiecare cameră.",
+    "five": "Am reușit să dau ceasurile înapoi cu o oră fără să schimb setările alarmei.",
+    "six": "S-ar putea să trebuiască să dau ceasurile înapoi cu o oră când se termină ora de vară.",
+    "seven": "Mi-ar plăcea să dau ceasurile înapoi cu o oră înainte să mă culc.",
+    "eight": "Va trebui să dau ceasurile înapoi cu o oră în fiecare cameră?"
+  },
+  "put_down_bag": {
+    "one": "Lasă jos geanta aceea grea și odihnește-te.",
+    "two": "Cum pot să las jos o geantă grea?",
+    "three": "Trebuie să las jos o geantă grea ca să descui ușa.",
+    "four": "Credeam că va trebui să las jos o geantă grea pe o suprafață curată.",
+    "five": "Am reușit să las jos o geantă grea fără să sparg ceva dinăuntru.",
+    "six": "S-ar putea să trebuiască să las jos o geantă grea pentru o pauză scurtă.",
+    "seven": "Mi-ar plăcea să las jos o geantă grea ca să descui ușa.",
+    "eight": "Va trebui să las jos o geantă grea pe o suprafață curată?"
+  },
+  "put_down_words": {
+    "one": "Încearcă să îți pui ideea pe hârtie.",
+    "two": "Cum pot să pun o idee pe hârtie?",
+    "three": "Trebuie să pun o idee pe hârtie înainte să o uit.",
+    "four": "Credeam că va trebui să pun o idee pe hârtie în timpul călătoriei cu trenul.",
+    "five": "Am reușit să pun o idee pe hârtie în câteva propoziții clare.",
+    "six": "S-ar putea să trebuiască să pun o idee pe hârtie după ce vorbesc cu echipa.",
+    "seven": "Mi-ar plăcea să pun o idee pe hârtie înainte să o uit.",
+    "eight": "Va trebui să pun o idee pe hârtie în timpul călătoriei cu trenul?"
+  },
+  "put_down_person": {
+    "one": "A umilit-o cu o remarcă nepoliticoasă.",
+    "two": "Cum pot să umilesc pe cineva cu o remarcă nepoliticoasă?",
+    "three": "Aș putea să umilesc pe cineva cu o remarcă nepoliticoasă în fața altor oameni.",
+    "four": "Credeam că aș putea să umilesc pe cineva cu o remarcă nepoliticoasă în timpul unei certe.",
+    "five": "Mă întrebam dacă aș putea să umilesc pe cineva cu o remarcă nepoliticoasă fără să vreau.",
+    "six": "Poate aș putea să umilesc pe cineva cu o remarcă nepoliticoasă într-un e-mail.",
+    "seven": "Îmi era teamă că aș putea să umilesc pe cineva cu o remarcă nepoliticoasă în fața altor oameni.",
+    "eight": "Aș putea să umilesc pe cineva cu o remarcă nepoliticoasă în timpul unei certe?"
+  },
+  "put_down_deposit": {
+    "one": "Ieri am plătit un avans pentru apartament.",
+    "two": "Cum pot să plătesc un avans?",
+    "three": "Trebuie să plătesc un avans ca să rezerv apartamentul.",
+    "four": "Credeam că va trebui să plătesc un avans înainte să semnez contractul.",
+    "five": "Am reușit să plătesc un avans cu cardul meu bancar.",
+    "six": "S-ar putea să trebuiască să plătesc un avans pentru o proprietate mai mică.",
+    "seven": "Mi-ar plăcea să plătesc un avans ca să rezerv apartamentul.",
+    "eight": "Va trebui să plătesc un avans înainte să semnez contractul?"
+  },
+  "put_up_tent": {
+    "one": "Poți să mă ajuți să montez cortul?",
+    "two": "Cum pot să montez un cort?",
+    "three": "Trebuie să montez un cort înainte de apus.",
+    "four": "Credeam că va trebui să montez un cort pe un teren denivelat.",
+    "five": "Am reușit să montez un cort cu ajutorul unui prieten.",
+    "six": "S-ar putea să trebuiască să montez un cort în grădină.",
+    "seven": "Mi-ar plăcea să montez un cort înainte de apus.",
+    "eight": "Va trebui să montez un cort pe un teren denivelat?"
+  },
+  "put_up_guest": {
+    "one": "M-ai putea găzdui peste noapte?",
+    "two": "Cum pot să găzduiesc un oaspete peste noapte?",
+    "three": "Trebuie să găzduiesc un oaspete peste noapte în camera liberă.",
+    "four": "Credeam că va trebui să găzduiesc un oaspete peste noapte cu foarte puțin timp înainte.",
+    "five": "Am reușit să găzduiesc un oaspete peste noapte când a fost anulat ultimul tren.",
+    "six": "S-ar putea să trebuiască să găzduiesc un oaspete peste noapte în timpul festivalului.",
+    "seven": "Mi-ar plăcea să găzduiesc un oaspete peste noapte în camera liberă.",
+    "eight": "Va trebui să găzduiesc un oaspete peste noapte cu foarte puțin timp înainte?"
+  },
+  "put_up_prices": {
+    "one": "Cafeneaua a mărit din nou prețurile.",
+    "two": "Cum pot să măresc prețurile?",
+    "three": "Trebuie să măresc prețurile ca să acopăr costurile mai mari.",
+    "four": "Credeam că va trebui să măresc prețurile la începutul anului.",
+    "five": "Am reușit să măresc prețurile fără să pierd clienții fideli.",
+    "six": "S-ar putea să trebuiască să măresc prețurile după ce discut cu partenerii mei.",
+    "seven": "Mi-ar plăcea să măresc prețurile ca să acopăr costurile mai mari.",
+    "eight": "Va trebui să măresc prețurile la începutul anului?"
+  },
+  "put_up_hand": {
+    "one": "Ridică mâna dacă ai o întrebare.",
+    "two": "Cum pot să ridic mâna pentru a pune o întrebare?",
+    "three": "Trebuie să ridic mâna pentru a pune o întrebare în timpul orei.",
+    "four": "Credeam că va trebui să ridic mâna pentru a pune o întrebare în loc să strig.",
+    "five": "Am reușit să ridic mâna pentru a pune o întrebare fără să mă simt jenat.",
+    "six": "S-ar putea să trebuiască să ridic mâna pentru a pune o întrebare într-un amfiteatru mare.",
+    "seven": "Mi-ar plăcea să ridic mâna pentru a pune o întrebare în timpul orei.",
+    "eight": "Va trebui să ridic mâna pentru a pune o întrebare în loc să strig?"
+  },
+  "put_up_with_noise": {
+    "one": "Nu mai pot suporta zgomotul acesta.",
+    "two": "Cum pot să suport zgomotul?",
+    "three": "Trebuie să suport zgomotul până se termină reparațiile.",
+    "four": "Credeam că va trebui să suport zgomotul în timp ce încerc să învăț.",
+    "five": "Am reușit să suport zgomotul închizând ferestrele.",
+    "six": "S-ar putea să trebuiască să suport zgomotul încă o noapte.",
+    "seven": "Mi-ar plăcea să suport zgomotul până se termină reparațiile.",
+    "eight": "Va trebui să suport zgomotul în timp ce încerc să învăț?"
+  },
+  "put_forward_idea": {
+    "one": "A propus o idee utilă la ședință.",
+    "two": "Cum pot să propun o idee?",
+    "three": "Trebuie să propun o idee la ședința de mâine.",
+    "four": "Credeam că va trebui să propun o idee fără să critic pe nimeni.",
+    "five": "Am reușit să propun o idee cu câteva exemple clare.",
+    "six": "S-ar putea să trebuiască să propun o idee pentru a îmbunătăți serviciul.",
+    "seven": "Mi-ar plăcea să propun o idee la ședința de mâine.",
+    "eight": "Va trebui să propun o idee fără să critic pe nimeni?"
+  },
+  "put_aside_feelings": {
+    "one": "Trebuie să lăsăm deoparte sentimentele personale și să lucrăm împreună.",
+    "two": "Cum pot să las deoparte sentimentele personale?",
+    "three": "Trebuie să las deoparte sentimentele personale pentru binele echipei.",
+    "four": "Credeam că va trebui să las deoparte sentimentele personale în timpul negocierilor.",
+    "five": "Am reușit să las deoparte sentimentele personale după ce ascult ambele părți.",
+    "six": "S-ar putea să trebuiască să las deoparte sentimentele personale când iau o decizie corectă.",
+    "seven": "Mi-ar plăcea să las deoparte sentimentele personale pentru binele echipei.",
+    "eight": "Va trebui să las deoparte sentimentele personale în timpul negocierilor?"
+  },
+  "put_across_point": {
+    "one": "Și-a exprimat clar punctul de vedere fără să ridice vocea.",
+    "two": "Cum pot să exprim clar un punct de vedere?",
+    "three": "Trebuie să exprim clar un punct de vedere fără să ridic vocea.",
+    "four": "Credeam că va trebui să exprim clar un punct de vedere într-o prezentare scurtă.",
+    "five": "Am reușit să exprim clar un punct de vedere folosind limbajul de zi cu zi.",
+    "six": "S-ar putea să trebuiască să exprim clar un punct de vedere unor oameni care nu sunt de acord.",
+    "seven": "Mi-ar plăcea să exprim clar un punct de vedere fără să ridic vocea.",
+    "eight": "Va trebui să exprim clar un punct de vedere într-o prezentare scurtă?"
+  },
+  "put_together_furniture": {
+    "one": "Ne-a luat o oră să asamblăm biblioteca.",
+    "two": "Cum pot să asamblez o bibliotecă?",
+    "three": "Trebuie să asamblez o bibliotecă înainte să vină oaspeții mei.",
+    "four": "Credeam că va trebui să asamblez o bibliotecă fără instrucțiuni.",
+    "five": "Am reușit să asamblez o bibliotecă folosind doar o șurubelniță.",
+    "six": "S-ar putea să trebuiască să asamblez o bibliotecă în mai puțin de o oră.",
+    "seven": "Mi-ar plăcea să asamblez o bibliotecă înainte să vină oaspeții mei.",
+    "eight": "Va trebui să asamblez o bibliotecă fără instrucțiuni?"
+  },
+  "put_through_call": {
+    "one": "Vă rog să transferați acest apel la recepție.",
+    "two": "Cum pot să transfer un apel la recepție?",
+    "three": "Trebuie să transfer un apel la recepție fără să îl fac pe apelant să aștepte.",
+    "four": "Credeam că va trebui să transfer un apel la recepție cât timp șeful este ocupat.",
+    "five": "Am reușit să transfer un apel la recepție prin noul sistem telefonic.",
+    "six": "S-ar putea să trebuiască să transfer un apel la recepție înainte să plec de la birou.",
+    "seven": "Mi-ar plăcea să transfer un apel la recepție fără să îl fac pe apelant să aștepte.",
+    "eight": "Va trebui să transfer un apel la recepție cât timp șeful este ocupat?"
+  },
+  "put_in_application": {
+    "one": "Săptămâna trecută am depus o cerere de angajare.",
+    "two": "Cum pot să depun o cerere de angajare?",
+    "three": "Trebuie să depun o cerere de angajare înainte de data-limită.",
+    "four": "Credeam că va trebui să depun o cerere de angajare cu un CV nou.",
+    "five": "Am reușit să depun o cerere de angajare prin site-ul companiei.",
+    "six": "S-ar putea să trebuiască să depun o cerere de angajare în timp ce încă lucrez în altă parte.",
+    "seven": "Mi-ar plăcea să depun o cerere de angajare înainte de data-limită.",
+    "eight": "Va trebui să depun o cerere de angajare cu un CV nou?"
+  }
+}

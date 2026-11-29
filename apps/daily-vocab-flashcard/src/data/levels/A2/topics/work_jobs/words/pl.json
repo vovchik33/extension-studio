@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "text": "Księgowy",
+    "transcription": "/kɕɛŋɡˈɔvɨ/"
+  },
+  "electrician": {
+    "text": "Elektryk",
+    "transcription": "/ɛlˈɛktrɨk/"
+  },
+  "plumber": {
+    "text": "Hydraulik",
+    "transcription": "/xɨdrˈawlik/"
+  },
+  "hairdresser": {
+    "text": "Fryzjer",
+    "transcription": "/frˈɨzjɛr/"
+  },
+  "mechanic": {
+    "text": "Mechanik samochodowy",
+    "transcription": "/mɛxˈaɲik sˌamɔxɔdˈɔvɨ/"
+  },
+  "cook_job": {
+    "text": "Kucharz",
+    "transcription": "/kˈuxaʃ/"
+  },
+  "cashier": {
+    "text": "Kasjer",
+    "transcription": "/kˈasjɛr/"
+  },
+  "delivery_driver": {
+    "text": "Kurier",
+    "transcription": "/kˈurjɛr/"
+  },
+  "office_assistant": {
+    "text": "Pracownik biurowy",
+    "transcription": "/pratsˈɔvɲiɡ bjurˈɔvɨ/"
+  },
+  "sales_assistant": {
+    "text": "Sprzedawca",
+    "transcription": "/spʃɛdˈaftsa/"
+  },
+  "job_ad": {
+    "text": "Ogłoszenie o pracę",
+    "transcription": "/ˌɔɡwɔʃˈɛɲʲɛ ɔ prˈatsɛ/"
+  },
+  "cv": {
+    "text": "Życiorys",
+    "transcription": "/ʒɨtɕˈɔrɨs/"
+  },
+  "cover_letter": {
+    "text": "List motywacyjny",
+    "transcription": "/lˈist mˌɔtɨvatsˈɨjnɨ/"
+  },
+  "interview": {
+    "text": "Rozmowa kwalifikacyjna",
+    "transcription": "/rɔzmˈɔva kfˌalifˌikatsˈɨjna/"
+  },
+  "work_experience": {
+    "text": "Doświadczenie zawodowe",
+    "transcription": "/dˌɔɕfʲattʃˈɛɲʲɛ zˌavɔdˈɔvɛ/"
+  },
+  "training": {
+    "text": "Szkolenie zawodowe",
+    "transcription": "/ʃkɔlˈɛɲʲɛ zˌavɔdˈɔvɛ/"
+  },
+  "employment_contract": {
+    "text": "Umowa o pracę",
+    "transcription": "/umˈɔva ɔ prˈatsɛ/"
+  },
+  "salary": {
+    "text": "Pensja",
+    "transcription": "/pˈɛnsja/"
+  },
+  "start_date": {
+    "text": "Data rozpoczęcia pracy",
+    "transcription": "/dˈata rˌɔspɔtʃˈɛɲtɕa prˈatsɨ/"
+  },
+  "working_hours": {
+    "text": "Godziny pracy",
+    "transcription": "/ɡɔdʑˈinɨ prˈatsɨ/"
+  },
+  "team": {
+    "text": "Zespół",
+    "transcription": "/zˈɛspuw/"
+  },
+  "colleague": {
+    "text": "Współpracownik",
+    "transcription": "/fspˌuwpratsˈɔvɲik/"
+  },
+  "manager": {
+    "text": "Kierownik",
+    "transcription": "/kʲɛrˈɔvɲik/"
+  },
+  "client": {
+    "text": "Klient",
+    "transcription": "/kljˈɛnt/"
+  },
+  "meeting": {
+    "text": "Spotkanie służbowe",
+    "transcription": "/spɔtkˈaɲʲɛ swuʒbˈɔvɛ/"
+  },
+  "task": {
+    "text": "Zadanie",
+    "transcription": "/zadˈaɲʲɛ/"
+  },
+  "deadline": {
+    "text": "Termin wykonania",
+    "transcription": "/tˈɛrmin vˌɨkɔnˈaɲʲa/"
+  },
+  "report": {
+    "text": "Raport",
+    "transcription": "/rˈapɔrt/"
+  },
+  "schedule": {
+    "text": "Harmonogram",
+    "transcription": "/xˌarmɔnˈɔɡram/"
+  },
+  "shift": {
+    "text": "Zmiana w pracy",
+    "transcription": "/zmʲˈana f prˈatsɨ/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "reservation": {
+    "example_1": "Tengo una reserva para dos noches.",
+    "example_2": "¿Puedo cambiar mi reserva?"
+  },
+  "room": {
+    "example_1": "¿Está lista la habitación?",
+    "example_2": "Me gustaría una habitación tranquila."
+  },
+  "key": {
+    "example_1": "¿Me puede dar la llave de mi habitación?",
+    "example_2": "Dejé mi llave en recepción."
+  },
+  "breakfast": {
+    "example_1": "¿A qué hora es el desayuno?",
+    "example_2": "¿Está incluido el desayuno?"
+  },
+  "hotel": {
+    "one": "¿Dónde está el hotel?",
+    "two": "Aquí está el hotel."
+  },
+  "reception": {
+    "one": "¿Dónde está la recepción?",
+    "two": "Aquí está la recepción."
+  },
+  "guest": {
+    "one": "Soy huésped de este hotel.",
+    "two": "El huésped necesita una toalla."
+  },
+  "receptionist": {
+    "one": "¿Dónde está el recepcionista?",
+    "two": "Aquí está el recepcionista."
+  },
+  "single_room": {
+    "one": "Quiero una habitación individual.",
+    "two": "¿Hay una habitación individual disponible?"
+  },
+  "double_room": {
+    "one": "Necesitamos una habitación doble.",
+    "two": "¿Cuánto cuesta una habitación doble?"
+  },
+  "bed": {
+    "one": "¿Dónde está la cama?",
+    "two": "Aquí está la cama."
+  },
+  "bathroom": {
+    "one": "¿Dónde está el baño?",
+    "two": "Aquí está el baño."
+  },
+  "shower": {
+    "one": "¿Dónde está la ducha?",
+    "two": "Aquí está la ducha."
+  },
+  "towel": {
+    "one": "¿Dónde está la toalla?",
+    "two": "Aquí está la toalla."
+  },
+  "soap": {
+    "one": "¿Dónde está el jabón?",
+    "two": "Aquí está el jabón."
+  },
+  "toilet": {
+    "one": "¿Dónde está el inodoro?",
+    "two": "Aquí está el inodoro."
+  },
+  "elevator": {
+    "one": "¿Dónde está el ascensor?",
+    "two": "Aquí está el ascensor."
+  },
+  "floor": {
+    "one": "Mi habitación está en la segunda planta.",
+    "two": "¿En qué planta está la piscina?"
+  },
+  "balcony": {
+    "one": "¿Dónde está el balcón?",
+    "two": "Aquí está el balcón."
+  },
+  "night": {
+    "one": "Nos quedamos una noche.",
+    "two": "¿Cuánto cuesta la habitación por noche?"
+  },
+  "bill": {
+    "one": "¿Dónde está la cuenta?",
+    "two": "Aquí está la cuenta."
+  },
+  "wifi": {
+    "one": "¿El wifi es gratis?",
+    "two": "El wifi funciona en mi habitación."
+  },
+  "password": {
+    "one": "¿Dónde está la contraseña?",
+    "two": "Aquí está la contraseña."
+  },
+  "air_conditioning": {
+    "one": "El aire acondicionado no funciona.",
+    "two": "¿La habitación tiene aire acondicionado?"
+  },
+  "swimming_pool": {
+    "one": "¿Dónde está la piscina?",
+    "two": "Aquí está la piscina."
+  },
+  "restaurant": {
+    "one": "¿Dónde está el restaurante?",
+    "two": "Aquí está el restaurante."
+  },
+  "luggage": {
+    "one": "¿Dónde está el equipaje?",
+    "two": "Aquí está el equipaje."
+  },
+  "stay": {
+    "one": "Nos alojamos en este hotel.",
+    "two": "¿Puedo alojarme dos noches?"
+  },
+  "check_in": {
+    "one": "Quiero registrarme.",
+    "two": "¿Podemos registrarnos ahora?"
+  },
+  "check_out": {
+    "one": "Dejamos la habitación a las diez.",
+    "two": "¿A qué hora dejamos la habitación?"
+  }
+}

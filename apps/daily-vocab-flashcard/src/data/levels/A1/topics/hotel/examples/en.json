@@ -1,0 +1,122 @@
+{
+  "reservation": {
+    "example_1": "I have a reservation for two nights.",
+    "example_2": "Can I change my reservation?"
+  },
+  "room": {
+    "example_1": "Is the room ready?",
+    "example_2": "I would like a quiet room."
+  },
+  "key": {
+    "example_1": "May I have the key to my room?",
+    "example_2": "I left my key at reception."
+  },
+  "breakfast": {
+    "example_1": "What time is breakfast?",
+    "example_2": "Is breakfast included?"
+  },
+  "hotel": {
+    "one": "Where is the hotel?",
+    "two": "Here is the hotel."
+  },
+  "reception": {
+    "one": "Where is the reception?",
+    "two": "Here is the reception."
+  },
+  "guest": {
+    "one": "I am a guest at this hotel.",
+    "two": "The guest needs a towel."
+  },
+  "receptionist": {
+    "one": "Where is the receptionist?",
+    "two": "Here is the receptionist."
+  },
+  "single_room": {
+    "one": "I would like a single room.",
+    "two": "Is a single room available?"
+  },
+  "double_room": {
+    "one": "We need a double room.",
+    "two": "How much is a double room?"
+  },
+  "bed": {
+    "one": "Where is the bed?",
+    "two": "Here is the bed."
+  },
+  "bathroom": {
+    "one": "Where is the bathroom?",
+    "two": "Here is the bathroom."
+  },
+  "shower": {
+    "one": "Where is the shower?",
+    "two": "Here is the shower."
+  },
+  "towel": {
+    "one": "Where is the towel?",
+    "two": "Here is the towel."
+  },
+  "soap": {
+    "one": "Where is the soap?",
+    "two": "Here is the soap."
+  },
+  "toilet": {
+    "one": "Where is the toilet?",
+    "two": "Here is the toilet."
+  },
+  "elevator": {
+    "one": "Where is the elevator?",
+    "two": "Here is the elevator."
+  },
+  "floor": {
+    "one": "My room is on the second floor.",
+    "two": "Which floor is the pool on?"
+  },
+  "balcony": {
+    "one": "Where is the balcony?",
+    "two": "Here is the balcony."
+  },
+  "night": {
+    "one": "We stay for one night.",
+    "two": "How much is the room per night?"
+  },
+  "bill": {
+    "one": "Where is the bill?",
+    "two": "Here is the bill."
+  },
+  "wifi": {
+    "one": "Is the Wi-Fi free?",
+    "two": "The Wi-Fi works in my room."
+  },
+  "password": {
+    "one": "Where is the password?",
+    "two": "Here is the password."
+  },
+  "air_conditioning": {
+    "one": "The air conditioning does not work.",
+    "two": "Does the room have air conditioning?"
+  },
+  "swimming_pool": {
+    "one": "Where is the swimming pool?",
+    "two": "Here is the swimming pool."
+  },
+  "restaurant": {
+    "one": "Where is the restaurant?",
+    "two": "Here is the restaurant."
+  },
+  "luggage": {
+    "one": "Where is the luggage?",
+    "two": "Here is the luggage."
+  },
+  "stay": {
+    "one": "We stay at this hotel.",
+    "two": "Can I stay for two nights?"
+  },
+  "check_in": {
+    "one": "I want to check in.",
+    "two": "Can we check in now?"
+  },
+  "check_out": {
+    "one": "We check out at ten.",
+    "two": "What time do we check out?"
+  }
+}

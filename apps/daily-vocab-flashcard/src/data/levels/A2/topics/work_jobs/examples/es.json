@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "one": "Mi hermana quiere ser contable.",
+    "two": "El contable revisa las facturas de la empresa cada mes."
+  },
+  "electrician": {
+    "one": "Mi hermano trabaja de electricista.",
+    "two": "¿En qué te gustaría trabajar? — Me gustaría ser electricista."
+  },
+  "plumber": {
+    "one": "Mi hermano trabaja de fontanero.",
+    "two": "¿En qué te gustaría trabajar? — Me gustaría ser fontanero."
+  },
+  "hairdresser": {
+    "one": "Mi hermano trabaja de peluquero.",
+    "two": "¿En qué te gustaría trabajar? — Me gustaría ser peluquero."
+  },
+  "mechanic": {
+    "one": "Mi hermano trabaja de mecánico.",
+    "two": "¿En qué te gustaría trabajar? — Me gustaría ser mecánico."
+  },
+  "cook_job": {
+    "one": "Mi hermano trabaja de cocinero.",
+    "two": "¿En qué te gustaría trabajar? — Me gustaría ser cocinero."
+  },
+  "cashier": {
+    "one": "Mi hermano trabaja de cajero.",
+    "two": "¿En qué te gustaría trabajar? — Me gustaría ser cajero."
+  },
+  "delivery_driver": {
+    "one": "Mi hermano trabaja de repartidor.",
+    "two": "¿En qué te gustaría trabajar? — Me gustaría ser repartidor."
+  },
+  "office_assistant": {
+    "one": "Mi hermano trabaja de auxiliar administrativo.",
+    "two": "¿En qué te gustaría trabajar? — Me gustaría ser auxiliar administrativo."
+  },
+  "sales_assistant": {
+    "one": "Mi hermano trabaja de dependiente.",
+    "two": "¿En qué te gustaría trabajar? — Me gustaría ser dependiente."
+  },
+  "job_ad": {
+    "one": "¿Qué comentas con la empresa? — La oferta de empleo.",
+    "two": "Mañana hablamos por teléfono sobre la oferta de empleo."
+  },
+  "cv": {
+    "one": "¿Qué comentas con la empresa? — El currículum.",
+    "two": "Mañana hablamos por teléfono sobre el currículum."
+  },
+  "cover_letter": {
+    "one": "¿Qué comentas con la empresa? — La carta de presentación.",
+    "two": "Mañana hablamos por teléfono sobre la carta de presentación."
+  },
+  "interview": {
+    "one": "¿Qué comentas con la empresa? — La entrevista de trabajo.",
+    "two": "Mañana hablamos por teléfono sobre la entrevista de trabajo."
+  },
+  "work_experience": {
+    "one": "¿Qué comentas con la empresa? — La experiencia laboral.",
+    "two": "Mañana hablamos por teléfono sobre la experiencia laboral."
+  },
+  "training": {
+    "one": "¿Qué comentas con la empresa? — La formación laboral.",
+    "two": "Mañana hablamos por teléfono sobre la formación laboral."
+  },
+  "employment_contract": {
+    "one": "¿Qué comentas con la empresa? — El contrato de trabajo.",
+    "two": "Mañana hablamos por teléfono sobre el contrato de trabajo."
+  },
+  "salary": {
+    "one": "¿Qué comentas con la empresa? — El sueldo.",
+    "two": "Mañana hablamos por teléfono sobre el sueldo."
+  },
+  "start_date": {
+    "one": "¿Qué comentas con la empresa? — La fecha de incorporación.",
+    "two": "Mañana hablamos por teléfono sobre la fecha de incorporación."
+  },
+  "working_hours": {
+    "one": "¿Qué comentas con la empresa? — El horario laboral.",
+    "two": "Mañana hablamos por teléfono sobre el horario laboral."
+  },
+  "team": {
+    "one": "¿Qué tratamos hoy en el trabajo? — El equipo.",
+    "two": "Apuntemos el equipo para el lunes."
+  },
+  "colleague": {
+    "one": "¿Qué tratamos hoy en el trabajo? — El compañero de trabajo.",
+    "two": "Apuntemos el compañero de trabajo para el lunes."
+  },
+  "manager": {
+    "one": "¿Qué tratamos hoy en el trabajo? — El encargado.",
+    "two": "Apuntemos el encargado para el lunes."
+  },
+  "client": {
+    "one": "¿Qué tratamos hoy en el trabajo? — El cliente.",
+    "two": "Apuntemos el cliente para el lunes."
+  },
+  "meeting": {
+    "one": "¿Qué tratamos hoy en el trabajo? — La reunión.",
+    "two": "Apuntemos la reunión para el lunes."
+  },
+  "task": {
+    "one": "¿Qué tratamos hoy en el trabajo? — La tarea.",
+    "two": "Apuntemos la tarea para el lunes."
+  },
+  "deadline": {
+    "one": "¿Qué tratamos hoy en el trabajo? — El plazo.",
+    "two": "Apuntemos el plazo para el lunes."
+  },
+  "report": {
+    "one": "¿Qué tratamos hoy en el trabajo? — El informe.",
+    "two": "Apuntemos el informe para el lunes."
+  },
+  "schedule": {
+    "one": "¿Qué tratamos hoy en el trabajo? — El calendario.",
+    "two": "Apuntemos el calendario para el lunes."
+  },
+  "shift": {
+    "one": "¿Qué tratamos hoy en el trabajo? — El turno de trabajo.",
+    "two": "Apuntemos el turno de trabajo para el lunes."
+  }
+}

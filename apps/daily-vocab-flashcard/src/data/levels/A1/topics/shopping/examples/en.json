@@ -1,0 +1,122 @@
+{
+  "shop": {
+    "one": "Here is the shop.",
+    "two": "Where is the shop?"
+  },
+  "supermarket": {
+    "one": "Here is the supermarket.",
+    "two": "Where is the supermarket?"
+  },
+  "market": {
+    "one": "Here is the market.",
+    "two": "Where is the market?"
+  },
+  "price": {
+    "one": "Here is the price.",
+    "two": "Where is the price?"
+  },
+  "money": {
+    "one": "I need some money.",
+    "two": "Where is my money?"
+  },
+  "cash": {
+    "one": "Here is the cash.",
+    "two": "Where is the cash?"
+  },
+  "card": {
+    "one": "Here is the card.",
+    "two": "Where is the card?"
+  },
+  "receipt": {
+    "one": "Here is the receipt.",
+    "two": "Where is the receipt?"
+  },
+  "bag": {
+    "one": "Here is the bag.",
+    "two": "Where is the bag?"
+  },
+  "basket": {
+    "one": "Here is the basket.",
+    "two": "Where is the basket?"
+  },
+  "cart": {
+    "one": "Here is the shopping cart.",
+    "two": "Where is the shopping cart?"
+  },
+  "size": {
+    "one": "What size do you need?",
+    "two": "This is the right size."
+  },
+  "clothes": {
+    "one": "Here are the clothes.",
+    "two": "Where are the clothes?"
+  },
+  "shirt": {
+    "one": "Here is the shirt.",
+    "two": "Where is the shirt?"
+  },
+  "trousers": {
+    "one": "Here are the trousers.",
+    "two": "Where are the trousers?"
+  },
+  "shoes": {
+    "one": "Here are the shoes.",
+    "two": "Where are the shoes?"
+  },
+  "dress": {
+    "one": "Here is the dress.",
+    "two": "Where is the dress?"
+  },
+  "jacket": {
+    "one": "Here is the jacket.",
+    "two": "Where is the jacket?"
+  },
+  "discount": {
+    "one": "Is there a discount?",
+    "two": "I have a ten percent discount."
+  },
+  "change": {
+    "one": "Here is the change.",
+    "two": "Where is the change?"
+  },
+  "euro": {
+    "one": "This bag costs one euro.",
+    "two": "Do you have a euro?"
+  },
+  "buy": {
+    "one": "I buy bread here.",
+    "two": "Where can I buy a shirt?"
+  },
+  "sell": {
+    "one": "They sell fruit here.",
+    "two": "Do you sell milk?"
+  },
+  "pay": {
+    "one": "I pay by card.",
+    "two": "Can I pay in cash?"
+  },
+  "cost": {
+    "one": "How much does it cost?",
+    "two": "This shirt costs ten euros."
+  },
+  "cheap": {
+    "one": "This bag is cheap.",
+    "two": "I want a cheap shirt."
+  },
+  "expensive": {
+    "one": "These shoes are expensive.",
+    "two": "This shop is expensive."
+  },
+  "small": {
+    "one": "This shirt is too small.",
+    "two": "I need a small bag."
+  },
+  "medium": {
+    "one": "I need a medium size.",
+    "two": "This bag is medium-sized."
+  },
+  "large": {
+    "one": "I need a large jacket.",
+    "two": "This shop is large."
+  }
+}

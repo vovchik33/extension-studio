@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "one": "What’s your favourite subject? — Maths.",
+    "two": "We have maths on Thursdays."
+  },
+  "history": {
+    "one": "What’s your favourite subject? — History.",
+    "two": "We have history on Thursdays."
+  },
+  "geography": {
+    "one": "What’s your favourite subject? — Geography.",
+    "two": "We have geography on Thursdays."
+  },
+  "biology": {
+    "one": "What’s your favourite subject? — Biology.",
+    "two": "We have biology on Thursdays."
+  },
+  "chemistry": {
+    "one": "What’s your favourite subject? — Chemistry.",
+    "two": "We have chemistry on Thursdays."
+  },
+  "physics": {
+    "one": "What’s your favourite subject? — Physics.",
+    "two": "We have physics on Thursdays."
+  },
+  "literature": {
+    "one": "What’s your favourite subject? — Literature.",
+    "two": "We have literature on Thursdays."
+  },
+  "computing": {
+    "one": "What’s your favourite subject? — Computing.",
+    "two": "We have computing on Thursdays."
+  },
+  "art_class": {
+    "one": "What’s your favourite subject? — Art.",
+    "two": "We have art on Thursdays."
+  },
+  "physical_education": {
+    "one": "What’s your favourite subject? — Physical education.",
+    "two": "We have physical education on Thursdays."
+  },
+  "notebook": {
+    "one": "Write the date at the top of your notebook page.",
+    "two": "I left my notebook at home."
+  },
+  "textbook": {
+    "one": "There’s room in my bag for a textbook.",
+    "two": "What’s on your desk? — A textbook."
+  },
+  "dictionary": {
+    "one": "There’s room in my bag for a dictionary.",
+    "two": "What’s on your desk? — A dictionary."
+  },
+  "folder": {
+    "one": "There’s room in my bag for a folder.",
+    "two": "What’s on your desk? — A folder."
+  },
+  "ruler": {
+    "one": "There’s room in my bag for a ruler.",
+    "two": "What’s on your desk? — A ruler."
+  },
+  "eraser": {
+    "one": "There’s room in my bag for an eraser.",
+    "two": "What’s on your desk? — An eraser."
+  },
+  "highlighter": {
+    "one": "There’s room in my bag for a highlighter.",
+    "two": "What’s on your desk? — A highlighter."
+  },
+  "calculator": {
+    "one": "There’s room in my bag for a calculator.",
+    "two": "What’s on your desk? — A calculator."
+  },
+  "glue_stick": {
+    "one": "There’s room in my bag for a glue stick.",
+    "two": "What’s on your desk? — A glue stick."
+  },
+  "pencil_case": {
+    "one": "There’s room in my bag for a pencil case.",
+    "two": "What’s on your desk? — A pencil case."
+  },
+  "homework": {
+    "one": "What did the teacher tell you about? — The homework.",
+    "two": "We need to talk about the homework before class."
+  },
+  "exercise_task": {
+    "one": "What did the teacher tell you about? — The exercise.",
+    "two": "We need to talk about the exercise before class."
+  },
+  "project": {
+    "one": "What did the teacher tell you about? — The project.",
+    "two": "We need to talk about the project before class."
+  },
+  "group_work": {
+    "one": "What did the teacher tell you about? — The group work.",
+    "two": "We need to talk about the group work before class."
+  },
+  "presentation": {
+    "one": "What did the teacher tell you about? — The presentation.",
+    "two": "We need to talk about the presentation before class."
+  },
+  "oral_exam": {
+    "one": "What did the teacher tell you about? — The oral exam.",
+    "two": "We need to talk about the oral exam before class."
+  },
+  "written_exam": {
+    "one": "What did the teacher tell you about? — The written exam.",
+    "two": "We need to talk about the written exam before class."
+  },
+  "revision": {
+    "one": "What did the teacher tell you about? — The revision.",
+    "two": "We need to talk about the revision before class."
+  },
+  "grade": {
+    "one": "What did the teacher tell you about? — The grade.",
+    "two": "We need to talk about the grade before class."
+  },
+  "certificate": {
+    "one": "What did the teacher tell you about? — The certificate.",
+    "two": "We need to talk about the certificate before class."
+  }
+}

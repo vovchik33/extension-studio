@@ -1,0 +1,122 @@
+{
+  "mother": {
+    "text": "Mother",
+    "transcription": "/ˈmʌðə/"
+  },
+  "father": {
+    "text": "Father",
+    "transcription": "/ˈfɑːðə/"
+  },
+  "parents": {
+    "text": "Parents",
+    "transcription": "/ˈpeərənts/"
+  },
+  "child": {
+    "text": "Child",
+    "transcription": "/tʃaɪld/"
+  },
+  "son": {
+    "text": "Son",
+    "transcription": "/sʌn/"
+  },
+  "daughter": {
+    "text": "Daughter",
+    "transcription": "/ˈdɔːtə/"
+  },
+  "brother": {
+    "text": "Brother",
+    "transcription": "/ˈbrʌðə/"
+  },
+  "sister": {
+    "text": "Sister",
+    "transcription": "/ˈsɪstə/"
+  },
+  "grandmother": {
+    "text": "Grandmother",
+    "transcription": "/ˈɡrænmʌðə/"
+  },
+  "grandfather": {
+    "text": "Grandfather",
+    "transcription": "/ˈɡrænfɑːðə/"
+  },
+  "aunt": {
+    "text": "Aunt",
+    "transcription": "/ɑːnt/"
+  },
+  "uncle": {
+    "text": "Uncle",
+    "transcription": "/ˈʌŋkəl/"
+  },
+  "cousin": {
+    "text": "Cousin",
+    "transcription": "/ˈkʌzən/"
+  },
+  "husband": {
+    "text": "Husband",
+    "transcription": "/ˈhʌzbənd/"
+  },
+  "wife": {
+    "text": "Wife",
+    "transcription": "/waɪf/"
+  },
+  "family": {
+    "text": "Family",
+    "transcription": "/ˈfæməli/"
+  },
+  "baby": {
+    "text": "Baby",
+    "transcription": "/ˈbeɪbi/"
+  },
+  "boy": {
+    "text": "Boy",
+    "transcription": "/bɔɪ/"
+  },
+  "girl": {
+    "text": "Girl",
+    "transcription": "/ɡɜːl/"
+  },
+  "man": {
+    "text": "Man",
+    "transcription": "/mæn/"
+  },
+  "woman": {
+    "text": "Woman",
+    "transcription": "/ˈwʊmən/"
+  },
+  "person": {
+    "text": "Person",
+    "transcription": "/ˈpɜːsən/"
+  },
+  "people": {
+    "text": "People",
+    "transcription": "/ˈpiːpəl/"
+  },
+  "adult": {
+    "text": "Adult",
+    "transcription": "/ˈædʌlt/"
+  },
+  "teenager": {
+    "text": "Teenager",
+    "transcription": "/ˈtiːneɪdʒə/"
+  },
+  "married": {
+    "text": "Married",
+    "transcription": "/mˈaɹid/"
+  },
+  "single": {
+    "text": "Single",
+    "transcription": "/sˈɪŋɡəl/"
+  },
+  "young": {
+    "text": "Young",
+    "transcription": "/jˈʌŋ/"
+  },
+  "old": {
+    "text": "Old",
+    "transcription": "/ˈəʊld/"
+  },
+  "age": {
+    "text": "Age",
+    "transcription": "/ˈeɪdʒ/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "text": "Бухгалтер",
+    "transcription": "/buxhˈalt̪ɛr/"
+  },
+  "electrician": {
+    "text": "Електрик",
+    "transcription": "/ɛlɪkt̪rˈɪk/"
+  },
+  "plumber": {
+    "text": "Сантехнік",
+    "transcription": "/sant̪ɪxɲˈiːk/"
+  },
+  "hairdresser": {
+    "text": "Перукар",
+    "transcription": "/pɛrˈukar/"
+  },
+  "mechanic": {
+    "text": "Автомеханік",
+    "transcription": "/aft̪omˈɛxaɲiːk/"
+  },
+  "cook_job": {
+    "text": "Кухар",
+    "transcription": "/kˈuxar/"
+  },
+  "cashier": {
+    "text": "Касир",
+    "transcription": "/kˈasɪr/"
+  },
+  "delivery_driver": {
+    "text": "Кур’єр",
+    "transcription": "/kˈurjɛr/"
+  },
+  "office_assistant": {
+    "text": "Офісний помічник",
+    "transcription": "/ofˈiːsnɪj pomiːtʃnˈɪk/"
+  },
+  "sales_assistant": {
+    "text": "Продавець-консультант",
+    "transcription": "/prodˈaβɛtskonsuʎt̪ˈant̪/"
+  },
+  "job_ad": {
+    "text": "Оголошення про роботу",
+    "transcription": "/oholˈoʃɛnɲa prˈo robˈot̪u/"
+  },
+  "cv": {
+    "text": "Резюме",
+    "transcription": "/rɛzjˈumɛ/"
+  },
+  "cover_letter": {
+    "text": "Супровідний лист",
+    "transcription": "/suproβˈiːdnɪj lˈɪst̪/"
+  },
+  "interview": {
+    "text": "Співбесіда",
+    "transcription": "/spiːβbˈɛsiːda/"
+  },
+  "work_experience": {
+    "text": "Досвід роботи",
+    "transcription": "/dˈozβiːd robˈot̪ɪ/"
+  },
+  "training": {
+    "text": "Професійне навчання",
+    "transcription": "/profˈɛsiːjnɛ naftʃˈanɲa/"
+  },
+  "employment_contract": {
+    "text": "Трудовий договір",
+    "transcription": "/t̪rudˈoβɪj dohˈoβiːr/"
+  },
+  "salary": {
+    "text": "Зарплата",
+    "transcription": "/zarplˈat̪a/"
+  },
+  "start_date": {
+    "text": "Дата початку роботи",
+    "transcription": "/dˈat̪a potʃˈat̪ku robˈot̪ɪ/"
+  },
+  "working_hours": {
+    "text": "Робочий графік",
+    "transcription": "/robˈotʃɪj hrafˈiːk/"
+  },
+  "team": {
+    "text": "Команда",
+    "transcription": "/komˈanda/"
+  },
+  "colleague": {
+    "text": "Колега",
+    "transcription": "/kolˈɛha/"
+  },
+  "manager": {
+    "text": "Керівник",
+    "transcription": "/kɛriːβnˈɪk/"
+  },
+  "client": {
+    "text": "Клієнт",
+    "transcription": "/kʎiːjˈɛnt̪/"
+  },
+  "meeting": {
+    "text": "Нарада",
+    "transcription": "/narˈada/"
+  },
+  "task": {
+    "text": "Завдання",
+    "transcription": "/zaβdˈanɲa/"
+  },
+  "deadline": {
+    "text": "Кінцевий термін",
+    "transcription": "/kiːntsˈɛβɪj t̪ˈɛrmiːn/"
+  },
+  "report": {
+    "text": "Звіт",
+    "transcription": "/zβˈiːt̪/"
+  },
+  "schedule": {
+    "text": "Розклад",
+    "transcription": "/rˈosklad/"
+  },
+  "shift": {
+    "text": "Робоча зміна",
+    "transcription": "/robˈotʃa zmˈiːna/"
+  }
+}

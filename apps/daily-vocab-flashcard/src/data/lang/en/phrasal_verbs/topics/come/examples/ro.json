@@ -1,0 +1,302 @@
+{
+  "come_across_photo": {
+    "one": "Am găsit întâmplător o fotografie veche în timp ce îmi aranjam biroul.",
+    "two": "Cum pot să găsesc întâmplător o fotografie veche?",
+    "three": "Trebuie să găsesc întâmplător o fotografie veche în timp ce caut altceva.",
+    "four": "Credeam că va trebui să găsesc întâmplător o fotografie veche într-un magazin de obiecte la mâna a doua.",
+    "five": "Am reușit să găsesc întâmplător o fotografie veche în timp ce caut altceva.",
+    "six": "S-ar putea să trebuiască să găsesc întâmplător o fotografie veche într-un magazin de obiecte la mâna a doua.",
+    "seven": "Mi-ar plăcea să găsesc întâmplător o fotografie veche în timp ce caut altceva.",
+    "eight": "Va trebui să găsesc întâmplător o fotografie veche într-un magazin de obiecte la mâna a doua?"
+  },
+  "come_across_as_confident": {
+    "one": "La interviu a părut încrezătoare.",
+    "two": "Aș putea să par încrezător?",
+    "three": "Poate aș putea să par încrezător în timpul unei prezentări.",
+    "four": "Credeam că pot să par încrezător fără să par arogant.",
+    "five": "Nu credeam că voi ajunge să par încrezător în timpul unei prezentări.",
+    "six": "Aș putea să par încrezător fără să par arogant.",
+    "seven": "Probabil aș putea să par încrezător în timpul unei prezentări.",
+    "eight": "Aș putea să par încrezător fără să par arogant?"
+  },
+  "come_along_trip": {
+    "one": "Ai vrea să vii și tu în excursia noastră?",
+    "two": "Cum pot să vin și eu într-o excursie?",
+    "three": "Trebuie să vin și eu într-o excursie în ultimul moment.",
+    "four": "Credeam că va trebui să vin și eu într-o excursie cu sora mea.",
+    "five": "Am reușit să vin și eu într-o excursie în ultimul moment.",
+    "six": "S-ar putea să trebuiască să vin și eu într-o excursie cu sora mea.",
+    "seven": "Mi-ar plăcea să vin și eu într-o excursie în ultimul moment.",
+    "eight": "Va trebui să vin și eu într-o excursie cu sora mea?"
+  },
+  "come_along_progress": {
+    "one": "Proiectul nostru progresează bine.",
+    "two": "Ar putea proiectul să progreseze bine cu feedback regulat?",
+    "three": "Proiectul ar putea să progreseze bine în ciuda unui buget mic.",
+    "four": "Credeam că proiectul ar putea să progreseze bine cu feedback regulat.",
+    "five": "Nu credeam că proiectul ar putea să progreseze bine în ciuda unui buget mic.",
+    "six": "Poate proiectul ar putea să progreseze bine cu feedback regulat.",
+    "seven": "Cred că proiectul ar putea să progreseze bine în ciuda unui buget mic.",
+    "eight": "Poate proiectul să progreseze bine cu feedback regulat?"
+  },
+  "come_apart_seams": {
+    "one": "Geanta mea s-a desfăcut la cusături în timpul călătoriei.",
+    "two": "Ar putea geanta să se desfacă la cusături sub o greutate mare?",
+    "three": "Geanta ar putea să se desfacă la cusături după ani de folosire.",
+    "four": "Credeam că geanta ar putea să se desfacă la cusături sub o greutate mare.",
+    "five": "Nu credeam că geanta ar putea să se desfacă la cusături după ani de folosire.",
+    "six": "Poate geanta ar putea să se desfacă la cusături sub o greutate mare.",
+    "seven": "Cred că geanta ar putea să se desfacă la cusături după ani de folosire.",
+    "eight": "Poate geanta să se desfacă la cusături sub o greutate mare?"
+  },
+  "come_round_visit": {
+    "one": "Vino în vizită când ai timp.",
+    "two": "Cum pot să vin în vizită?",
+    "three": "Trebuie să vin în vizită duminică.",
+    "four": "Credeam că va trebui să vin în vizită după cină.",
+    "five": "Am reușit să vin în vizită duminică.",
+    "six": "S-ar putea să trebuiască să vin în vizită după cină.",
+    "seven": "Mi-ar plăcea să vin în vizită duminică.",
+    "eight": "Va trebui să vin în vizită după cină?"
+  },
+  "come_round_opinion": {
+    "one": "În cele din urmă a ajuns să accepte ideea noastră.",
+    "two": "Cum pot să ajung să accept o idee?",
+    "three": "Trebuie să ajung să accept o idee când văd avantajele.",
+    "four": "Credeam că va trebui să ajung să accept o idee după o discuție lungă.",
+    "five": "Am reușit să ajung să accept o idee când văd avantajele.",
+    "six": "S-ar putea să trebuiască să ajung să accept o idee după o discuție lungă.",
+    "seven": "Mi-ar plăcea să ajung să accept o idee când văd avantajele.",
+    "eight": "Va trebui să ajung să accept o idee după o discuție lungă?"
+  },
+  "come_round_consciousness": {
+    "one": "Și-a revenit după câteva minute.",
+    "two": "Aș putea să îmi revin după un leșin?",
+    "three": "Poate aș putea să îmi revin după un leșin cu cineva lângă mine.",
+    "four": "Credeam că pot să îmi revin după un leșin într-o cameră liniștită.",
+    "five": "Nu credeam că voi ajunge să îmi revin după un leșin cu cineva lângă mine.",
+    "six": "Aș putea să îmi revin după un leșin într-o cameră liniștită.",
+    "seven": "Probabil aș putea să îmi revin după un leșin cu cineva lângă mine.",
+    "eight": "Aș putea să îmi revin după un leșin într-o cameră liniștită?"
+  },
+  "come_back_holiday": {
+    "one": "S-au întors din vacanță ieri.",
+    "two": "Cum pot să mă întorc din vacanță?",
+    "three": "Trebuie să mă întorc din vacanță cu feribotul.",
+    "four": "Credeam că va trebui să mă întorc din vacanță cu o zi mai devreme.",
+    "five": "Am reușit să mă întorc din vacanță cu feribotul.",
+    "six": "S-ar putea să trebuiască să mă întorc din vacanță cu o zi mai devreme.",
+    "seven": "Mi-ar plăcea să mă întorc din vacanță cu feribotul.",
+    "eight": "Va trebui să mă întorc din vacanță cu o zi mai devreme?"
+  },
+  "come_back_fashion": {
+    "one": "Stilul acela a revenit la modă.",
+    "two": "Ar putea stilul să revină la modă după mulți ani?",
+    "three": "Stilul ar putea să revină la modă printre tineri.",
+    "four": "Credeam că stilul ar putea să revină la modă după mulți ani.",
+    "five": "Nu credeam că stilul ar putea să revină la modă printre tineri.",
+    "six": "Poate stilul ar putea să revină la modă după mulți ani.",
+    "seven": "Cred că stilul ar putea să revină la modă printre tineri.",
+    "eight": "Poate stilul să revină la modă după mulți ani?"
+  },
+  "come_up_to_person": {
+    "one": "Un străin s-a apropiat de mine și a cerut indicații.",
+    "two": "Cum pot să mă apropii de cineva?",
+    "three": "Trebuie să mă apropii de cineva ca să pun o întrebare.",
+    "four": "Credeam că va trebui să mă apropii de cineva la gară.",
+    "five": "Am reușit să mă apropii de cineva ca să pun o întrebare.",
+    "six": "S-ar putea să trebuiască să mă apropii de cineva la gară.",
+    "seven": "Mi-ar plăcea să mă apropii de cineva ca să pun o întrebare.",
+    "eight": "Va trebui să mă apropii de cineva la gară?"
+  },
+  "come_between_friends": {
+    "one": "Nu vreau să mă interpun între tine și prietenul tău.",
+    "two": "Aș putea să mă interpun între doi prieteni?",
+    "three": "Poate aș putea să mă interpun între doi prieteni în timpul unei certe.",
+    "four": "Credeam că pot să mă interpun între doi prieteni fără să vreau.",
+    "five": "Nu credeam că voi ajunge să mă interpun între doi prieteni în timpul unei certe.",
+    "six": "Aș putea să mă interpun între doi prieteni fără să vreau.",
+    "seven": "Probabil aș putea să mă interpun între doi prieteni în timpul unei certe.",
+    "eight": "Aș putea să mă interpun între doi prieteni fără să vreau?"
+  },
+  "come_by_house": {
+    "one": "Poți trece pe la casă în seara asta?",
+    "two": "Cum pot să trec pe la casă?",
+    "three": "Trebuie să trec pe la casă în drum spre serviciu.",
+    "four": "Credeam că va trebui să trec pe la casă ca să iau un colet.",
+    "five": "Am reușit să trec pe la casă în drum spre serviciu.",
+    "six": "S-ar putea să trebuiască să trec pe la casă ca să iau un colet.",
+    "seven": "Mi-ar plăcea să trec pe la casă în drum spre serviciu.",
+    "eight": "Va trebui să trec pe la casă ca să iau un colet?"
+  },
+  "come_by_ticket": {
+    "one": "Cum ai făcut rost de biletul acela în plus?",
+    "two": "Cum pot să fac rost de un bilet în plus?",
+    "three": "Trebuie să fac rost de un bilet în plus în ultimul moment.",
+    "four": "Credeam că va trebui să fac rost de un bilet în plus prin intermediul unui prieten.",
+    "five": "Am reușit să fac rost de un bilet în plus în ultimul moment.",
+    "six": "S-ar putea să trebuiască să fac rost de un bilet în plus prin intermediul unui prieten.",
+    "seven": "Mi-ar plăcea să fac rost de un bilet în plus în ultimul moment.",
+    "eight": "Va trebui să fac rost de un bilet în plus prin intermediul unui prieten?"
+  },
+  "come_down_stairs": {
+    "one": "Coboară pe scări. Micul dejun este gata.",
+    "two": "Cum pot să cobor pe scări?",
+    "three": "Trebuie să cobor pe scări fără să trezesc pe nimeni.",
+    "four": "Credeam că va trebui să cobor pe scări cu o cutie grea.",
+    "five": "Am reușit să cobor pe scări fără să trezesc pe nimeni.",
+    "six": "S-ar putea să trebuiască să cobor pe scări cu o cutie grea.",
+    "seven": "Mi-ar plăcea să cobor pe scări fără să trezesc pe nimeni.",
+    "eight": "Va trebui să cobor pe scări cu o cutie grea?"
+  },
+  "come_down_with_cold": {
+    "one": "Cred că răcesc.",
+    "two": "Aș putea să răcesc?",
+    "three": "Poate aș putea să răcesc după o săptămână aglomerată.",
+    "four": "Credeam că pot să răcesc chiar înainte de vacanță.",
+    "five": "Nu credeam că voi ajunge să răcesc după o săptămână aglomerată.",
+    "six": "Aș putea să răcesc chiar înainte de vacanță.",
+    "seven": "Probabil aș putea să răcesc după o săptămână aglomerată.",
+    "eight": "Aș putea să răcesc chiar înainte de vacanță?"
+  },
+  "come_forward_witness": {
+    "one": "Două persoane s-au prezentat ca martori.",
+    "two": "Cum pot să mă prezint ca martor?",
+    "three": "Trebuie să mă prezint ca martor fără teamă.",
+    "four": "Credeam că va trebui să mă prezint ca martor după ce văd apelul.",
+    "five": "Am reușit să mă prezint ca martor fără teamă.",
+    "six": "S-ar putea să trebuiască să mă prezint ca martor după ce văd apelul.",
+    "seven": "Mi-ar plăcea să mă prezint ca martor fără teamă.",
+    "eight": "Va trebui să mă prezint ca martor după ce văd apelul?"
+  },
+  "come_from_village": {
+    "one": "Provine dintr-un sat mic de lângă coastă.",
+    "two": "Aș putea să provin dintr-un sat mic?",
+    "three": "Poate aș putea să provin dintr-un sat mic aproape de graniță.",
+    "four": "Credeam că pot să provin dintr-un sat mic la munte.",
+    "five": "Nu credeam că voi ajunge să provin dintr-un sat mic aproape de graniță.",
+    "six": "Aș putea să provin dintr-un sat mic la munte.",
+    "seven": "Probabil aș putea să provin dintr-un sat mic aproape de graniță.",
+    "eight": "Aș putea să provin dintr-un sat mic la munte?"
+  },
+  "come_in_room": {
+    "one": "Intră în cameră și închide ușa.",
+    "two": "Cum pot să intru în cameră?",
+    "three": "Trebuie să intru în cameră după pauză.",
+    "four": "Credeam că va trebui să intru în cameră fără să bat.",
+    "five": "Am reușit să intru în cameră după pauză.",
+    "six": "S-ar putea să trebuiască să intru în cameră fără să bat.",
+    "seven": "Mi-ar plăcea să intru în cameră după pauză.",
+    "eight": "Va trebui să intru în cameră fără să bat?"
+  },
+  "come_in_handy": {
+    "one": "Unealta aceasta mică va fi de folos.",
+    "two": "Ar putea unealta să fie de folos în timpul mutării?",
+    "three": "Unealta ar putea să fie de folos într-o urgență.",
+    "four": "Credeam că unealta ar putea să fie de folos în timpul mutării.",
+    "five": "Nu credeam că unealta ar putea să fie de folos într-o urgență.",
+    "six": "Poate unealta ar putea să fie de folos în timpul mutării.",
+    "seven": "Cred că unealta ar putea să fie de folos într-o urgență.",
+    "eight": "Poate unealta să fie de folos în timpul mutării?"
+  },
+  "come_into_money": {
+    "one": "A moștenit niște bani de la mătușa lui.",
+    "two": "Aș putea să moștenesc niște bani?",
+    "three": "Poate aș putea să moștenesc niște bani de la o rudă îndepărtată.",
+    "four": "Credeam că pot să moștenesc niște bani pe neașteptate.",
+    "five": "Nu credeam că voi ajunge să moștenesc niște bani de la o rudă îndepărtată.",
+    "six": "Aș putea să moștenesc niște bani pe neașteptate.",
+    "seven": "Probabil aș putea să moștenesc niște bani de la o rudă îndepărtată.",
+    "eight": "Aș putea să moștenesc niște bani pe neașteptate?"
+  },
+  "come_off_button": {
+    "one": "S-a desprins un nasture de la paltonul meu.",
+    "two": "Ar putea nasturele să se desprindă la spălat?",
+    "three": "Nasturele ar putea să se desprindă în timpul călătoriei.",
+    "four": "Credeam că nasturele ar putea să se desprindă la spălat.",
+    "five": "Nu credeam că nasturele ar putea să se desprindă în timpul călătoriei.",
+    "six": "Poate nasturele ar putea să se desprindă la spălat.",
+    "seven": "Cred că nasturele ar putea să se desprindă în timpul călătoriei.",
+    "eight": "Poate nasturele să se desprindă la spălat?"
+  },
+  "come_off_plan": {
+    "one": "Planul nostru a reușit mai bine decât ne așteptam.",
+    "two": "Ar putea planul să reușească cu o pregătire atentă?",
+    "three": "Planul ar putea să reușească la a doua încercare.",
+    "four": "Credeam că planul ar putea să reușească cu o pregătire atentă.",
+    "five": "Nu credeam că planul ar putea să reușească la a doua încercare.",
+    "six": "Poate planul ar putea să reușească cu o pregătire atentă.",
+    "seven": "Cred că planul ar putea să reușească la a doua încercare.",
+    "eight": "Poate planul să reușească cu o pregătire atentă?"
+  },
+  "come_on_heater": {
+    "one": "Caloriferul pornește automat la șapte.",
+    "two": "Ar putea caloriferul să pornească înainte să ne trezim?",
+    "three": "Caloriferul ar putea să pornească la momentul nepotrivit.",
+    "four": "Credeam că caloriferul ar putea să pornească înainte să ne trezim.",
+    "five": "Nu credeam că caloriferul ar putea să pornească la momentul nepotrivit.",
+    "six": "Poate caloriferul ar putea să pornească înainte să ne trezim.",
+    "seven": "Cred că caloriferul ar putea să pornească la momentul nepotrivit.",
+    "eight": "Poate caloriferul să pornească înainte să ne trezim?"
+  },
+  "come_out_building": {
+    "one": "A ieșit din clădire ducând o cutie.",
+    "two": "Cum pot să ies dintr-o clădire?",
+    "three": "Trebuie să ies dintr-o clădire după concert.",
+    "four": "Credeam că va trebui să ies dintr-o clădire pe ușa din spate.",
+    "five": "Am reușit să ies dintr-o clădire după concert.",
+    "six": "S-ar putea să trebuiască să ies dintr-o clădire pe ușa din spate.",
+    "seven": "Mi-ar plăcea să ies dintr-o clădire după concert.",
+    "eight": "Va trebui să ies dintr-o clădire pe ușa din spate?"
+  },
+  "come_out_truth": {
+    "one": "Adevărul a ieșit la iveală câteva zile mai târziu.",
+    "two": "Ar putea adevărul să iasă la iveală în timpul anchetei?",
+    "three": "Adevărul ar putea să iasă la iveală mai devreme sau mai târziu.",
+    "four": "Credeam că adevărul ar putea să iasă la iveală în timpul anchetei.",
+    "five": "Nu credeam că adevărul ar putea să iasă la iveală mai devreme sau mai târziu.",
+    "six": "Poate adevărul ar putea să iasă la iveală în timpul anchetei.",
+    "seven": "Cred că adevărul ar putea să iasă la iveală mai devreme sau mai târziu.",
+    "eight": "Poate adevărul să iasă la iveală în timpul anchetei?"
+  },
+  "come_out_book": {
+    "one": "Noua ei carte apare în mai.",
+    "two": "Ar putea cartea să apară în mai multe țări?",
+    "three": "Cartea ar putea să apară înainte de Crăciun.",
+    "four": "Credeam că cartea ar putea să apară în mai multe țări.",
+    "five": "Nu credeam că cartea ar putea să apară înainte de Crăciun.",
+    "six": "Poate cartea ar putea să apară în mai multe țări.",
+    "seven": "Cred că cartea ar putea să apară înainte de Crăciun.",
+    "eight": "Poate cartea să apară în mai multe țări?"
+  },
+  "come_through_difficulty": {
+    "one": "Am depășit împreună o perioadă dificilă.",
+    "two": "Cum pot să depășesc o perioadă dificilă?",
+    "three": "Trebuie să depășesc o perioadă dificilă fără să îmi pierd speranța.",
+    "four": "Credeam că va trebui să depășesc o perioadă dificilă cu sprijinul prietenilor.",
+    "five": "Am reușit să depășesc o perioadă dificilă fără să îmi pierd speranța.",
+    "six": "S-ar putea să trebuiască să depășesc o perioadă dificilă cu sprijinul prietenilor.",
+    "seven": "Mi-ar plăcea să depășesc o perioadă dificilă fără să îmi pierd speranța.",
+    "eight": "Va trebui să depășesc o perioadă dificilă cu sprijinul prietenilor?"
+  },
+  "come_up_question": {
+    "one": "La ședință a apărut o întrebare importantă.",
+    "two": "Ar putea o întrebare să apară în timpul interviului?",
+    "three": "O întrebare ar putea să apară fără avertisment.",
+    "four": "Credeam că o întrebare ar putea să apară în timpul interviului.",
+    "five": "Nu credeam că o întrebare ar putea să apară fără avertisment.",
+    "six": "Poate o întrebare ar putea să apară în timpul interviului.",
+    "seven": "Cred că o întrebare ar putea să apară fără avertisment.",
+    "eight": "Poate o întrebare să apară în timpul interviului?"
+  },
+  "come_up_with_idea": {
+    "one": "A venit cu o idee care ne-a economisit timp.",
+    "two": "Cum pot să vin cu o idee?",
+    "three": "Trebuie să vin cu o idee vorbind cu echipa.",
+    "four": "Credeam că va trebui să vin cu o idee înainte de ședința următoare.",
+    "five": "Am reușit să vin cu o idee vorbind cu echipa.",
+    "six": "S-ar putea să trebuiască să vin cu o idee înainte de ședința următoare.",
+    "seven": "Mi-ar plăcea să vin cu o idee vorbind cu echipa.",
+    "eight": "Va trebui să vin cu o idee înainte de ședința următoare?"
+  }
+}

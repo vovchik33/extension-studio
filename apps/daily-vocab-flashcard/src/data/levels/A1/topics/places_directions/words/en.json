@@ -1,0 +1,122 @@
+{
+  "city": {
+    "text": "City",
+    "transcription": "/ˈsɪti/"
+  },
+  "town": {
+    "text": "Town",
+    "transcription": "/taʊn/"
+  },
+  "village": {
+    "text": "Village",
+    "transcription": "/ˈvɪlɪdʒ/"
+  },
+  "street": {
+    "text": "Street",
+    "transcription": "/striːt/"
+  },
+  "road": {
+    "text": "Road",
+    "transcription": "/rəʊd/"
+  },
+  "square": {
+    "text": "Square",
+    "transcription": "/skweə/"
+  },
+  "park": {
+    "text": "Park",
+    "transcription": "/pɑːk/"
+  },
+  "bank": {
+    "text": "Bank",
+    "transcription": "/bæŋk/"
+  },
+  "hospital": {
+    "text": "Hospital",
+    "transcription": "/ˈhɒspɪtəl/"
+  },
+  "pharmacy": {
+    "text": "Pharmacy",
+    "transcription": "/ˈfɑːməsi/"
+  },
+  "school": {
+    "text": "School",
+    "transcription": "/skuːl/"
+  },
+  "university": {
+    "text": "University",
+    "transcription": "/ˌjuːnɪˈvɜːsəti/"
+  },
+  "restaurant": {
+    "text": "Restaurant",
+    "transcription": "/ˈrestrɒnt/"
+  },
+  "cafe": {
+    "text": "Café",
+    "transcription": "/ˈkæfeɪ/"
+  },
+  "supermarket": {
+    "text": "Supermarket",
+    "transcription": "/ˈsuːpəmɑːkɪt/"
+  },
+  "bakery": {
+    "text": "Bakery",
+    "transcription": "/ˈbeɪkəri/"
+  },
+  "post_office": {
+    "text": "Post office",
+    "transcription": "/ˈpəʊst ɒfɪs/"
+  },
+  "library": {
+    "text": "Library",
+    "transcription": "/ˈlaɪbrəri/"
+  },
+  "museum": {
+    "text": "Museum",
+    "transcription": "/mjuːˈziːəm/"
+  },
+  "cinema": {
+    "text": "Cinema",
+    "transcription": "/ˈsɪnəmə/"
+  },
+  "shop": {
+    "text": "Shop",
+    "transcription": "/ʃɒp/"
+  },
+  "church": {
+    "text": "Church",
+    "transcription": "/tʃɜːtʃ/"
+  },
+  "station": {
+    "text": "Station",
+    "transcription": "/ˈsteɪʃən/"
+  },
+  "bridge": {
+    "text": "Bridge",
+    "transcription": "/brɪdʒ/"
+  },
+  "corner": {
+    "text": "Corner",
+    "transcription": "/ˈkɔːnə/"
+  },
+  "entrance": {
+    "text": "Entrance",
+    "transcription": "/ˈentrəns/"
+  },
+  "exit": {
+    "text": "Exit",
+    "transcription": "/ˈeɡzɪt/"
+  },
+  "left": {
+    "text": "Left",
+    "transcription": "/lˈɛft/"
+  },
+  "right": {
+    "text": "Right",
+    "transcription": "/ɹˈaɪt/"
+  },
+  "straight_ahead": {
+    "text": "Straight ahead",
+    "transcription": "/stɹˈeɪt ɐhˈɛd/"
+  }
+}

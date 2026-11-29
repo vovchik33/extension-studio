@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: Miete.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: Miete."
+  },
+  "deposit": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: Kaution.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: Kaution."
+  },
+  "lease": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: Mietvertrag.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: Mietvertrag."
+  },
+  "monthly_costs": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: monatlichen Kosten.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: monatlichen Kosten."
+  },
+  "move_in_date": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: Einzugstermin.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: Einzugstermin."
+  },
+  "parking_space": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: Parkplatz.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: Parkplatz."
+  },
+  "storage_room": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: Abstellraum.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: Abstellraum."
+  },
+  "shared_garden": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: Gemeinschaftsgarten.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: Gemeinschaftsgarten."
+  },
+  "heating": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: Heizung.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: Heizung."
+  },
+  "internet_connection": {
+    "one": "Fragen wir bei der Besichtigung nach folgendem Punkt: Internetanschluss.",
+    "two": "Worauf sollen wir vor dem Einzug achten? — Auf Folgendes: Internetanschluss."
+  },
+  "leak": {
+    "one": "Unter der Spüle gibt es ein Wasserleck.",
+    "two": "Ich habe den Vermieter wegen des Wasserlecks angerufen."
+  },
+  "crack": {
+    "one": "Was ist dir in der Wohnung aufgefallen? — Der Riss.",
+    "two": "Sag dem Vermieter, worum es geht: Riss."
+  },
+  "broken_lock": {
+    "one": "Was ist dir in der Wohnung aufgefallen? — Das kaputte Schloss.",
+    "two": "Sag dem Vermieter, worum es geht: kaputte Schloss."
+  },
+  "blocked_drain": {
+    "one": "Was ist dir in der Wohnung aufgefallen? — Der verstopfte Abfluss.",
+    "two": "Sag dem Vermieter, worum es geht: verstopfte Abfluss."
+  },
+  "dripping_tap": {
+    "one": "Was ist dir in der Wohnung aufgefallen? — Der tropfende Wasserhahn.",
+    "two": "Sag dem Vermieter, worum es geht: tropfende Wasserhahn."
+  },
+  "loose_handle": {
+    "one": "Was ist dir in der Wohnung aufgefallen? — Der lockere Griff.",
+    "two": "Sag dem Vermieter, worum es geht: lockere Griff."
+  },
+  "broken_tile": {
+    "one": "Was ist dir in der Wohnung aufgefallen? — Die kaputte Fliese.",
+    "two": "Sag dem Vermieter, worum es geht: kaputte Fliese."
+  },
+  "power_cut": {
+    "one": "Was ist dir in der Wohnung aufgefallen? — Der Stromausfall.",
+    "two": "Sag dem Vermieter, worum es geht: Stromausfall."
+  },
+  "dampness": {
+    "one": "Was ist dir in der Wohnung aufgefallen? — Die Feuchtigkeit.",
+    "two": "Sag dem Vermieter, worum es geht: Feuchtigkeit."
+  },
+  "mould": {
+    "one": "Was ist dir in der Wohnung aufgefallen? — Der Schimmel.",
+    "two": "Sag dem Vermieter, worum es geht: Schimmel."
+  },
+  "hammer": {
+    "one": "Was ist im Werkzeugkasten? — Der Hammer.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Hammer."
+  },
+  "screwdriver": {
+    "one": "Was ist im Werkzeugkasten? — Der Schraubendreher.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Schraubendreher."
+  },
+  "wrench": {
+    "one": "Was ist im Werkzeugkasten? — Der Rollgabelschlüssel.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Rollgabelschlüssel."
+  },
+  "pliers": {
+    "one": "Was ist im Werkzeugkasten? — Die Zange.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Zange."
+  },
+  "drill": {
+    "one": "Was ist im Werkzeugkasten? — Die Bohrmaschine.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Bohrmaschine."
+  },
+  "measuring_tape": {
+    "one": "Was ist im Werkzeugkasten? — Das Maßband.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Maßband."
+  },
+  "screw": {
+    "one": "Was ist im Werkzeugkasten? — Die Schraube.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Schraube."
+  },
+  "nail": {
+    "one": "Was ist im Werkzeugkasten? — Der Nagel.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Nagel."
+  },
+  "duct_tape": {
+    "one": "Was ist im Werkzeugkasten? — Das Gewebeband.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Gewebeband."
+  },
+  "protective_gloves": {
+    "one": "Was ist im Werkzeugkasten? — Die Schutzhandschuhe.",
+    "two": "Hol bitte Folgendes, bevor du mit der Reparatur anfängst: Schutzhandschuhe."
+  }
+}

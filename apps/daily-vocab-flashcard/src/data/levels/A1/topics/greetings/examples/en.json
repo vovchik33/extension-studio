@@ -1,0 +1,122 @@
+{
+  "hello": {
+    "example_1": "Hello, nice to meet you.",
+    "example_2": "Hello, how are you today?"
+  },
+  "good_morning": {
+    "example_1": "Good morning! Did you sleep well?",
+    "example_2": "Good morning, everyone."
+  },
+  "thank_you": {
+    "example_1": "Thank you for your help.",
+    "example_2": "Thank you for coming today."
+  },
+  "goodbye": {
+    "example_1": "Goodbye, see you tomorrow.",
+    "example_2": "It is time to say goodbye."
+  },
+  "hi": {
+    "one": "Hi, Mark!",
+    "two": "Hi! Come in."
+  },
+  "good_afternoon": {
+    "one": "Good afternoon, Mr Brown.",
+    "two": "Good afternoon! Can I help you?"
+  },
+  "good_evening": {
+    "one": "Good evening, Anna.",
+    "two": "Good evening! Please sit down."
+  },
+  "good_night": {
+    "one": "Good night! Sleep well.",
+    "two": "Good night, see you in the morning."
+  },
+  "please": {
+    "one": "Please open the door.",
+    "two": "A coffee, please."
+  },
+  "youre_welcome": {
+    "one": "You're welcome, Anna.",
+    "two": "You're welcome! I am happy to help."
+  },
+  "sorry": {
+    "one": "Sorry, I am late.",
+    "two": "Sorry, I don't understand."
+  },
+  "excuse_me": {
+    "one": "Excuse me, where is the station?",
+    "two": "Excuse me, is this seat free?"
+  },
+  "yes": {
+    "one": "Yes, I speak English.",
+    "two": "Yes, this is my bag."
+  },
+  "no": {
+    "one": "No, thank you.",
+    "two": "No, I am not tired."
+  },
+  "okay": {
+    "one": "Okay, let's go.",
+    "two": "Okay, see you at six."
+  },
+  "welcome": {
+    "one": "Welcome to our home!",
+    "two": "Welcome to Sofia!"
+  },
+  "name": {
+    "one": "What is your name?",
+    "two": "My name is Anna."
+  },
+  "first_name": {
+    "one": "My first name is Mark.",
+    "two": "Please write your first name here."
+  },
+  "last_name": {
+    "one": "My last name is Brown.",
+    "two": "What is your last name?"
+  },
+  "friend": {
+    "one": "This is my friend Mark.",
+    "two": "My friend lives here."
+  },
+  "meet": {
+    "one": "I want to meet your brother.",
+    "two": "We meet new people at school."
+  },
+  "nice_to_meet_you": {
+    "one": "Nice to meet you, Anna.",
+    "two": "Hello, Mark. Nice to meet you."
+  },
+  "how_are_you": {
+    "one": "Hello, Anna! How are you?",
+    "two": "How are you today?"
+  },
+  "fine": {
+    "one": "I am fine, thank you.",
+    "two": "We are fine today."
+  },
+  "see_you": {
+    "one": "See you, Anna!",
+    "two": "See you after school."
+  },
+  "see_you_tomorrow": {
+    "one": "See you tomorrow at school.",
+    "two": "Goodbye! See you tomorrow."
+  },
+  "im_from": {
+    "one": "I'm from Ukraine.",
+    "two": "I'm from a small town."
+  },
+  "speak": {
+    "one": "Do you speak English?",
+    "two": "I speak a little Spanish."
+  },
+  "understand": {
+    "one": "I understand this word.",
+    "two": "I don't understand the question."
+  },
+  "repeat": {
+    "one": "Please repeat your name.",
+    "two": "Can you repeat that slowly?"
+  }
+}

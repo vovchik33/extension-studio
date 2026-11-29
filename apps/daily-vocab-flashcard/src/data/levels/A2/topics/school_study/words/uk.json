@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "text": "Математика",
+    "transcription": "/mat̪ɪmˈat̪ɪka/"
+  },
+  "history": {
+    "text": "Історія",
+    "transcription": "/iːst̪ˈoriːja/"
+  },
+  "geography": {
+    "text": "Географія",
+    "transcription": "/hɛohrˈafiːja/"
+  },
+  "biology": {
+    "text": "Біологія",
+    "transcription": "/biːolˈohiːja/"
+  },
+  "chemistry": {
+    "text": "Хімія",
+    "transcription": "/xiːmˈiːja/"
+  },
+  "physics": {
+    "text": "Фізика",
+    "transcription": "/fiːzˈɪka/"
+  },
+  "literature": {
+    "text": "Література",
+    "transcription": "/ʎiːt̪ɪrˈat̪ura/"
+  },
+  "computing": {
+    "text": "Інформатика",
+    "transcription": "/iːnformˈat̪ɪka/"
+  },
+  "art_class": {
+    "text": "Образотворче мистецтво",
+    "transcription": "/obrazˈod̪βortʃɛ mɪst̪ˈɛdzd̪βo/"
+  },
+  "physical_education": {
+    "text": "Фізкультура",
+    "transcription": "/fiːskˈuʎt̪ura/"
+  },
+  "notebook": {
+    "text": "Зошит",
+    "transcription": "/zoʃˈɪt̪/"
+  },
+  "textbook": {
+    "text": "Підручник",
+    "transcription": "/piːdrutʃnˈɪk/"
+  },
+  "dictionary": {
+    "text": "Словник",
+    "transcription": "/sloβnˈɪk/"
+  },
+  "folder": {
+    "text": "Папка",
+    "transcription": "/pˈapka/"
+  },
+  "ruler": {
+    "text": "Лінійка",
+    "transcription": "/ʎiːɲˈiːjka/"
+  },
+  "eraser": {
+    "text": "Гумка",
+    "transcription": "/hˈumka/"
+  },
+  "highlighter": {
+    "text": "Текстовиділювач",
+    "transcription": "/t̪ɛkst̪oβɪdˈiːʎuβatʃ/"
+  },
+  "calculator": {
+    "text": "Калькулятор",
+    "transcription": "/kaʎkuʎˈat̪or/"
+  },
+  "glue_stick": {
+    "text": "Клей-олівець",
+    "transcription": "/klˈɛjoʎˈiːβɛts/"
+  },
+  "pencil_case": {
+    "text": "Пенал",
+    "transcription": "/pˈɛnal/"
+  },
+  "homework": {
+    "text": "Домашнє завдання",
+    "transcription": "/domˈaʃɲɛ zaβdˈanɲa/"
+  },
+  "exercise_task": {
+    "text": "Вправа",
+    "transcription": "/fprˈaβa/"
+  },
+  "project": {
+    "text": "Проєкт",
+    "transcription": "/projˈɛkt̪/"
+  },
+  "group_work": {
+    "text": "Групова робота",
+    "transcription": "/hrupˈoβa robˈot̪a/"
+  },
+  "presentation": {
+    "text": "Презентація",
+    "transcription": "/prɛzənt̪ˈatsiːja/"
+  },
+  "oral_exam": {
+    "text": "Усний іспит",
+    "transcription": "/ˈusnɪj iːspˈɪt̪/"
+  },
+  "written_exam": {
+    "text": "Письмовий іспит",
+    "transcription": "/pɪsmˈoβɪj iːspˈɪt̪/"
+  },
+  "revision": {
+    "text": "Повторення матеріалу",
+    "transcription": "/poft̪ˈorɛnɲa mat̪ɪrˈiːalu/"
+  },
+  "grade": {
+    "text": "Оцінка",
+    "transcription": "/otsˈiːnka/"
+  },
+  "certificate": {
+    "text": "Сертифікат",
+    "transcription": "/sɛrt̪ɪfˈiːkat̪/"
+  }
+}

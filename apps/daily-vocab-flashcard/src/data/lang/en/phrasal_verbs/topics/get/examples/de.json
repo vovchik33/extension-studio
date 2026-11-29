@@ -1,0 +1,302 @@
+{
+  "get_up_early": {
+    "one": "Montags stehe ich früh auf.",
+    "two": "Wie kann ich früh aufstehen?",
+    "three": "Ich muss für meine neue Stelle früh aufstehen.",
+    "four": "Ich dachte, ich müsste unter der Woche früh aufstehen.",
+    "five": "Ich konnte für den ersten Zug früh aufstehen.",
+    "six": "Vielleicht muss ich auf Reisen früh aufstehen.",
+    "seven": "Ich würde für meine neue Stelle gern früh aufstehen.",
+    "eight": "Muss ich unter der Woche früh aufstehen?"
+  },
+  "get_on_bus": {
+    "one": "Wir sind vor dem Bahnhof in den Bus eingestiegen.",
+    "two": "Wie kann ich in den Bus einsteigen?",
+    "three": "Ich muss am Hauptbahnhof in den Bus einsteigen.",
+    "four": "Ich dachte, ich müsste mit meinem ganzen Gepäck in den Bus einsteigen.",
+    "five": "Ich konnte noch vor dem Schließen der Türen in den Bus einsteigen.",
+    "six": "Vielleicht muss ich in der Nähe des Flughafens in den Bus einsteigen.",
+    "seven": "Ich würde am Hauptbahnhof gern in den Bus einsteigen.",
+    "eight": "Muss ich mit meinem ganzen Gepäck in den Bus einsteigen?"
+  },
+  "get_off_bus": {
+    "one": "Steig an der nächsten Haltestelle aus dem Bus aus.",
+    "two": "Wie kann ich aus dem Bus aussteigen?",
+    "three": "Ich muss vor dem Krankenhaus aus dem Bus aussteigen.",
+    "four": "Ich dachte, ich müsste eine Haltestelle früher aus dem Bus aussteigen.",
+    "five": "Ich konnte mit meiner kleinen Schwester aus dem Bus aussteigen.",
+    "six": "Vielleicht muss ich am Einkaufszentrum aus dem Bus aussteigen.",
+    "seven": "Ich würde vor dem Krankenhaus gern aus dem Bus aussteigen.",
+    "eight": "Muss ich eine Haltestelle früher aus dem Bus aussteigen?"
+  },
+  "get_in_car": {
+    "one": "Steig ins Auto ein. Es fängt an zu regnen.",
+    "two": "Wie kann ich ins Auto einsteigen?",
+    "three": "Ich muss vor dem Sturm ins Auto einsteigen.",
+    "four": "Ich dachte, ich müsste mit meinen schlammigen Stiefeln ins Auto einsteigen.",
+    "five": "Ich konnte ins Auto einsteigen, ohne das Baby zu wecken.",
+    "six": "Vielleicht muss ich durch die Beifahrertür ins Auto einsteigen.",
+    "seven": "Ich würde vor dem Sturm gern ins Auto einsteigen.",
+    "eight": "Muss ich mit meinen schlammigen Stiefeln ins Auto einsteigen?"
+  },
+  "get_out_car": {
+    "one": "Sie stieg aus dem Auto aus und öffnete das Tor.",
+    "two": "Wie kann ich aus dem Auto aussteigen?",
+    "three": "Ich muss zum Öffnen des Tors aus dem Auto aussteigen.",
+    "four": "Ich dachte, ich müsste an einer viel befahrenen Straße aus dem Auto aussteigen.",
+    "five": "Ich konnte ohne Hilfe aus dem Auto aussteigen.",
+    "six": "Vielleicht muss ich bei strömendem Regen aus dem Auto aussteigen.",
+    "seven": "Ich würde zum Öffnen des Tors gern aus dem Auto aussteigen.",
+    "eight": "Muss ich an einer viel befahrenen Straße aus dem Auto aussteigen?"
+  },
+  "get_back_home": {
+    "one": "Wann bist du nach Hause zurückgekommen?",
+    "two": "Wie kann ich nach Hause zurückkommen?",
+    "three": "Ich muss vor Mitternacht nach Hause zurückkommen.",
+    "four": "Ich dachte, ich müsste mit dem Taxi nach Hause zurückkommen.",
+    "five": "Ich konnte rechtzeitig zum Abendessen nach Hause zurückkommen.",
+    "six": "Vielleicht muss ich nach dem Konzert nach Hause zurückkommen.",
+    "seven": "Ich würde vor Mitternacht gern nach Hause zurückkommen.",
+    "eight": "Muss ich mit dem Taxi nach Hause zurückkommen?"
+  },
+  "get_away_holiday": {
+    "one": "Wir würden gern übers Wochenende wegfahren.",
+    "two": "Wie kann ich übers Wochenende wegfahren?",
+    "three": "Ich muss nach einem anstrengenden Monat übers Wochenende wegfahren.",
+    "four": "Ich dachte, ich müsste mit meinem Partner übers Wochenende wegfahren.",
+    "five": "Ich konnte ohne große Ausgaben übers Wochenende wegfahren.",
+    "six": "Vielleicht muss ich vor dem großen Sommeransturm übers Wochenende wegfahren.",
+    "seven": "Ich würde nach einem anstrengenden Monat gern übers Wochenende wegfahren.",
+    "eight": "Muss ich mit meinem Partner übers Wochenende wegfahren?"
+  },
+  "get_away_noise": {
+    "one": "Lass uns kurz vom Lärm wegkommen.",
+    "two": "Wie kann ich vom Lärm wegkommen?",
+    "three": "Ich muss für ein Telefongespräch vom Lärm wegkommen.",
+    "four": "Ich dachte, ich müsste während der Party vom Lärm wegkommen.",
+    "five": "Ich konnte durch einen Gang in den Garten vom Lärm wegkommen.",
+    "six": "Vielleicht muss ich für ein paar Minuten vom Lärm wegkommen.",
+    "seven": "Ich würde für ein Telefongespräch gern vom Lärm wegkommen.",
+    "eight": "Muss ich während der Party vom Lärm wegkommen?"
+  },
+  "get_away_with_cheating": {
+    "one": "Er dachte, er könnte mit dem Schummeln davonkommen.",
+    "two": "Wie kann ich mit Schummeln davonkommen?",
+    "three": "Ich könnte während der Prüfung mit Schummeln davonkommen.",
+    "four": "Ich dachte, ich könnte unbemerkt mit Schummeln davonkommen.",
+    "five": "Ich fragte mich, ob ich wegen des vollen Raums mit Schummeln davonkommen könnte.",
+    "six": "Vielleicht könnte ich in einem Onlinespiel mit Schummeln davonkommen.",
+    "seven": "Ich hatte Angst, dass ich während der Prüfung mit Schummeln davonkommen könnte.",
+    "eight": "Könnte ich unbemerkt mit Schummeln davonkommen?"
+  },
+  "get_along_with_neighbour": {
+    "one": "Ich komme mit meinem neuen Nachbarn gut aus.",
+    "two": "Wie kann ich mit einem Nachbarn auskommen?",
+    "three": "Ich muss in einem gemeinsam bewohnten Haus mit einem Nachbarn auskommen.",
+    "four": "Ich dachte, ich müsste trotz unserer unterschiedlichen Tagesabläufe mit einem Nachbarn auskommen.",
+    "five": "Ich konnte mit Geduld mit einem Nachbarn auskommen.",
+    "six": "Vielleicht muss ich während der Renovierung mit einem Nachbarn auskommen.",
+    "seven": "Ich würde in einem gemeinsam bewohnten Haus gern mit einem Nachbarn auskommen.",
+    "eight": "Muss ich trotz unserer unterschiedlichen Tagesabläufe mit einem Nachbarn auskommen?"
+  },
+  "get_over_cold": {
+    "one": "Ich habe eine Woche gebraucht, um die Erkältung zu überwinden.",
+    "two": "Wie kann ich eine Erkältung überwinden?",
+    "three": "Ich muss vor meinem Urlaub eine Erkältung überwinden.",
+    "four": "Ich dachte, ich müsste in nur wenigen Tagen eine Erkältung überwinden.",
+    "five": "Ich konnte rechtzeitig zur Hochzeit eine Erkältung überwinden.",
+    "six": "Vielleicht muss ich vor meiner Rückkehr zur Arbeit eine Erkältung überwinden.",
+    "seven": "Ich würde vor meinem Urlaub gern eine Erkältung überwinden.",
+    "eight": "Muss ich in nur wenigen Tagen eine Erkältung überwinden?"
+  },
+  "get_through_exam": {
+    "one": "Sie hat die Prüfung ohne Probleme bestanden.",
+    "two": "Wie kann ich eine Prüfung bestehen?",
+    "three": "Ich muss ohne zusätzliche Hilfe eine Prüfung bestehen.",
+    "four": "Ich dachte, ich müsste beim zweiten Versuch eine Prüfung bestehen.",
+    "five": "Ich konnte trotz meiner Nervosität eine Prüfung bestehen.",
+    "six": "Vielleicht muss ich mit einem besseren Ergebnis eine Prüfung bestehen.",
+    "seven": "Ich würde ohne zusätzliche Hilfe gern eine Prüfung bestehen.",
+    "eight": "Muss ich beim zweiten Versuch eine Prüfung bestehen?"
+  },
+  "get_through_operator": {
+    "one": "Ich bin endlich zu einem Mitarbeiter durchgekommen.",
+    "two": "Wie kann ich zu einem Mitarbeiter durchkommen?",
+    "three": "Ich muss vor Büroschluss zu einem Mitarbeiter durchkommen.",
+    "four": "Ich dachte, ich müsste nach langem Warten zu einem Mitarbeiter durchkommen.",
+    "five": "Ich konnte über die Notfallleitung zu einem Mitarbeiter durchkommen.",
+    "six": "Vielleicht muss ich aus dem Ausland zu einem Mitarbeiter durchkommen.",
+    "seven": "Ich würde vor Büroschluss gern zu einem Mitarbeiter durchkommen.",
+    "eight": "Muss ich nach langem Warten zu einem Mitarbeiter durchkommen?"
+  },
+  "get_down_ladder": {
+    "one": "Komm vorsichtig von der Leiter herunter.",
+    "two": "Wie kann ich von einer Leiter herunterkommen?",
+    "three": "Ich muss von einer Leiter herunterkommen, ohne die Werkzeuge fallen zu lassen.",
+    "four": "Ich dachte, ich müsste vor Einbruch der Dunkelheit von einer Leiter herunterkommen.",
+    "five": "Ich konnte mit fremder Hilfe von einer Leiter herunterkommen.",
+    "six": "Vielleicht muss ich wegen des starken Winds von einer Leiter herunterkommen.",
+    "seven": "Ich würde gern von einer Leiter herunterkommen, ohne die Werkzeuge fallen zu lassen.",
+    "eight": "Muss ich vor Einbruch der Dunkelheit von einer Leiter herunterkommen?"
+  },
+  "get_down_to_work": {
+    "one": "Wir müssen uns jetzt an die Arbeit machen.",
+    "two": "Wie kann ich mich an die Arbeit machen?",
+    "three": "Ich muss mich nach der Kaffeepause an die Arbeit machen.",
+    "four": "Ich dachte, ich müsste mich sofort nach meiner Ankunft an die Arbeit machen.",
+    "five": "Ich konnte mich in einem ruhigen Raum an die Arbeit machen.",
+    "six": "Vielleicht muss ich mich vor allen anderen an die Arbeit machen.",
+    "seven": "Ich würde mich nach der Kaffeepause gern an die Arbeit machen.",
+    "eight": "Muss ich mich sofort nach meiner Ankunft an die Arbeit machen?"
+  },
+  "get_into_habit": {
+    "one": "Ich möchte mir angewöhnen, jeden Abend zu lesen.",
+    "two": "Wie kann ich mir das Lesen angewöhnen?",
+    "three": "Ich muss mir vor dem Schlafengehen das Lesen angewöhnen.",
+    "four": "Ich dachte, ich müsste mir im Zug zur Arbeit das Lesen angewöhnen.",
+    "five": "Ich konnte mir mit der Auswahl kurzer Bücher das Lesen angewöhnen.",
+    "six": "Vielleicht muss ich mir im Sommer das Lesen angewöhnen.",
+    "seven": "Ich würde mir vor dem Schlafengehen gern das Lesen angewöhnen.",
+    "eight": "Muss ich mir im Zug zur Arbeit das Lesen angewöhnen?"
+  },
+  "get_out_of_chores": {
+    "one": "Er versucht immer, sich vor dem Abwasch zu drücken.",
+    "two": "Wie kann ich mich vor dem Abwasch drücken?",
+    "three": "Ich muss mich nach dem Familienessen vor dem Abwasch drücken.",
+    "four": "Ich dachte, ich müsste mich mit einem Kochangebot vor dem Abwasch drücken.",
+    "five": "Ich konnte mich an meinem Geburtstag vor dem Abwasch drücken.",
+    "six": "Vielleicht muss ich mich vor dem Abwasch drücken, ohne jemanden zu verärgern.",
+    "seven": "Ich würde mich nach dem Familienessen gern vor dem Abwasch drücken.",
+    "eight": "Muss ich mich mit einem Kochangebot vor dem Abwasch drücken?"
+  },
+  "get_round_to_email": {
+    "one": "Ich bin endlich dazu gekommen, deine E-Mail zu beantworten.",
+    "two": "Wie kann ich endlich dazu kommen, eine E-Mail zu beantworten?",
+    "three": "Ich muss nach dem Mittagessen endlich dazu kommen, eine E-Mail zu beantworten.",
+    "four": "Ich dachte, ich müsste vor Ende der Woche endlich dazu kommen, eine E-Mail zu beantworten.",
+    "five": "Ich konnte an einem ruhigen Nachmittag endlich dazu kommen, eine E-Mail zu beantworten.",
+    "six": "Vielleicht muss ich nach einigen Erinnerungen endlich dazu kommen, eine E-Mail zu beantworten.",
+    "seven": "Ich würde nach dem Mittagessen gern endlich dazu kommen, eine E-Mail zu beantworten.",
+    "eight": "Muss ich vor Ende der Woche endlich dazu kommen, eine E-Mail zu beantworten?"
+  },
+  "get_across_message": {
+    "one": "Das Bild hat uns geholfen, die Botschaft verständlich zu vermitteln.",
+    "two": "Wie kann ich eine Botschaft verständlich vermitteln?",
+    "three": "Ich muss vor einem großen Publikum eine Botschaft verständlich vermitteln.",
+    "four": "Ich dachte, ich müsste ohne schwierige Wörter eine Botschaft verständlich vermitteln.",
+    "five": "Ich konnte mit einer einfachen Zeichnung eine Botschaft verständlich vermitteln.",
+    "six": "Vielleicht muss ich in einem kurzen Video eine Botschaft verständlich vermitteln.",
+    "seven": "Ich würde vor einem großen Publikum gern eine Botschaft verständlich vermitteln.",
+    "eight": "Muss ich ohne schwierige Wörter eine Botschaft verständlich vermitteln?"
+  },
+  "get_ahead_work": {
+    "one": "Neue Fähigkeiten haben ihr geholfen, im Beruf voranzukommen.",
+    "two": "Wie kann ich im Beruf vorankommen?",
+    "three": "Ich muss durch das Lernen einer weiteren Sprache im Beruf vorankommen.",
+    "four": "Ich dachte, ich müsste ohne Arbeit an jedem Wochenende im Beruf vorankommen.",
+    "five": "Ich konnte durch einen Weiterbildungskurs im Beruf vorankommen.",
+    "six": "Vielleicht muss ich in einem neuen Unternehmen im Beruf vorankommen.",
+    "seven": "Ich würde durch das Lernen einer weiteren Sprache gern im Beruf vorankommen.",
+    "eight": "Muss ich ohne Arbeit an jedem Wochenende im Beruf vorankommen?"
+  },
+  "get_behind_studies": {
+    "one": "Als ich krank war, bin ich mit meinen Kursaufgaben in Rückstand geraten.",
+    "two": "Wie kann ich mit den Kursaufgaben in Rückstand geraten?",
+    "three": "Ich könnte nach mehreren versäumten Unterrichtsstunden mit den Kursaufgaben in Rückstand geraten.",
+    "four": "Ich dachte, ich könnte bei einer Vollzeitstelle mit den Kursaufgaben in Rückstand geraten.",
+    "five": "Ich fragte mich, ob ich in einem anstrengenden Semester mit den Kursaufgaben in Rückstand geraten könnte.",
+    "six": "Vielleicht könnte ich ohne meine Wochenplanung mit den Kursaufgaben in Rückstand geraten.",
+    "seven": "Ich hatte Angst, dass ich nach mehreren versäumten Unterrichtsstunden mit den Kursaufgaben in Rückstand geraten könnte.",
+    "eight": "Könnte ich bei einer Vollzeitstelle mit den Kursaufgaben in Rückstand geraten?"
+  },
+  "get_by_money": {
+    "one": "Sie kommen mit sehr wenig Geld aus.",
+    "two": "Wie kann ich mit wenig Geld auskommen?",
+    "three": "Ich muss bis zum nächsten Zahltag mit wenig Geld auskommen.",
+    "four": "Ich dachte, ich müsste während meiner Arbeitssuche mit wenig Geld auskommen.",
+    "five": "Ich konnte mit selbst gekochtem Essen mit wenig Geld auskommen.",
+    "six": "Vielleicht muss ich während meines Studiums mit wenig Geld auskommen.",
+    "seven": "Ich würde bis zum nächsten Zahltag gern mit wenig Geld auskommen.",
+    "eight": "Muss ich während meiner Arbeitssuche mit wenig Geld auskommen?"
+  },
+  "get_together_friends": {
+    "one": "Wir treffen uns jeden Freitag mit Freunden.",
+    "two": "Wie kann ich mich mit Freunden treffen?",
+    "three": "Ich muss mich nach der Arbeit mit Freunden treffen.",
+    "four": "Ich dachte, ich müsste mich am Monatsende mit Freunden treffen.",
+    "five": "Ich konnte mich zu einem Geburtstagsessen mit Freunden treffen.",
+    "six": "Vielleicht muss ich mich an den Feiertagen mit Freunden treffen.",
+    "seven": "Ich würde mich nach der Arbeit gern mit Freunden treffen.",
+    "eight": "Muss ich mich am Monatsende mit Freunden treffen?"
+  },
+  "get_rid_of_clutter": {
+    "one": "Ich muss diese alte Kleidung loswerden.",
+    "two": "Wie kann ich alte Kleidung loswerden?",
+    "three": "Ich muss vor meinem Umzug alte Kleidung loswerden.",
+    "four": "Ich dachte, ich müsste durch eine Spende alte Kleidung loswerden.",
+    "five": "Ich konnte für mehr Platz im Kleiderschrank alte Kleidung loswerden.",
+    "six": "Vielleicht muss ich dieses Wochenende alte Kleidung loswerden.",
+    "seven": "Ich würde vor meinem Umzug gern alte Kleidung loswerden.",
+    "eight": "Muss ich durch eine Spende alte Kleidung loswerden?"
+  },
+  "get_back_at_bully": {
+    "one": "Sie wollte sich an dem Schläger rächen.",
+    "two": "Wie kann ich mich an einem Schläger rächen?",
+    "three": "Ich könnte mich an einem Schläger rächen, ohne an die Folgen zu denken.",
+    "four": "Ich dachte, ich könnte mich nach Jahren des Schweigens an einem Schläger rächen.",
+    "five": "Ich fragte mich, ob ich mich mit einem Streich an einem Schläger rächen könnte.",
+    "six": "Vielleicht könnte ich mich während eines Streits an einem Schläger rächen.",
+    "seven": "Ich hatte Angst, dass ich mich an einem Schläger rächen könnte, ohne an die Folgen zu denken.",
+    "eight": "Könnte ich mich nach Jahren des Schweigens an einem Schläger rächen?"
+  },
+  "get_back_to_client": {
+    "one": "Ich melde mich heute Nachmittag beim Kunden zurück.",
+    "two": "Wie kann ich mich bei einem Kunden zurückmelden?",
+    "three": "Ich muss mich vor Büroschluss bei einem Kunden zurückmelden.",
+    "four": "Ich dachte, ich müsste mich mit den richtigen Informationen bei einem Kunden zurückmelden.",
+    "five": "Ich konnte mich innerhalb einer Stunde bei einem Kunden zurückmelden.",
+    "six": "Vielleicht muss ich mich nach der Preisprüfung bei einem Kunden zurückmelden.",
+    "seven": "Ich würde mich vor Büroschluss gern bei einem Kunden zurückmelden.",
+    "eight": "Muss ich mich mit den richtigen Informationen bei einem Kunden zurückmelden?"
+  },
+  "get_on_with_work": {
+    "one": "Bitte hört auf zu reden und macht mit der Aufgabe weiter.",
+    "two": "Wie kann ich mit einer Aufgabe weitermachen?",
+    "three": "Ich muss ohne weitere Unterbrechungen mit einer Aufgabe weitermachen.",
+    "four": "Ich dachte, ich müsste in Abwesenheit der anderen mit einer Aufgabe weitermachen.",
+    "five": "Ich konnte nach der Besprechung mit einer Aufgabe weitermachen.",
+    "six": "Vielleicht muss ich allein mit einer Aufgabe weitermachen.",
+    "seven": "Ich würde ohne weitere Unterbrechungen gern mit einer Aufgabe weitermachen.",
+    "eight": "Muss ich in Abwesenheit der anderen mit einer Aufgabe weitermachen?"
+  },
+  "get_off_lightly": {
+    "one": "Er kam mit einer milden Strafe davon: nur einer Verwarnung.",
+    "two": "Wie kann ich mit einer milden Strafe davonkommen?",
+    "three": "Ich könnte mit nur einer Verwarnung mit einer milden Strafe davonkommen.",
+    "four": "Ich dachte, ich könnte wegen meines ersten Verstoßes mit einer milden Strafe davonkommen.",
+    "five": "Ich fragte mich, ob ich nach der Erklärung des Fehlers mit einer milden Strafe davonkommen könnte.",
+    "six": "Vielleicht könnte ich trotz der vielen verursachten Probleme mit einer milden Strafe davonkommen.",
+    "seven": "Ich hatte Angst, dass ich mit nur einer Verwarnung mit einer milden Strafe davonkommen könnte.",
+    "eight": "Könnte ich wegen meines ersten Verstoßes mit einer milden Strafe davonkommen?"
+  },
+  "get_around_city": {
+    "one": "Mit dem Fahrrad kann man sich leicht in der Stadt fortbewegen.",
+    "two": "Wie kann ich mich in der Stadt fortbewegen?",
+    "three": "Ich muss mich ohne Auto in der Stadt fortbewegen.",
+    "four": "Ich dachte, ich müsste mich mit öffentlichen Verkehrsmitteln in der Stadt fortbewegen.",
+    "five": "Ich konnte mich mithilfe einer Karte in der Stadt fortbewegen.",
+    "six": "Vielleicht muss ich mich im Berufsverkehr in der Stadt fortbewegen.",
+    "seven": "Ich würde mich ohne Auto gern in der Stadt fortbewegen.",
+    "eight": "Muss ich mich mit öffentlichen Verkehrsmitteln in der Stadt fortbewegen?"
+  },
+  "get_at_food": {
+    "one": "Die Kinder kommen nicht an das Essen auf diesem Regal.",
+    "two": "Wie kann ich an das Essen auf einem hohen Regal kommen?",
+    "three": "Ich muss ohne Trittleiter an das Essen auf einem hohen Regal kommen.",
+    "four": "Ich dachte, ich müsste durch das Verschieben der Kisten an das Essen auf einem hohen Regal kommen.",
+    "five": "Ich konnte mit fremder Hilfe an das Essen auf einem hohen Regal kommen.",
+    "six": "Vielleicht muss ich unter Wahrung des Gleichgewichts an das Essen auf einem hohen Regal kommen.",
+    "seven": "Ich würde ohne Trittleiter gern an das Essen auf einem hohen Regal kommen.",
+    "eight": "Muss ich durch das Verschieben der Kisten an das Essen auf einem hohen Regal kommen?"
+  }
+}

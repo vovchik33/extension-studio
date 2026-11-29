@@ -1,0 +1,122 @@
+{
+  "basketball": {
+    "one": "¿Qué deporte quieres probar? — Baloncesto.",
+    "two": "Vimos baloncesto en los Juegos Olímpicos."
+  },
+  "volleyball": {
+    "one": "¿Qué deporte quieres probar? — Voleibol.",
+    "two": "Vimos voleibol en los Juegos Olímpicos."
+  },
+  "badminton": {
+    "one": "¿Qué deporte quieres probar? — Bádminton.",
+    "two": "Vimos bádminton en los Juegos Olímpicos."
+  },
+  "table_tennis": {
+    "one": "¿Qué deporte quieres probar? — Tenis de mesa.",
+    "two": "Vimos tenis de mesa en los Juegos Olímpicos."
+  },
+  "handball": {
+    "one": "¿Qué deporte quieres probar? — Balonmano.",
+    "two": "Vimos balonmano en los Juegos Olímpicos."
+  },
+  "cycling": {
+    "one": "¿Qué deporte quieres probar? — Ciclismo.",
+    "two": "Vimos ciclismo en los Juegos Olímpicos."
+  },
+  "skating": {
+    "one": "¿Qué deporte quieres probar? — Patinaje.",
+    "two": "Vimos patinaje en los Juegos Olímpicos."
+  },
+  "climbing": {
+    "one": "¿Qué deporte quieres probar? — Escalada.",
+    "two": "Vimos escalada en los Juegos Olímpicos."
+  },
+  "rowing": {
+    "one": "¿Qué deporte quieres probar? — Remo.",
+    "two": "Vimos remo en los Juegos Olímpicos."
+  },
+  "gymnastics": {
+    "one": "¿Qué deporte quieres probar? — Gimnasia.",
+    "two": "Vimos gimnasia en los Juegos Olímpicos."
+  },
+  "helmet": {
+    "one": "Ponte el casco antes de subirte a la bici.",
+    "two": "Este casco me queda demasiado grande."
+  },
+  "racket": {
+    "one": "¿Qué meto en la bolsa de deporte? — La raqueta.",
+    "two": "¿Llevas la raqueta contigo?"
+  },
+  "sports_bag": {
+    "one": "¿Qué meto en la bolsa de deporte? — La bolsa de deporte.",
+    "two": "¿Llevas la bolsa de deporte contigo?"
+  },
+  "sports_shoes": {
+    "one": "¿Qué meto en la bolsa de deporte? — Las zapatillas deportivas.",
+    "two": "¿Llevas las zapatillas deportivas contigo?"
+  },
+  "water_bottle": {
+    "one": "¿Qué meto en la bolsa de deporte? — La botella de agua.",
+    "two": "¿Llevas la botella de agua contigo?"
+  },
+  "jump_rope": {
+    "one": "¿Qué meto en la bolsa de deporte? — La comba.",
+    "two": "¿Llevas la comba contigo?"
+  },
+  "exercise_mat": {
+    "one": "¿Qué meto en la bolsa de deporte? — La esterilla de ejercicio.",
+    "two": "¿Llevas la esterilla de ejercicio contigo?"
+  },
+  "knee_pads": {
+    "one": "¿Qué meto en la bolsa de deporte? — Las rodilleras.",
+    "two": "¿Llevas las rodilleras contigo?"
+  },
+  "stopwatch": {
+    "one": "¿Qué meto en la bolsa de deporte? — El cronómetro.",
+    "two": "¿Llevas el cronómetro contigo?"
+  },
+  "swim_goggles": {
+    "one": "¿Qué meto en la bolsa de deporte? — Las gafas de natación.",
+    "two": "¿Llevas las gafas de natación contigo?"
+  },
+  "training_session": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: el entrenamiento.",
+    "two": "Pregunta en el club por el entrenamiento."
+  },
+  "warm_up": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: el calentamiento.",
+    "two": "Pregunta en el club por el calentamiento."
+  },
+  "stretching": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: los estiramientos.",
+    "two": "Pregunta en el club por los estiramientos."
+  },
+  "strength_training": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: el entrenamiento de fuerza.",
+    "two": "Pregunta en el club por el entrenamiento de fuerza."
+  },
+  "match": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: el partido.",
+    "two": "Pregunta en el club por el partido."
+  },
+  "tournament": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: el torneo.",
+    "two": "Pregunta en el club por el torneo."
+  },
+  "coach": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: el entrenador.",
+    "two": "Pregunta en el club por el entrenador."
+  },
+  "teammate": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: el compañero de equipo.",
+    "two": "Pregunta en el club por el compañero de equipo."
+  },
+  "referee": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: el árbitro.",
+    "two": "Pregunta en el club por el árbitro."
+  },
+  "score": {
+    "one": "¿De qué hablaban después de entrenar? — De esto: el marcador.",
+    "two": "Pregunta en el club por el marcador."
+  }
+}

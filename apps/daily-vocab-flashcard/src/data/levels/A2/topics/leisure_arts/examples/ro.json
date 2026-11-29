@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "one": "Ce propui pentru weekend? — Un joc de societate.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum joc de societate."
+  },
+  "jigsaw": {
+    "one": "Ce propui pentru weekend? — Un puzzle.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum puzzle."
+  },
+  "crossword": {
+    "one": "Ce propui pentru weekend? — Un careu de cuvinte încrucișate.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum careu de cuvinte încrucișate."
+  },
+  "photography": {
+    "one": "Ce propui pentru weekend? — Fotografie.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum fotografie."
+  },
+  "drawing": {
+    "one": "Ce propui pentru weekend? — Desen.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum desen."
+  },
+  "painting_hobby": {
+    "one": "Ce propui pentru weekend? — Pictură.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum pictură."
+  },
+  "knitting": {
+    "one": "Ce propui pentru weekend? — Tricotat.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum tricotat."
+  },
+  "gardening": {
+    "one": "Ce propui pentru weekend? — Grădinărit.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum grădinărit."
+  },
+  "dance_class": {
+    "one": "Ce propui pentru weekend? — Un curs de dans.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum curs de dans."
+  },
+  "choir": {
+    "one": "Ce propui pentru weekend? — Un cor.",
+    "two": "Ce îți place să faci în timpul liber? — Îmi place o activitate precum cor."
+  },
+  "concert": {
+    "one": "Concertul începe la ora opt.",
+    "two": "Cât costă biletele la concert?"
+  },
+  "exhibition": {
+    "one": "Ce se întâmplă în oraș în weekendul acesta? — O expoziție.",
+    "two": "Putem merge împreună la evenimentul acesta: expoziție."
+  },
+  "festival": {
+    "one": "Ce se întâmplă în oraș în weekendul acesta? — Un festival.",
+    "two": "Putem merge împreună la evenimentul acesta: festival."
+  },
+  "play": {
+    "one": "Ce se întâmplă în oraș în weekendul acesta? — O piesă de teatru.",
+    "two": "Putem merge împreună la evenimentul acesta: piesă de teatru."
+  },
+  "film_screening": {
+    "one": "Ce se întâmplă în oraș în weekendul acesta? — O proiecție de film.",
+    "two": "Putem merge împreună la evenimentul acesta: proiecție de film."
+  },
+  "standup_show": {
+    "one": "Ce se întâmplă în oraș în weekendul acesta? — Un spectacol de stand-up.",
+    "two": "Putem merge împreună la evenimentul acesta: spectacol de stand-up."
+  },
+  "book_fair": {
+    "one": "Ce se întâmplă în oraș în weekendul acesta? — Un târg de carte.",
+    "two": "Putem merge împreună la evenimentul acesta: târg de carte."
+  },
+  "workshop": {
+    "one": "Ce se întâmplă în oraș în weekendul acesta? — Un atelier.",
+    "two": "Putem merge împreună la evenimentul acesta: atelier."
+  },
+  "reading_event": {
+    "one": "Ce se întâmplă în oraș în weekendul acesta? — O lectură publică.",
+    "two": "Putem merge împreună la evenimentul acesta: lectură publică."
+  },
+  "street_performance": {
+    "one": "Ce se întâmplă în oraș în weekendul acesta? — Un spectacol stradal.",
+    "two": "Putem merge împreună la evenimentul acesta: spectacol stradal."
+  },
+  "scene": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: scenă.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: scenă."
+  },
+  "character": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: personaj.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: personaj."
+  },
+  "ending": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: final.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: final."
+  },
+  "review": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: recenzie.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: recenzie."
+  },
+  "subtitles": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: subtitrări.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: subtitrări."
+  },
+  "soundtrack": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: coloană sonoră.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: coloană sonoră."
+  },
+  "audience": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: public.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: public."
+  },
+  "stage": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: scenă de teatru.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: scenă de teatru."
+  },
+  "interval": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: pauză.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: pauză."
+  },
+  "opening_night": {
+    "one": "Despre ce ați vorbit după spectacol? — Despre asta: premieră.",
+    "two": "Înainte de spectacol, Alex mi-a povestit despre următorul lucru: premieră."
+  }
+}

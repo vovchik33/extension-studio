@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "text": "Wzgórze",
+    "transcription": "/vzɡˈuʒɛ/"
+  },
+  "valley": {
+    "text": "Dolina",
+    "transcription": "/dɔlˈina/"
+  },
+  "forest": {
+    "text": "Las",
+    "transcription": "/lˈas/"
+  },
+  "meadow": {
+    "text": "Łąka",
+    "transcription": "/wˈɔŋka/"
+  },
+  "lake": {
+    "text": "Jezioro",
+    "transcription": "/jɛʑˈɔrɔ/"
+  },
+  "waterfall": {
+    "text": "Wodospad",
+    "transcription": "/vɔdˈɔspat/"
+  },
+  "stream": {
+    "text": "Strumień",
+    "transcription": "/strˈumjɛɲ/"
+  },
+  "cave": {
+    "text": "Jaskinia",
+    "transcription": "/jaskˈiɲʲa/"
+  },
+  "cliff": {
+    "text": "Klif",
+    "transcription": "/klˈif/"
+  },
+  "beach": {
+    "text": "Plaża",
+    "transcription": "/plˈaʒa/"
+  },
+  "trail": {
+    "text": "Szlak pieszy",
+    "transcription": "/ʃlˈak pʲˈɛʃɨ/"
+  },
+  "trail_marker": {
+    "text": "Znak szlaku",
+    "transcription": "/znˈak ʃlˈaku/"
+  },
+  "picnic_area": {
+    "text": "Miejsce na piknik",
+    "transcription": "/mʲˈɛjstsɛ na pˈikɲik/"
+  },
+  "mountain_hut": {
+    "text": "Schronisko górskie",
+    "transcription": "/sxrɔɲˈiskɔ ɡˈurskʲɛ/"
+  },
+  "lookout_tower": {
+    "text": "Wieża widokowa",
+    "transcription": "/vʲˈɛʒa vˌidɔkˈɔva/"
+  },
+  "footbridge": {
+    "text": "Kładka dla pieszych",
+    "transcription": "/kwˈatka dla pʲˈɛʃɨx/"
+  },
+  "stepping_stones": {
+    "text": "Kamienie do przejścia",
+    "transcription": "/kamjˈɛɲʲɛ dɔ pʃˈɛjɕtɕa/"
+  },
+  "information_sign": {
+    "text": "Tablica informacyjna",
+    "transcription": "/tablˈitsa ˌinfɔrmatsˈɨjna/"
+  },
+  "nature_reserve": {
+    "text": "Rezerwat przyrody",
+    "transcription": "/rɛzˈɛrvat pʃɨrˈɔdɨ/"
+  },
+  "water_fountain": {
+    "text": "Poidełko",
+    "transcription": "/pˌɔidˈɛwkɔ/"
+  },
+  "recycling": {
+    "text": "Recykling",
+    "transcription": "/rɛtsˈɨkliŋk/"
+  },
+  "food_waste": {
+    "text": "Odpady żywnościowe",
+    "transcription": "/ɔtpˈadɨ ʒˌɨvnɔɕtɕˈɔvɛ/"
+  },
+  "plastic_waste": {
+    "text": "Odpady z plastiku",
+    "transcription": "/ɔtpˈadɨ s plastʲˈiku/"
+  },
+  "packaging": {
+    "text": "Opakowania",
+    "transcription": "/ˌɔpakɔvˈaɲʲa/"
+  },
+  "litter": {
+    "text": "Śmieci w miejscach publicznych",
+    "transcription": "/ɕmʲˈɛtɕi w mʲˈɛjstsax publˈitʃnɨx/"
+  },
+  "compost": {
+    "text": "Kompost",
+    "transcription": "/kˈɔmpɔst/"
+  },
+  "clean_air": {
+    "text": "Czyste powietrze",
+    "transcription": "/tʃˈɨstɛ pɔvʲˈɛtʃɛ/"
+  },
+  "water_pollution": {
+    "text": "Zanieczyszczenie wody",
+    "transcription": "/zˌaɲʲɛtʃɨʃtʃˈɛɲʲɛ vˈɔdɨ/"
+  },
+  "solar_energy": {
+    "text": "Energia słoneczna",
+    "transcription": "/ɛnˈɛrɡja swɔnˈɛtʃna/"
+  },
+  "water_saving": {
+    "text": "Oszczędzanie wody",
+    "transcription": "/ˌɔʃtʃɛndʑˈaɲʲɛ vˈɔdɨ/"
+  }
+}

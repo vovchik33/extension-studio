@@ -1,0 +1,122 @@
+{
+  "happy": {
+    "text": "Feliz",
+    "transcription": "/felˈiθ/"
+  },
+  "sad": {
+    "text": "Triste",
+    "transcription": "/tɾˈiste/"
+  },
+  "tired": {
+    "text": "Cansado",
+    "transcription": "/kansˈaðo/"
+  },
+  "hungry": {
+    "text": "Hambriento",
+    "transcription": "/ˌambɾiˈɛnto/"
+  },
+  "thirsty": {
+    "text": "Sediento",
+    "transcription": "/seðjˈɛnto/"
+  },
+  "ill": {
+    "text": "Enfermo",
+    "transcription": "/enfˈeɾmo/"
+  },
+  "well": {
+    "text": "Bien",
+    "transcription": "/bjˈen/"
+  },
+  "afraid": {
+    "text": "Asustado",
+    "transcription": "/ˌasustˈaðo/"
+  },
+  "angry": {
+    "text": "Enfadado",
+    "transcription": "/ˌenfaðˈaðo/"
+  },
+  "calm": {
+    "text": "Tranquilo",
+    "transcription": "/tɾankˈilo/"
+  },
+  "bored": {
+    "text": "Aburrido",
+    "transcription": "/ˌaβurˈiðo/"
+  },
+  "excited": {
+    "text": "Emocionado",
+    "transcription": "/ˌemoθjonˈaðo/"
+  },
+  "worried": {
+    "text": "Preocupado",
+    "transcription": "/pɾˌeokupˈaðo/"
+  },
+  "busy": {
+    "text": "Ocupado",
+    "transcription": "/ˌokupˈaðo/"
+  },
+  "free": {
+    "text": "Libre",
+    "transcription": "/lˈiβɾe/"
+  },
+  "ready": {
+    "text": "Listo",
+    "transcription": "/lˈisto/"
+  },
+  "comfortable": {
+    "text": "Cómodo",
+    "transcription": "/kˈomoðo/"
+  },
+  "uncomfortable": {
+    "text": "Incómodo",
+    "transcription": "/inkˈomoðo/"
+  },
+  "cold": {
+    "text": "Frío",
+    "transcription": "/fɾˈio/"
+  },
+  "hot": {
+    "text": "Calor",
+    "transcription": "/kalˈoɾ/"
+  },
+  "need": {
+    "text": "Necesitar",
+    "transcription": "/nˌeθesitˈaɾ/"
+  },
+  "want": {
+    "text": "Querer",
+    "transcription": "/keɾˈeɾ/"
+  },
+  "like": {
+    "text": "Gustar",
+    "transcription": "/ɡustˈaɾ/"
+  },
+  "love": {
+    "text": "Amar",
+    "transcription": "/amˈaɾ/"
+  },
+  "hate": {
+    "text": "Odiar",
+    "transcription": "/oðjˈaɾ/"
+  },
+  "prefer": {
+    "text": "Preferir",
+    "transcription": "/pɾˌefeɾˈiɾ/"
+  },
+  "feel": {
+    "text": "Sentirse",
+    "transcription": "/sentˈiɾse/"
+  },
+  "pain": {
+    "text": "Dolor",
+    "transcription": "/dolˈoɾ/"
+  },
+  "help": {
+    "text": "Ayuda",
+    "transcription": "/aʝˈuða/"
+  },
+  "problem": {
+    "text": "Problema",
+    "transcription": "/pɾoβlˈema/"
+  }
+}

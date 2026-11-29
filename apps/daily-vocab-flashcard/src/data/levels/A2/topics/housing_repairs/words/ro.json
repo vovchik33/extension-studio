@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "text": "Chirie",
+    "transcription": "/kˈiɾje/"
+  },
+  "deposit": {
+    "text": "Garanție",
+    "transcription": "/ɡaɾˈantsje/"
+  },
+  "lease": {
+    "text": "Contract de închiriere",
+    "transcription": "/kontrˈakt de ˌɨnkiɾjˈeɾe/"
+  },
+  "monthly_costs": {
+    "text": "Cheltuieli lunare",
+    "transcription": "/kˌeltwiˈelʲʲ lunˈaɾe/"
+  },
+  "move_in_date": {
+    "text": "Dată de mutare",
+    "transcription": "/dˈatə de mutˈaɾe/"
+  },
+  "parking_space": {
+    "text": "Loc de parcare",
+    "transcription": "/lˈok de parkˈaɾe/"
+  },
+  "storage_room": {
+    "text": "Boxă de depozitare",
+    "transcription": "/bˈoksə de dˌepozitˈaɾe/"
+  },
+  "shared_garden": {
+    "text": "Grădină comună",
+    "transcription": "/ɡrədˈinə komˈunə/"
+  },
+  "heating": {
+    "text": "Încălzire",
+    "transcription": "/ˌɨnkəlzˈiɾe/"
+  },
+  "internet_connection": {
+    "text": "Conexiune la internet",
+    "transcription": "/kˌoneksjˈune la ˌinternˈet/"
+  },
+  "leak": {
+    "text": "Scurgere de apă",
+    "transcription": "/skurdʒˈeɾe de ˈapə/"
+  },
+  "crack": {
+    "text": "Fisură",
+    "transcription": "/fisˈuɾə/"
+  },
+  "broken_lock": {
+    "text": "Încuietoare stricată",
+    "transcription": "/ˌɨnkwietˈɔaɾe strikˈatə/"
+  },
+  "blocked_drain": {
+    "text": "Scurgere înfundată",
+    "transcription": "/skurdʒˈeɾe ˌɨnfundˈatə/"
+  },
+  "dripping_tap": {
+    "text": "Robinet care picură",
+    "transcription": "/rˌobinˈet kˌaɾe pikˈuɾə/"
+  },
+  "loose_handle": {
+    "text": "Mâner slăbit",
+    "transcription": "/mɨnˈer sləbˈit/"
+  },
+  "broken_tile": {
+    "text": "Placă de gresie spartă",
+    "transcription": "/plˈakə de ɡrˈesje spˈartə/"
+  },
+  "power_cut": {
+    "text": "Pană de curent",
+    "transcription": "/pˈanə de kuɾˈent/"
+  },
+  "dampness": {
+    "text": "Umezeală",
+    "transcription": "/ˌumezˈealə/"
+  },
+  "mould": {
+    "text": "Mucegai",
+    "transcription": "/mˌutʃeɡˈaɪ/"
+  },
+  "hammer": {
+    "text": "Ciocan",
+    "transcription": "/tʃokˈan/"
+  },
+  "screwdriver": {
+    "text": "Șurubelniță",
+    "transcription": "/ʃˌuɾubˈelnitsˌə/"
+  },
+  "wrench": {
+    "text": "Cheie reglabilă",
+    "transcription": "/kˈeje reɡlabˈilə/"
+  },
+  "pliers": {
+    "text": "Clește",
+    "transcription": "/klˈeʃte/"
+  },
+  "drill": {
+    "text": "Mașină de găurit",
+    "transcription": "/maʃˈinə de ɡəʊɾˈit/"
+  },
+  "measuring_tape": {
+    "text": "Ruletă",
+    "transcription": "/rulˈetə/"
+  },
+  "screw": {
+    "text": "Șurub",
+    "transcription": "/ʃuɾˈub/"
+  },
+  "nail": {
+    "text": "Cui",
+    "transcription": "/kˈuɪ/"
+  },
+  "duct_tape": {
+    "text": "Bandă adezivă armată",
+    "transcription": "/bˈandə ˌadezˈivə armˈatə/"
+  },
+  "protective_gloves": {
+    "text": "Mănuși de protecție",
+    "transcription": "/mənˈuʃʲʲ de protˈektsiˌe/"
+  }
+}

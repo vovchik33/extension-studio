@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "one": "Quisiera abrir una cuenta bancaria.",
+    "two": "El dinero ya está en mi cuenta bancaria."
+  },
+  "savings_account": {
+    "one": "En el banco pregunté por la cuenta de ahorros.",
+    "two": "¿Hay información sobre la cuenta de ahorros en la aplicación?"
+  },
+  "account_number": {
+    "one": "En el banco pregunté por el número de cuenta.",
+    "two": "¿Hay información sobre el número de cuenta en la aplicación?"
+  },
+  "balance": {
+    "one": "En el banco pregunté por el saldo de la cuenta.",
+    "two": "¿Hay información sobre el saldo de la cuenta en la aplicación?"
+  },
+  "bank_statement": {
+    "one": "En el banco pregunté por el extracto bancario.",
+    "two": "¿Hay información sobre el extracto bancario en la aplicación?"
+  },
+  "cash_machine": {
+    "one": "En el banco pregunté por el cajero automático.",
+    "two": "¿Hay información sobre el cajero automático en la aplicación?"
+  },
+  "withdrawal": {
+    "one": "En el banco pregunté por la retirada de efectivo.",
+    "two": "¿Hay información sobre la retirada de efectivo en la aplicación?"
+  },
+  "cash_deposit": {
+    "one": "En el banco pregunté por el ingreso en efectivo.",
+    "two": "¿Hay información sobre el ingreso en efectivo en la aplicación?"
+  },
+  "bank_transfer": {
+    "one": "En el banco pregunté por la transferencia bancaria.",
+    "two": "¿Hay información sobre la transferencia bancaria en la aplicación?"
+  },
+  "bank_fee": {
+    "one": "En el banco pregunté por la comisión bancaria.",
+    "two": "¿Hay información sobre la comisión bancaria en la aplicación?"
+  },
+  "debit_card": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: la tarjeta de débito.",
+    "two": "Antes de pagar, comprobemos la tarjeta de débito."
+  },
+  "credit_card": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: la tarjeta de crédito.",
+    "two": "Antes de pagar, comprobemos la tarjeta de crédito."
+  },
+  "pin": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: el código PIN.",
+    "two": "Antes de pagar, comprobemos el código PIN."
+  },
+  "contactless_payment": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: el pago sin contacto.",
+    "two": "Antes de pagar, comprobemos el pago sin contacto."
+  },
+  "card_terminal": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: el datáfono.",
+    "two": "Antes de pagar, comprobemos el datáfono."
+  },
+  "online_payment": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: el pago por internet.",
+    "two": "Antes de pagar, comprobemos el pago por internet."
+  },
+  "payment_link": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: el enlace de pago.",
+    "two": "Antes de pagar, comprobemos el enlace de pago."
+  },
+  "payment_confirmation": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: la confirmación de pago.",
+    "two": "Antes de pagar, comprobemos la confirmación de pago."
+  },
+  "invoice": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: la factura.",
+    "two": "Antes de pagar, comprobemos la factura."
+  },
+  "due_date": {
+    "one": "¿Sobre qué preguntó el cajero? — Sobre esto: la fecha de vencimiento.",
+    "two": "Antes de pagar, comprobemos la fecha de vencimiento."
+  },
+  "budget": {
+    "one": "Escribimos una nota sobre el presupuesto.",
+    "two": "Mira la línea que pone «presupuesto»."
+  },
+  "income": {
+    "one": "Escribimos una nota sobre los ingresos.",
+    "two": "Mira la línea que pone «ingresos»."
+  },
+  "expenses": {
+    "one": "Escribimos una nota sobre los gastos.",
+    "two": "Mira la línea que pone «gastos»."
+  },
+  "savings": {
+    "one": "Escribimos una nota sobre los ahorros.",
+    "two": "Mira la línea que pone «ahorros»."
+  },
+  "budget_limit": {
+    "one": "Escribimos una nota sobre el límite de gasto.",
+    "two": "Mira la línea que pone «límite de gasto»."
+  },
+  "pocket_money": {
+    "one": "Escribimos una nota sobre la paga.",
+    "two": "Mira la línea que pone «paga»."
+  },
+  "subscription": {
+    "one": "Escribimos una nota sobre la suscripción.",
+    "two": "Mira la línea que pone «suscripción»."
+  },
+  "instalment": {
+    "one": "Escribimos una nota sobre la cuota.",
+    "two": "Mira la línea que pone «cuota»."
+  },
+  "currency": {
+    "one": "Escribimos una nota sobre la moneda.",
+    "two": "Mira la línea que pone «moneda»."
+  },
+  "exchange_rate": {
+    "one": "Escribimos una nota sobre el tipo de cambio.",
+    "two": "Mira la línea que pone «tipo de cambio»."
+  }
+}

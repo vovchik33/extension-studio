@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "text": "Menu",
+    "transcription": "/mˈɛnjuː/"
+  },
+  "daily_special": {
+    "text": "Daily special",
+    "transcription": "/dˈeɪli spˈɛʃəl/"
+  },
+  "starter": {
+    "text": "Starter",
+    "transcription": "/stˈɑːtə/"
+  },
+  "main_course": {
+    "text": "Main course",
+    "transcription": "/mˈeɪn kˈɔːs/"
+  },
+  "side_dish": {
+    "text": "Side dish",
+    "transcription": "/sˈaɪd dˈɪʃ/"
+  },
+  "dessert": {
+    "text": "Dessert",
+    "transcription": "/dɪzˈɜːt/"
+  },
+  "kids_menu": {
+    "text": "Kids' menu",
+    "transcription": "/kˈɪdz mˈɛnjuː/"
+  },
+  "drinks_menu": {
+    "text": "Drinks menu",
+    "transcription": "/dɹˈɪŋks mˈɛnjuː/"
+  },
+  "vegetarian_option": {
+    "text": "Vegetarian option",
+    "transcription": "/vˌɛdʒɪtˈeəɹiən ˈɒpʃən/"
+  },
+  "set_menu": {
+    "text": "Set menu",
+    "transcription": "/sˈɛt mˈɛnjuː/"
+  },
+  "omelette": {
+    "text": "Omelette",
+    "transcription": "/ˈɒmlət/"
+  },
+  "roast_chicken": {
+    "text": "Roast chicken",
+    "transcription": "/ɹˈəʊst tʃˈɪkɪn/"
+  },
+  "grilled_fish": {
+    "text": "Grilled fish",
+    "transcription": "/ɡɹˈɪld fˈɪʃ/"
+  },
+  "vegetable_stew": {
+    "text": "Vegetable stew",
+    "transcription": "/vˈɛdʒɪtəbəl stjˈuː/"
+  },
+  "fried_rice": {
+    "text": "Fried rice",
+    "transcription": "/fɹˈaɪd ɹˈaɪs/"
+  },
+  "mashed_potatoes": {
+    "text": "Mashed potatoes",
+    "transcription": "/mˈaʃt pətˈeɪtəʊz/"
+  },
+  "fruit_salad": {
+    "text": "Fruit salad",
+    "transcription": "/fɹˈuːt sˈaləd/"
+  },
+  "apple_pie": {
+    "text": "Apple pie",
+    "transcription": "/ˈapəl pˈaɪ/"
+  },
+  "ice_cream": {
+    "text": "Ice cream",
+    "transcription": "/ˈaɪs kɹˈiːm/"
+  },
+  "cheesecake": {
+    "text": "Cheesecake",
+    "transcription": "/tʃˈiːzkeɪk/"
+  },
+  "spicy": {
+    "text": "Spicy",
+    "transcription": "/spˈaɪsi/"
+  },
+  "salty": {
+    "text": "Salty",
+    "transcription": "/sˈɒlti/"
+  },
+  "sweet": {
+    "text": "Sweet",
+    "transcription": "/swˈiːt/"
+  },
+  "sour": {
+    "text": "Sour",
+    "transcription": "/sˈaʊə/"
+  },
+  "bitter": {
+    "text": "Bitter",
+    "transcription": "/bˈɪtə/"
+  },
+  "crispy": {
+    "text": "Crispy",
+    "transcription": "/kɹˈɪspi/"
+  },
+  "greasy": {
+    "text": "Greasy",
+    "transcription": "/ɡɹˈiːzi/"
+  },
+  "vegetarian": {
+    "text": "Vegetarian",
+    "transcription": "/vˌɛdʒɪtˈeəɹiən/"
+  },
+  "gluten_free": {
+    "text": "Gluten-free",
+    "transcription": "/ɡlˈuːtənfɹˈiː/"
+  },
+  "homemade": {
+    "text": "Homemade",
+    "transcription": "/hˈəʊmmeɪd/"
+  }
+}

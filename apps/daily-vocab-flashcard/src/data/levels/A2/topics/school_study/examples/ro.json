@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "one": "Care este materia ta preferată? — Matematică.",
+    "two": "Joia avem matematică."
+  },
+  "history": {
+    "one": "Care este materia ta preferată? — Istorie.",
+    "two": "Joia avem istorie."
+  },
+  "geography": {
+    "one": "Care este materia ta preferată? — Geografie.",
+    "two": "Joia avem geografie."
+  },
+  "biology": {
+    "one": "Care este materia ta preferată? — Biologie.",
+    "two": "Joia avem biologie."
+  },
+  "chemistry": {
+    "one": "Care este materia ta preferată? — Chimie.",
+    "two": "Joia avem chimie."
+  },
+  "physics": {
+    "one": "Care este materia ta preferată? — Fizică.",
+    "two": "Joia avem fizică."
+  },
+  "literature": {
+    "one": "Care este materia ta preferată? — Literatură.",
+    "two": "Joia avem literatură."
+  },
+  "computing": {
+    "one": "Care este materia ta preferată? — Informatică.",
+    "two": "Joia avem informatică."
+  },
+  "art_class": {
+    "one": "Care este materia ta preferată? — Educație plastică.",
+    "two": "Joia avem educație plastică."
+  },
+  "physical_education": {
+    "one": "Care este materia ta preferată? — Educație fizică.",
+    "two": "Joia avem educație fizică."
+  },
+  "notebook": {
+    "one": "Scrie data sus, pe pagina caietului.",
+    "two": "Mi-am lăsat caietul acasă."
+  },
+  "textbook": {
+    "one": "Mai am loc în ghiozdan pentru un manual.",
+    "two": "Ce ai pe bancă? — Un manual."
+  },
+  "dictionary": {
+    "one": "Mai am loc în ghiozdan pentru un dicționar.",
+    "two": "Ce ai pe bancă? — Un dicționar."
+  },
+  "folder": {
+    "one": "Mai am loc în ghiozdan pentru un dosar.",
+    "two": "Ce ai pe bancă? — Un dosar."
+  },
+  "ruler": {
+    "one": "Mai am loc în ghiozdan pentru o riglă.",
+    "two": "Ce ai pe bancă? — O riglă."
+  },
+  "eraser": {
+    "one": "Mai am loc în ghiozdan pentru o radieră.",
+    "two": "Ce ai pe bancă? — O radieră."
+  },
+  "highlighter": {
+    "one": "Mai am loc în ghiozdan pentru un marker fluorescent.",
+    "two": "Ce ai pe bancă? — Un marker fluorescent."
+  },
+  "calculator": {
+    "one": "Mai am loc în ghiozdan pentru un calculator de buzunar.",
+    "two": "Ce ai pe bancă? — Un calculator de buzunar."
+  },
+  "glue_stick": {
+    "one": "Mai am loc în ghiozdan pentru un lipici solid.",
+    "two": "Ce ai pe bancă? — Un lipici solid."
+  },
+  "pencil_case": {
+    "one": "Mai am loc în ghiozdan pentru un penar.",
+    "two": "Ce ai pe bancă? — Un penar."
+  },
+  "homework": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: temă pentru acasă.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: temă pentru acasă."
+  },
+  "exercise_task": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: exercițiu.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: exercițiu."
+  },
+  "project": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: proiect.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: proiect."
+  },
+  "group_work": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: lucru în echipă.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: lucru în echipă."
+  },
+  "presentation": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: prezentare.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: prezentare."
+  },
+  "oral_exam": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: examen oral.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: examen oral."
+  },
+  "written_exam": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: examen scris.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: examen scris."
+  },
+  "revision": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: recapitulare.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: recapitulare."
+  },
+  "grade": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: notă.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: notă."
+  },
+  "certificate": {
+    "one": "Despre ce ți-a vorbit profesorul? — Despre asta: certificat.",
+    "two": "Înainte de oră trebuie să discutăm despre următorul lucru: certificat."
+  }
+}

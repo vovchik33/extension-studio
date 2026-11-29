@@ -1,0 +1,302 @@
+{
+  "take_off_coat": {
+    "one": "Zieh deinen Mantel aus und setz dich.",
+    "two": "Wie kann ich einen Mantel ausziehen?",
+    "three": "Ich muss sofort nach dem Hereinkommen einen Mantel ausziehen.",
+    "four": "Ich dachte, ich müsste wegen der Wärme im Zimmer einen Mantel ausziehen.",
+    "five": "Ich konnte mit den Taschen in den Händen einen Mantel ausziehen.",
+    "six": "Vielleicht muss ich vor dem Hinsetzen an den Tisch einen Mantel ausziehen.",
+    "seven": "Ich würde sofort nach dem Hereinkommen gern einen Mantel ausziehen.",
+    "eight": "Muss ich wegen der Wärme im Zimmer einen Mantel ausziehen?"
+  },
+  "take_off_plane": {
+    "one": "Wir sind im Morgengrauen mit einem kleinen Flugzeug abgehoben.",
+    "two": "Wie kann ich mit einem Flugzeug abheben?",
+    "three": "Ich muss vor Sonnenaufgang mit einem Flugzeug abheben.",
+    "four": "Ich dachte, ich müsste bei schlechtem Wetter mit einem Flugzeug abheben.",
+    "five": "Ich konnte von einem kleinen Flugplatz mit einem Flugzeug abheben.",
+    "six": "Vielleicht muss ich nach einer kurzen Verspätung mit einem Flugzeug abheben.",
+    "seven": "Ich würde vor Sonnenaufgang gern mit einem Flugzeug abheben.",
+    "eight": "Muss ich bei schlechtem Wetter mit einem Flugzeug abheben?"
+  },
+  "take_off_day": {
+    "one": "Am Freitag nehme ich mir einen Tag frei.",
+    "two": "Wie kann ich mir einen Tag freinehmen?",
+    "three": "Ich muss mir für eine Familienfeier einen Tag freinehmen.",
+    "four": "Ich dachte, ich müsste mir am Monatsende einen Tag freinehmen.",
+    "five": "Ich konnte mir kurzfristig einen Tag freinehmen.",
+    "six": "Vielleicht muss ich mir zum Abschluss meines Umzugs einen Tag freinehmen.",
+    "seven": "Ich würde mir für eine Familienfeier gern einen Tag freinehmen.",
+    "eight": "Muss ich mir am Monatsende einen Tag freinehmen?"
+  },
+  "take_up_hobby": {
+    "one": "Nach ihrer Pensionierung fing sie mit dem Malen an.",
+    "two": "Wie kann ich mit dem Malen anfangen?",
+    "three": "Ich muss an meinen freien Abenden mit dem Malen anfangen.",
+    "four": "Ich dachte, ich müsste nach meiner Pensionierung mit dem Malen anfangen.",
+    "five": "Ich konnte mit einem Freund von der Arbeit mit dem Malen anfangen.",
+    "six": "Vielleicht muss ich durch einen Kurs vor Ort mit dem Malen anfangen.",
+    "seven": "Ich würde an meinen freien Abenden gern mit dem Malen anfangen.",
+    "eight": "Muss ich nach meiner Pensionierung mit dem Malen anfangen?"
+  },
+  "take_up_space": {
+    "one": "Dieser kleine Tisch nimmt weniger Platz ein.",
+    "two": "Wie kann ich weniger Platz einnehmen?",
+    "three": "Ich muss in unserem gemeinsamen Büro weniger Platz einnehmen.",
+    "four": "Ich dachte, ich müsste beim Packen meines Gepäcks weniger Platz einnehmen.",
+    "five": "Ich konnte durch das Verschieben meines Stuhls weniger Platz einnehmen.",
+    "six": "Vielleicht muss ich am überfüllten Tisch weniger Platz einnehmen.",
+    "seven": "Ich würde in unserem gemeinsamen Büro gern weniger Platz einnehmen.",
+    "eight": "Muss ich beim Packen meines Gepäcks weniger Platz einnehmen?"
+  },
+  "take_up_offer": {
+    "one": "Wir haben beschlossen, ihr Hilfsangebot anzunehmen.",
+    "two": "Wie kann ich ein Angebot annehmen?",
+    "three": "Ich muss vor Ablauf der Frist ein Angebot annehmen.",
+    "four": "Ich dachte, ich müsste nach Rücksprache mit meiner Familie ein Angebot annehmen.",
+    "five": "Ich konnte ohne eine übereilte Entscheidung ein Angebot annehmen.",
+    "six": "Vielleicht muss ich von einem anderen Unternehmen ein Angebot annehmen.",
+    "seven": "Ich würde vor Ablauf der Frist gern ein Angebot annehmen.",
+    "eight": "Muss ich nach Rücksprache mit meiner Familie ein Angebot annehmen?"
+  },
+  "take_up_issue": {
+    "one": "Du solltest dieses Problem mit dem Vorgesetzten besprechen.",
+    "two": "Wie kann ich ein Problem mit einem Vorgesetzten besprechen?",
+    "three": "Ich muss nach der Teambesprechung ein Problem mit einem Vorgesetzten besprechen.",
+    "four": "Ich dachte, ich müsste unter vier Augen ein Problem mit einem Vorgesetzten besprechen.",
+    "five": "Ich konnte vor Ablauf der Frist ein Problem mit einem Vorgesetzten besprechen.",
+    "six": "Vielleicht muss ich wegen des wiederkehrenden Problems ein Problem mit einem Vorgesetzten besprechen.",
+    "seven": "Ich würde nach der Teambesprechung gern ein Problem mit einem Vorgesetzten besprechen.",
+    "eight": "Muss ich unter vier Augen ein Problem mit einem Vorgesetzten besprechen?"
+  },
+  "take_down_notes": {
+    "one": "Mach bitte während der Besprechung Notizen.",
+    "two": "Wie kann ich Notizen machen?",
+    "three": "Ich muss während der Vorlesung Notizen machen.",
+    "four": "Ich dachte, ich müsste beim Zuhören Notizen machen.",
+    "five": "Ich konnte in einem kleinen Notizbuch Notizen machen.",
+    "six": "Vielleicht muss ich für einen abwesenden Kollegen Notizen machen.",
+    "seven": "Ich würde während der Vorlesung gern Notizen machen.",
+    "eight": "Muss ich beim Zuhören Notizen machen?"
+  },
+  "take_down_tent": {
+    "one": "Wir haben das Zelt abgebaut, bevor es anfing zu regnen.",
+    "two": "Wie kann ich ein Zelt abbauen?",
+    "three": "Ich muss vor dem Regen ein Zelt abbauen.",
+    "four": "Ich dachte, ich müsste allein ein Zelt abbauen.",
+    "five": "Ich konnte in weniger als zehn Minuten ein Zelt abbauen.",
+    "six": "Vielleicht muss ich am Ende des Festivals ein Zelt abbauen.",
+    "seven": "Ich würde vor dem Regen gern ein Zelt abbauen.",
+    "eight": "Muss ich allein ein Zelt abbauen?"
+  },
+  "take_in_information": {
+    "one": "Gib mir einen Moment, um all diese Informationen aufzunehmen.",
+    "two": "Wie kann ich neue Informationen aufnehmen?",
+    "three": "Ich muss vor einer Entscheidung neue Informationen aufnehmen.",
+    "four": "Ich dachte, ich müsste während einer intensiven Besprechung neue Informationen aufnehmen.",
+    "five": "Ich konnte in meinem eigenen Tempo neue Informationen aufnehmen.",
+    "six": "Vielleicht muss ich durch erneutes Lesen des Berichts neue Informationen aufnehmen.",
+    "seven": "Ich würde vor einer Entscheidung gern neue Informationen aufnehmen.",
+    "eight": "Muss ich während einer intensiven Besprechung neue Informationen aufnehmen?"
+  },
+  "take_in_guest": {
+    "one": "Sie nahmen einen Gast auf, der den letzten Zug verpasst hatte.",
+    "two": "Wie kann ich einen Gast aufnehmen?",
+    "three": "Ich muss während des Sturms einen Gast aufnehmen.",
+    "four": "Ich dachte, ich müsste kurzfristig einen Gast aufnehmen.",
+    "five": "Ich konnte in meinem freien Zimmer einen Gast aufnehmen.",
+    "six": "Vielleicht muss ich bei ausgebuchten Hotels einen Gast aufnehmen.",
+    "seven": "Ich würde während des Sturms gern einen Gast aufnehmen.",
+    "eight": "Muss ich kurzfristig einen Gast aufnehmen?"
+  },
+  "take_in_trousers": {
+    "one": "Kannst du diese Hose am Bund enger nähen?",
+    "two": "Wie kann ich eine Hose enger nähen?",
+    "three": "Ich muss vor der Hochzeit eine Hose enger nähen.",
+    "four": "Ich dachte, ich müsste um ein paar Zentimeter eine Hose enger nähen.",
+    "five": "Ich konnte mit meiner Nähmaschine eine Hose enger nähen.",
+    "six": "Vielleicht muss ich ohne Änderung der Länge eine Hose enger nähen.",
+    "seven": "Ich würde vor der Hochzeit gern eine Hose enger nähen.",
+    "eight": "Muss ich um ein paar Zentimeter eine Hose enger nähen?"
+  },
+  "take_out_rubbish": {
+    "one": "Vergiss nicht, heute Abend den Müll rauszubringen.",
+    "two": "Wie kann ich den Müll rausbringen?",
+    "three": "Ich muss vor dem Aufbruch zur Arbeit den Müll rausbringen.",
+    "four": "Ich dachte, ich müsste durch die Hintertür den Müll rausbringen.",
+    "five": "Ich konnte trotz des schweren Sacks den Müll rausbringen.",
+    "six": "Vielleicht muss ich nach der Party den Müll rausbringen.",
+    "seven": "Ich würde vor dem Aufbruch zur Arbeit gern den Müll rausbringen.",
+    "eight": "Muss ich durch die Hintertür den Müll rausbringen?"
+  },
+  "take_out_loan": {
+    "one": "Sie haben einen Kredit aufgenommen, um ein Auto zu kaufen.",
+    "two": "Wie kann ich einen Kredit aufnehmen?",
+    "three": "Ich muss für die Dachreparatur einen Kredit aufnehmen.",
+    "four": "Ich dachte, ich müsste mit niedrigem Zinssatz einen Kredit aufnehmen.",
+    "five": "Ich konnte nach dem Gespräch mit der Bank einen Kredit aufnehmen.",
+    "six": "Vielleicht muss ich ohne Bürgen einen Kredit aufnehmen.",
+    "seven": "Ich würde für die Dachreparatur gern einen Kredit aufnehmen.",
+    "eight": "Muss ich mit niedrigem Zinssatz einen Kredit aufnehmen?"
+  },
+  "take_out_friend": {
+    "one": "Heute Abend führe ich einen Freund zum Essen aus.",
+    "two": "Wie kann ich einen Freund zum Essen ausführen?",
+    "three": "Ich muss an seinem Geburtstag einen Freund zum Essen ausführen.",
+    "four": "Ich dachte, ich müsste am Wochenende einen Freund zum Essen ausführen.",
+    "five": "Ich konnte als Dankeschön einen Freund zum Essen ausführen.",
+    "six": "Vielleicht muss ich nach einer langen Woche einen Freund zum Essen ausführen.",
+    "seven": "Ich würde an seinem Geburtstag gern einen Freund zum Essen ausführen.",
+    "eight": "Muss ich am Wochenende einen Freund zum Essen ausführen?"
+  },
+  "take_back_purchase": {
+    "one": "Ich bringe diese Jacke morgen in den Laden zurück.",
+    "two": "Wie kann ich einen Einkauf in den Laden zurückbringen?",
+    "three": "Ich muss mit dem Kassenbon einen Einkauf in den Laden zurückbringen.",
+    "four": "Ich dachte, ich müsste vor Ablauf der Rückgabefrist einen Einkauf in den Laden zurückbringen.",
+    "five": "Ich konnte wegen einer Beschädigung einen Einkauf in den Laden zurückbringen.",
+    "six": "Vielleicht muss ich ohne Originalverpackung einen Einkauf in den Laden zurückbringen.",
+    "seven": "Ich würde mit dem Kassenbon gern einen Einkauf in den Laden zurückbringen.",
+    "eight": "Muss ich vor Ablauf der Rückgabefrist einen Einkauf in den Laden zurückbringen?"
+  },
+  "take_back_words": {
+    "one": "Er wünschte, er könnte seine unhöfliche Bemerkung zurücknehmen.",
+    "two": "Wie kann ich eine unhöfliche Bemerkung zurücknehmen?",
+    "three": "Ich muss vor einer möglichen Kränkung eine unhöfliche Bemerkung zurücknehmen.",
+    "four": "Ich dachte, ich müsste vor dem ganzen Team eine unhöfliche Bemerkung zurücknehmen.",
+    "five": "Ich konnte nach meiner Beruhigung eine unhöfliche Bemerkung zurücknehmen.",
+    "six": "Vielleicht muss ich ohne Ausreden eine unhöfliche Bemerkung zurücknehmen.",
+    "seven": "Ich würde vor einer möglichen Kränkung gern eine unhöfliche Bemerkung zurücknehmen.",
+    "eight": "Muss ich vor dem ganzen Team eine unhöfliche Bemerkung zurücknehmen?"
+  },
+  "take_over_business": {
+    "one": "Sie hat letztes Jahr das Familienunternehmen übernommen.",
+    "two": "Wie kann ich ein Unternehmen übernehmen?",
+    "three": "Ich muss nach der Pensionierung meiner Eltern ein Unternehmen übernehmen.",
+    "four": "Ich dachte, ich müsste mit einem Partner ein Unternehmen übernehmen.",
+    "five": "Ich konnte nach monatelanger Planung ein Unternehmen übernehmen.",
+    "six": "Vielleicht muss ich ohne Namensänderung ein Unternehmen übernehmen.",
+    "seven": "Ich würde nach der Pensionierung meiner Eltern gern ein Unternehmen übernehmen.",
+    "eight": "Muss ich mit einem Partner ein Unternehmen übernehmen?"
+  },
+  "take_over_shift": {
+    "one": "Kannst du meine Schicht um sechs übernehmen?",
+    "two": "Wie kann ich eine Schicht übernehmen?",
+    "three": "Ich muss um sechs Uhr eine Schicht übernehmen.",
+    "four": "Ich dachte, ich müsste für einen kranken Kollegen eine Schicht übernehmen.",
+    "five": "Ich konnte sehr kurzfristig eine Schicht übernehmen.",
+    "six": "Vielleicht muss ich am Samstagmorgen eine Schicht übernehmen.",
+    "seven": "Ich würde um sechs Uhr gern eine Schicht übernehmen.",
+    "eight": "Muss ich für einen kranken Kollegen eine Schicht übernehmen?"
+  },
+  "take_on_responsibility": {
+    "one": "Er ist bereit, mehr Verantwortung zu übernehmen.",
+    "two": "Wie kann ich mehr Verantwortung übernehmen?",
+    "three": "Ich muss in meiner neuen Position mehr Verantwortung übernehmen.",
+    "four": "Ich dachte, ich müsste vor dem nächsten Projekt mehr Verantwortung übernehmen.",
+    "five": "Ich konnte mit Unterstützung meines Teams mehr Verantwortung übernehmen.",
+    "six": "Vielleicht muss ich ohne längere Arbeitszeiten mehr Verantwortung übernehmen.",
+    "seven": "Ich würde in meiner neuen Position gern mehr Verantwortung übernehmen.",
+    "eight": "Muss ich vor dem nächsten Projekt mehr Verantwortung übernehmen?"
+  },
+  "take_on_staff": {
+    "one": "Der Laden stellt für den Sommer neue Mitarbeiter ein.",
+    "two": "Wie kann ich neue Mitarbeiter einstellen?",
+    "three": "Ich muss vor der Sommersaison neue Mitarbeiter einstellen.",
+    "four": "Ich dachte, ich müsste für die neue Filiale neue Mitarbeiter einstellen.",
+    "five": "Ich konnte nach zusätzlichen Aufträgen neue Mitarbeiter einstellen.",
+    "six": "Vielleicht muss ich mit befristeten Verträgen neue Mitarbeiter einstellen.",
+    "seven": "Ich würde vor der Sommersaison gern neue Mitarbeiter einstellen.",
+    "eight": "Muss ich für die neue Filiale neue Mitarbeiter einstellen?"
+  },
+  "take_on_opponent": {
+    "one": "Unsere Mannschaft tritt morgen gegen einen starken Gegner an.",
+    "two": "Wie kann ich gegen einen starken Gegner antreten?",
+    "three": "Ich muss in der Finalrunde gegen einen starken Gegner antreten.",
+    "four": "Ich dachte, ich müsste ohne viel Vorbereitungszeit gegen einen starken Gegner antreten.",
+    "five": "Ich konnte vor einer großen Zuschauermenge gegen einen starken Gegner antreten.",
+    "six": "Vielleicht muss ich auf dessen Heimplatz gegen einen starken Gegner antreten.",
+    "seven": "Ich würde in der Finalrunde gern gegen einen starken Gegner antreten.",
+    "eight": "Muss ich ohne viel Vorbereitungszeit gegen einen starken Gegner antreten?"
+  },
+  "take_after_parent": {
+    "one": "Sie ähnelt ihrem Vater, besonders wenn sie lacht.",
+    "two": "Er ähnelt seiner Mutter in vielerlei Hinsicht.",
+    "three": "Ich könnte in meinem Aussehen einem Elternteil ähneln.",
+    "four": "Ich dachte, ich könnte in meiner Art zu lachen einem Elternteil ähneln.",
+    "five": "Ich fragte mich, ob ich in meinen Gewohnheiten einem Elternteil ähneln könnte.",
+    "six": "Vielleicht könnte ich mehr als mein Bruder einem Elternteil ähneln.",
+    "seven": "Ich hatte Angst, dass ich in meinem Aussehen einem Elternteil ähneln könnte.",
+    "eight": "Könnte ich in meiner Art zu lachen einem Elternteil ähneln?"
+  },
+  "take_apart_radio": {
+    "one": "Er nahm das alte Radio auseinander, um es zu reparieren.",
+    "two": "Wie kann ich ein Radio auseinandernehmen?",
+    "three": "Ich muss zur Fehlersuche ein Radio auseinandernehmen.",
+    "four": "Ich dachte, ich müsste ohne Beschädigung des Gehäuses ein Radio auseinandernehmen.",
+    "five": "Ich konnte mit einem kleinen Schraubendreher ein Radio auseinandernehmen.",
+    "six": "Vielleicht muss ich auf dem Küchentisch ein Radio auseinandernehmen.",
+    "seven": "Ich würde zur Fehlersuche gern ein Radio auseinandernehmen.",
+    "eight": "Muss ich ohne Beschädigung des Gehäuses ein Radio auseinandernehmen?"
+  },
+  "take_away_plates": {
+    "one": "Darf ich die leeren Teller abräumen?",
+    "two": "Wie kann ich die leeren Teller abräumen?",
+    "three": "Ich muss nach dem Ende der Mahlzeit die leeren Teller abräumen.",
+    "four": "Ich dachte, ich müsste ohne Unterbrechung des Gesprächs die leeren Teller abräumen.",
+    "five": "Ich konnte vor dem Servieren des Nachtischs die leeren Teller abräumen.",
+    "six": "Vielleicht muss ich von den Tischen draußen die leeren Teller abräumen.",
+    "seven": "Ich würde nach dem Ende der Mahlzeit gern die leeren Teller abräumen.",
+    "eight": "Muss ich ohne Unterbrechung des Gesprächs die leeren Teller abräumen?"
+  },
+  "take_away_food": {
+    "one": "Wir haben Essen zum Mitnehmen bestellt.",
+    "two": "Wie kann ich Essen aus einem Restaurant mitnehmen?",
+    "three": "Ich muss auf meinem Heimweg Essen aus einem Restaurant mitnehmen.",
+    "four": "Ich dachte, ich müsste anstelle einer Mahlzeit vor Ort Essen aus einem Restaurant mitnehmen.",
+    "five": "Ich konnte in wiederverwendbaren Behältern Essen aus einem Restaurant mitnehmen.",
+    "six": "Vielleicht muss ich nach einer späten Besprechung Essen aus einem Restaurant mitnehmen.",
+    "seven": "Ich würde auf meinem Heimweg gern Essen aus einem Restaurant mitnehmen.",
+    "eight": "Muss ich anstelle einer Mahlzeit vor Ort Essen aus einem Restaurant mitnehmen?"
+  },
+  "take_away_pain": {
+    "one": "Nichts schien die Schmerzen zu lindern.",
+    "two": "Wie kann ich die Schmerzen lindern?",
+    "three": "Ich muss ohne eine Verschlimmerung die Schmerzen lindern.",
+    "four": "Ich dachte, ich müsste für kurze Zeit die Schmerzen lindern.",
+    "five": "Ich konnte durch Entspannungshilfe für meinen Freund die Schmerzen lindern.",
+    "six": "Vielleicht muss ich nach einem schwierigen Tag die Schmerzen lindern.",
+    "seven": "Ich würde ohne eine Verschlimmerung gern die Schmerzen lindern.",
+    "eight": "Muss ich für kurze Zeit die Schmerzen lindern?"
+  },
+  "take_aback_surprise": {
+    "one": "Die Nachricht von ihrem Umzug hat mich überrascht.",
+    "two": "Wir waren von ihrer plötzlichen Ankündigung überrascht.",
+    "three": "Ich könnte während der Besprechung von der Nachricht überrascht sein.",
+    "four": "Ich dachte, ich könnte trotz der Gerüchte von der Nachricht überrascht sein.",
+    "five": "Ich fragte mich, ob ich vor der ganzen Familie von der Nachricht überrascht sein könnte.",
+    "six": "Vielleicht könnte ich bei so kurzfristiger Mitteilung von der Nachricht überrascht sein.",
+    "seven": "Ich hatte Angst, dass ich während der Besprechung von der Nachricht überrascht sein könnte.",
+    "eight": "Könnte ich trotz der Gerüchte von der Nachricht überrascht sein?"
+  },
+  "take_to_colleague": {
+    "one": "Alle fanden den neuen Kollegen sofort sympathisch.",
+    "two": "Wie kann ich einen neuen Kollegen sympathisch finden?",
+    "three": "Ich muss nach gemeinsamer Arbeit einen neuen Kollegen sympathisch finden.",
+    "four": "Ich dachte, ich müsste trotz unserer unterschiedlichen Persönlichkeiten einen neuen Kollegen sympathisch finden.",
+    "five": "Ich konnte in der ersten Woche einen neuen Kollegen sympathisch finden.",
+    "six": "Vielleicht muss ich bei einem gemeinsamen Mittagessen einen neuen Kollegen sympathisch finden.",
+    "seven": "Ich würde nach gemeinsamer Arbeit gern einen neuen Kollegen sympathisch finden.",
+    "eight": "Muss ich trotz unserer unterschiedlichen Persönlichkeiten einen neuen Kollegen sympathisch finden?"
+  },
+  "take_through_plan": {
+    "one": "Kannst du mir den Plan noch einmal Schritt für Schritt erklären?",
+    "two": "Wie kann ich jemandem einen Plan Schritt für Schritt erklären?",
+    "three": "Ich muss vor dem Start jemandem einen Plan Schritt für Schritt erklären.",
+    "four": "Ich dachte, ich müsste in einem Videoanruf jemandem einen Plan Schritt für Schritt erklären.",
+    "five": "Ich konnte mit einer einfachen Zeichnung jemandem einen Plan Schritt für Schritt erklären.",
+    "six": "Vielleicht muss ich in nur wenigen Minuten jemandem einen Plan Schritt für Schritt erklären.",
+    "seven": "Ich würde vor dem Start gern jemandem einen Plan Schritt für Schritt erklären.",
+    "eight": "Muss ich in einem Videoanruf jemandem einen Plan Schritt für Schritt erklären?"
+  }
+}

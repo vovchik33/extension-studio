@@ -1,0 +1,122 @@
+{
+  "shop": {
+    "text": "Shop",
+    "transcription": "/ʃɒp/"
+  },
+  "supermarket": {
+    "text": "Supermarket",
+    "transcription": "/ˈsuːpəmɑːkɪt/"
+  },
+  "market": {
+    "text": "Market",
+    "transcription": "/ˈmɑːkɪt/"
+  },
+  "price": {
+    "text": "Price",
+    "transcription": "/praɪs/"
+  },
+  "money": {
+    "text": "Money",
+    "transcription": "/ˈmʌni/"
+  },
+  "cash": {
+    "text": "Cash",
+    "transcription": "/kæʃ/"
+  },
+  "card": {
+    "text": "Card",
+    "transcription": "/kɑːd/"
+  },
+  "receipt": {
+    "text": "Receipt",
+    "transcription": "/rɪˈsiːt/"
+  },
+  "bag": {
+    "text": "Bag",
+    "transcription": "/bæɡ/"
+  },
+  "basket": {
+    "text": "Basket",
+    "transcription": "/ˈbɑːskɪt/"
+  },
+  "cart": {
+    "text": "Shopping cart",
+    "transcription": "/ˈʃɒpɪŋ kɑːt/"
+  },
+  "size": {
+    "text": "Size",
+    "transcription": "/saɪz/"
+  },
+  "clothes": {
+    "text": "Clothes",
+    "transcription": "/kləʊðz/"
+  },
+  "shirt": {
+    "text": "Shirt",
+    "transcription": "/ʃɜːt/"
+  },
+  "trousers": {
+    "text": "Trousers",
+    "transcription": "/ˈtraʊzəz/"
+  },
+  "shoes": {
+    "text": "Shoes",
+    "transcription": "/ʃuːz/"
+  },
+  "dress": {
+    "text": "Dress",
+    "transcription": "/dres/"
+  },
+  "jacket": {
+    "text": "Jacket",
+    "transcription": "/ˈdʒækɪt/"
+  },
+  "discount": {
+    "text": "Discount",
+    "transcription": "/ˈdɪskaʊnt/"
+  },
+  "change": {
+    "text": "Change",
+    "transcription": "/tʃeɪndʒ/"
+  },
+  "euro": {
+    "text": "Euro",
+    "transcription": "/ˈjʊərəʊ/"
+  },
+  "buy": {
+    "text": "Buy",
+    "transcription": "/bˈaɪ/"
+  },
+  "sell": {
+    "text": "Sell",
+    "transcription": "/sˈɛl/"
+  },
+  "pay": {
+    "text": "Pay",
+    "transcription": "/pˈeɪ/"
+  },
+  "cost": {
+    "text": "Cost",
+    "transcription": "/kˈɒst/"
+  },
+  "cheap": {
+    "text": "Cheap",
+    "transcription": "/tʃˈiːp/"
+  },
+  "expensive": {
+    "text": "Expensive",
+    "transcription": "/ɛkspˈɛnsɪv/"
+  },
+  "small": {
+    "text": "Small",
+    "transcription": "/smˈɔːl/"
+  },
+  "medium": {
+    "text": "Medium",
+    "transcription": "/mˈiːdiəm/"
+  },
+  "large": {
+    "text": "Large",
+    "transcription": "/lˈɑːdʒ/"
+  }
+}

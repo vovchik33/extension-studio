@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "one": "Is the town hall open on Saturday?",
+    "two": "You can get the form at the town hall."
+  },
+  "police_station": {
+    "one": "I’m looking for the police station. Is it far?",
+    "two": "What’s next to the park? — A police station."
+  },
+  "fire_station": {
+    "one": "I’m looking for the fire station. Is it far?",
+    "two": "What’s next to the park? — A fire station."
+  },
+  "community_centre": {
+    "one": "I’m looking for the community centre. Is it far?",
+    "two": "What’s next to the park? — A community centre."
+  },
+  "tourist_office": {
+    "one": "I’m looking for the tourist information office. Is it far?",
+    "two": "What’s next to the park? — A tourist information office."
+  },
+  "recycling_centre": {
+    "one": "I’m looking for the recycling centre. Is it far?",
+    "two": "What’s next to the park? — A recycling centre."
+  },
+  "laundrette": {
+    "one": "I’m looking for the laundrette. Is it far?",
+    "two": "What’s next to the park? — A laundrette."
+  },
+  "parcel_locker": {
+    "one": "I’m looking for the parcel locker. Is it far?",
+    "two": "What’s next to the park? — A parcel locker."
+  },
+  "service_desk": {
+    "one": "I’m looking for the service desk. Is it far?",
+    "two": "What’s next to the park? — A service desk."
+  },
+  "lost_property_office": {
+    "one": "I’m looking for the lost property office. Is it far?",
+    "two": "What’s next to the park? — A lost property office."
+  },
+  "application_form": {
+    "one": "What’s missing from the paperwork? — An application form.",
+    "two": "Check the application form before you hand in the papers."
+  },
+  "identity_card": {
+    "one": "What’s missing from the paperwork? — An identity card.",
+    "two": "Check the identity card before you hand in the papers."
+  },
+  "address": {
+    "one": "What’s missing from the paperwork? — An address.",
+    "two": "Check the address before you hand in the papers."
+  },
+  "postcode": {
+    "one": "What’s missing from the paperwork? — A postcode.",
+    "two": "Check the postcode before you hand in the papers."
+  },
+  "signature": {
+    "one": "What’s missing from the paperwork? — A signature.",
+    "two": "Check the signature before you hand in the papers."
+  },
+  "copy": {
+    "one": "What’s missing from the paperwork? — A copy.",
+    "two": "Check the copy before you hand in the papers."
+  },
+  "original": {
+    "one": "What’s missing from the paperwork? — An original.",
+    "two": "Check the original before you hand in the papers."
+  },
+  "birth_certificate": {
+    "one": "What’s missing from the paperwork? — A birth certificate.",
+    "two": "Check the birth certificate before you hand in the papers."
+  },
+  "proof_of_address": {
+    "one": "What’s missing from the paperwork? — Proof of address.",
+    "two": "Check the proof of address before you hand in the papers."
+  },
+  "photo_id": {
+    "one": "What’s missing from the paperwork? — A photo ID.",
+    "two": "Check the photo ID before you hand in the papers."
+  },
+  "envelope": {
+    "one": "What are you asking about at the post office? — The envelope.",
+    "two": "Can you check the envelope for me?"
+  },
+  "stamp": {
+    "one": "What are you asking about at the post office? — The stamp.",
+    "two": "Can you check the stamp for me?"
+  },
+  "postcard": {
+    "one": "What are you asking about at the post office? — The postcard.",
+    "two": "Can you check the postcard for me?"
+  },
+  "parcel": {
+    "one": "What are you asking about at the post office? — The parcel.",
+    "two": "Can you check the parcel for me?"
+  },
+  "label": {
+    "one": "What are you asking about at the post office? — The label.",
+    "two": "Can you check the label for me?"
+  },
+  "tracking_number": {
+    "one": "What are you asking about at the post office? — The tracking number.",
+    "two": "Can you check the tracking number for me?"
+  },
+  "sender": {
+    "one": "What are you asking about at the post office? — The sender.",
+    "two": "Can you check the sender for me?"
+  },
+  "recipient": {
+    "one": "What are you asking about at the post office? — The recipient.",
+    "two": "Can you check the recipient for me?"
+  },
+  "delivery_fee": {
+    "one": "What are you asking about at the post office? — The delivery fee.",
+    "two": "Can you check the delivery fee for me?"
+  },
+  "delivery_notice": {
+    "one": "What are you asking about at the post office? — The delivery notice.",
+    "two": "Can you check the delivery notice for me?"
+  }
+}

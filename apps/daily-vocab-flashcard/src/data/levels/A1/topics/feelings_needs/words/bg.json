@@ -1,0 +1,122 @@
+{
+  "happy": {
+    "text": "Щастлив",
+    "transcription": "/ʃtastlˈif/"
+  },
+  "sad": {
+    "text": "Тъжен",
+    "transcription": "/tˈəʒen/"
+  },
+  "tired": {
+    "text": "Уморен",
+    "transcription": "/umˈoren/"
+  },
+  "hungry": {
+    "text": "Гладен",
+    "transcription": "/ɡɫˈaden/"
+  },
+  "thirsty": {
+    "text": "Жаден",
+    "transcription": "/ʒˈaden/"
+  },
+  "ill": {
+    "text": "Болен",
+    "transcription": "/bˈolen/"
+  },
+  "well": {
+    "text": "Добре",
+    "transcription": "/dˈobre/"
+  },
+  "afraid": {
+    "text": "Уплашен",
+    "transcription": "/upɫˈaʃen/"
+  },
+  "angry": {
+    "text": "Ядосан",
+    "transcription": "/jadˈosɐn/"
+  },
+  "calm": {
+    "text": "Спокоен",
+    "transcription": "/spokˈoen/"
+  },
+  "bored": {
+    "text": "Отегчен",
+    "transcription": "/otˈektʃen/"
+  },
+  "excited": {
+    "text": "Развълнуван",
+    "transcription": "/rˌɐzvəɫnˈuvɐn/"
+  },
+  "worried": {
+    "text": "Притеснен",
+    "transcription": "/pritˈesnen/"
+  },
+  "busy": {
+    "text": "Зает",
+    "transcription": "/zˈaet/"
+  },
+  "free": {
+    "text": "Свободен",
+    "transcription": "/svobˈoden/"
+  },
+  "ready": {
+    "text": "Готов",
+    "transcription": "/ɡˈotof/"
+  },
+  "comfortable": {
+    "text": "Удобно",
+    "transcription": "/udˈobno/"
+  },
+  "uncomfortable": {
+    "text": "Неудобно",
+    "transcription": "/nˌeudˈobno/"
+  },
+  "cold": {
+    "text": "Студено",
+    "transcription": "/studˈeno/"
+  },
+  "hot": {
+    "text": "Горещо",
+    "transcription": "/ɡorˈeʃto/"
+  },
+  "need": {
+    "text": "Нуждая се",
+    "transcription": "/nuʒdˈajɐ se/"
+  },
+  "want": {
+    "text": "Искам",
+    "transcription": "/ˈiskɐm/"
+  },
+  "like": {
+    "text": "Харесвам",
+    "transcription": "/xarˈesvɐm/"
+  },
+  "love": {
+    "text": "Обичам",
+    "transcription": "/obˈitʃɐm/"
+  },
+  "hate": {
+    "text": "Мразя",
+    "transcription": "/mrˈaʑɐ/"
+  },
+  "prefer": {
+    "text": "Предпочитам",
+    "transcription": "/prˌetpotʃˈitɐm/"
+  },
+  "feel": {
+    "text": "Чувствам се",
+    "transcription": "/tʃˈufstvɐm se/"
+  },
+  "pain": {
+    "text": "Болка",
+    "transcription": "/bˈoɫkɐ/"
+  },
+  "help": {
+    "text": "Помощ",
+    "transcription": "/pˈomoʃt/"
+  },
+  "problem": {
+    "text": "Проблем",
+    "transcription": "/problˈem/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "one": {
+    "one": "I have one book.",
+    "two": "One ticket, please."
+  },
+  "two": {
+    "one": "I have two brothers.",
+    "two": "Two coffees, please."
+  },
+  "three": {
+    "one": "We need three chairs.",
+    "two": "I have three apples."
+  },
+  "four": {
+    "one": "There are four people here.",
+    "two": "I work four days a week."
+  },
+  "five": {
+    "one": "I need five minutes.",
+    "two": "There are five rooms."
+  },
+  "six": {
+    "one": "I get up at six.",
+    "two": "There are six eggs."
+  },
+  "seven": {
+    "one": "Dinner is at seven.",
+    "two": "A week has seven days."
+  },
+  "eight": {
+    "one": "School starts at eight.",
+    "two": "There are eight chairs."
+  },
+  "nine": {
+    "one": "The shop opens at nine.",
+    "two": "My son is nine years old."
+  },
+  "ten": {
+    "one": "This book costs ten euros.",
+    "two": "Wait ten minutes, please."
+  },
+  "monday": {
+    "one": "Today is Monday.",
+    "two": "See you on Monday."
+  },
+  "tuesday": {
+    "one": "Today is Tuesday.",
+    "two": "See you on Tuesday."
+  },
+  "wednesday": {
+    "one": "Today is Wednesday.",
+    "two": "See you on Wednesday."
+  },
+  "thursday": {
+    "one": "Today is Thursday.",
+    "two": "See you on Thursday."
+  },
+  "friday": {
+    "one": "Today is Friday.",
+    "two": "See you on Friday."
+  },
+  "saturday": {
+    "one": "Today is Saturday.",
+    "two": "See you on Saturday."
+  },
+  "sunday": {
+    "one": "Today is Sunday.",
+    "two": "See you on Sunday."
+  },
+  "today": {
+    "one": "Today I am at home.",
+    "two": "What are you doing today?"
+  },
+  "tomorrow": {
+    "one": "I work tomorrow.",
+    "two": "See you tomorrow."
+  },
+  "yesterday": {
+    "one": "Yesterday I was at home.",
+    "two": "We arrived yesterday."
+  },
+  "time": {
+    "one": "I have time today.",
+    "two": "Do you have time for tea?"
+  },
+  "hour": {
+    "one": "The trip takes one hour.",
+    "two": "I study for an hour."
+  },
+  "minute": {
+    "one": "Wait a minute, please.",
+    "two": "The bus comes in five minutes."
+  },
+  "day": {
+    "one": "Have a good day!",
+    "two": "I walk every day."
+  },
+  "week": {
+    "one": "I work five days a week.",
+    "two": "See you next week."
+  },
+  "month": {
+    "one": "I pay rent every month.",
+    "two": "We travel next month."
+  },
+  "year": {
+    "one": "A year has twelve months.",
+    "two": "I moved here last year."
+  },
+  "morning": {
+    "one": "I drink tea in the morning.",
+    "two": "We leave tomorrow morning."
+  },
+  "evening": {
+    "one": "I read in the evening.",
+    "two": "We meet this evening."
+  },
+  "night": {
+    "one": "I sleep at night.",
+    "two": "The room costs fifty euros a night."
+  }
+}

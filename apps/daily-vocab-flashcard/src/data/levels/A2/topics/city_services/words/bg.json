@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "text": "Кметство",
+    "transcription": "/kmˈetstvo/"
+  },
+  "police_station": {
+    "text": "Полицейско управление",
+    "transcription": "/pˌolitsˈejsko ˌupravlˈeniˌe/"
+  },
+  "fire_station": {
+    "text": "Пожарна служба",
+    "transcription": "/poʒˈarnɐ sɫˈuʒbɐ/"
+  },
+  "community_centre": {
+    "text": "Обществен център",
+    "transcription": "/opʃtˈestven tsˈentər/"
+  },
+  "tourist_office": {
+    "text": "Туристически информационен център",
+    "transcription": "/tˌuristˈitʃeskˌi ˌinformˌɐtsiˈonen tsˈentər/"
+  },
+  "recycling_centre": {
+    "text": "Център за рециклиране",
+    "transcription": "/tsˈentər zˌɐretsˌiklirˈane/"
+  },
+  "laundrette": {
+    "text": "Пералня на самообслужване",
+    "transcription": "/perˈalnʲɐ nˌɐsɐmˌoopsɫuʒvˈane/"
+  },
+  "parcel_locker": {
+    "text": "Автомат за пратки",
+    "transcription": "/ˌɐftomˈat zaprˈatkiː/"
+  },
+  "service_desk": {
+    "text": "Гише за обслужване",
+    "transcription": "/ɡˈiʃe zˌɐopsɫuʒvˈane/"
+  },
+  "lost_property_office": {
+    "text": "Бюро за намерени вещи",
+    "transcription": "/bʲˈuro zˌɐnɐmerˈeniː vˈeʃtiː/"
+  },
+  "application_form": {
+    "text": "Формуляр за заявление",
+    "transcription": "/formˈulɐr zˌɐzɐjavlˈeniˌe/"
+  },
+  "identity_card": {
+    "text": "Лична карта",
+    "transcription": "/lˈitʃnɐ kˈartɐ/"
+  },
+  "address": {
+    "text": "Адрес",
+    "transcription": "/adrˈes/"
+  },
+  "postcode": {
+    "text": "Пощенски код",
+    "transcription": "/poʃtˈenskiː kˈot/"
+  },
+  "signature": {
+    "text": "Подпис",
+    "transcription": "/pˈotpis/"
+  },
+  "copy": {
+    "text": "Копие",
+    "transcription": "/kopˈie/"
+  },
+  "original": {
+    "text": "Оригинал",
+    "transcription": "/ˌoriɡinˈaɫ/"
+  },
+  "birth_certificate": {
+    "text": "Акт за раждане",
+    "transcription": "/ˈakt zˌɐraʒdˈane/"
+  },
+  "proof_of_address": {
+    "text": "Документ за адрес",
+    "transcription": "/dˌokumˈent zaˈadres/"
+  },
+  "photo_id": {
+    "text": "Документ със снимка",
+    "transcription": "/dˌokumˈent səssnˈimkɐ/"
+  },
+  "envelope": {
+    "text": "Плик",
+    "transcription": "/plˈik/"
+  },
+  "stamp": {
+    "text": "Пощенска марка",
+    "transcription": "/poʃtˈenskɐ mˈarkɐ/"
+  },
+  "postcard": {
+    "text": "Пощенска картичка",
+    "transcription": "/poʃtˈenskɐ kartˈitʃkɐ/"
+  },
+  "parcel": {
+    "text": "Пратка",
+    "transcription": "/prˈatkɐ/"
+  },
+  "label": {
+    "text": "Етикет",
+    "transcription": "/ˌetikˈet/"
+  },
+  "tracking_number": {
+    "text": "Номер за проследяване",
+    "transcription": "/nˈomer zˌɐproslˌedʲavˈane/"
+  },
+  "sender": {
+    "text": "Подател",
+    "transcription": "/podˈateɫ/"
+  },
+  "recipient": {
+    "text": "Получател",
+    "transcription": "/pˌoɫutʃˈateɫ/"
+  },
+  "delivery_fee": {
+    "text": "Такса за доставка",
+    "transcription": "/tˈaksɐ zˌɐdostˈafkɐ/"
+  },
+  "delivery_notice": {
+    "text": "Известие за доставка",
+    "transcription": "/ˌizvestˈie zˌɐdostˈafkɐ/"
+  }
+}

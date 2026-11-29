@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "text": "Gra planszowa",
+    "transcription": "/ɡrˈa planʃˈɔva/"
+  },
+  "jigsaw": {
+    "text": "Układanka",
+    "transcription": "/ˌukwadˈaŋka/"
+  },
+  "crossword": {
+    "text": "Krzyżówka",
+    "transcription": "/kʃɨʒˈufka/"
+  },
+  "photography": {
+    "text": "Fotografia",
+    "transcription": "/fˌɔtɔɡrˈafja/"
+  },
+  "drawing": {
+    "text": "Rysowanie",
+    "transcription": "/rˌɨsɔvˈaɲʲɛ/"
+  },
+  "painting_hobby": {
+    "text": "Malowanie",
+    "transcription": "/mˌalɔvˈaɲʲɛ/"
+  },
+  "knitting": {
+    "text": "Robienie na drutach",
+    "transcription": "/rɔbjˈɛɲʲɛ na drˈutax/"
+  },
+  "gardening": {
+    "text": "Ogrodnictwo",
+    "transcription": "/ˌɔɡrɔdɲˈitstfɔ/"
+  },
+  "dance_class": {
+    "text": "Zajęcia taneczne",
+    "transcription": "/zajˈɛɲtɕa tanˈɛtʃnɛ/"
+  },
+  "choir": {
+    "text": "Chór",
+    "transcription": "/xˈur/"
+  },
+  "concert": {
+    "text": "Koncert",
+    "transcription": "/kˈɔntsɛrt/"
+  },
+  "exhibition": {
+    "text": "Wystawa",
+    "transcription": "/vɨstˈava/"
+  },
+  "festival": {
+    "text": "Festiwal",
+    "transcription": "/fɛstʲˈival/"
+  },
+  "play": {
+    "text": "Sztuka teatralna",
+    "transcription": "/ʃtˈuka tˌɛatrˈalna/"
+  },
+  "film_screening": {
+    "text": "Seans filmowy",
+    "transcription": "/sˈɛans filmˈɔvɨ/"
+  },
+  "standup_show": {
+    "text": "Występ stand-upowy",
+    "transcription": "/vˈɨstɛmp stˈantupˈɔvɨ/"
+  },
+  "book_fair": {
+    "text": "Targi książki",
+    "transcription": "/tˈarɡʲi kɕˈɔ̃ʃki/"
+  },
+  "workshop": {
+    "text": "Warsztaty",
+    "transcription": "/varʃtˈatɨ/"
+  },
+  "reading_event": {
+    "text": "Publiczne czytanie",
+    "transcription": "/publˈitʃnɛ tʃɨtˈaɲʲɛ/"
+  },
+  "street_performance": {
+    "text": "Występ uliczny",
+    "transcription": "/vˈɨstɛmp ulˈitʃnɨ/"
+  },
+  "scene": {
+    "text": "Scena z filmu",
+    "transcription": "/stsˈɛna s fˈilmu/"
+  },
+  "character": {
+    "text": "Postać",
+    "transcription": "/pˈɔstatɕ/"
+  },
+  "ending": {
+    "text": "Zakończenie",
+    "transcription": "/zˌakɔɲtʃˈɛɲʲɛ/"
+  },
+  "review": {
+    "text": "Recenzja",
+    "transcription": "/rɛtsˈɛnzja/"
+  },
+  "subtitles": {
+    "text": "Napisy",
+    "transcription": "/napˈisɨ/"
+  },
+  "soundtrack": {
+    "text": "Ścieżka dźwiękowa",
+    "transcription": "/ɕtɕˈɛʃka dʑvʲɛŋkˈɔva/"
+  },
+  "audience": {
+    "text": "Publiczność",
+    "transcription": "/publˈitʃnɔɕtɕ/"
+  },
+  "stage": {
+    "text": "Scena teatralna",
+    "transcription": "/stsˈɛna tˌɛatrˈalna/"
+  },
+  "interval": {
+    "text": "Antrakt",
+    "transcription": "/ˈantrakt/"
+  },
+  "opening_night": {
+    "text": "Premiera",
+    "transcription": "/prɛmjˈɛra/"
+  }
+}

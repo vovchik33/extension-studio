@@ -1,0 +1,302 @@
+{
+  "take_off_coat": {
+    "one": "Take off your coat and sit down.",
+    "two": "How can I take off a coat?",
+    "three": "I need to take off a coat as soon as I come inside.",
+    "four": "I thought I would have to take off a coat because the room is warm.",
+    "five": "I was able to take off a coat without putting my bags down.",
+    "six": "I might have to take off a coat before sitting at the table.",
+    "seven": "I would like to take off a coat as soon as I come inside.",
+    "eight": "Will I have to take off a coat because the room is warm?"
+  },
+  "take_off_plane": {
+    "one": "We took off in a small plane at dawn.",
+    "two": "How can I take off in a plane?",
+    "three": "I need to take off in a plane before sunrise.",
+    "four": "I thought I would have to take off in a plane in bad weather.",
+    "five": "I was able to take off in a plane from a small airfield.",
+    "six": "I might have to take off in a plane after a short delay.",
+    "seven": "I would like to take off in a plane before sunrise.",
+    "eight": "Will I have to take off in a plane in bad weather?"
+  },
+  "take_off_day": {
+    "one": "I’m taking a day off on Friday.",
+    "two": "How can I take a day off?",
+    "three": "I need to take a day off for a family celebration.",
+    "four": "I thought I would have to take a day off at the end of the month.",
+    "five": "I was able to take a day off at short notice.",
+    "six": "I might have to take a day off to finish moving house.",
+    "seven": "I would like to take a day off for a family celebration.",
+    "eight": "Will I have to take a day off at the end of the month?"
+  },
+  "take_up_hobby": {
+    "one": "She took up painting after she retired.",
+    "two": "How can I take up painting?",
+    "three": "I need to take up painting during my free evenings.",
+    "four": "I thought I would have to take up painting after retiring.",
+    "five": "I was able to take up painting with a friend from work.",
+    "six": "I might have to take up painting by joining a local class.",
+    "seven": "I would like to take up painting during my free evenings.",
+    "eight": "Will I have to take up painting after retiring?"
+  },
+  "take_up_space": {
+    "one": "This small table takes up less space.",
+    "two": "How can I take up less space?",
+    "three": "I need to take up less space in our shared office.",
+    "four": "I thought I would have to take up less space when packing my luggage.",
+    "five": "I was able to take up less space by moving my chair.",
+    "six": "I might have to take up less space at the crowded table.",
+    "seven": "I would like to take up less space in our shared office.",
+    "eight": "Will I have to take up less space when packing my luggage?"
+  },
+  "take_up_offer": {
+    "one": "We decided to take up their offer of help.",
+    "two": "How can I take up an offer?",
+    "three": "I need to take up an offer before it expires.",
+    "four": "I thought I would have to take up an offer after discussing it with my family.",
+    "five": "I was able to take up an offer without making a quick decision.",
+    "six": "I might have to take up an offer from another company.",
+    "seven": "I would like to take up an offer before it expires.",
+    "eight": "Will I have to take up an offer after discussing it with my family?"
+  },
+  "take_up_issue": {
+    "one": "You should take this issue up with the manager.",
+    "two": "How can I take an issue up with a manager?",
+    "three": "I need to take an issue up with a manager after the team meeting.",
+    "four": "I thought I would have to take an issue up with a manager in private.",
+    "five": "I was able to take an issue up with a manager before the deadline.",
+    "six": "I might have to take an issue up with a manager because the problem keeps returning.",
+    "seven": "I would like to take an issue up with a manager after the team meeting.",
+    "eight": "Will I have to take an issue up with a manager in private?"
+  },
+  "take_down_notes": {
+    "one": "Please take down notes during the meeting.",
+    "two": "How can I take down notes?",
+    "three": "I need to take down notes during the lecture.",
+    "four": "I thought I would have to take down notes while listening to the speaker.",
+    "five": "I was able to take down notes in a small notebook.",
+    "six": "I might have to take down notes for an absent colleague.",
+    "seven": "I would like to take down notes during the lecture.",
+    "eight": "Will I have to take down notes while listening to the speaker?"
+  },
+  "take_down_tent": {
+    "one": "We took down the tent before the rain started.",
+    "two": "How can I take down a tent?",
+    "three": "I need to take down a tent before the rain arrives.",
+    "four": "I thought I would have to take down a tent on my own.",
+    "five": "I was able to take down a tent in less than ten minutes.",
+    "six": "I might have to take down a tent at the end of the festival.",
+    "seven": "I would like to take down a tent before the rain arrives.",
+    "eight": "Will I have to take down a tent on my own?"
+  },
+  "take_in_information": {
+    "one": "Give me a moment to take in all this information.",
+    "two": "How can I take in new information?",
+    "three": "I need to take in new information before making a decision.",
+    "four": "I thought I would have to take in new information during a busy meeting.",
+    "five": "I was able to take in new information at my own pace.",
+    "six": "I might have to take in new information by reading the report again.",
+    "seven": "I would like to take in new information before making a decision.",
+    "eight": "Will I have to take in new information during a busy meeting?"
+  },
+  "take_in_guest": {
+    "one": "They took in a guest who had missed the last train.",
+    "two": "How can I take in a guest?",
+    "three": "I need to take in a guest during the storm.",
+    "four": "I thought I would have to take in a guest at short notice.",
+    "five": "I was able to take in a guest in my spare room.",
+    "six": "I might have to take in a guest when the hotels are full.",
+    "seven": "I would like to take in a guest during the storm.",
+    "eight": "Will I have to take in a guest at short notice?"
+  },
+  "take_in_trousers": {
+    "one": "Could you take in these trousers at the waist?",
+    "two": "How can I take in a pair of trousers?",
+    "three": "I need to take in a pair of trousers before the wedding.",
+    "four": "I thought I would have to take in a pair of trousers by a few centimetres.",
+    "five": "I was able to take in a pair of trousers using my sewing machine.",
+    "six": "I might have to take in a pair of trousers without changing their length.",
+    "seven": "I would like to take in a pair of trousers before the wedding.",
+    "eight": "Will I have to take in a pair of trousers by a few centimetres?"
+  },
+  "take_out_rubbish": {
+    "one": "Don’t forget to take out the rubbish tonight.",
+    "two": "How can I take out the rubbish?",
+    "three": "I need to take out the rubbish before leaving for work.",
+    "four": "I thought I would have to take out the rubbish through the back door.",
+    "five": "I was able to take out the rubbish despite the heavy bag.",
+    "six": "I might have to take out the rubbish after the party.",
+    "seven": "I would like to take out the rubbish before leaving for work.",
+    "eight": "Will I have to take out the rubbish through the back door?"
+  },
+  "take_out_loan": {
+    "one": "They took out a loan to buy a car.",
+    "two": "How can I take out a loan?",
+    "three": "I need to take out a loan to repair the roof.",
+    "four": "I thought I would have to take out a loan with a low interest rate.",
+    "five": "I was able to take out a loan after speaking to the bank.",
+    "six": "I might have to take out a loan without a guarantor.",
+    "seven": "I would like to take out a loan to repair the roof.",
+    "eight": "Will I have to take out a loan with a low interest rate?"
+  },
+  "take_out_friend": {
+    "one": "I’m taking a friend out for dinner tonight.",
+    "two": "How can I take a friend out for dinner?",
+    "three": "I need to take a friend out for dinner on their birthday.",
+    "four": "I thought I would have to take a friend out for dinner at the weekend.",
+    "five": "I was able to take a friend out for dinner to say thank you.",
+    "six": "I might have to take a friend out for dinner after a long week.",
+    "seven": "I would like to take a friend out for dinner on their birthday.",
+    "eight": "Will I have to take a friend out for dinner at the weekend?"
+  },
+  "take_back_purchase": {
+    "one": "I’ll take this jacket back to the shop tomorrow.",
+    "two": "How can I take a purchase back to the shop?",
+    "three": "I need to take a purchase back to the shop with the receipt.",
+    "four": "I thought I would have to take a purchase back to the shop before the return period ends.",
+    "five": "I was able to take a purchase back to the shop because it was damaged.",
+    "six": "I might have to take a purchase back to the shop without its original packaging.",
+    "seven": "I would like to take a purchase back to the shop with the receipt.",
+    "eight": "Will I have to take a purchase back to the shop before the return period ends?"
+  },
+  "take_back_words": {
+    "one": "He wished he could take back his rude comment.",
+    "two": "How can I take back a rude comment?",
+    "three": "I need to take back a rude comment before anyone gets upset.",
+    "four": "I thought I would have to take back a rude comment in front of the whole team.",
+    "five": "I was able to take back a rude comment after calming down.",
+    "six": "I might have to take back a rude comment without making excuses.",
+    "seven": "I would like to take back a rude comment before anyone gets upset.",
+    "eight": "Will I have to take back a rude comment in front of the whole team?"
+  },
+  "take_over_business": {
+    "one": "She took over the family business last year.",
+    "two": "How can I take over a business?",
+    "three": "I need to take over a business when my parents retire.",
+    "four": "I thought I would have to take over a business with a partner.",
+    "five": "I was able to take over a business after months of planning.",
+    "six": "I might have to take over a business without changing its name.",
+    "seven": "I would like to take over a business when my parents retire.",
+    "eight": "Will I have to take over a business with a partner?"
+  },
+  "take_over_shift": {
+    "one": "Can you take over my shift at six?",
+    "two": "How can I take over a shift?",
+    "three": "I need to take over a shift at six o'clock.",
+    "four": "I thought I would have to take over a shift for a colleague who is ill.",
+    "five": "I was able to take over a shift with very little notice.",
+    "six": "I might have to take over a shift on Saturday morning.",
+    "seven": "I would like to take over a shift at six o'clock.",
+    "eight": "Will I have to take over a shift for a colleague who is ill?"
+  },
+  "take_on_responsibility": {
+    "one": "He’s ready to take on more responsibility.",
+    "two": "How can I take on more responsibility?",
+    "three": "I need to take on more responsibility in my new role.",
+    "four": "I thought I would have to take on more responsibility before the next project.",
+    "five": "I was able to take on more responsibility with support from my team.",
+    "six": "I might have to take on more responsibility without working longer hours.",
+    "seven": "I would like to take on more responsibility in my new role.",
+    "eight": "Will I have to take on more responsibility before the next project?"
+  },
+  "take_on_staff": {
+    "one": "The shop is taking on new staff for the summer.",
+    "two": "How can I take on new staff?",
+    "three": "I need to take on new staff before the summer season.",
+    "four": "I thought I would have to take on new staff for the new branch.",
+    "five": "I was able to take on new staff after receiving more orders.",
+    "six": "I might have to take on new staff on temporary contracts.",
+    "seven": "I would like to take on new staff before the summer season.",
+    "eight": "Will I have to take on new staff for the new branch?"
+  },
+  "take_on_opponent": {
+    "one": "Our team will take on a strong opponent tomorrow.",
+    "two": "How can I take on a strong opponent?",
+    "three": "I need to take on a strong opponent in the final round.",
+    "four": "I thought I would have to take on a strong opponent without much time to prepare.",
+    "five": "I was able to take on a strong opponent in front of a large crowd.",
+    "six": "I might have to take on a strong opponent on their home ground.",
+    "seven": "I would like to take on a strong opponent in the final round.",
+    "eight": "Will I have to take on a strong opponent without much time to prepare?"
+  },
+  "take_after_parent": {
+    "one": "She takes after her father, especially when she laughs.",
+    "two": "He takes after his mother in many ways.",
+    "three": "I could take after a parent in my appearance.",
+    "four": "I thought I could take after a parent in the way I laugh.",
+    "five": "I wondered if I could take after a parent in my habits.",
+    "six": "I might take after a parent more than my brother does.",
+    "seven": "I was worried I might take after a parent in my appearance.",
+    "eight": "Could I take after a parent in the way I laugh?"
+  },
+  "take_apart_radio": {
+    "one": "He took apart the old radio to repair it.",
+    "two": "How can I take apart a radio?",
+    "three": "I need to take apart a radio to find the problem.",
+    "four": "I thought I would have to take apart a radio without damaging the case.",
+    "five": "I was able to take apart a radio using a small screwdriver.",
+    "six": "I might have to take apart a radio on the kitchen table.",
+    "seven": "I would like to take apart a radio to find the problem.",
+    "eight": "Will I have to take apart a radio without damaging the case?"
+  },
+  "take_away_plates": {
+    "one": "May I take away the empty plates?",
+    "two": "How can I take away the empty plates?",
+    "three": "I need to take away the empty plates after everyone finishes.",
+    "four": "I thought I would have to take away the empty plates without interrupting the conversation.",
+    "five": "I was able to take away the empty plates before serving dessert.",
+    "six": "I might have to take away the empty plates from the outside tables.",
+    "seven": "I would like to take away the empty plates after everyone finishes.",
+    "eight": "Will I have to take away the empty plates without interrupting the conversation?"
+  },
+  "take_away_food": {
+    "one": "We ordered some food to take away.",
+    "two": "How can I take food away from a restaurant?",
+    "three": "I need to take food away from a restaurant on my way home.",
+    "four": "I thought I would have to take food away from a restaurant rather than eat there.",
+    "five": "I was able to take food away from a restaurant in reusable containers.",
+    "six": "I might have to take food away from a restaurant after a late meeting.",
+    "seven": "I would like to take food away from a restaurant on my way home.",
+    "eight": "Will I have to take food away from a restaurant rather than eat there?"
+  },
+  "take_away_pain": {
+    "one": "Nothing seemed to take away the pain.",
+    "two": "How can I take away the pain?",
+    "three": "I need to take away the pain without making it worse.",
+    "four": "I thought I would have to take away the pain for a short time.",
+    "five": "I was able to take away the pain by helping my friend relax.",
+    "six": "I might have to take away the pain after a difficult day.",
+    "seven": "I would like to take away the pain without making it worse.",
+    "eight": "Will I have to take away the pain for a short time?"
+  },
+  "take_aback_surprise": {
+    "one": "I was taken aback by the news of their move.",
+    "two": "We were taken aback by her sudden announcement.",
+    "three": "I could be taken aback by the news during the meeting.",
+    "four": "I thought I could be taken aback by the news despite hearing the rumours.",
+    "five": "I wondered if I could be taken aback by the news in front of the whole family.",
+    "six": "I might be taken aback by the news at such short notice.",
+    "seven": "I was worried I might be taken aback by the news during the meeting.",
+    "eight": "Could I be taken aback by the news despite hearing the rumours?"
+  },
+  "take_to_colleague": {
+    "one": "Everyone took to the new colleague immediately.",
+    "two": "How can I take to a new colleague?",
+    "three": "I need to take to a new colleague after working together.",
+    "four": "I thought I would have to take to a new colleague despite our different personalities.",
+    "five": "I was able to take to a new colleague during the first week.",
+    "six": "I might have to take to a new colleague over a shared lunch.",
+    "seven": "I would like to take to a new colleague after working together.",
+    "eight": "Will I have to take to a new colleague despite our different personalities?"
+  },
+  "take_through_plan": {
+    "one": "Could you take me through the plan again?",
+    "two": "How can I take someone through a plan?",
+    "three": "I need to take someone through a plan before we start.",
+    "four": "I thought I would have to take someone through a plan over a video call.",
+    "five": "I was able to take someone through a plan using a simple diagram.",
+    "six": "I might have to take someone through a plan in just a few minutes.",
+    "seven": "I would like to take someone through a plan before we start.",
+    "eight": "Will I have to take someone through a plan over a video call?"
+  }
+}

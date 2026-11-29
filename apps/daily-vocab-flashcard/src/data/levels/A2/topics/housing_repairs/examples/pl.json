@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: czynsz.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Czynsz."
+  },
+  "deposit": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: kaucja.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Kaucja."
+  },
+  "lease": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: umowa najmu.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Umowa najmu."
+  },
+  "monthly_costs": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: koszty miesięczne.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Koszty miesięczne."
+  },
+  "move_in_date": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: termin wprowadzenia się.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Termin wprowadzenia się."
+  },
+  "parking_space": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: miejsce parkingowe.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Miejsce parkingowe."
+  },
+  "storage_room": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: komórka lokatorska.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Komórka lokatorska."
+  },
+  "shared_garden": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: wspólny ogród.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Wspólny ogród."
+  },
+  "heating": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: ogrzewanie.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Ogrzewanie."
+  },
+  "internet_connection": {
+    "one": "Zapytajmy o to podczas oglądania mieszkania: łącze internetowe.",
+    "two": "Co sprawdzimy przed przeprowadzką? — Łącze internetowe."
+  },
+  "leak": {
+    "one": "Pod zlewem jest wyciek wody.",
+    "two": "Zadzwoniłam do właściciela w sprawie wycieku."
+  },
+  "crack": {
+    "one": "Co zauważyłeś w mieszkaniu? — Pęknięcie.",
+    "two": "Powiedz właścicielowi, co jest nie tak: pęknięcie."
+  },
+  "broken_lock": {
+    "one": "Co zauważyłeś w mieszkaniu? — Zepsuty zamek.",
+    "two": "Powiedz właścicielowi, co jest nie tak: zepsuty zamek."
+  },
+  "blocked_drain": {
+    "one": "Co zauważyłeś w mieszkaniu? — Zatkany odpływ.",
+    "two": "Powiedz właścicielowi, co jest nie tak: zatkany odpływ."
+  },
+  "dripping_tap": {
+    "one": "Co zauważyłeś w mieszkaniu? — Kapiący kran.",
+    "two": "Powiedz właścicielowi, co jest nie tak: kapiący kran."
+  },
+  "loose_handle": {
+    "one": "Co zauważyłeś w mieszkaniu? — Luźny uchwyt.",
+    "two": "Powiedz właścicielowi, co jest nie tak: luźny uchwyt."
+  },
+  "broken_tile": {
+    "one": "Co zauważyłeś w mieszkaniu? — Pęknięta płytka.",
+    "two": "Powiedz właścicielowi, co jest nie tak: pęknięta płytka."
+  },
+  "power_cut": {
+    "one": "Co zauważyłeś w mieszkaniu? — Przerwa w dostawie prądu.",
+    "two": "Powiedz właścicielowi, co jest nie tak: przerwa w dostawie prądu."
+  },
+  "dampness": {
+    "one": "Co zauważyłeś w mieszkaniu? — Wilgoć.",
+    "two": "Powiedz właścicielowi, co jest nie tak: wilgoć."
+  },
+  "mould": {
+    "one": "Co zauważyłeś w mieszkaniu? — Pleśń.",
+    "two": "Powiedz właścicielowi, co jest nie tak: pleśń."
+  },
+  "hammer": {
+    "one": "Co jest w skrzynce z narzędziami? — Młotek.",
+    "two": "Przed naprawą przynieś to: młotek."
+  },
+  "screwdriver": {
+    "one": "Co jest w skrzynce z narzędziami? — Śrubokręt.",
+    "two": "Przed naprawą przynieś to: śrubokręt."
+  },
+  "wrench": {
+    "one": "Co jest w skrzynce z narzędziami? — Klucz nastawny.",
+    "two": "Przed naprawą przynieś to: klucz nastawny."
+  },
+  "pliers": {
+    "one": "Co jest w skrzynce z narzędziami? — Szczypce.",
+    "two": "Przed naprawą przynieś to: szczypce."
+  },
+  "drill": {
+    "one": "Co jest w skrzynce z narzędziami? — Wiertarka.",
+    "two": "Przed naprawą przynieś to: wiertarka."
+  },
+  "measuring_tape": {
+    "one": "Co jest w skrzynce z narzędziami? — Miarka zwijana.",
+    "two": "Przed naprawą przynieś to: miarka zwijana."
+  },
+  "screw": {
+    "one": "Co jest w skrzynce z narzędziami? — Śruba.",
+    "two": "Przed naprawą przynieś to: śruba."
+  },
+  "nail": {
+    "one": "Co jest w skrzynce z narzędziami? — Gwóźdź.",
+    "two": "Przed naprawą przynieś to: gwóźdź."
+  },
+  "duct_tape": {
+    "one": "Co jest w skrzynce z narzędziami? — Taśma naprawcza.",
+    "two": "Przed naprawą przynieś to: taśma naprawcza."
+  },
+  "protective_gloves": {
+    "one": "Co jest w skrzynce z narzędziami? — Rękawice ochronne.",
+    "two": "Przed naprawą przynieś to: rękawice ochronne."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "text": "Headache",
+    "transcription": "/hˈɛdeɪk/"
+  },
+  "sore_throat": {
+    "text": "Sore throat",
+    "transcription": "/sˈɔː θɹˈəʊt/"
+  },
+  "runny_nose": {
+    "text": "Runny nose",
+    "transcription": "/ɹˈʌni nˈəʊz/"
+  },
+  "cough": {
+    "text": "Cough",
+    "transcription": "/kˈɒf/"
+  },
+  "fever": {
+    "text": "Fever",
+    "transcription": "/fˈiːvə/"
+  },
+  "earache": {
+    "text": "Earache",
+    "transcription": "/ˈiəɹeɪk/"
+  },
+  "stomachache": {
+    "text": "Stomachache",
+    "transcription": "/stˈʌməkˌeɪk/"
+  },
+  "nausea": {
+    "text": "Nausea",
+    "transcription": "/nˈɔːsɪə/"
+  },
+  "rash": {
+    "text": "Rash",
+    "transcription": "/ɹˈaʃ/"
+  },
+  "dizziness": {
+    "text": "Dizziness",
+    "transcription": "/dˈɪzɪnəs/"
+  },
+  "thermometer": {
+    "text": "Thermometer",
+    "transcription": "/θɜːmˈɒmɪtə/"
+  },
+  "bandage": {
+    "text": "Bandage",
+    "transcription": "/bˈandɪdʒ/"
+  },
+  "plaster": {
+    "text": "Plaster",
+    "transcription": "/plˈastə/"
+  },
+  "cough_syrup": {
+    "text": "Cough syrup",
+    "transcription": "/kˈɒf sˈɪɹʌp/"
+  },
+  "throat_lozenges": {
+    "text": "Throat lozenges",
+    "transcription": "/θɹˈəʊt lˈəʊzɛndʒɪz/"
+  },
+  "eye_drops": {
+    "text": "Eye drops",
+    "transcription": "/ˈaɪ dɹˈɒps/"
+  },
+  "nasal_spray": {
+    "text": "Nasal spray",
+    "transcription": "/nˈeɪzəl spɹˈeɪ/"
+  },
+  "ointment": {
+    "text": "Ointment",
+    "transcription": "/ˈɔɪntmənt/"
+  },
+  "painkiller": {
+    "text": "Painkiller",
+    "transcription": "/pˈeɪŋkɪlə/"
+  },
+  "first_aid_kit": {
+    "text": "First-aid kit",
+    "transcription": "/fˈɜːstˈeɪd kˈɪt/"
+  },
+  "appointment": {
+    "text": "Appointment",
+    "transcription": "/ɐpˈɔɪntmənt/"
+  },
+  "health_card": {
+    "text": "Health insurance card",
+    "transcription": "/hˈɛlθ ɪnʃˈʊəɹəns kˈɑːd/"
+  },
+  "waiting_room": {
+    "text": "Waiting room",
+    "transcription": "/wˈeɪtɪŋ ɹˈuːm/"
+  },
+  "medical_form": {
+    "text": "Medical form",
+    "transcription": "/mˈɛdɪkəl fˈɔːm/"
+  },
+  "checkup": {
+    "text": "Checkup",
+    "transcription": "/tʃˈɛkʌp/"
+  },
+  "blood_test": {
+    "text": "Blood test",
+    "transcription": "/blˈʌd tˈɛst/"
+  },
+  "blood_pressure": {
+    "text": "Blood pressure",
+    "transcription": "/blˈʌd pɹˈɛʃə/"
+  },
+  "allergy": {
+    "text": "Allergy",
+    "transcription": "/ˈalədʒi/"
+  },
+  "prescription": {
+    "text": "Prescription",
+    "transcription": "/pɹɪskɹˈɪpʃən/"
+  },
+  "sick_note": {
+    "text": "Sick note",
+    "transcription": "/sˈɪk nˈəʊt/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "basketball": {
+    "text": "Basketball",
+    "transcription": "/bˈaskɪtbˌɔːl/"
+  },
+  "volleyball": {
+    "text": "Volleyball",
+    "transcription": "/vˈɒlɪbˌɔːl/"
+  },
+  "badminton": {
+    "text": "Badminton",
+    "transcription": "/bˈadmɪntən/"
+  },
+  "table_tennis": {
+    "text": "Table tennis",
+    "transcription": "/tˈeɪbəl tˈɛnɪs/"
+  },
+  "handball": {
+    "text": "Handball",
+    "transcription": "/hˈandbɔːl/"
+  },
+  "cycling": {
+    "text": "Cycling",
+    "transcription": "/sˈaɪklɪŋ/"
+  },
+  "skating": {
+    "text": "Skating",
+    "transcription": "/skˈeɪtɪŋ/"
+  },
+  "climbing": {
+    "text": "Climbing",
+    "transcription": "/klˈaɪmɪŋ/"
+  },
+  "rowing": {
+    "text": "Rowing",
+    "transcription": "/ɹˈəʊɪŋ/"
+  },
+  "gymnastics": {
+    "text": "Gymnastics",
+    "transcription": "/dʒɪmnˈastɪks/"
+  },
+  "helmet": {
+    "text": "Helmet",
+    "transcription": "/hˈɛlmɪt/"
+  },
+  "racket": {
+    "text": "Racket",
+    "transcription": "/ɹˈakɪt/"
+  },
+  "sports_bag": {
+    "text": "Sports bag",
+    "transcription": "/spˈɔːts bˈaɡ/"
+  },
+  "sports_shoes": {
+    "text": "Trainers",
+    "transcription": "/tɹˈeɪnəz/"
+  },
+  "water_bottle": {
+    "text": "Water bottle",
+    "transcription": "/wˈɔːtə bˈɒtəl/"
+  },
+  "jump_rope": {
+    "text": "Skipping rope",
+    "transcription": "/skˈɪpɪŋ ɹˈəʊp/"
+  },
+  "exercise_mat": {
+    "text": "Exercise mat",
+    "transcription": "/ˈɛksəsˌaɪz mˈat/"
+  },
+  "knee_pads": {
+    "text": "Knee pads",
+    "transcription": "/nˈiː pˈadz/"
+  },
+  "stopwatch": {
+    "text": "Stopwatch",
+    "transcription": "/stˈɒpwɒtʃ/"
+  },
+  "swim_goggles": {
+    "text": "Swimming goggles",
+    "transcription": "/swˈɪmɪŋ ɡˈɒɡəlz/"
+  },
+  "training_session": {
+    "text": "Training session",
+    "transcription": "/tɹˈeɪnɪŋ sˈɛʃən/"
+  },
+  "warm_up": {
+    "text": "Warm-up",
+    "transcription": "/wˈɔːmˈʌp/"
+  },
+  "stretching": {
+    "text": "Stretching",
+    "transcription": "/stɹˈɛtʃɪŋ/"
+  },
+  "strength_training": {
+    "text": "Strength training",
+    "transcription": "/stɹˈɛŋθ tɹˈeɪnɪŋ/"
+  },
+  "match": {
+    "text": "Match",
+    "transcription": "/mˈatʃ/"
+  },
+  "tournament": {
+    "text": "Tournament",
+    "transcription": "/tˈʊənəmənt/"
+  },
+  "coach": {
+    "text": "Coach",
+    "transcription": "/kˈəʊtʃ/"
+  },
+  "teammate": {
+    "text": "Teammate",
+    "transcription": "/tˈiːmeɪt/"
+  },
+  "referee": {
+    "text": "Referee",
+    "transcription": "/ɹˌɛfəɹˈiː/"
+  },
+  "score": {
+    "text": "Score",
+    "transcription": "/skˈɔː/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "basketball": {
+    "text": "Baloncesto",
+    "transcription": "/bˌalonθˈesto/"
+  },
+  "volleyball": {
+    "text": "Voleibol",
+    "transcription": "/bˌoleɪβˈol/"
+  },
+  "badminton": {
+    "text": "Bádminton",
+    "transcription": "/bˈadminton/"
+  },
+  "table_tennis": {
+    "text": "Tenis de mesa",
+    "transcription": "/tˈenis ðe mˈesa/"
+  },
+  "handball": {
+    "text": "Balonmano",
+    "transcription": "/bˌalonmˈano/"
+  },
+  "cycling": {
+    "text": "Ciclismo",
+    "transcription": "/θiklˈismo/"
+  },
+  "skating": {
+    "text": "Patinaje",
+    "transcription": "/pˌatinˈaxe/"
+  },
+  "climbing": {
+    "text": "Escalada",
+    "transcription": "/ˌeskalˈaða/"
+  },
+  "rowing": {
+    "text": "Remo",
+    "transcription": "/rˈemo/"
+  },
+  "gymnastics": {
+    "text": "Gimnasia",
+    "transcription": "/ximnˈasja/"
+  },
+  "helmet": {
+    "text": "Casco",
+    "transcription": "/kˈasko/"
+  },
+  "racket": {
+    "text": "Raqueta",
+    "transcription": "/rakˈeta/"
+  },
+  "sports_bag": {
+    "text": "Bolsa de deporte",
+    "transcription": "/bˈolsa ðe ðepˈoɾte/"
+  },
+  "sports_shoes": {
+    "text": "Zapatillas deportivas",
+    "transcription": "/θˌapatˈiʎas ðˌepoɾtˈiβas/"
+  },
+  "water_bottle": {
+    "text": "Botella de agua",
+    "transcription": "/botˈeʎa ðe ˈaɣwa/"
+  },
+  "jump_rope": {
+    "text": "Comba",
+    "transcription": "/kˈomba/"
+  },
+  "exercise_mat": {
+    "text": "Esterilla de ejercicio",
+    "transcription": "/ˌesteɾˈiʎa ðe ˌexeɾθˈiθjo/"
+  },
+  "knee_pads": {
+    "text": "Rodilleras",
+    "transcription": "/rˌoðiʎˈeɾas/"
+  },
+  "stopwatch": {
+    "text": "Cronómetro",
+    "transcription": "/kɾonˈometɾo/"
+  },
+  "swim_goggles": {
+    "text": "Gafas de natación",
+    "transcription": "/ɡˈafas ðe nˌataθjˈon/"
+  },
+  "training_session": {
+    "text": "Entrenamiento",
+    "transcription": "/ˌentɾenamjˈɛnto/"
+  },
+  "warm_up": {
+    "text": "Calentamiento",
+    "transcription": "/kˌalentamjˈɛnto/"
+  },
+  "stretching": {
+    "text": "Estiramientos",
+    "transcription": "/ˌestiɾamjˈɛntos/"
+  },
+  "strength_training": {
+    "text": "Entrenamiento de fuerza",
+    "transcription": "/ˌentɾenamjˈɛnto ðe fwˈeɾθa/"
+  },
+  "match": {
+    "text": "Partido",
+    "transcription": "/paɾtˈiðo/"
+  },
+  "tournament": {
+    "text": "Torneo",
+    "transcription": "/toɾnˈeo/"
+  },
+  "coach": {
+    "text": "Entrenador",
+    "transcription": "/ˌentɾenaðˈoɾ/"
+  },
+  "teammate": {
+    "text": "Compañero de equipo",
+    "transcription": "/kˌompaɲˈeɾo ðe ekˈipo/"
+  },
+  "referee": {
+    "text": "Árbitro",
+    "transcription": "/ˈaɾβitɾo/"
+  },
+  "score": {
+    "text": "Marcador",
+    "transcription": "/mˌaɾkaðˈoɾ/"
+  }
+}

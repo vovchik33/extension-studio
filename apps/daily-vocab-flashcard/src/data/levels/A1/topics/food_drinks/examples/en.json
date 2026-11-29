@@ -1,0 +1,122 @@
+{
+  "water": {
+    "one": "I drink water in the morning.",
+    "two": "Can I have some water, please?"
+  },
+  "tea": {
+    "one": "I drink tea in the morning.",
+    "two": "Can I have some tea, please?"
+  },
+  "coffee": {
+    "one": "I drink coffee in the morning.",
+    "two": "Can I have some coffee, please?"
+  },
+  "milk": {
+    "one": "I drink milk in the morning.",
+    "two": "Can I have some milk, please?"
+  },
+  "juice": {
+    "one": "I drink juice in the morning.",
+    "two": "Can I have some juice, please?"
+  },
+  "bread": {
+    "one": "I would like bread.",
+    "two": "Do you have bread?"
+  },
+  "rice": {
+    "one": "I would like rice.",
+    "two": "Do you have rice?"
+  },
+  "pasta": {
+    "one": "I would like pasta.",
+    "two": "Do you have pasta?"
+  },
+  "potato": {
+    "one": "I would like a potato.",
+    "two": "Do you have a potato?"
+  },
+  "egg": {
+    "one": "I would like an egg.",
+    "two": "Do you have an egg?"
+  },
+  "cheese": {
+    "one": "I would like cheese.",
+    "two": "Do you have cheese?"
+  },
+  "butter": {
+    "one": "I would like butter.",
+    "two": "Do you have butter?"
+  },
+  "yogurt": {
+    "one": "I would like a yogurt.",
+    "two": "Do you have a yogurt?"
+  },
+  "meat": {
+    "one": "I would like meat.",
+    "two": "Do you have meat?"
+  },
+  "chicken": {
+    "one": "I would like chicken.",
+    "two": "Do you have chicken?"
+  },
+  "fish": {
+    "one": "I would like fish.",
+    "two": "Do you have fish?"
+  },
+  "apple": {
+    "one": "I would like an apple.",
+    "two": "Do you have an apple?"
+  },
+  "banana": {
+    "one": "I would like a banana.",
+    "two": "Do you have a banana?"
+  },
+  "orange": {
+    "one": "I would like an orange.",
+    "two": "Do you have an orange?"
+  },
+  "tomato": {
+    "one": "I would like a tomato.",
+    "two": "Do you have a tomato?"
+  },
+  "carrot": {
+    "one": "I would like a carrot.",
+    "two": "Do you have a carrot?"
+  },
+  "salad": {
+    "one": "I would like a salad.",
+    "two": "Do you have a salad?"
+  },
+  "soup": {
+    "one": "I would like soup.",
+    "two": "Do you have soup?"
+  },
+  "sandwich": {
+    "one": "I would like a sandwich.",
+    "two": "Do you have a sandwich?"
+  },
+  "breakfast": {
+    "one": "I would like breakfast.",
+    "two": "Do you have breakfast?"
+  },
+  "lunch": {
+    "one": "I would like lunch.",
+    "two": "Do you have lunch?"
+  },
+  "dinner": {
+    "one": "I would like dinner.",
+    "two": "Do you have dinner?"
+  },
+  "sugar": {
+    "one": "I would like sugar.",
+    "two": "Do you have sugar?"
+  },
+  "salt": {
+    "one": "I would like salt.",
+    "two": "Do you have salt?"
+  },
+  "chocolate": {
+    "one": "I would like chocolate.",
+    "two": "Do you have chocolate?"
+  }
+}

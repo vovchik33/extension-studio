@@ -1,0 +1,126 @@
+{
+  "reservation": {
+    "text": "Reserva",
+    "transcription": "/reˈseɾβa/",
+    "cue": "📅"
+  },
+  "room": {
+    "text": "Habitación",
+    "transcription": "/aβitaˈsjon/",
+    "cue": "🛏️"
+  },
+  "key": {
+    "text": "Llave",
+    "transcription": "/ˈʝaβe/",
+    "cue": "🔑"
+  },
+  "breakfast": {
+    "text": "Desayuno",
+    "transcription": "/desaˈʝuno/",
+    "cue": "☕"
+  },
+  "hotel": {
+    "text": "Hotel",
+    "transcription": "/otˈel/"
+  },
+  "reception": {
+    "text": "Recepción",
+    "transcription": "/rˌeθepθjˈon/"
+  },
+  "guest": {
+    "text": "Huésped",
+    "transcription": "/wˈesped/"
+  },
+  "receptionist": {
+    "text": "Recepcionista",
+    "transcription": "/rˌeθepθjonˈista/"
+  },
+  "single_room": {
+    "text": "Habitación individual",
+    "transcription": "/ˌaβitaθjˈon ˌindiβiðwˈal/"
+  },
+  "double_room": {
+    "text": "Habitación doble",
+    "transcription": "/ˌaβitaθjˈon dˈoβle/"
+  },
+  "bed": {
+    "text": "Cama",
+    "transcription": "/kˈama/"
+  },
+  "bathroom": {
+    "text": "Baño",
+    "transcription": "/bˈaɲo/"
+  },
+  "shower": {
+    "text": "Ducha",
+    "transcription": "/dˈutʃa/"
+  },
+  "towel": {
+    "text": "Toalla",
+    "transcription": "/toˈaʎa/"
+  },
+  "soap": {
+    "text": "Jabón",
+    "transcription": "/xaβˈon/"
+  },
+  "toilet": {
+    "text": "Inodoro",
+    "transcription": "/ˌinoðˈoɾo/"
+  },
+  "elevator": {
+    "text": "Ascensor",
+    "transcription": "/ˌasθensˈoɾ/"
+  },
+  "floor": {
+    "text": "Planta",
+    "transcription": "/plˈanta/"
+  },
+  "balcony": {
+    "text": "Balcón",
+    "transcription": "/balkˈon/"
+  },
+  "night": {
+    "text": "Noche",
+    "transcription": "/nˈotʃe/"
+  },
+  "bill": {
+    "text": "Cuenta",
+    "transcription": "/kwˈɛnta/"
+  },
+  "wifi": {
+    "text": "Wifi",
+    "transcription": "/wˈifi/"
+  },
+  "password": {
+    "text": "Contraseña",
+    "transcription": "/kˌontɾasˈeɲa/"
+  },
+  "air_conditioning": {
+    "text": "Aire acondicionado",
+    "transcription": "/ˈaɪɾe ˌakondˌiθjonˈaðo/"
+  },
+  "swimming_pool": {
+    "text": "Piscina",
+    "transcription": "/pisθˈina/"
+  },
+  "restaurant": {
+    "text": "Restaurante",
+    "transcription": "/rˌestaʊɾˈante/"
+  },
+  "luggage": {
+    "text": "Equipaje",
+    "transcription": "/ˌekipˈaxe/"
+  },
+  "stay": {
+    "text": "Alojarse",
+    "transcription": "/ˌaloxˈaɾse/"
+  },
+  "check_in": {
+    "text": "Registrarse",
+    "transcription": "/rˌexistɾˈaɾse/"
+  },
+  "check_out": {
+    "text": "Dejar la habitación",
+    "transcription": "/dexˈaɾ la ˌaβitaθjˈon/"
+  }
+}

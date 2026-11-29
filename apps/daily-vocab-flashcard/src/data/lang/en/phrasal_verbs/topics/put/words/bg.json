@@ -1,0 +1,122 @@
+{
+  "put_on_coat": {
+    "text": "Обличам палто",
+    "transcription": "/oblˈitʃɐm pˈaɫto/"
+  },
+  "put_on_play": {
+    "text": "Поставям театрална пиеса",
+    "transcription": "/postˈavʲɐm tˌeatrˈaɫnɐ piˈesɐ/"
+  },
+  "put_on_weight": {
+    "text": "Качвам килограми",
+    "transcription": "/kˈatʃvɐm kˌiɫoɡrˈamiː/"
+  },
+  "put_on_music": {
+    "text": "Пускам музика",
+    "transcription": "/pˈuskɐm muzˈikɐ/"
+  },
+  "put_on_accent": {
+    "text": "Имитирам акцент",
+    "transcription": "/ˌimitˈirɐm aktsˈent/"
+  },
+  "put_off_meeting": {
+    "text": "Отлагам среща",
+    "transcription": "/otɫˈaɡɐm srˈeʃtɐ/"
+  },
+  "put_off_visitor": {
+    "text": "Разубеждавам някого да дойде на гости",
+    "transcription": "/rˌɐzubeʒdˈavɐm ɲakˈoɡo dɐ dˈojde naɡˈostiː/"
+  },
+  "put_off_food": {
+    "text": "Развалям апетита на някого",
+    "transcription": "/razvˈalɐm ˌɐpetˈitɐ nˌɐɲakˈoɡo/"
+  },
+  "put_out_fire": {
+    "text": "Гася пожар",
+    "transcription": "/ɡˈaʂɐ poʒˈar/"
+  },
+  "put_out_rubbish": {
+    "text": "Изнасям кофите за сметосъбиране",
+    "transcription": "/iznˈaʂɐm kofˈite zˌɐsmetˌosəbirˈane/"
+  },
+  "put_out_statement": {
+    "text": "Публикувам изявление",
+    "transcription": "/pˌublikˈuvɐm ˌiʑavlˈeniˌe/"
+  },
+  "put_away_toys": {
+    "text": "Прибирам играчките",
+    "transcription": "/pribˈirɐm ˌiɡratʃkˈite/"
+  },
+  "put_away_money": {
+    "text": "Спестявам пари за почивка",
+    "transcription": "/spestʲˈavɐm pˈariː zˌɐpotʃˈifkɐ/"
+  },
+  "put_back_book": {
+    "text": "Връщам книга на рафта",
+    "transcription": "/vrˈəʃtɐm knˈiɡɐ narˈaftɐ/"
+  },
+  "put_back_clock": {
+    "text": "Връщам часовниците с час назад",
+    "transcription": "/vrˈəʃtɐm tʃˌɐsovnitsˈite stʃˈas nˈazɐt/"
+  },
+  "put_down_bag": {
+    "text": "Оставям тежка чанта",
+    "transcription": "/ostˈavʲɐm tˈeʃkɐ tʃˈantɐ/"
+  },
+  "put_down_words": {
+    "text": "Записвам идея на хартия",
+    "transcription": "/zapˈisvɐm idˈejɐ nˌɐxartˈijɐ/"
+  },
+  "put_down_person": {
+    "text": "Унижавам някого с груба забележка",
+    "transcription": "/ˌuniʒˈavɐm ɲakˈoɡo zɡrˈubɐ zˌɐbelˈeʃkɐ/"
+  },
+  "put_down_deposit": {
+    "text": "Плащам депозит",
+    "transcription": "/pɫˈaʃtɐm depˈozit/"
+  },
+  "put_up_tent": {
+    "text": "Разпъвам палатка",
+    "transcription": "/raspˈəvɐm paɫˈatkɐ/"
+  },
+  "put_up_guest": {
+    "text": "Приютявам гост за нощта",
+    "transcription": "/prˌijutʲˈavɐm ɡˈost zanˈoʃttɐ/"
+  },
+  "put_up_prices": {
+    "text": "Повишавам цените",
+    "transcription": "/pˌoviʃˈavɐm tsenˈite/"
+  },
+  "put_up_hand": {
+    "text": "Вдигам ръка за въпрос",
+    "transcription": "/vdˈiɡɐm rˈəkɐ zavˈəpros/"
+  },
+  "put_up_with_noise": {
+    "text": "Търпя шума",
+    "transcription": "/tˈərpʲɐ ʃˈumɐ/"
+  },
+  "put_forward_idea": {
+    "text": "Предлагам идея",
+    "transcription": "/predɫˈaɡɐm idˈejɐ/"
+  },
+  "put_aside_feelings": {
+    "text": "Оставям личните чувства настрана",
+    "transcription": "/ostˈavʲɐm litʃnˈite tʃˈufstvɐ nastrˈanɐ/"
+  },
+  "put_across_point": {
+    "text": "Излагам мисъл ясно",
+    "transcription": "/izɫˈaɡɐm mˈisəɫ jˈasno/"
+  },
+  "put_together_furniture": {
+    "text": "Сглобявам етажерка",
+    "transcription": "/zɡɫobʲˈavɐm ˌetaʒˈerkɐ/"
+  },
+  "put_through_call": {
+    "text": "Прехвърлям обаждане към рецепцията",
+    "transcription": "/prexvˈərlɐm ˌobaʒdˈane kˌəmretsˌeptsijˈatɐ/"
+  },
+  "put_in_application": {
+    "text": "Подавам молба за работа",
+    "transcription": "/podˈavɐm mˈoɫbɐ zˌɐrabˈotɐ/"
+  }
+}

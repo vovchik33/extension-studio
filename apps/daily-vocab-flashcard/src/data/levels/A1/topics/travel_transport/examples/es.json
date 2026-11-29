@@ -1,0 +1,122 @@
+{
+  "bus": {
+    "one": "¿Dónde está el autobús?",
+    "two": "Aquí está el autobús."
+  },
+  "train": {
+    "one": "¿Dónde está el tren?",
+    "two": "Aquí está el tren."
+  },
+  "plane": {
+    "one": "¿Dónde está el avión?",
+    "two": "Aquí está el avión."
+  },
+  "taxi": {
+    "one": "¿Dónde está el taxi?",
+    "two": "Aquí está el taxi."
+  },
+  "car": {
+    "one": "¿Dónde está el coche?",
+    "two": "Aquí está el coche."
+  },
+  "bicycle": {
+    "one": "¿Dónde está la bicicleta?",
+    "two": "Aquí está la bicicleta."
+  },
+  "boat": {
+    "one": "¿Dónde está el barco?",
+    "two": "Aquí está el barco."
+  },
+  "ticket": {
+    "one": "¿Dónde está el billete?",
+    "two": "Aquí está el billete."
+  },
+  "station": {
+    "one": "¿Dónde está la estación?",
+    "two": "Aquí está la estación."
+  },
+  "airport": {
+    "one": "¿Dónde está el aeropuerto?",
+    "two": "Aquí está el aeropuerto."
+  },
+  "stop": {
+    "one": "¿Dónde está la parada de autobús?",
+    "two": "Aquí está la parada de autobús."
+  },
+  "platform": {
+    "one": "¿Dónde está el andén?",
+    "two": "Aquí está el andén."
+  },
+  "seat": {
+    "one": "¿Dónde está el asiento?",
+    "two": "Aquí está el asiento."
+  },
+  "journey": {
+    "one": "El viaje dura dos horas.",
+    "two": "¡Buen viaje!"
+  },
+  "trip": {
+    "one": "Mañana vamos de excursión.",
+    "two": "La excursión escolar es el viernes."
+  },
+  "suitcase": {
+    "one": "¿Dónde está la maleta?",
+    "two": "Aquí está la maleta."
+  },
+  "luggage": {
+    "one": "¿Dónde está el equipaje?",
+    "two": "Aquí está el equipaje."
+  },
+  "passport": {
+    "one": "¿Dónde está el pasaporte?",
+    "two": "Aquí está el pasaporte."
+  },
+  "map": {
+    "one": "¿Dónde está el mapa?",
+    "two": "Aquí está el mapa."
+  },
+  "arrive": {
+    "one": "Llegamos a las seis.",
+    "two": "¿Cuándo llega el tren?"
+  },
+  "leave": {
+    "one": "Salimos mañana.",
+    "two": "El autobús sale a las ocho."
+  },
+  "travel": {
+    "one": "Viajo en tren.",
+    "two": "Viajamos en verano."
+  },
+  "wait": {
+    "one": "Espera aquí, por favor.",
+    "two": "Espero el autobús."
+  },
+  "board": {
+    "one": "Subimos al tren aquí.",
+    "two": "¿Cuándo podemos subir al avión?"
+  },
+  "drive": {
+    "one": "Voy al trabajo en coche.",
+    "two": "¿Sabes conducir?"
+  },
+  "fly": {
+    "one": "Volamos a Madrid.",
+    "two": "Vuelo con mi familia."
+  },
+  "ride": {
+    "one": "Monto en bicicleta.",
+    "two": "Vamos a la escuela en bicicleta."
+  },
+  "walk": {
+    "one": "Voy andando a la estación.",
+    "two": "¿Podemos ir andando al hotel?"
+  },
+  "return": {
+    "one": "Volvemos el domingo.",
+    "two": "¿Cuándo vuelves a casa?"
+  },
+  "late": {
+    "one": "El tren llega con retraso.",
+    "two": "Llegamos con retraso."
+  }
+}

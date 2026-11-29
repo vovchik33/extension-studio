@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "text": "Blouse",
+    "transcription": "/blˈaʊz/"
+  },
+  "sweatshirt": {
+    "text": "Sweatshirt",
+    "transcription": "/swˈɛtʃɜːt/"
+  },
+  "cardigan": {
+    "text": "Cardigan",
+    "transcription": "/kˈɑːdɪɡən/"
+  },
+  "raincoat": {
+    "text": "Raincoat",
+    "transcription": "/ɹˈeɪŋkəʊt/"
+  },
+  "tracksuit": {
+    "text": "Tracksuit",
+    "transcription": "/tɹˈaksuːt/"
+  },
+  "shorts": {
+    "text": "Shorts",
+    "transcription": "/ʃˈɔːts/"
+  },
+  "swimsuit": {
+    "text": "Swimsuit",
+    "transcription": "/swˈɪmsuːt/"
+  },
+  "scarf": {
+    "text": "Scarf",
+    "transcription": "/skˈɑːf/"
+  },
+  "belt": {
+    "text": "Belt",
+    "transcription": "/bˈɛlt/"
+  },
+  "ankle_boots": {
+    "text": "Ankle boots",
+    "transcription": "/ˈaŋkəl bˈuːts/"
+  },
+  "button": {
+    "text": "Button",
+    "transcription": "/bˈʌtən/"
+  },
+  "zip": {
+    "text": "Zip",
+    "transcription": "/zˈɪp/"
+  },
+  "pocket": {
+    "text": "Pocket",
+    "transcription": "/pˈɒkɪt/"
+  },
+  "sleeve": {
+    "text": "Sleeve",
+    "transcription": "/slˈiːv/"
+  },
+  "collar": {
+    "text": "Collar",
+    "transcription": "/kˈɒlə/"
+  },
+  "hood": {
+    "text": "Hood",
+    "transcription": "/hˈʊd/"
+  },
+  "lining": {
+    "text": "Lining",
+    "transcription": "/lˈaɪnɪŋ/"
+  },
+  "seam": {
+    "text": "Seam",
+    "transcription": "/sˈiːm/"
+  },
+  "care_label": {
+    "text": "Care label",
+    "transcription": "/kˈeə lˈeɪbəl/"
+  },
+  "price_tag": {
+    "text": "Price tag",
+    "transcription": "/pɹˈaɪs tˈaɡ/"
+  },
+  "fitting_room": {
+    "text": "Fitting room",
+    "transcription": "/fˈɪtɪŋ ɹˈuːm/"
+  },
+  "size_chart": {
+    "text": "Size chart",
+    "transcription": "/sˈaɪz tʃˈɑːt/"
+  },
+  "stock": {
+    "text": "Stock",
+    "transcription": "/stˈɒk/"
+  },
+  "clearance": {
+    "text": "Clearance sale",
+    "transcription": "/klˈiəɹəns sˈeɪl/"
+  },
+  "defect": {
+    "text": "Defect",
+    "transcription": "/dˈiːfɛkt/"
+  },
+  "return_item": {
+    "text": "Return",
+    "transcription": "/ɹɪtˈɜːn/"
+  },
+  "exchange": {
+    "text": "Exchange",
+    "transcription": "/ɛkstʃˈeɪndʒ/"
+  },
+  "refund": {
+    "text": "Refund",
+    "transcription": "/ɹɪfˈʌnd/"
+  },
+  "store_credit": {
+    "text": "Store credit",
+    "transcription": "/stˈɔː kɹˈɛdɪt/"
+  },
+  "return_period": {
+    "text": "Return period",
+    "transcription": "/ɹɪtˈɜːn pˈiəɹɪəd/"
+  }
+}

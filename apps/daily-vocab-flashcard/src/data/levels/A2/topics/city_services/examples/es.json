@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "one": "¿Abre el ayuntamiento los sábados?",
+    "two": "Puedes recoger el formulario en el ayuntamiento."
+  },
+  "police_station": {
+    "one": "Busco la comisaría. ¿Está lejos?",
+    "two": "¿Qué hay al lado del parque? — La comisaría."
+  },
+  "fire_station": {
+    "one": "Busco el parque de bomberos. ¿Está lejos?",
+    "two": "¿Qué hay al lado del parque? — El parque de bomberos."
+  },
+  "community_centre": {
+    "one": "Busco el centro cívico. ¿Está lejos?",
+    "two": "¿Qué hay al lado del parque? — El centro cívico."
+  },
+  "tourist_office": {
+    "one": "Busco la oficina de turismo. ¿Está lejos?",
+    "two": "¿Qué hay al lado del parque? — La oficina de turismo."
+  },
+  "recycling_centre": {
+    "one": "Busco el punto limpio. ¿Está lejos?",
+    "two": "¿Qué hay al lado del parque? — El punto limpio."
+  },
+  "laundrette": {
+    "one": "Busco la lavandería de autoservicio. ¿Está lejos?",
+    "two": "¿Qué hay al lado del parque? — La lavandería de autoservicio."
+  },
+  "parcel_locker": {
+    "one": "Busco la taquilla de paquetería. ¿Está lejos?",
+    "two": "¿Qué hay al lado del parque? — La taquilla de paquetería."
+  },
+  "service_desk": {
+    "one": "Busco el mostrador de atención. ¿Está lejos?",
+    "two": "¿Qué hay al lado del parque? — El mostrador de atención."
+  },
+  "lost_property_office": {
+    "one": "Busco la oficina de objetos perdidos. ¿Está lejos?",
+    "two": "¿Qué hay al lado del parque? — La oficina de objetos perdidos."
+  },
+  "application_form": {
+    "one": "¿Qué falta en la documentación? — El formulario de solicitud.",
+    "two": "Revisa el formulario de solicitud antes de entregar los papeles."
+  },
+  "identity_card": {
+    "one": "¿Qué falta en la documentación? — El documento de identidad.",
+    "two": "Revisa el documento de identidad antes de entregar los papeles."
+  },
+  "address": {
+    "one": "¿Qué falta en la documentación? — La dirección.",
+    "two": "Revisa la dirección antes de entregar los papeles."
+  },
+  "postcode": {
+    "one": "¿Qué falta en la documentación? — El código postal.",
+    "two": "Revisa el código postal antes de entregar los papeles."
+  },
+  "signature": {
+    "one": "¿Qué falta en la documentación? — La firma.",
+    "two": "Revisa la firma antes de entregar los papeles."
+  },
+  "copy": {
+    "one": "¿Qué falta en la documentación? — La copia.",
+    "two": "Revisa la copia antes de entregar los papeles."
+  },
+  "original": {
+    "one": "¿Qué falta en la documentación? — El original.",
+    "two": "Revisa el original antes de entregar los papeles."
+  },
+  "birth_certificate": {
+    "one": "¿Qué falta en la documentación? — El certificado de nacimiento.",
+    "two": "Revisa el certificado de nacimiento antes de entregar los papeles."
+  },
+  "proof_of_address": {
+    "one": "¿Qué falta en la documentación? — El justificante de domicilio.",
+    "two": "Revisa el justificante de domicilio antes de entregar los papeles."
+  },
+  "photo_id": {
+    "one": "¿Qué falta en la documentación? — El documento con foto.",
+    "two": "Revisa el documento con foto antes de entregar los papeles."
+  },
+  "envelope": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: el sobre.",
+    "two": "¿Puedes comprobar el sobre por mí?"
+  },
+  "stamp": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: el sello.",
+    "two": "¿Puedes comprobar el sello por mí?"
+  },
+  "postcard": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: la postal.",
+    "two": "¿Puedes comprobar la postal por mí?"
+  },
+  "parcel": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: el paquete.",
+    "two": "¿Puedes comprobar el paquete por mí?"
+  },
+  "label": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: la etiqueta.",
+    "two": "¿Puedes comprobar la etiqueta por mí?"
+  },
+  "tracking_number": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: el número de seguimiento.",
+    "two": "¿Puedes comprobar el número de seguimiento por mí?"
+  },
+  "sender": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: el remitente.",
+    "two": "¿Puedes comprobar el remitente por mí?"
+  },
+  "recipient": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: el destinatario.",
+    "two": "¿Puedes comprobar el destinatario por mí?"
+  },
+  "delivery_fee": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: el coste de envío.",
+    "two": "¿Puedes comprobar el coste de envío por mí?"
+  },
+  "delivery_notice": {
+    "one": "¿Sobre qué preguntas en Correos? — Sobre esto: el aviso de entrega.",
+    "two": "¿Puedes comprobar el aviso de entrega por mí?"
+  }
+}

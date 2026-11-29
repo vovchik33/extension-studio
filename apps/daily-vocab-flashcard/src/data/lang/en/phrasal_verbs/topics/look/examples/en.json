@@ -1,0 +1,302 @@
+{
+  "look_after_child": {
+    "one": "Can you look after the children this afternoon?",
+    "two": "How can I look after a child?",
+    "three": "I need to look after a child for a few hours.",
+    "four": "I thought I would have to look after a child while the parents are away.",
+    "five": "I was able to look after a child for a few hours.",
+    "six": "I might have to look after a child while the parents are away.",
+    "seven": "I would like to look after a child for a few hours.",
+    "eight": "Will I have to look after a child while the parents are away?"
+  },
+  "look_ahead_week": {
+    "one": "Let’s look ahead to next week and organise our work.",
+    "two": "How can I look ahead to next week?",
+    "three": "I need to look ahead to next week with my team.",
+    "four": "I thought I would have to look ahead to next week before the weekend.",
+    "five": "I was able to look ahead to next week with my team.",
+    "six": "I might have to look ahead to next week before the weekend.",
+    "seven": "I would like to look ahead to next week with my team.",
+    "eight": "Will I have to look ahead to next week before the weekend?"
+  },
+  "look_around_flat": {
+    "one": "We looked around the flat before signing the lease.",
+    "two": "How can I look around a flat?",
+    "three": "I need to look around a flat in daylight.",
+    "four": "I thought I would have to look around a flat with the owner.",
+    "five": "I was able to look around a flat in daylight.",
+    "six": "I might have to look around a flat with the owner.",
+    "seven": "I would like to look around a flat in daylight.",
+    "eight": "Will I have to look around a flat with the owner?"
+  },
+  "look_around_shop": {
+    "one": "I’m just looking around the shop, thank you.",
+    "two": "How can I look around a shop?",
+    "three": "I need to look around a shop while waiting for a friend.",
+    "four": "I thought I would have to look around a shop without buying anything.",
+    "five": "I was able to look around a shop while waiting for a friend.",
+    "six": "I might have to look around a shop without buying anything.",
+    "seven": "I would like to look around a shop while waiting for a friend.",
+    "eight": "Will I have to look around a shop without buying anything?"
+  },
+  "look_at_problem": {
+    "one": "We need to look at this problem from another angle.",
+    "two": "How can I look at a problem?",
+    "three": "I need to look at a problem with an expert.",
+    "four": "I thought I would have to look at a problem more carefully.",
+    "five": "I was able to look at a problem with an expert.",
+    "six": "I might have to look at a problem more carefully.",
+    "seven": "I would like to look at a problem with an expert.",
+    "eight": "Will I have to look at a problem more carefully?"
+  },
+  "look_at_bill": {
+    "one": "If the engine is damaged, we’re looking at a large bill.",
+    "two": "Could I be looking at a large bill?",
+    "three": "I might be looking at a large bill without insurance.",
+    "four": "I thought I could be looking at a large bill after the repairs.",
+    "five": "I did not think I would be looking at a large bill without insurance.",
+    "six": "I could be looking at a large bill after the repairs.",
+    "seven": "I would probably be looking at a large bill without insurance.",
+    "eight": "Could I be looking at a large bill after the repairs?"
+  },
+  "look_back_holiday": {
+    "one": "We look back on that holiday with great pleasure.",
+    "two": "How can I look back on a holiday?",
+    "three": "I need to look back on a holiday many years later.",
+    "four": "I thought I would have to look back on a holiday with a smile.",
+    "five": "I was able to look back on a holiday many years later.",
+    "six": "I might have to look back on a holiday with a smile.",
+    "seven": "I would like to look back on a holiday many years later.",
+    "eight": "Will I have to look back on a holiday with a smile?"
+  },
+  "look_down_ground": {
+    "one": "He looked down at the ground and said nothing.",
+    "two": "How can I look down at the ground?",
+    "three": "I need to look down at the ground to check my footing.",
+    "four": "I thought I would have to look down at the ground from the balcony.",
+    "five": "I was able to look down at the ground to check my footing.",
+    "six": "I might have to look down at the ground from the balcony.",
+    "seven": "I would like to look down at the ground to check my footing.",
+    "eight": "Will I have to look down at the ground from the balcony?"
+  },
+  "look_down_on_person": {
+    "one": "She never looks down on people who earn less.",
+    "two": "Could I look down on someone?",
+    "three": "I might look down on someone because of their background.",
+    "four": "I thought I could look down on someone without realising it.",
+    "five": "I did not think I would look down on someone because of their background.",
+    "six": "I could look down on someone without realising it.",
+    "seven": "I would probably look down on someone because of their background.",
+    "eight": "Could I look down on someone without realising it?"
+  },
+  "look_for_keys": {
+    "one": "I’ve been looking for my keys all morning.",
+    "two": "How can I look for my keys?",
+    "three": "I need to look for my keys before leaving.",
+    "four": "I thought I would have to look for my keys in my coat pockets.",
+    "five": "I was able to look for my keys before leaving.",
+    "six": "I might have to look for my keys in my coat pockets.",
+    "seven": "I would like to look for my keys before leaving.",
+    "eight": "Will I have to look for my keys in my coat pockets?"
+  },
+  "look_forward_friends": {
+    "one": "I’m looking forward to seeing my friends on Saturday.",
+    "two": "Could I look forward to seeing friends?",
+    "three": "I might look forward to seeing friends during the holidays.",
+    "four": "I thought I could look forward to seeing friends after a long trip.",
+    "five": "I did not think I would look forward to seeing friends during the holidays.",
+    "six": "I could look forward to seeing friends after a long trip.",
+    "seven": "I would probably look forward to seeing friends during the holidays.",
+    "eight": "Could I look forward to seeing friends after a long trip?"
+  },
+  "look_in_on_neighbour": {
+    "one": "Could you look in on our elderly neighbour?",
+    "two": "How can I look in on a neighbour?",
+    "three": "I need to look in on a neighbour to make sure everything is fine.",
+    "four": "I thought I would have to look in on a neighbour on my way home.",
+    "five": "I was able to look in on a neighbour to make sure everything is fine.",
+    "six": "I might have to look in on a neighbour on my way home.",
+    "seven": "I would like to look in on a neighbour to make sure everything is fine.",
+    "eight": "Will I have to look in on a neighbour on my way home?"
+  },
+  "look_into_problem": {
+    "one": "The manager promised to look into the problem.",
+    "two": "How can I look into a problem?",
+    "three": "I need to look into a problem with the technical team.",
+    "four": "I thought I would have to look into a problem before replying.",
+    "five": "I was able to look into a problem with the technical team.",
+    "six": "I might have to look into a problem before replying.",
+    "seven": "I would like to look into a problem with the technical team.",
+    "eight": "Will I have to look into a problem before replying?"
+  },
+  "look_on_watching": {
+    "one": "Several people looked on without helping.",
+    "two": "Could I look on without helping?",
+    "three": "I might look on without helping during an argument.",
+    "four": "I thought I could look on without helping from a distance.",
+    "five": "I did not think I would look on without helping during an argument.",
+    "six": "I could look on without helping from a distance.",
+    "seven": "I would probably look on without helping during an argument.",
+    "eight": "Could I look on without helping from a distance?"
+  },
+  "look_on_as_friend": {
+    "one": "I’ve always looked on her as a friend.",
+    "two": "How can I look on someone as a friend?",
+    "three": "I need to look on someone as a friend despite our differences.",
+    "four": "I thought I would have to look on someone as a friend after working together.",
+    "five": "I was able to look on someone as a friend despite our differences.",
+    "six": "I might have to look on someone as a friend after working together.",
+    "seven": "I would like to look on someone as a friend despite our differences.",
+    "eight": "Will I have to look on someone as a friend after working together?"
+  },
+  "look_onto_garden": {
+    "one": "The flat looks onto a lovely garden.",
+    "two": "Could the flat look onto a garden at the back of the house?",
+    "three": "The flat could look onto a garden instead of the main road.",
+    "four": "I thought the flat could look onto a garden at the back of the house.",
+    "five": "I did not think the flat could look onto a garden instead of the main road.",
+    "six": "The flat might look onto a garden at the back of the house.",
+    "seven": "I think the flat might look onto a garden instead of the main road.",
+    "eight": "Can the flat look onto a garden at the back of the house?"
+  },
+  "look_out_window": {
+    "one": "She looked out of the window to check the weather.",
+    "two": "How can I look out of the window?",
+    "three": "I need to look out of the window when I hear a noise.",
+    "four": "I thought I would have to look out of the window before getting dressed.",
+    "five": "I was able to look out of the window when I hear a noise.",
+    "six": "I might have to look out of the window before getting dressed.",
+    "seven": "I would like to look out of the window when I hear a noise.",
+    "eight": "Will I have to look out of the window before getting dressed?"
+  },
+  "look_out_for_traffic": {
+    "one": "Look out for traffic when you cross this road.",
+    "two": "How can I look out for traffic?",
+    "three": "I need to look out for traffic while cycling.",
+    "four": "I thought I would have to look out for traffic at the busy junction.",
+    "five": "I was able to look out for traffic while cycling.",
+    "six": "I might have to look out for traffic at the busy junction.",
+    "seven": "I would like to look out for traffic while cycling.",
+    "eight": "Will I have to look out for traffic at the busy junction?"
+  },
+  "look_out_for_friend": {
+    "one": "We always look out for each other.",
+    "two": "How can I look out for a friend?",
+    "three": "I need to look out for a friend during a difficult time.",
+    "four": "I thought I would have to look out for a friend in a new city.",
+    "five": "I was able to look out for a friend during a difficult time.",
+    "six": "I might have to look out for a friend in a new city.",
+    "seven": "I would like to look out for a friend during a difficult time.",
+    "eight": "Will I have to look out for a friend in a new city?"
+  },
+  "look_over_report": {
+    "one": "Could you look over my report before I send it?",
+    "two": "How can I look over a report?",
+    "three": "I need to look over a report before the meeting.",
+    "four": "I thought I would have to look over a report for obvious mistakes.",
+    "five": "I was able to look over a report before the meeting.",
+    "six": "I might have to look over a report for obvious mistakes.",
+    "seven": "I would like to look over a report before the meeting.",
+    "eight": "Will I have to look over a report for obvious mistakes?"
+  },
+  "look_over_wall": {
+    "one": "He stood on a box to look over the wall.",
+    "two": "How can I look over a wall?",
+    "three": "I need to look over a wall without a ladder.",
+    "four": "I thought I would have to look over a wall from the path.",
+    "five": "I was able to look over a wall without a ladder.",
+    "six": "I might have to look over a wall from the path.",
+    "seven": "I would like to look over a wall without a ladder.",
+    "eight": "Will I have to look over a wall from the path?"
+  },
+  "look_through_applications": {
+    "one": "We looked through all the applications yesterday.",
+    "two": "How can I look through the applications?",
+    "three": "I need to look through the applications with the hiring team.",
+    "four": "I thought I would have to look through the applications before choosing a candidate.",
+    "five": "I was able to look through the applications with the hiring team.",
+    "six": "I might have to look through the applications before choosing a candidate.",
+    "seven": "I would like to look through the applications with the hiring team.",
+    "eight": "Will I have to look through the applications before choosing a candidate?"
+  },
+  "look_through_person": {
+    "one": "She looked straight through me without saying hello.",
+    "two": "Could I look straight through someone?",
+    "three": "I might look straight through someone without recognising them.",
+    "four": "I thought I could look straight through someone at a crowded party.",
+    "five": "I did not think I would look straight through someone without recognising them.",
+    "six": "I could look straight through someone at a crowded party.",
+    "seven": "I would probably look straight through someone without recognising them.",
+    "eight": "Could I look straight through someone at a crowded party?"
+  },
+  "look_to_mentor": {
+    "one": "I look to my mentor for advice about my career.",
+    "two": "How can I look to a mentor for advice?",
+    "three": "I need to look to a mentor for advice during a career change.",
+    "four": "I thought I would have to look to a mentor for advice before making a decision.",
+    "five": "I was able to look to a mentor for advice during a career change.",
+    "six": "I might have to look to a mentor for advice before making a decision.",
+    "seven": "I would like to look to a mentor for advice during a career change.",
+    "eight": "Will I have to look to a mentor for advice before making a decision?"
+  },
+  "look_to_expand": {
+    "one": "They’re looking to expand the business next year.",
+    "two": "Could I look to expand a business?",
+    "three": "I might look to expand a business with a new partner.",
+    "four": "I thought I could look to expand a business into another country.",
+    "five": "I did not think I would look to expand a business with a new partner.",
+    "six": "I could look to expand a business into another country.",
+    "seven": "I would probably look to expand a business with a new partner.",
+    "eight": "Could I look to expand a business into another country?"
+  },
+  "look_up_word": {
+    "one": "Look up any words you don’t understand.",
+    "two": "How can I look up a word?",
+    "three": "I need to look up a word while reading a book.",
+    "four": "I thought I would have to look up a word on my phone.",
+    "five": "I was able to look up a word while reading a book.",
+    "six": "I might have to look up a word on my phone.",
+    "seven": "I would like to look up a word while reading a book.",
+    "eight": "Will I have to look up a word on my phone?"
+  },
+  "look_up_to_brother": {
+    "one": "He has always looked up to his older brother.",
+    "two": "Could I look up to an older brother?",
+    "three": "I might look up to an older brother for his kindness.",
+    "four": "I thought I could look up to an older brother as a role model.",
+    "five": "I did not think I would look up to an older brother for his kindness.",
+    "six": "I could look up to an older brother as a role model.",
+    "seven": "I would probably look up to an older brother for his kindness.",
+    "eight": "Could I look up to an older brother as a role model?"
+  },
+  "look_up_friend": {
+    "one": "Look me up if you’re ever in town.",
+    "two": "How can I look up an old friend?",
+    "three": "I need to look up an old friend after many years.",
+    "four": "I thought I would have to look up an old friend during a work trip.",
+    "five": "I was able to look up an old friend after many years.",
+    "six": "I might have to look up an old friend during a work trip.",
+    "seven": "I would like to look up an old friend after many years.",
+    "eight": "Will I have to look up an old friend during a work trip?"
+  },
+  "look_up_stars": {
+    "one": "We looked up at the stars from the campsite.",
+    "two": "How can I look up at the stars?",
+    "three": "I need to look up at the stars away from the city lights.",
+    "four": "I thought I would have to look up at the stars on a clear night.",
+    "five": "I was able to look up at the stars away from the city lights.",
+    "six": "I might have to look up at the stars on a clear night.",
+    "seven": "I would like to look up at the stars away from the city lights.",
+    "eight": "Will I have to look up at the stars on a clear night?"
+  },
+  "look_up_improve": {
+    "one": "Business is finally looking up after a slow winter.",
+    "two": "Could business look up during the summer season?",
+    "three": "Business could look up after the new opening.",
+    "four": "I thought business could look up during the summer season.",
+    "five": "I did not think business could look up after the new opening.",
+    "six": "Business might look up during the summer season.",
+    "seven": "I think business might look up after the new opening.",
+    "eight": "Can business look up during the summer season?"
+  }
+}

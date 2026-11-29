@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "text": "Charger",
+    "transcription": "/tʃˈɑːdʒə/"
+  },
+  "battery": {
+    "text": "Battery",
+    "transcription": "/bˈatəɹi/"
+  },
+  "screen": {
+    "text": "Screen",
+    "transcription": "/skɹˈiːn/"
+  },
+  "headphones": {
+    "text": "Headphones",
+    "transcription": "/hˈɛdfəʊnz/"
+  },
+  "microphone": {
+    "text": "Microphone",
+    "transcription": "/mˈaɪkɹəfˌəʊn/"
+  },
+  "keyboard": {
+    "text": "Keyboard",
+    "transcription": "/kˈiːbɔːd/"
+  },
+  "webcam": {
+    "text": "Webcam",
+    "transcription": "/wˈɛbkam/"
+  },
+  "printer": {
+    "text": "Printer",
+    "transcription": "/pɹˈɪntə/"
+  },
+  "usb_cable": {
+    "text": "USB cable",
+    "transcription": "/jˌuːˌɛsbˈiː kˈeɪbəl/"
+  },
+  "memory_card": {
+    "text": "Memory card",
+    "transcription": "/mˈɛməɹi kˈɑːd/"
+  },
+  "message": {
+    "text": "Message",
+    "transcription": "/mˈɛsɪdʒ/"
+  },
+  "email": {
+    "text": "Email",
+    "transcription": "/ˈiːmeɪl/"
+  },
+  "attachment": {
+    "text": "Attachment",
+    "transcription": "/ɐtˈatʃmənt/"
+  },
+  "link": {
+    "text": "Link",
+    "transcription": "/lˈɪŋk/"
+  },
+  "voice_message": {
+    "text": "Voice message",
+    "transcription": "/vˈɔɪs mˈɛsɪdʒ/"
+  },
+  "video_call": {
+    "text": "Video call",
+    "transcription": "/vˈɪdɪəʊ kˈɔːl/"
+  },
+  "group_chat": {
+    "text": "Group chat",
+    "transcription": "/ɡɹˈuːp tʃˈat/"
+  },
+  "screenshot": {
+    "text": "Screenshot",
+    "transcription": "/skɹˈiːnʃɒt/"
+  },
+  "username": {
+    "text": "Username",
+    "transcription": "/jˈuːzənˌeɪm/"
+  },
+  "notification": {
+    "text": "Notification",
+    "transcription": "/nˌəʊtɪfɪkˈeɪʃən/"
+  },
+  "log_in": {
+    "text": "Log in",
+    "transcription": "/lˈɒɡ ˈɪn/"
+  },
+  "log_out": {
+    "text": "Log out",
+    "transcription": "/lˈɒɡ ˈaʊt/"
+  },
+  "download": {
+    "text": "Download a file",
+    "transcription": "/dˈaʊnləʊd ɐ fˈaɪl/"
+  },
+  "upload": {
+    "text": "Upload a file",
+    "transcription": "/ˈʌpləʊd ɐ fˈaɪl/"
+  },
+  "delete": {
+    "text": "Delete a file",
+    "transcription": "/dɪlˈiːt ɐ fˈaɪl/"
+  },
+  "save": {
+    "text": "Save a document",
+    "transcription": "/sˈeɪv ɐ dˈɒkjuːmənt/"
+  },
+  "forward": {
+    "text": "Forward a message",
+    "transcription": "/fˈɔːwəd ɐ mˈɛsɪdʒ/"
+  },
+  "share_link": {
+    "text": "Share a link",
+    "transcription": "/ʃˈeəɹ ɐ lˈɪŋk/"
+  },
+  "mute": {
+    "text": "Mute the microphone",
+    "transcription": "/mjˈuːt ðə mˈaɪkɹəfˌəʊn/"
+  },
+  "reset_password": {
+    "text": "Reset a password",
+    "transcription": "/ɹɪsˈɛt ɐ pˈaswɜːd/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "text": "Счетоводител",
+    "transcription": "/stʃˌetovodˈitel/"
+  },
+  "electrician": {
+    "text": "Електротехник",
+    "transcription": "/ˌelektrotˈexnik/"
+  },
+  "plumber": {
+    "text": "Водопроводчик",
+    "transcription": "/vˌodoprovˈottʃik/"
+  },
+  "hairdresser": {
+    "text": "Фризьор",
+    "transcription": "/friʑˈor/"
+  },
+  "mechanic": {
+    "text": "Автомонтьор",
+    "transcription": "/ˌɐftomontʲˈor/"
+  },
+  "cook_job": {
+    "text": "Готвач",
+    "transcription": "/ɡotvˈatʃ/"
+  },
+  "cashier": {
+    "text": "Касиер",
+    "transcription": "/kˌɐsiˈer/"
+  },
+  "delivery_driver": {
+    "text": "Куриер",
+    "transcription": "/kˌuriˈer/"
+  },
+  "office_assistant": {
+    "text": "Офис сътрудник",
+    "transcription": "/ˈofis sətrˈudnik/"
+  },
+  "sales_assistant": {
+    "text": "Продавач-консултант",
+    "transcription": "/prˌodavˈatʃkˌonsuɫtˈant/"
+  },
+  "job_ad": {
+    "text": "Обява за работа",
+    "transcription": "/obʲˈavɐ zˌɐrabˈotɐ/"
+  },
+  "cv": {
+    "text": "Автобиография",
+    "transcription": "/ˌɐftobˌioɡrafˈijɐ/"
+  },
+  "cover_letter": {
+    "text": "Мотивационно писмо",
+    "transcription": "/mˌotivˌɐtsiˈonno pˈismo/"
+  },
+  "interview": {
+    "text": "Интервю за работа",
+    "transcription": "/intˈervʲu zˌɐrabˈotɐ/"
+  },
+  "work_experience": {
+    "text": "Трудов опит",
+    "transcription": "/trˈudof ˈopit/"
+  },
+  "training": {
+    "text": "Обучение за работа",
+    "transcription": "/ˌobutʃˈeniˌe zˌɐrabˈotɐ/"
+  },
+  "employment_contract": {
+    "text": "Трудов договор",
+    "transcription": "/trˈudof dˈoɡovˌor/"
+  },
+  "salary": {
+    "text": "Заплата",
+    "transcription": "/zapɫˈatɐ/"
+  },
+  "start_date": {
+    "text": "Начална дата",
+    "transcription": "/natʃˈaɫnɐ dˈatɐ/"
+  },
+  "working_hours": {
+    "text": "Работно време",
+    "transcription": "/rabˈotno vrˈeme/"
+  },
+  "team": {
+    "text": "Екип",
+    "transcription": "/ekˈip/"
+  },
+  "colleague": {
+    "text": "Колега",
+    "transcription": "/kolˈeɡɐ/"
+  },
+  "manager": {
+    "text": "Ръководител",
+    "transcription": "/rˌəkovodˈitel/"
+  },
+  "client": {
+    "text": "Клиент",
+    "transcription": "/kliˈent/"
+  },
+  "meeting": {
+    "text": "Работна среща",
+    "transcription": "/rabˈotnɐ srˈeʃtɐ/"
+  },
+  "task": {
+    "text": "Задача",
+    "transcription": "/zadˈatʃɐ/"
+  },
+  "deadline": {
+    "text": "Краен срок",
+    "transcription": "/krˈaen srˈok/"
+  },
+  "report": {
+    "text": "Доклад",
+    "transcription": "/dokɫˈat/"
+  },
+  "schedule": {
+    "text": "График",
+    "transcription": "/ɡrˈafik/"
+  },
+  "shift": {
+    "text": "Работна смяна",
+    "transcription": "/rabˈotnɐ smʲˈanɐ/"
+  }
+}

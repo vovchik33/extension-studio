@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "one": "O co mogę zapytać kelnera? — Na przykład o to, czy jest karta dań.",
+    "two": "Czy mają Państwo coś takiego jak karta dań?"
+  },
+  "daily_special": {
+    "one": "O co mogę zapytać kelnera? — Na przykład o to, czy jest danie dnia.",
+    "two": "Czy mają Państwo coś takiego jak danie dnia?"
+  },
+  "starter": {
+    "one": "Co podać na przystawkę?",
+    "two": "Zamówiliśmy dwie przystawki do podziału."
+  },
+  "main_course": {
+    "one": "O co mogę zapytać kelnera? — Na przykład o to, czy jest danie główne.",
+    "two": "Czy mają Państwo coś takiego jak danie główne?"
+  },
+  "side_dish": {
+    "one": "O co mogę zapytać kelnera? — Na przykład o to, czy jest dodatek do dania.",
+    "two": "Czy mają Państwo coś takiego jak dodatek do dania?"
+  },
+  "dessert": {
+    "one": "O co mogę zapytać kelnera? — Na przykład o to, czy jest deser.",
+    "two": "Czy mają Państwo coś takiego jak deser?"
+  },
+  "kids_menu": {
+    "one": "O co mogę zapytać kelnera? — Na przykład o to, czy jest menu dla dzieci.",
+    "two": "Czy mają Państwo coś takiego jak menu dla dzieci?"
+  },
+  "drinks_menu": {
+    "one": "O co mogę zapytać kelnera? — Na przykład o to, czy jest karta napojów.",
+    "two": "Czy mają Państwo coś takiego jak karta napojów?"
+  },
+  "vegetarian_option": {
+    "one": "O co mogę zapytać kelnera? — Na przykład o to, czy jest opcja wegetariańska.",
+    "two": "Czy mają Państwo coś takiego jak opcja wegetariańska?"
+  },
+  "set_menu": {
+    "one": "O co mogę zapytać kelnera? — Na przykład o to, czy jest zestaw dań.",
+    "two": "Czy mają Państwo coś takiego jak zestaw dań?"
+  },
+  "omelette": {
+    "one": "Chyba zamówię to danie: omlet.",
+    "two": "A dla dzieci może omlet?"
+  },
+  "roast_chicken": {
+    "one": "Chyba zamówię to danie: pieczony kurczak.",
+    "two": "A dla dzieci może pieczony kurczak?"
+  },
+  "grilled_fish": {
+    "one": "Chyba zamówię to danie: ryba z grilla.",
+    "two": "A dla dzieci może ryba z grilla?"
+  },
+  "vegetable_stew": {
+    "one": "Chyba zamówię to danie: gulasz warzywny.",
+    "two": "A dla dzieci może gulasz warzywny?"
+  },
+  "fried_rice": {
+    "one": "Chyba zamówię to danie: smażony ryż.",
+    "two": "A dla dzieci może smażony ryż?"
+  },
+  "mashed_potatoes": {
+    "one": "Chyba zamówię to danie: purée ziemniaczane.",
+    "two": "A dla dzieci może purée ziemniaczane?"
+  },
+  "fruit_salad": {
+    "one": "Chyba zamówię to danie: sałatka owocowa.",
+    "two": "A dla dzieci może sałatka owocowa?"
+  },
+  "apple_pie": {
+    "one": "Chyba zamówię to danie: szarlotka.",
+    "two": "A dla dzieci może szarlotka?"
+  },
+  "ice_cream": {
+    "one": "Chyba zamówię to danie: lody.",
+    "two": "A dla dzieci może lody?"
+  },
+  "cheesecake": {
+    "one": "Chyba zamówię to danie: sernik.",
+    "two": "A dla dzieci może sernik?"
+  },
+  "spicy": {
+    "one": "Czy potrawa jest ostra?",
+    "two": "Lubię, kiedy potrawa jest ostra."
+  },
+  "salty": {
+    "one": "Czy potrawa jest słona?",
+    "two": "Lubię, kiedy potrawa jest słona."
+  },
+  "sweet": {
+    "one": "Czy potrawa jest słodka?",
+    "two": "Lubię, kiedy potrawa jest słodka."
+  },
+  "sour": {
+    "one": "Czy potrawa jest kwaśna?",
+    "two": "Lubię, kiedy potrawa jest kwaśna."
+  },
+  "bitter": {
+    "one": "Czy potrawa jest gorzka?",
+    "two": "Lubię, kiedy potrawa jest gorzka."
+  },
+  "crispy": {
+    "one": "Czy potrawa jest chrupiąca?",
+    "two": "Lubię, kiedy potrawa jest chrupiąca."
+  },
+  "greasy": {
+    "one": "Czy potrawa jest tłusta?",
+    "two": "Lubię, kiedy potrawa jest tłusta."
+  },
+  "vegetarian": {
+    "one": "Czy potrawa jest wegetariańska?",
+    "two": "Lubię, kiedy potrawa jest wegetariańska."
+  },
+  "gluten_free": {
+    "one": "Czy potrawa jest bezglutenowa?",
+    "two": "Lubię, kiedy potrawa jest bezglutenowa."
+  },
+  "homemade": {
+    "one": "Czy potrawa jest domowa?",
+    "two": "Lubię, kiedy potrawa jest domowa."
+  }
+}

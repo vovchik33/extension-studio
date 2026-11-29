@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "text": "Matematyka",
+    "transcription": "/mˌatɛmˈatɨkˌa/"
+  },
+  "history": {
+    "text": "Historia",
+    "transcription": "/çistˈɔrja/"
+  },
+  "geography": {
+    "text": "Geografia",
+    "transcription": "/ɡˌɛɔɡrˈafja/"
+  },
+  "biology": {
+    "text": "Biologia",
+    "transcription": "/bjɔlˈɔɡja/"
+  },
+  "chemistry": {
+    "text": "Chemia",
+    "transcription": "/xˈɛmja/"
+  },
+  "physics": {
+    "text": "Fizyka",
+    "transcription": "/fˈizɨkˌa/"
+  },
+  "literature": {
+    "text": "Literatura",
+    "transcription": "/lˌitɛratˈura/"
+  },
+  "computing": {
+    "text": "Informatyka",
+    "transcription": "/ˌinfɔrmˈatɨkˌa/"
+  },
+  "art_class": {
+    "text": "Plastyka",
+    "transcription": "/plˈastɨkˌa/"
+  },
+  "physical_education": {
+    "text": "Wychowanie fizyczne",
+    "transcription": "/vˌɨxɔvˈaɲʲɛ fizˈɨtʃnɛ/"
+  },
+  "notebook": {
+    "text": "Zeszyt",
+    "transcription": "/zˈɛʃɨt/"
+  },
+  "textbook": {
+    "text": "Podręcznik",
+    "transcription": "/pɔdrˈɛntʃɲik/"
+  },
+  "dictionary": {
+    "text": "Słownik",
+    "transcription": "/swˈɔvɲik/"
+  },
+  "folder": {
+    "text": "Teczka",
+    "transcription": "/tˈɛtʃka/"
+  },
+  "ruler": {
+    "text": "Linijka",
+    "transcription": "/liɲˈijka/"
+  },
+  "eraser": {
+    "text": "Gumka do mazania",
+    "transcription": "/ɡˈumka dɔ mazˈaɲʲa/"
+  },
+  "highlighter": {
+    "text": "Zakreślacz",
+    "transcription": "/zakrˈɛɕlatʃ/"
+  },
+  "calculator": {
+    "text": "Kalkulator",
+    "transcription": "/kˌalkulˈatɔr/"
+  },
+  "glue_stick": {
+    "text": "Klej w sztyfcie",
+    "transcription": "/klˈɛj f ʃtˈɨftɕɛ/"
+  },
+  "pencil_case": {
+    "text": "Piórnik",
+    "transcription": "/pʲˈurɲik/"
+  },
+  "homework": {
+    "text": "Praca domowa",
+    "transcription": "/prˈatsa dɔmˈɔva/"
+  },
+  "exercise_task": {
+    "text": "Ćwiczenie",
+    "transcription": "/tɕfitʃˈɛɲʲɛ/"
+  },
+  "project": {
+    "text": "Projekt",
+    "transcription": "/prˈɔjɛkt/"
+  },
+  "group_work": {
+    "text": "Praca w grupie",
+    "transcription": "/prˈatsa w ɡrˈupʲɛ/"
+  },
+  "presentation": {
+    "text": "Prezentacja",
+    "transcription": "/prˌɛzɛntˈatsja/"
+  },
+  "oral_exam": {
+    "text": "Egzamin ustny",
+    "transcription": "/ɛɡzˈamin ˈustnɨ/"
+  },
+  "written_exam": {
+    "text": "Egzamin pisemny",
+    "transcription": "/ɛɡzˈamin pisˈɛmnɨ/"
+  },
+  "revision": {
+    "text": "Powtórka",
+    "transcription": "/pɔftˈurka/"
+  },
+  "grade": {
+    "text": "Ocena",
+    "transcription": "/ɔtsˈɛna/"
+  },
+  "certificate": {
+    "text": "Zaświadczenie",
+    "transcription": "/zˌaɕfʲattʃˈɛɲʲɛ/"
+  }
+}

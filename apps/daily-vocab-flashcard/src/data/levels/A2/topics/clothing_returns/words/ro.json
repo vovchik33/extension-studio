@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "text": "Bluză",
+    "transcription": "/blˈuzə/"
+  },
+  "sweatshirt": {
+    "text": "Hanorac",
+    "transcription": "/hˌanoɾˈak/"
+  },
+  "cardigan": {
+    "text": "Cardigan",
+    "transcription": "/kˌardiɡˈan/"
+  },
+  "raincoat": {
+    "text": "Pelerină de ploaie",
+    "transcription": "/pˌeleɾˈinə de plˈɔaje/"
+  },
+  "tracksuit": {
+    "text": "Trening",
+    "transcription": "/trˈeniŋɡ/"
+  },
+  "shorts": {
+    "text": "Pantaloni scurți",
+    "transcription": "/pˌantalˈonʲʲ skˈurtsʲʲ/"
+  },
+  "swimsuit": {
+    "text": "Costum de baie",
+    "transcription": "/kostˈum de bˈaɪe/"
+  },
+  "scarf": {
+    "text": "Fular",
+    "transcription": "/fulˈar/"
+  },
+  "belt": {
+    "text": "Curea",
+    "transcription": "/kˈuɾea/"
+  },
+  "ankle_boots": {
+    "text": "Ghete",
+    "transcription": "/ɡˈete/"
+  },
+  "button": {
+    "text": "Nasture",
+    "transcription": "/nastˈuɾe/"
+  },
+  "zip": {
+    "text": "Fermoar",
+    "transcription": "/fermˈɔar/"
+  },
+  "pocket": {
+    "text": "Buzunar",
+    "transcription": "/bˌuzunˈar/"
+  },
+  "sleeve": {
+    "text": "Mânecă",
+    "transcription": "/mˈɨnekˌə/"
+  },
+  "collar": {
+    "text": "Guler",
+    "transcription": "/ɡˈuler/"
+  },
+  "hood": {
+    "text": "Glugă",
+    "transcription": "/ɡlˈuɡə/"
+  },
+  "lining": {
+    "text": "Căptușeală",
+    "transcription": "/kˌəptuʃˈealə/"
+  },
+  "seam": {
+    "text": "Cusătură",
+    "transcription": "/kˌusətˈuɾə/"
+  },
+  "care_label": {
+    "text": "Etichetă de întreținere",
+    "transcription": "/ˌetikˈetə de ˌɨntretsinˈeɾe/"
+  },
+  "price_tag": {
+    "text": "Etichetă de preț",
+    "transcription": "/ˌetikˈetə de prˈets/"
+  },
+  "fitting_room": {
+    "text": "Cabină de probă",
+    "transcription": "/kabˈinə de prˈobə/"
+  },
+  "size_chart": {
+    "text": "Tabel de mărimi",
+    "transcription": "/tabˈel de məɾˈimʲʲ/"
+  },
+  "stock": {
+    "text": "Stoc",
+    "transcription": "/stˈok/"
+  },
+  "clearance": {
+    "text": "Lichidare de stoc",
+    "transcription": "/lˌikidˈaɾe de stˈok/"
+  },
+  "defect": {
+    "text": "Defect",
+    "transcription": "/defˈekt/"
+  },
+  "return_item": {
+    "text": "Retur",
+    "transcription": "/retˈur/"
+  },
+  "exchange": {
+    "text": "Schimb de produs",
+    "transcription": "/skˈimb de pɾodˈus/"
+  },
+  "refund": {
+    "text": "Rambursare",
+    "transcription": "/rˌambursˈaɾe/"
+  },
+  "store_credit": {
+    "text": "Credit în magazin",
+    "transcription": "/krˈedit ɨn mˌaɡazˈin/"
+  },
+  "return_period": {
+    "text": "Perioadă de retur",
+    "transcription": "/pˌeɾjɔˈadə de retˈur/"
+  }
+}

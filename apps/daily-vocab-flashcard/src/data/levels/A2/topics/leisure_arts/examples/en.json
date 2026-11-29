@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "one": "What do you have in mind for the weekend? — A board game.",
+    "two": "What do you do in your free time? — I like board game."
+  },
+  "jigsaw": {
+    "one": "What do you have in mind for the weekend? — A jigsaw puzzle.",
+    "two": "What do you do in your free time? — I like jigsaw puzzle."
+  },
+  "crossword": {
+    "one": "What do you have in mind for the weekend? — A crossword.",
+    "two": "What do you do in your free time? — I like crossword."
+  },
+  "photography": {
+    "one": "What do you have in mind for the weekend? — Photography.",
+    "two": "What do you do in your free time? — I like photography."
+  },
+  "drawing": {
+    "one": "What do you have in mind for the weekend? — Drawing.",
+    "two": "What do you do in your free time? — I like drawing."
+  },
+  "painting_hobby": {
+    "one": "What do you have in mind for the weekend? — Painting.",
+    "two": "What do you do in your free time? — I like painting."
+  },
+  "knitting": {
+    "one": "What do you have in mind for the weekend? — Knitting.",
+    "two": "What do you do in your free time? — I like knitting."
+  },
+  "gardening": {
+    "one": "What do you have in mind for the weekend? — Gardening.",
+    "two": "What do you do in your free time? — I like gardening."
+  },
+  "dance_class": {
+    "one": "What do you have in mind for the weekend? — A dance class.",
+    "two": "What do you do in your free time? — I like dance class."
+  },
+  "choir": {
+    "one": "What do you have in mind for the weekend? — A choir.",
+    "two": "What do you do in your free time? — I like choir."
+  },
+  "concert": {
+    "one": "The concert starts at eight.",
+    "two": "How much are tickets for the concert?"
+  },
+  "exhibition": {
+    "one": "What’s on in town this weekend? — An exhibition.",
+    "two": "We could go to the exhibition together."
+  },
+  "festival": {
+    "one": "What’s on in town this weekend? — A festival.",
+    "two": "We could go to the festival together."
+  },
+  "play": {
+    "one": "What’s on in town this weekend? — A play.",
+    "two": "We could go to the play together."
+  },
+  "film_screening": {
+    "one": "What’s on in town this weekend? — A film screening.",
+    "two": "We could go to the film screening together."
+  },
+  "standup_show": {
+    "one": "What’s on in town this weekend? — A stand-up comedy show.",
+    "two": "We could go to the stand-up comedy show together."
+  },
+  "book_fair": {
+    "one": "What’s on in town this weekend? — A book fair.",
+    "two": "We could go to the book fair together."
+  },
+  "workshop": {
+    "one": "What’s on in town this weekend? — A workshop.",
+    "two": "We could go to the workshop together."
+  },
+  "reading_event": {
+    "one": "What’s on in town this weekend? — A public reading.",
+    "two": "We could go to the public reading together."
+  },
+  "street_performance": {
+    "one": "What’s on in town this weekend? — A street performance.",
+    "two": "We could go to the street performance together."
+  },
+  "scene": {
+    "one": "What were you talking about after the show? — The scene.",
+    "two": "Alex told me about the scene before the show."
+  },
+  "character": {
+    "one": "What were you talking about after the show? — The character.",
+    "two": "Alex told me about the character before the show."
+  },
+  "ending": {
+    "one": "What were you talking about after the show? — The ending.",
+    "two": "Alex told me about the ending before the show."
+  },
+  "review": {
+    "one": "What were you talking about after the show? — The review.",
+    "two": "Alex told me about the review before the show."
+  },
+  "subtitles": {
+    "one": "What were you talking about after the show? — The subtitles.",
+    "two": "Alex told me about the subtitles before the show."
+  },
+  "soundtrack": {
+    "one": "What were you talking about after the show? — The soundtrack.",
+    "two": "Alex told me about the soundtrack before the show."
+  },
+  "audience": {
+    "one": "What were you talking about after the show? — The audience.",
+    "two": "Alex told me about the audience before the show."
+  },
+  "stage": {
+    "one": "What were you talking about after the show? — The stage.",
+    "two": "Alex told me about the stage before the show."
+  },
+  "interval": {
+    "one": "What were you talking about after the show? — The interval.",
+    "two": "Alex told me about the interval before the show."
+  },
+  "opening_night": {
+    "one": "What were you talking about after the show? — The opening night.",
+    "two": "Alex told me about the opening night before the show."
+  }
+}

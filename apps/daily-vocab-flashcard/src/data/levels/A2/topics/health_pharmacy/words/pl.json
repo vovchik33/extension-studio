@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "text": "Ból głowy",
+    "transcription": "/bˈul ɡwˈɔvɨ/"
+  },
+  "sore_throat": {
+    "text": "Ból gardła",
+    "transcription": "/bˈul ɡˈardwa/"
+  },
+  "runny_nose": {
+    "text": "Katar",
+    "transcription": "/kˈatar/"
+  },
+  "cough": {
+    "text": "Kaszel",
+    "transcription": "/kˈaʃɛl/"
+  },
+  "fever": {
+    "text": "Gorączka",
+    "transcription": "/ɡɔrˈɔntʃka/"
+  },
+  "earache": {
+    "text": "Ból ucha",
+    "transcription": "/bˈul ˈuxa/"
+  },
+  "stomachache": {
+    "text": "Ból brzucha",
+    "transcription": "/bˈul bʒˈuxa/"
+  },
+  "nausea": {
+    "text": "Nudności",
+    "transcription": "/nudnˈɔɕtɕi/"
+  },
+  "rash": {
+    "text": "Wysypka",
+    "transcription": "/vɨsˈɨpka/"
+  },
+  "dizziness": {
+    "text": "Zawroty głowy",
+    "transcription": "/zavrˈɔtɨ ɡwˈɔvɨ/"
+  },
+  "thermometer": {
+    "text": "Termometr",
+    "transcription": "/tɛrmˈɔmɛtr/"
+  },
+  "bandage": {
+    "text": "Bandaż",
+    "transcription": "/bˈandaʃ/"
+  },
+  "plaster": {
+    "text": "Plaster",
+    "transcription": "/plˈastɛr/"
+  },
+  "cough_syrup": {
+    "text": "Syrop na kaszel",
+    "transcription": "/sˈɨrɔp na kˈaʃɛl/"
+  },
+  "throat_lozenges": {
+    "text": "Pastylki do ssania",
+    "transcription": "/pastˈɨlki dɔ ssˈaɲʲa/"
+  },
+  "eye_drops": {
+    "text": "Krople do oczu",
+    "transcription": "/krˈɔplɛ dɔː ˈɔtʃu/"
+  },
+  "nasal_spray": {
+    "text": "Spray do nosa",
+    "transcription": "/sprˈaj dɔ nˈɔsa/"
+  },
+  "ointment": {
+    "text": "Maść",
+    "transcription": "/mˈaɕtɕ/"
+  },
+  "painkiller": {
+    "text": "Środek przeciwbólowy",
+    "transcription": "/ɕrˈɔdɛk pʃˌɛtɕivbulˈɔvɨ/"
+  },
+  "first_aid_kit": {
+    "text": "Apteczka",
+    "transcription": "/aptˈɛtʃka/"
+  },
+  "appointment": {
+    "text": "Wizyta u lekarza",
+    "transcription": "/vizˈɨta ˈu lɛkˈaʒa/"
+  },
+  "health_card": {
+    "text": "Karta ubezpieczenia zdrowotnego",
+    "transcription": "/kˈarta ˌubɛspʲɛtʃˈɛɲʲa zdrˌɔvɔtnˈɛɡɔ/"
+  },
+  "waiting_room": {
+    "text": "Poczekalnia",
+    "transcription": "/pˌɔtʃɛkˈalɲʲa/"
+  },
+  "medical_form": {
+    "text": "Formularz medyczny",
+    "transcription": "/fɔrmˈulaʃ mɛdˈɨtʃnɨ/"
+  },
+  "checkup": {
+    "text": "Badanie kontrolne",
+    "transcription": "/badˈaɲʲɛ kɔntrˈɔlnɛ/"
+  },
+  "blood_test": {
+    "text": "Badanie krwi",
+    "transcription": "/badˈaɲʲɛ krfˈi/"
+  },
+  "blood_pressure": {
+    "text": "Ciśnienie krwi",
+    "transcription": "/tɕiɕɲʲˈɛɲʲɛ krfˈi/"
+  },
+  "allergy": {
+    "text": "Alergia",
+    "transcription": "/alˈɛrɡja/"
+  },
+  "prescription": {
+    "text": "Recepta",
+    "transcription": "/rɛtsˈɛpta/"
+  },
+  "sick_note": {
+    "text": "Zwolnienie lekarskie",
+    "transcription": "/zvɔlɲʲˈɛɲʲɛ lɛkˈarskʲɛ/"
+  }
+}

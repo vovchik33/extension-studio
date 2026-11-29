@@ -1,0 +1,302 @@
+{
+  "look_after_child": {
+    "one": "¿Puedes cuidar de los niños esta tarde?",
+    "two": "¿Cómo puedo cuidar de un niño?",
+    "three": "Necesito cuidar de un niño unas horas.",
+    "four": "Pensé que tendría que cuidar de un niño mientras los padres están fuera.",
+    "five": "Pude cuidar de un niño unas horas.",
+    "six": "Puede que tenga que cuidar de un niño mientras los padres están fuera.",
+    "seven": "Me gustaría cuidar de un niño unas horas.",
+    "eight": "¿Tendré que cuidar de un niño mientras los padres están fuera?"
+  },
+  "look_ahead_week": {
+    "one": "Hagamos planes para la semana que viene y organicemos el trabajo.",
+    "two": "¿Cómo puedo hacer planes para la semana que viene?",
+    "three": "Necesito hacer planes para la semana que viene con mi equipo.",
+    "four": "Pensé que tendría que hacer planes para la semana que viene antes del fin de semana.",
+    "five": "Pude hacer planes para la semana que viene con mi equipo.",
+    "six": "Puede que tenga que hacer planes para la semana que viene antes del fin de semana.",
+    "seven": "Me gustaría hacer planes para la semana que viene con mi equipo.",
+    "eight": "¿Tendré que hacer planes para la semana que viene antes del fin de semana?"
+  },
+  "look_around_flat": {
+    "one": "Visitamos el piso antes de firmar el alquiler.",
+    "two": "¿Cómo puedo visitar un piso?",
+    "three": "Necesito visitar un piso con luz de día.",
+    "four": "Pensé que tendría que visitar un piso con el propietario.",
+    "five": "Pude visitar un piso con luz de día.",
+    "six": "Puede que tenga que visitar un piso con el propietario.",
+    "seven": "Me gustaría visitar un piso con luz de día.",
+    "eight": "¿Tendré que visitar un piso con el propietario?"
+  },
+  "look_around_shop": {
+    "one": "Solo estoy curioseando en la tienda, gracias.",
+    "two": "¿Cómo puedo curiosear en una tienda?",
+    "three": "Necesito curiosear en una tienda mientras espero a un amigo.",
+    "four": "Pensé que tendría que curiosear en una tienda sin comprar nada.",
+    "five": "Pude curiosear en una tienda mientras espero a un amigo.",
+    "six": "Puede que tenga que curiosear en una tienda sin comprar nada.",
+    "seven": "Me gustaría curiosear en una tienda mientras espero a un amigo.",
+    "eight": "¿Tendré que curiosear en una tienda sin comprar nada?"
+  },
+  "look_at_problem": {
+    "one": "Tenemos que examinar este problema desde otra perspectiva.",
+    "two": "¿Cómo puedo examinar un problema?",
+    "three": "Necesito examinar un problema con un experto.",
+    "four": "Pensé que tendría que examinar un problema con más cuidado.",
+    "five": "Pude examinar un problema con un experto.",
+    "six": "Puede que tenga que examinar un problema con más cuidado.",
+    "seven": "Me gustaría examinar un problema con un experto.",
+    "eight": "¿Tendré que examinar un problema con más cuidado?"
+  },
+  "look_at_bill": {
+    "one": "Si el motor está dañado, nos enfrentamos a una factura elevada.",
+    "two": "¿Podría enfrentarme a una factura elevada?",
+    "three": "Puede que llegue a enfrentarme a una factura elevada sin seguro.",
+    "four": "Pensé que podía enfrentarme a una factura elevada después de las reparaciones.",
+    "five": "No pensaba que iba a enfrentarme a una factura elevada sin seguro.",
+    "six": "Podría enfrentarme a una factura elevada después de las reparaciones.",
+    "seven": "Probablemente llegaría a enfrentarme a una factura elevada sin seguro.",
+    "eight": "¿Podría enfrentarme a una factura elevada después de las reparaciones?"
+  },
+  "look_back_holiday": {
+    "one": "Recordamos aquellas vacaciones con mucho cariño.",
+    "two": "¿Cómo puedo recordar unas vacaciones?",
+    "three": "Necesito recordar unas vacaciones muchos años después.",
+    "four": "Pensé que tendría que recordar unas vacaciones con una sonrisa.",
+    "five": "Pude recordar unas vacaciones muchos años después.",
+    "six": "Puede que tenga que recordar unas vacaciones con una sonrisa.",
+    "seven": "Me gustaría recordar unas vacaciones muchos años después.",
+    "eight": "¿Tendré que recordar unas vacaciones con una sonrisa?"
+  },
+  "look_down_ground": {
+    "one": "Miró hacia el suelo y no dijo nada.",
+    "two": "¿Cómo puedo mirar hacia el suelo?",
+    "three": "Necesito mirar hacia el suelo para ver dónde piso.",
+    "four": "Pensé que tendría que mirar hacia el suelo desde el balcón.",
+    "five": "Pude mirar hacia el suelo para ver dónde piso.",
+    "six": "Puede que tenga que mirar hacia el suelo desde el balcón.",
+    "seven": "Me gustaría mirar hacia el suelo para ver dónde piso.",
+    "eight": "¿Tendré que mirar hacia el suelo desde el balcón?"
+  },
+  "look_down_on_person": {
+    "one": "Nunca mira por encima del hombro a quienes ganan menos.",
+    "two": "¿Podría mirar a alguien por encima del hombro?",
+    "three": "Puede que llegue a mirar a alguien por encima del hombro por su origen.",
+    "four": "Pensé que podía mirar a alguien por encima del hombro sin darme cuenta.",
+    "five": "No pensaba que iba a mirar a alguien por encima del hombro por su origen.",
+    "six": "Podría mirar a alguien por encima del hombro sin darme cuenta.",
+    "seven": "Probablemente llegaría a mirar a alguien por encima del hombro por su origen.",
+    "eight": "¿Podría mirar a alguien por encima del hombro sin darme cuenta?"
+  },
+  "look_for_keys": {
+    "one": "Llevo toda la mañana buscando mis llaves.",
+    "two": "¿Cómo puedo buscar mis llaves?",
+    "three": "Necesito buscar mis llaves antes de salir.",
+    "four": "Pensé que tendría que buscar mis llaves en los bolsillos de mi abrigo.",
+    "five": "Pude buscar mis llaves antes de salir.",
+    "six": "Puede que tenga que buscar mis llaves en los bolsillos de mi abrigo.",
+    "seven": "Me gustaría buscar mis llaves antes de salir.",
+    "eight": "¿Tendré que buscar mis llaves en los bolsillos de mi abrigo?"
+  },
+  "look_forward_friends": {
+    "one": "Espero con ilusión ver a mis amigos el sábado.",
+    "two": "¿Podría esperar con ilusión ver a mis amigos?",
+    "three": "Puede que llegue a esperar con ilusión ver a mis amigos durante las fiestas.",
+    "four": "Pensé que podía esperar con ilusión ver a mis amigos después de un viaje largo.",
+    "five": "No pensaba que iba a esperar con ilusión ver a mis amigos durante las fiestas.",
+    "six": "Podría esperar con ilusión ver a mis amigos después de un viaje largo.",
+    "seven": "Probablemente llegaría a esperar con ilusión ver a mis amigos durante las fiestas.",
+    "eight": "¿Podría esperar con ilusión ver a mis amigos después de un viaje largo?"
+  },
+  "look_in_on_neighbour": {
+    "one": "¿Puedes pasar a ver a nuestro vecino mayor?",
+    "two": "¿Cómo puedo pasar a ver a un vecino?",
+    "three": "Necesito pasar a ver a un vecino para asegurarme de que todo va bien.",
+    "four": "Pensé que tendría que pasar a ver a un vecino de camino a casa.",
+    "five": "Pude pasar a ver a un vecino para asegurarme de que todo va bien.",
+    "six": "Puede que tenga que pasar a ver a un vecino de camino a casa.",
+    "seven": "Me gustaría pasar a ver a un vecino para asegurarme de que todo va bien.",
+    "eight": "¿Tendré que pasar a ver a un vecino de camino a casa?"
+  },
+  "look_into_problem": {
+    "one": "El encargado prometió investigar el problema.",
+    "two": "¿Cómo puedo investigar un problema?",
+    "three": "Necesito investigar un problema con el equipo técnico.",
+    "four": "Pensé que tendría que investigar un problema antes de responder.",
+    "five": "Pude investigar un problema con el equipo técnico.",
+    "six": "Puede que tenga que investigar un problema antes de responder.",
+    "seven": "Me gustaría investigar un problema con el equipo técnico.",
+    "eight": "¿Tendré que investigar un problema antes de responder?"
+  },
+  "look_on_watching": {
+    "one": "Varias personas miraron sin ayudar.",
+    "two": "¿Podría mirar sin ayudar?",
+    "three": "Puede que llegue a mirar sin ayudar durante una discusión.",
+    "four": "Pensé que podía mirar sin ayudar desde lejos.",
+    "five": "No pensaba que iba a mirar sin ayudar durante una discusión.",
+    "six": "Podría mirar sin ayudar desde lejos.",
+    "seven": "Probablemente llegaría a mirar sin ayudar durante una discusión.",
+    "eight": "¿Podría mirar sin ayudar desde lejos?"
+  },
+  "look_on_as_friend": {
+    "one": "Siempre la he considerado una amiga.",
+    "two": "¿Cómo puedo considerar a alguien un amigo?",
+    "three": "Necesito considerar a alguien un amigo a pesar de nuestras diferencias.",
+    "four": "Pensé que tendría que considerar a alguien un amigo después de trabajar juntos.",
+    "five": "Pude considerar a alguien un amigo a pesar de nuestras diferencias.",
+    "six": "Puede que tenga que considerar a alguien un amigo después de trabajar juntos.",
+    "seven": "Me gustaría considerar a alguien un amigo a pesar de nuestras diferencias.",
+    "eight": "¿Tendré que considerar a alguien un amigo después de trabajar juntos?"
+  },
+  "look_onto_garden": {
+    "one": "El piso da a un jardín precioso.",
+    "two": "¿Podría el piso dar a un jardín en la parte trasera de la casa?",
+    "three": "El piso podría dar a un jardín en vez de a la carretera principal.",
+    "four": "Pensé que el piso podía dar a un jardín en la parte trasera de la casa.",
+    "five": "No pensaba que el piso pudiera dar a un jardín en vez de a la carretera principal.",
+    "six": "Puede que el piso llegue a dar a un jardín en la parte trasera de la casa.",
+    "seven": "Creo que el piso podría dar a un jardín en vez de a la carretera principal.",
+    "eight": "¿Puede el piso dar a un jardín en la parte trasera de la casa?"
+  },
+  "look_out_window": {
+    "one": "Miró por la ventana para ver qué tiempo hacía.",
+    "two": "¿Cómo puedo mirar por la ventana?",
+    "three": "Necesito mirar por la ventana cuando oiga un ruido.",
+    "four": "Pensé que tendría que mirar por la ventana antes de vestirme.",
+    "five": "Pude mirar por la ventana cuando oiga un ruido.",
+    "six": "Puede que tenga que mirar por la ventana antes de vestirme.",
+    "seven": "Me gustaría mirar por la ventana cuando oiga un ruido.",
+    "eight": "¿Tendré que mirar por la ventana antes de vestirme?"
+  },
+  "look_out_for_traffic": {
+    "one": "Estate atento al tráfico al cruzar esta carretera.",
+    "two": "¿Cómo puedo estar atento al tráfico?",
+    "three": "Necesito estar atento al tráfico mientras voy en bici.",
+    "four": "Pensé que tendría que estar atento al tráfico en el cruce con mucho tráfico.",
+    "five": "Pude estar atento al tráfico mientras voy en bici.",
+    "six": "Puede que tenga que estar atento al tráfico en el cruce con mucho tráfico.",
+    "seven": "Me gustaría estar atento al tráfico mientras voy en bici.",
+    "eight": "¿Tendré que estar atento al tráfico en el cruce con mucho tráfico?"
+  },
+  "look_out_for_friend": {
+    "one": "Siempre velamos el uno por el otro.",
+    "two": "¿Cómo puedo velar por un amigo?",
+    "three": "Necesito velar por un amigo durante una época difícil.",
+    "four": "Pensé que tendría que velar por un amigo en una ciudad nueva.",
+    "five": "Pude velar por un amigo durante una época difícil.",
+    "six": "Puede que tenga que velar por un amigo en una ciudad nueva.",
+    "seven": "Me gustaría velar por un amigo durante una época difícil.",
+    "eight": "¿Tendré que velar por un amigo en una ciudad nueva?"
+  },
+  "look_over_report": {
+    "one": "¿Puedes echar un vistazo a mi informe antes de que lo envíe?",
+    "two": "¿Cómo puedo echar un vistazo a un informe?",
+    "three": "Necesito echar un vistazo a un informe antes de la reunión.",
+    "four": "Pensé que tendría que echar un vistazo a un informe para detectar errores evidentes.",
+    "five": "Pude echar un vistazo a un informe antes de la reunión.",
+    "six": "Puede que tenga que echar un vistazo a un informe para detectar errores evidentes.",
+    "seven": "Me gustaría echar un vistazo a un informe antes de la reunión.",
+    "eight": "¿Tendré que echar un vistazo a un informe para detectar errores evidentes?"
+  },
+  "look_over_wall": {
+    "one": "Se subió a una caja para mirar por encima del muro.",
+    "two": "¿Cómo puedo mirar por encima de un muro?",
+    "three": "Necesito mirar por encima de un muro sin escalera.",
+    "four": "Pensé que tendría que mirar por encima de un muro desde el sendero.",
+    "five": "Pude mirar por encima de un muro sin escalera.",
+    "six": "Puede que tenga que mirar por encima de un muro desde el sendero.",
+    "seven": "Me gustaría mirar por encima de un muro sin escalera.",
+    "eight": "¿Tendré que mirar por encima de un muro desde el sendero?"
+  },
+  "look_through_applications": {
+    "one": "Ayer revisamos todas las solicitudes.",
+    "two": "¿Cómo puedo revisar las solicitudes?",
+    "three": "Necesito revisar las solicitudes con el equipo de selección.",
+    "four": "Pensé que tendría que revisar las solicitudes antes de elegir a un candidato.",
+    "five": "Pude revisar las solicitudes con el equipo de selección.",
+    "six": "Puede que tenga que revisar las solicitudes antes de elegir a un candidato.",
+    "seven": "Me gustaría revisar las solicitudes con el equipo de selección.",
+    "eight": "¿Tendré que revisar las solicitudes antes de elegir a un candidato?"
+  },
+  "look_through_person": {
+    "one": "Me ignoró como si no existiera, sin saludarme.",
+    "two": "¿Podría ignorar a alguien como si no existiera?",
+    "three": "Puede que llegue a ignorar a alguien como si no existiera sin reconocerlo.",
+    "four": "Pensé que podía ignorar a alguien como si no existiera en una fiesta llena de gente.",
+    "five": "No pensaba que iba a ignorar a alguien como si no existiera sin reconocerlo.",
+    "six": "Podría ignorar a alguien como si no existiera en una fiesta llena de gente.",
+    "seven": "Probablemente llegaría a ignorar a alguien como si no existiera sin reconocerlo.",
+    "eight": "¿Podría ignorar a alguien como si no existiera en una fiesta llena de gente?"
+  },
+  "look_to_mentor": {
+    "one": "Recurro a mi mentor para pedir consejo sobre mi carrera.",
+    "two": "¿Cómo puedo recurrir a un mentor para pedir consejo?",
+    "three": "Necesito recurrir a un mentor para pedir consejo durante un cambio de carrera.",
+    "four": "Pensé que tendría que recurrir a un mentor para pedir consejo antes de tomar una decisión.",
+    "five": "Pude recurrir a un mentor para pedir consejo durante un cambio de carrera.",
+    "six": "Puede que tenga que recurrir a un mentor para pedir consejo antes de tomar una decisión.",
+    "seven": "Me gustaría recurrir a un mentor para pedir consejo durante un cambio de carrera.",
+    "eight": "¿Tendré que recurrir a un mentor para pedir consejo antes de tomar una decisión?"
+  },
+  "look_to_expand": {
+    "one": "Buscan la forma de ampliar el negocio el año que viene.",
+    "two": "¿Podría tener intención de ampliar un negocio?",
+    "three": "Puede que llegue a tener intención de ampliar un negocio con un socio nuevo.",
+    "four": "Pensé que podía tener intención de ampliar un negocio a otro país.",
+    "five": "No pensaba que iba a tener intención de ampliar un negocio con un socio nuevo.",
+    "six": "Podría tener intención de ampliar un negocio a otro país.",
+    "seven": "Probablemente llegaría a tener intención de ampliar un negocio con un socio nuevo.",
+    "eight": "¿Podría tener intención de ampliar un negocio a otro país?"
+  },
+  "look_up_word": {
+    "one": "Busca en el diccionario las palabras que no entiendas.",
+    "two": "¿Cómo puedo buscar una palabra en el diccionario?",
+    "three": "Necesito buscar una palabra en el diccionario mientras leo un libro.",
+    "four": "Pensé que tendría que buscar una palabra en el diccionario en mi móvil.",
+    "five": "Pude buscar una palabra en el diccionario mientras leo un libro.",
+    "six": "Puede que tenga que buscar una palabra en el diccionario en mi móvil.",
+    "seven": "Me gustaría buscar una palabra en el diccionario mientras leo un libro.",
+    "eight": "¿Tendré que buscar una palabra en el diccionario en mi móvil?"
+  },
+  "look_up_to_brother": {
+    "one": "Siempre ha admirado a su hermano mayor.",
+    "two": "¿Podría admirar a un hermano mayor?",
+    "three": "Puede que llegue a admirar a un hermano mayor por su bondad.",
+    "four": "Pensé que podía admirar a un hermano mayor como modelo a seguir.",
+    "five": "No pensaba que iba a admirar a un hermano mayor por su bondad.",
+    "six": "Podría admirar a un hermano mayor como modelo a seguir.",
+    "seven": "Probablemente llegaría a admirar a un hermano mayor por su bondad.",
+    "eight": "¿Podría admirar a un hermano mayor como modelo a seguir?"
+  },
+  "look_up_friend": {
+    "one": "Visítame si alguna vez estás en la ciudad.",
+    "two": "¿Cómo puedo visitar a un viejo amigo?",
+    "three": "Necesito visitar a un viejo amigo después de muchos años.",
+    "four": "Pensé que tendría que visitar a un viejo amigo durante un viaje de trabajo.",
+    "five": "Pude visitar a un viejo amigo después de muchos años.",
+    "six": "Puede que tenga que visitar a un viejo amigo durante un viaje de trabajo.",
+    "seven": "Me gustaría visitar a un viejo amigo después de muchos años.",
+    "eight": "¿Tendré que visitar a un viejo amigo durante un viaje de trabajo?"
+  },
+  "look_up_stars": {
+    "one": "Miramos hacia las estrellas desde el camping.",
+    "two": "¿Cómo puedo mirar hacia las estrellas?",
+    "three": "Necesito mirar hacia las estrellas lejos de las luces de la ciudad.",
+    "four": "Pensé que tendría que mirar hacia las estrellas en una noche despejada.",
+    "five": "Pude mirar hacia las estrellas lejos de las luces de la ciudad.",
+    "six": "Puede que tenga que mirar hacia las estrellas en una noche despejada.",
+    "seven": "Me gustaría mirar hacia las estrellas lejos de las luces de la ciudad.",
+    "eight": "¿Tendré que mirar hacia las estrellas en una noche despejada?"
+  },
+  "look_up_improve": {
+    "one": "El negocio por fin mejora después de un invierno flojo.",
+    "two": "¿Podría el negocio mejorar durante la temporada de verano?",
+    "three": "El negocio podría mejorar después de la nueva apertura.",
+    "four": "Pensé que el negocio podía mejorar durante la temporada de verano.",
+    "five": "No pensaba que el negocio pudiera mejorar después de la nueva apertura.",
+    "six": "Puede que el negocio llegue a mejorar durante la temporada de verano.",
+    "seven": "Creo que el negocio podría mejorar después de la nueva apertura.",
+    "eight": "¿Puede el negocio mejorar durante la temporada de verano?"
+  }
+}

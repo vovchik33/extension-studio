@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "text": "Primărie",
+    "transcription": "/prˌiməɾˈie/"
+  },
+  "police_station": {
+    "text": "Secție de poliție",
+    "transcription": "/sˈektsiˌe de polˈitsje/"
+  },
+  "fire_station": {
+    "text": "Stație de pompieri",
+    "transcription": "/stˈatsje de pompjˈeɾʲʲ/"
+  },
+  "community_centre": {
+    "text": "Centru comunitar",
+    "transcription": "/tʃˈentru kˌomunitˈar/"
+  },
+  "tourist_office": {
+    "text": "Centru de informare turistică",
+    "transcription": "/tʃˈentru de ˌinformˈaɾe tˌuɾistˈikə/"
+  },
+  "recycling_centre": {
+    "text": "Centru de reciclare",
+    "transcription": "/tʃˈentru de retʃiklˈaɾe/"
+  },
+  "laundrette": {
+    "text": "Spălătorie cu autoservire",
+    "transcription": "/spˌələtˈoɾje ku ˌaʊtoservˈiɾe/"
+  },
+  "parcel_locker": {
+    "text": "Automat de colete",
+    "transcription": "/ˌaʊtomˈat de kolˈete/"
+  },
+  "service_desk": {
+    "text": "Ghișeu de informații",
+    "transcription": "/ɡiʃˈeʊ de ˌinformˈatsiɪ/"
+  },
+  "lost_property_office": {
+    "text": "Birou de obiecte pierdute",
+    "transcription": "/biɾˈoʊ de objˈekte pjerdˈute/"
+  },
+  "application_form": {
+    "text": "Formular de cerere",
+    "transcription": "/fˌormulˈar de tʃeɾˈeɾe/"
+  },
+  "identity_card": {
+    "text": "Act de identitate",
+    "transcription": "/ˈakt de ˌidentitˈate/"
+  },
+  "address": {
+    "text": "Adresă",
+    "transcription": "/adrˈesə/"
+  },
+  "postcode": {
+    "text": "Cod poștal",
+    "transcription": "/kˈod poʃtˈal/"
+  },
+  "signature": {
+    "text": "Semnătură",
+    "transcription": "/sˌemnətˈuɾə/"
+  },
+  "copy": {
+    "text": "Copie",
+    "transcription": "/kˈopje/"
+  },
+  "original": {
+    "text": "Original",
+    "transcription": "/ˌoɾidʒinˈal/"
+  },
+  "birth_certificate": {
+    "text": "Certificat de naștere",
+    "transcription": "/tʃˌertifikˈat de naʃtˈeɾe/"
+  },
+  "proof_of_address": {
+    "text": "Dovadă a adresei",
+    "transcription": "/dovˈadə a adrˈeseɪ/"
+  },
+  "photo_id": {
+    "text": "Act cu fotografie",
+    "transcription": "/ˈakt ku fˌotoɡrafˈie/"
+  },
+  "envelope": {
+    "text": "Plic",
+    "transcription": "/plˈik/"
+  },
+  "stamp": {
+    "text": "Timbru poștal",
+    "transcription": "/tˈimbru poʃtˈal/"
+  },
+  "postcard": {
+    "text": "Carte poștală",
+    "transcription": "/kˈarte poʃtˈalə/"
+  },
+  "parcel": {
+    "text": "Colet",
+    "transcription": "/kolˈet/"
+  },
+  "label": {
+    "text": "Etichetă",
+    "transcription": "/ˌetikˈetə/"
+  },
+  "tracking_number": {
+    "text": "Număr de urmărire",
+    "transcription": "/nˈumər de ˌurməɾˈiɾe/"
+  },
+  "sender": {
+    "text": "Expeditor",
+    "transcription": "/ˌekspeditˈor/"
+  },
+  "recipient": {
+    "text": "Destinatar",
+    "transcription": "/dˌestinatˈar/"
+  },
+  "delivery_fee": {
+    "text": "Taxă de livrare",
+    "transcription": "/tˈaksə de livrˈaɾe/"
+  },
+  "delivery_notice": {
+    "text": "Notificare de livrare",
+    "transcription": "/nˌotifikˈaɾe de livrˈaɾe/"
+  }
+}

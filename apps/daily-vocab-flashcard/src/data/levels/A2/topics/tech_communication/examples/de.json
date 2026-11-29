@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "one": "Hast du mein Handyladegerät gesehen?",
+    "two": "Ich brauche ein neues Ladegerät für diesen Laptop."
+  },
+  "battery": {
+    "one": "Was brauchst du für den Computer? — Der Akku.",
+    "two": "Hast du Folgendes in deiner Tasche: Akku?"
+  },
+  "screen": {
+    "one": "Was brauchst du für den Computer? — Der Bildschirm.",
+    "two": "Hast du Folgendes in deiner Tasche: Bildschirm?"
+  },
+  "headphones": {
+    "one": "Was brauchst du für den Computer? — Die Kopfhörer.",
+    "two": "Hast du Folgendes in deiner Tasche: Kopfhörer?"
+  },
+  "microphone": {
+    "one": "Was brauchst du für den Computer? — Das Mikrofon.",
+    "two": "Hast du Folgendes in deiner Tasche: Mikrofon?"
+  },
+  "keyboard": {
+    "one": "Was brauchst du für den Computer? — Die Tastatur.",
+    "two": "Hast du Folgendes in deiner Tasche: Tastatur?"
+  },
+  "webcam": {
+    "one": "Was brauchst du für den Computer? — Die Webcam.",
+    "two": "Hast du Folgendes in deiner Tasche: Webcam?"
+  },
+  "printer": {
+    "one": "Was brauchst du für den Computer? — Der Drucker.",
+    "two": "Hast du Folgendes in deiner Tasche: Drucker?"
+  },
+  "usb_cable": {
+    "one": "Was brauchst du für den Computer? — Das USB-Kabel.",
+    "two": "Hast du Folgendes in deiner Tasche: USB-Kabel?"
+  },
+  "memory_card": {
+    "one": "Was brauchst du für den Computer? — Die Speicherkarte.",
+    "two": "Hast du Folgendes in deiner Tasche: Speicherkarte?"
+  },
+  "message": {
+    "one": "Was hat sie online erwähnt? — Die Nachricht.",
+    "two": "Frag Alex morgen nach diesem Punkt: Nachricht."
+  },
+  "email": {
+    "one": "Was hat sie online erwähnt? — Die E-Mail.",
+    "two": "Frag Alex morgen nach diesem Punkt: E-Mail."
+  },
+  "attachment": {
+    "one": "Was hat sie online erwähnt? — Der Anhang.",
+    "two": "Frag Alex morgen nach diesem Punkt: Anhang."
+  },
+  "link": {
+    "one": "Was hat sie online erwähnt? — Der Link.",
+    "two": "Frag Alex morgen nach diesem Punkt: Link."
+  },
+  "voice_message": {
+    "one": "Was hat sie online erwähnt? — Die Sprachnachricht.",
+    "two": "Frag Alex morgen nach diesem Punkt: Sprachnachricht."
+  },
+  "video_call": {
+    "one": "Was hat sie online erwähnt? — Der Videoanruf.",
+    "two": "Frag Alex morgen nach diesem Punkt: Videoanruf."
+  },
+  "group_chat": {
+    "one": "Was hat sie online erwähnt? — Der Gruppenchat.",
+    "two": "Frag Alex morgen nach diesem Punkt: Gruppenchat."
+  },
+  "screenshot": {
+    "one": "Was hat sie online erwähnt? — Der Screenshot.",
+    "two": "Frag Alex morgen nach diesem Punkt: Screenshot."
+  },
+  "username": {
+    "one": "Was hat sie online erwähnt? — Der Benutzername.",
+    "two": "Frag Alex morgen nach diesem Punkt: Benutzername."
+  },
+  "notification": {
+    "one": "Was hat sie online erwähnt? — Die Benachrichtigung.",
+    "two": "Frag Alex morgen nach diesem Punkt: Benachrichtigung."
+  },
+  "log_in": {
+    "one": "Kann ich vom Handy aus mich anmelden?",
+    "two": "Ich sollte gestern noch mich anmelden. Das habe ich vergessen."
+  },
+  "log_out": {
+    "one": "Kann ich vom Handy aus mich abmelden?",
+    "two": "Ich sollte gestern noch mich abmelden. Das habe ich vergessen."
+  },
+  "download": {
+    "one": "Kann ich vom Handy aus eine Datei herunterladen?",
+    "two": "Ich sollte gestern noch eine Datei herunterladen. Das habe ich vergessen."
+  },
+  "upload": {
+    "one": "Kann ich vom Handy aus eine Datei hochladen?",
+    "two": "Ich sollte gestern noch eine Datei hochladen. Das habe ich vergessen."
+  },
+  "delete": {
+    "one": "Kann ich vom Handy aus eine Datei löschen?",
+    "two": "Ich sollte gestern noch eine Datei löschen. Das habe ich vergessen."
+  },
+  "save": {
+    "one": "Kann ich vom Handy aus ein Dokument speichern?",
+    "two": "Ich sollte gestern noch ein Dokument speichern. Das habe ich vergessen."
+  },
+  "forward": {
+    "one": "Kann ich vom Handy aus eine Nachricht weiterleiten?",
+    "two": "Ich sollte gestern noch eine Nachricht weiterleiten. Das habe ich vergessen."
+  },
+  "share_link": {
+    "one": "Kann ich vom Handy aus einen Link teilen?",
+    "two": "Ich sollte gestern noch einen Link teilen. Das habe ich vergessen."
+  },
+  "mute": {
+    "one": "Kann ich vom Handy aus Mikrofon stummschalten?",
+    "two": "Ich sollte gestern noch Mikrofon stummschalten. Das habe ich vergessen."
+  },
+  "reset_password": {
+    "one": "Kann ich vom Handy aus ein Passwort zurücksetzen?",
+    "two": "Ich sollte gestern noch ein Passwort zurücksetzen. Das habe ich vergessen."
+  }
+}

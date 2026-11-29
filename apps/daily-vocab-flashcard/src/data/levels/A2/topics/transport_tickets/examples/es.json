@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "one": "Un billete de ida a Oxford, por favor.",
+    "two": "¿Es más barato un billete de ida que un abono de un día?"
+  },
+  "return_ticket": {
+    "one": "¿Me puede explicar qué significa «billete de ida y vuelta»?",
+    "two": "¿Hay información sobre el billete de ida y vuelta en la web?"
+  },
+  "day_pass": {
+    "one": "¿Me puede explicar qué significa «abono de un día»?",
+    "two": "¿Hay información sobre el abono de un día en la web?"
+  },
+  "monthly_pass": {
+    "one": "¿Me puede explicar qué significa «abono mensual»?",
+    "two": "¿Hay información sobre el abono mensual en la web?"
+  },
+  "student_fare": {
+    "one": "¿Me puede explicar qué significa «tarifa de estudiante»?",
+    "two": "¿Hay información sobre la tarifa de estudiante en la web?"
+  },
+  "child_ticket": {
+    "one": "¿Me puede explicar qué significa «billete infantil»?",
+    "two": "¿Hay información sobre el billete infantil en la web?"
+  },
+  "seat_reservation": {
+    "one": "¿Me puede explicar qué significa «reserva de asiento»?",
+    "two": "¿Hay información sobre la reserva de asiento en la web?"
+  },
+  "mobile_ticket": {
+    "one": "¿Me puede explicar qué significa «billete móvil»?",
+    "two": "¿Hay información sobre el billete móvil en la web?"
+  },
+  "zone": {
+    "one": "¿Me puede explicar qué significa «zona tarifaria»?",
+    "two": "¿Hay información sobre la zona tarifaria en la web?"
+  },
+  "fine": {
+    "one": "¿Me puede explicar qué significa «multa»?",
+    "two": "¿Hay información sobre la multa en la web?"
+  },
+  "tram": {
+    "one": "¿Qué buscas en el mapa? — El tranvía.",
+    "two": "Preguntemos en información por el tranvía."
+  },
+  "underground": {
+    "one": "¿Qué buscas en el mapa? — El metro.",
+    "two": "Preguntemos en información por el metro."
+  },
+  "ferry": {
+    "one": "¿Qué buscas en el mapa? — El ferri.",
+    "two": "Preguntemos en información por el ferri."
+  },
+  "night_bus": {
+    "one": "¿Qué buscas en el mapa? — El autobús nocturno.",
+    "two": "Preguntemos en información por el autobús nocturno."
+  },
+  "shuttle": {
+    "one": "¿Qué buscas en el mapa? — El autobús lanzadera.",
+    "two": "Preguntemos en información por el autobús lanzadera."
+  },
+  "express_train": {
+    "one": "¿Qué buscas en el mapa? — El tren expreso.",
+    "two": "Preguntemos en información por el tren expreso."
+  },
+  "regional_train": {
+    "one": "¿Qué buscas en el mapa? — El tren regional.",
+    "two": "Preguntemos en información por el tren regional."
+  },
+  "connecting_train": {
+    "one": "¿Qué buscas en el mapa? — El tren de enlace.",
+    "two": "Preguntemos en información por el tren de enlace."
+  },
+  "replacement_bus": {
+    "one": "¿Qué buscas en el mapa? — El autobús de sustitución.",
+    "two": "Preguntemos en información por el autobús de sustitución."
+  },
+  "taxi_rank": {
+    "one": "¿Qué buscas en el mapa? — La parada de taxis.",
+    "two": "Preguntemos en información por la parada de taxis."
+  },
+  "timetable": {
+    "one": "Tengo una pregunta sobre el horario. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre el horario en la aplicación?"
+  },
+  "departure_board": {
+    "one": "Tengo una pregunta sobre el panel de salidas. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre el panel de salidas en la aplicación?"
+  },
+  "ticket_office": {
+    "one": "Tengo una pregunta sobre la taquilla. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre la taquilla en la aplicación?"
+  },
+  "ticket_machine": {
+    "one": "Tengo una pregunta sobre la máquina expendedora de billetes. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre la máquina expendedora de billetes en la aplicación?"
+  },
+  "ticket_barrier": {
+    "one": "Tengo una pregunta sobre el torno de acceso. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre el torno de acceso en la aplicación?"
+  },
+  "announcement": {
+    "one": "Tengo una pregunta sobre el aviso por megafonía. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre el aviso por megafonía en la aplicación?"
+  },
+  "delay": {
+    "one": "Tengo una pregunta sobre el retraso. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre el retraso en la aplicación?"
+  },
+  "platform_change": {
+    "one": "Tengo una pregunta sobre el cambio de andén. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre el cambio de andén en la aplicación?"
+  },
+  "last_train": {
+    "one": "Tengo una pregunta sobre el último tren. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre el último tren en la aplicación?"
+  },
+  "rush_hour": {
+    "one": "Tengo una pregunta sobre la hora punta. ¿Me puede ayudar?",
+    "two": "¿Dicen algo sobre la hora punta en la aplicación?"
+  }
+}

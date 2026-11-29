@@ -1,0 +1,122 @@
+{
+  "weather": {
+    "one": "The weather is good today.",
+    "two": "What is the weather like?"
+  },
+  "sun": {
+    "one": "The sun is bright today.",
+    "two": "I sit in the sun."
+  },
+  "rain": {
+    "one": "There is a lot of rain today.",
+    "two": "I like the sound of rain."
+  },
+  "snow": {
+    "one": "There is snow outside.",
+    "two": "Children play in the snow."
+  },
+  "wind": {
+    "one": "The wind is strong today.",
+    "two": "I can hear the wind."
+  },
+  "cloud": {
+    "one": "There is a cloud in the sky.",
+    "two": "Look at that white cloud."
+  },
+  "sky": {
+    "one": "The sky is blue.",
+    "two": "Look at the sky."
+  },
+  "storm": {
+    "one": "A storm is coming.",
+    "two": "We stay inside during the storm."
+  },
+  "fog": {
+    "one": "There is fog this morning.",
+    "two": "I can't see the road in the fog."
+  },
+  "ice": {
+    "one": "There is ice on the road.",
+    "two": "Be careful on the ice."
+  },
+  "temperature": {
+    "one": "What is the temperature today?",
+    "two": "The temperature is low."
+  },
+  "degree": {
+    "one": "It is twenty degrees today.",
+    "two": "The temperature is five degrees."
+  },
+  "hot": {
+    "one": "Today is a hot day.",
+    "two": "Summer is hot here."
+  },
+  "cold": {
+    "one": "Today is a cold day.",
+    "two": "Winter is cold here."
+  },
+  "warm": {
+    "one": "It is a warm evening.",
+    "two": "Spring is warm this year."
+  },
+  "cool": {
+    "one": "It is cool in the morning.",
+    "two": "The evening air is cool."
+  },
+  "sunny": {
+    "one": "It is a sunny day.",
+    "two": "Tomorrow will be sunny."
+  },
+  "rainy": {
+    "one": "Today is a rainy day.",
+    "two": "Autumn is rainy here."
+  },
+  "snowy": {
+    "one": "This is a snowy winter.",
+    "two": "The snowy road is white."
+  },
+  "windy": {
+    "one": "It is a windy day.",
+    "two": "The beach is windy today."
+  },
+  "cloudy": {
+    "one": "Today is cloudy.",
+    "two": "The sky is cloudy this morning."
+  },
+  "dry": {
+    "one": "Summer is dry here.",
+    "two": "The road is dry now."
+  },
+  "wet": {
+    "one": "The road is wet.",
+    "two": "My shoes are wet from the rain."
+  },
+  "season": {
+    "one": "Summer is my favourite season.",
+    "two": "There are four seasons in a year."
+  },
+  "spring": {
+    "one": "Flowers grow in spring.",
+    "two": "I like spring."
+  },
+  "summer": {
+    "one": "We swim in summer.",
+    "two": "Summer is hot here."
+  },
+  "autumn": {
+    "one": "Leaves fall in autumn.",
+    "two": "Autumn starts in September."
+  },
+  "winter": {
+    "one": "We see snow in winter.",
+    "two": "Winter is cold."
+  },
+  "today": {
+    "one": "Today it is sunny.",
+    "two": "What is the weather like today?"
+  },
+  "outside": {
+    "one": "It is cold outside.",
+    "two": "Is it raining outside?"
+  }
+}

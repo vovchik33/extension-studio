@@ -1,0 +1,122 @@
+{
+  "mother": {
+    "one": "En la foto hay una madre.",
+    "two": "¿Dónde está la madre?"
+  },
+  "father": {
+    "one": "En la foto hay un padre.",
+    "two": "¿Dónde está el padre?"
+  },
+  "parents": {
+    "one": "En la foto hay padres.",
+    "two": "¿Dónde están los padres?"
+  },
+  "child": {
+    "one": "En la foto hay un niño.",
+    "two": "¿Dónde está el niño?"
+  },
+  "son": {
+    "one": "En la foto hay un hijo.",
+    "two": "¿Dónde está el hijo?"
+  },
+  "daughter": {
+    "one": "En la foto hay una hija.",
+    "two": "¿Dónde está la hija?"
+  },
+  "brother": {
+    "one": "En la foto hay un hermano.",
+    "two": "¿Dónde está el hermano?"
+  },
+  "sister": {
+    "one": "En la foto hay una hermana.",
+    "two": "¿Dónde está la hermana?"
+  },
+  "grandmother": {
+    "one": "En la foto hay una abuela.",
+    "two": "¿Dónde está la abuela?"
+  },
+  "grandfather": {
+    "one": "En la foto hay un abuelo.",
+    "two": "¿Dónde está el abuelo?"
+  },
+  "aunt": {
+    "one": "En la foto hay una tía.",
+    "two": "¿Dónde está la tía?"
+  },
+  "uncle": {
+    "one": "En la foto hay un tío.",
+    "two": "¿Dónde está el tío?"
+  },
+  "cousin": {
+    "one": "En la foto hay un primo.",
+    "two": "¿Dónde está el primo?"
+  },
+  "husband": {
+    "one": "En la foto hay un marido.",
+    "two": "¿Dónde está el marido?"
+  },
+  "wife": {
+    "one": "En la foto hay una esposa.",
+    "two": "¿Dónde está la esposa?"
+  },
+  "family": {
+    "one": "En la foto hay una familia.",
+    "two": "¿Dónde está la familia?"
+  },
+  "baby": {
+    "one": "En la foto hay un bebé.",
+    "two": "¿Dónde está el bebé?"
+  },
+  "boy": {
+    "one": "En la foto hay un niño.",
+    "two": "¿Dónde está el niño?"
+  },
+  "girl": {
+    "one": "En la foto hay una niña.",
+    "two": "¿Dónde está la niña?"
+  },
+  "man": {
+    "one": "En la foto hay un hombre.",
+    "two": "¿Dónde está el hombre?"
+  },
+  "woman": {
+    "one": "En la foto hay una mujer.",
+    "two": "¿Dónde está la mujer?"
+  },
+  "person": {
+    "one": "En la foto hay una persona.",
+    "two": "¿Dónde está la persona?"
+  },
+  "people": {
+    "one": "En la foto hay personas.",
+    "two": "¿Dónde están las personas?"
+  },
+  "adult": {
+    "one": "En la foto hay un adulto.",
+    "two": "¿Dónde está el adulto?"
+  },
+  "teenager": {
+    "one": "En la foto hay un adolescente.",
+    "two": "¿Dónde está el adolescente?"
+  },
+  "married": {
+    "one": "Mi hermano está casado.",
+    "two": "¿Estás casado?"
+  },
+  "single": {
+    "one": "Estoy soltero.",
+    "two": "Mi tío está soltero."
+  },
+  "young": {
+    "one": "Mi padre es joven.",
+    "two": "Esta es una familia joven."
+  },
+  "old": {
+    "one": "Esta es una foto vieja.",
+    "two": "Mi abuelo es viejo."
+  },
+  "age": {
+    "one": "¿Qué edad tienes?",
+    "two": "Escribe tu edad aquí."
+  }
+}

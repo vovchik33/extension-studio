@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "text": "Меню",
+    "transcription": "/mˈɛɲu/"
+  },
+  "daily_special": {
+    "text": "Страва дня",
+    "transcription": "/st̪rˈaβa dɲˈa/"
+  },
+  "starter": {
+    "text": "Закуска",
+    "transcription": "/zakˈuska/"
+  },
+  "main_course": {
+    "text": "Основна страва",
+    "transcription": "/osnˈoβna st̪rˈaβa/"
+  },
+  "side_dish": {
+    "text": "Гарнір",
+    "transcription": "/hˈarɲiːr/"
+  },
+  "dessert": {
+    "text": "Десерт",
+    "transcription": "/dɛsˈɛrt̪/"
+  },
+  "kids_menu": {
+    "text": "Дитяче меню",
+    "transcription": "/dɪt̪jˈatʃɛ mˈɛɲu/"
+  },
+  "drinks_menu": {
+    "text": "Карта напоїв",
+    "transcription": "/kˈart̪a napˈojiːβ/"
+  },
+  "vegetarian_option": {
+    "text": "Вегетаріанський варіант",
+    "transcription": "/βɛhɪt̪arˈiːanskɪj βariːˈant̪/"
+  },
+  "set_menu": {
+    "text": "Комплексне меню",
+    "transcription": "/komplˈɛksnɛ mˈɛɲu/"
+  },
+  "omelette": {
+    "text": "Омлет",
+    "transcription": "/omlˈɛt̪/"
+  },
+  "roast_chicken": {
+    "text": "Запечена курка",
+    "transcription": "/zapˈɛtʃɛna kˈurka/"
+  },
+  "grilled_fish": {
+    "text": "Риба на грилі",
+    "transcription": "/rˈɪba nˈa hrˈɪʎiː/"
+  },
+  "vegetable_stew": {
+    "text": "Овочеве рагу",
+    "transcription": "/oβˈotʃɛβɛ rˈahu/"
+  },
+  "fried_rice": {
+    "text": "Смажений рис",
+    "transcription": "/smaʒˈɛnɪj rˈɪs/"
+  },
+  "mashed_potatoes": {
+    "text": "Картопляне пюре",
+    "transcription": "/kart̪ˈopʎanɛ pjˈurɛ/"
+  },
+  "fruit_salad": {
+    "text": "Фруктовий салат",
+    "transcription": "/frukt̪ˈoβɪj salˈat̪/"
+  },
+  "apple_pie": {
+    "text": "Яблучний пиріг",
+    "transcription": "/jablˈutʃnɪj pˈɪriːh/"
+  },
+  "ice_cream": {
+    "text": "Морозиво",
+    "transcription": "/morˈozɪβo/"
+  },
+  "cheesecake": {
+    "text": "Чизкейк",
+    "transcription": "/tʃɪskˈɛjk/"
+  },
+  "spicy": {
+    "text": "Гостра",
+    "transcription": "/hˈost̪ra/"
+  },
+  "salty": {
+    "text": "Солона",
+    "transcription": "/solˈona/"
+  },
+  "sweet": {
+    "text": "Солодка",
+    "transcription": "/solˈotka/"
+  },
+  "sour": {
+    "text": "Кисла",
+    "transcription": "/kˈɪsla/"
+  },
+  "bitter": {
+    "text": "Гірка",
+    "transcription": "/hˈiːrka/"
+  },
+  "crispy": {
+    "text": "Хрустка",
+    "transcription": "/xrˈust̪ka/"
+  },
+  "greasy": {
+    "text": "Жирна",
+    "transcription": "/ʒˈɪrna/"
+  },
+  "vegetarian": {
+    "text": "Вегетаріанська",
+    "transcription": "/βɛhɪt̪ˈariːanska/"
+  },
+  "gluten_free": {
+    "text": "Без глютену",
+    "transcription": "/bˈɛs hʎut̪ˈɛnu/"
+  },
+  "homemade": {
+    "text": "Домашня",
+    "transcription": "/domˈaʃɲa/"
+  }
+}

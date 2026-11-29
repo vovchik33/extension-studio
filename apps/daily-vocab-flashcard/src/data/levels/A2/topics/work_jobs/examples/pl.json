@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "one": "Moja siostra chce zostać księgową.",
+    "two": "Księgowy co miesiąc sprawdza faktury firmy."
+  },
+  "electrician": {
+    "one": "Mój brat wykonuje taki zawód: elektryk.",
+    "two": "Jaki zawód chcesz wykonywać? — Elektryk."
+  },
+  "plumber": {
+    "one": "Mój brat wykonuje taki zawód: hydraulik.",
+    "two": "Jaki zawód chcesz wykonywać? — Hydraulik."
+  },
+  "hairdresser": {
+    "one": "Mój brat wykonuje taki zawód: fryzjer.",
+    "two": "Jaki zawód chcesz wykonywać? — Fryzjer."
+  },
+  "mechanic": {
+    "one": "Mój brat wykonuje taki zawód: mechanik samochodowy.",
+    "two": "Jaki zawód chcesz wykonywać? — Mechanik samochodowy."
+  },
+  "cook_job": {
+    "one": "Mój brat wykonuje taki zawód: kucharz.",
+    "two": "Jaki zawód chcesz wykonywać? — Kucharz."
+  },
+  "cashier": {
+    "one": "Mój brat wykonuje taki zawód: kasjer.",
+    "two": "Jaki zawód chcesz wykonywać? — Kasjer."
+  },
+  "delivery_driver": {
+    "one": "Mój brat wykonuje taki zawód: kurier.",
+    "two": "Jaki zawód chcesz wykonywać? — Kurier."
+  },
+  "office_assistant": {
+    "one": "Mój brat wykonuje taki zawód: pracownik biurowy.",
+    "two": "Jaki zawód chcesz wykonywać? — Pracownik biurowy."
+  },
+  "sales_assistant": {
+    "one": "Mój brat wykonuje taki zawód: sprzedawca.",
+    "two": "Jaki zawód chcesz wykonywać? — Sprzedawca."
+  },
+  "job_ad": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: ogłoszenie o pracę.",
+    "two": "Jutro przez telefon omówmy tę sprawę: ogłoszenie o pracę."
+  },
+  "cv": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: życiorys.",
+    "two": "Jutro przez telefon omówmy tę sprawę: życiorys."
+  },
+  "cover_letter": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: list motywacyjny.",
+    "two": "Jutro przez telefon omówmy tę sprawę: list motywacyjny."
+  },
+  "interview": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: rozmowa kwalifikacyjna.",
+    "two": "Jutro przez telefon omówmy tę sprawę: rozmowa kwalifikacyjna."
+  },
+  "work_experience": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: doświadczenie zawodowe.",
+    "two": "Jutro przez telefon omówmy tę sprawę: doświadczenie zawodowe."
+  },
+  "training": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: szkolenie zawodowe.",
+    "two": "Jutro przez telefon omówmy tę sprawę: szkolenie zawodowe."
+  },
+  "employment_contract": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: umowa o pracę.",
+    "two": "Jutro przez telefon omówmy tę sprawę: umowa o pracę."
+  },
+  "salary": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: pensja.",
+    "two": "Jutro przez telefon omówmy tę sprawę: pensja."
+  },
+  "start_date": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: data rozpoczęcia pracy.",
+    "two": "Jutro przez telefon omówmy tę sprawę: data rozpoczęcia pracy."
+  },
+  "working_hours": {
+    "one": "O czym rozmawiasz z pracodawcą? — O tym: godziny pracy.",
+    "two": "Jutro przez telefon omówmy tę sprawę: godziny pracy."
+  },
+  "team": {
+    "one": "Co dzisiaj omawiamy w pracy? — Zespół.",
+    "two": "Wpiszmy to na listę na poniedziałek: zespół."
+  },
+  "colleague": {
+    "one": "Co dzisiaj omawiamy w pracy? — Współpracownik.",
+    "two": "Wpiszmy to na listę na poniedziałek: współpracownik."
+  },
+  "manager": {
+    "one": "Co dzisiaj omawiamy w pracy? — Kierownik.",
+    "two": "Wpiszmy to na listę na poniedziałek: kierownik."
+  },
+  "client": {
+    "one": "Co dzisiaj omawiamy w pracy? — Klient.",
+    "two": "Wpiszmy to na listę na poniedziałek: klient."
+  },
+  "meeting": {
+    "one": "Co dzisiaj omawiamy w pracy? — Spotkanie służbowe.",
+    "two": "Wpiszmy to na listę na poniedziałek: spotkanie służbowe."
+  },
+  "task": {
+    "one": "Co dzisiaj omawiamy w pracy? — Zadanie.",
+    "two": "Wpiszmy to na listę na poniedziałek: zadanie."
+  },
+  "deadline": {
+    "one": "Co dzisiaj omawiamy w pracy? — Termin wykonania.",
+    "two": "Wpiszmy to na listę na poniedziałek: termin wykonania."
+  },
+  "report": {
+    "one": "Co dzisiaj omawiamy w pracy? — Raport.",
+    "two": "Wpiszmy to na listę na poniedziałek: raport."
+  },
+  "schedule": {
+    "one": "Co dzisiaj omawiamy w pracy? — Harmonogram.",
+    "two": "Wpiszmy to na listę na poniedziałek: harmonogram."
+  },
+  "shift": {
+    "one": "Co dzisiaj omawiamy w pracy? — Zmiana w pracy.",
+    "two": "Wpiszmy to na listę na poniedziałek: zmiana w pracy."
+  }
+}

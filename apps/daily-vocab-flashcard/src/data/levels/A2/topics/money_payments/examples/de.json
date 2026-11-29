@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "one": "Ich möchte ein Bankkonto eröffnen.",
+    "two": "Das Geld ist schon auf meinem Bankkonto."
+  },
+  "savings_account": {
+    "one": "Bei der Bank habe ich nach diesem Punkt gefragt: Sparkonto.",
+    "two": "Gibt es in der App Infos zu diesem Thema: Sparkonto?"
+  },
+  "account_number": {
+    "one": "Bei der Bank habe ich nach diesem Punkt gefragt: Kontonummer.",
+    "two": "Gibt es in der App Infos zu diesem Thema: Kontonummer?"
+  },
+  "balance": {
+    "one": "Bei der Bank habe ich nach diesem Punkt gefragt: Kontostand.",
+    "two": "Gibt es in der App Infos zu diesem Thema: Kontostand?"
+  },
+  "bank_statement": {
+    "one": "Bei der Bank habe ich nach diesem Punkt gefragt: Kontoauszug.",
+    "two": "Gibt es in der App Infos zu diesem Thema: Kontoauszug?"
+  },
+  "cash_machine": {
+    "one": "Bei der Bank habe ich nach diesem Punkt gefragt: Geldautomat.",
+    "two": "Gibt es in der App Infos zu diesem Thema: Geldautomat?"
+  },
+  "withdrawal": {
+    "one": "Bei der Bank habe ich nach diesem Punkt gefragt: Bargeldabhebung.",
+    "two": "Gibt es in der App Infos zu diesem Thema: Bargeldabhebung?"
+  },
+  "cash_deposit": {
+    "one": "Bei der Bank habe ich nach diesem Punkt gefragt: Bareinzahlung.",
+    "two": "Gibt es in der App Infos zu diesem Thema: Bareinzahlung?"
+  },
+  "bank_transfer": {
+    "one": "Bei der Bank habe ich nach diesem Punkt gefragt: Banküberweisung.",
+    "two": "Gibt es in der App Infos zu diesem Thema: Banküberweisung?"
+  },
+  "bank_fee": {
+    "one": "Bei der Bank habe ich nach diesem Punkt gefragt: Bankgebühr.",
+    "two": "Gibt es in der App Infos zu diesem Thema: Bankgebühr?"
+  },
+  "debit_card": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: Debitkarte.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: Debitkarte."
+  },
+  "credit_card": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: Kreditkarte.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: Kreditkarte."
+  },
+  "pin": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: PIN.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: PIN."
+  },
+  "contactless_payment": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: kontaktlose Zahlung.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: kontaktlose Zahlung."
+  },
+  "card_terminal": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: Kartenterminal.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: Kartenterminal."
+  },
+  "online_payment": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: Onlinezahlung.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: Onlinezahlung."
+  },
+  "payment_link": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: Zahlungslink.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: Zahlungslink."
+  },
+  "payment_confirmation": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: Zahlungsbestätigung.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: Zahlungsbestätigung."
+  },
+  "invoice": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: Rechnung.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: Rechnung."
+  },
+  "due_date": {
+    "one": "Wonach hat der Kassierer gefragt? — Nach diesem Punkt: Fälligkeitsdatum.",
+    "two": "Prüfen wir vor dem Bezahlen noch Folgendes: Fälligkeitsdatum."
+  },
+  "budget": {
+    "one": "Wir haben uns dazu etwas notiert: Budget.",
+    "two": "Schau dir die Zeile mit der Überschrift „Budget“ an."
+  },
+  "income": {
+    "one": "Wir haben uns dazu etwas notiert: Einkommen.",
+    "two": "Schau dir die Zeile mit der Überschrift „Einkommen“ an."
+  },
+  "expenses": {
+    "one": "Wir haben uns dazu etwas notiert: Ausgaben.",
+    "two": "Schau dir die Zeile mit der Überschrift „Ausgaben“ an."
+  },
+  "savings": {
+    "one": "Wir haben uns dazu etwas notiert: Ersparnisse.",
+    "two": "Schau dir die Zeile mit der Überschrift „Ersparnisse“ an."
+  },
+  "budget_limit": {
+    "one": "Wir haben uns dazu etwas notiert: Ausgabenlimit.",
+    "two": "Schau dir die Zeile mit der Überschrift „Ausgabenlimit“ an."
+  },
+  "pocket_money": {
+    "one": "Wir haben uns dazu etwas notiert: Taschengeld.",
+    "two": "Schau dir die Zeile mit der Überschrift „Taschengeld“ an."
+  },
+  "subscription": {
+    "one": "Wir haben uns dazu etwas notiert: Abonnement.",
+    "two": "Schau dir die Zeile mit der Überschrift „Abonnement“ an."
+  },
+  "instalment": {
+    "one": "Wir haben uns dazu etwas notiert: Rate.",
+    "two": "Schau dir die Zeile mit der Überschrift „Rate“ an."
+  },
+  "currency": {
+    "one": "Wir haben uns dazu etwas notiert: Währung.",
+    "two": "Schau dir die Zeile mit der Überschrift „Währung“ an."
+  },
+  "exchange_rate": {
+    "one": "Wir haben uns dazu etwas notiert: Wechselkurs.",
+    "two": "Schau dir die Zeile mit der Überschrift „Wechselkurs“ an."
+  }
+}

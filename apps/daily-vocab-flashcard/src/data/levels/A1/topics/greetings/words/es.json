@@ -1,0 +1,126 @@
+{
+  "hello": {
+    "text": "Hola",
+    "transcription": "/ˈola/",
+    "cue": "👋"
+  },
+  "good_morning": {
+    "text": "Buenos días",
+    "transcription": "/ˈbwenos ˈdi.as/",
+    "cue": "🌅"
+  },
+  "thank_you": {
+    "text": "Gracias",
+    "transcription": "/ˈɡɾasjas/",
+    "cue": "💛"
+  },
+  "goodbye": {
+    "text": "Adiós",
+    "transcription": "/aˈðjos/",
+    "cue": "🧳"
+  },
+  "hi": {
+    "text": "Hola",
+    "transcription": "/ˈola/"
+  },
+  "good_afternoon": {
+    "text": "Buenas tardes",
+    "transcription": "/bwˈenas tˈaɾðes/"
+  },
+  "good_evening": {
+    "text": "Buenas noches",
+    "transcription": "/bwˈenas nˈotʃes/"
+  },
+  "good_night": {
+    "text": "Buenas noches",
+    "transcription": "/bwˈenas nˈotʃes/"
+  },
+  "please": {
+    "text": "Por favor",
+    "transcription": "/poɾ faβˈoɾ/"
+  },
+  "youre_welcome": {
+    "text": "De nada",
+    "transcription": "/de nˈaða/"
+  },
+  "sorry": {
+    "text": "Lo siento",
+    "transcription": "/lo sjˈɛnto/"
+  },
+  "excuse_me": {
+    "text": "Disculpe",
+    "transcription": "/diskˈulpe/"
+  },
+  "yes": {
+    "text": "Sí",
+    "transcription": "/sˈi/"
+  },
+  "no": {
+    "text": "No",
+    "transcription": "/nˈo/"
+  },
+  "okay": {
+    "text": "De acuerdo",
+    "transcription": "/de akwˈeɾðo/"
+  },
+  "welcome": {
+    "text": "Bienvenidos",
+    "transcription": "/bjˌembenˈiðos/"
+  },
+  "name": {
+    "text": "Nombre",
+    "transcription": "/nˈombɾe/"
+  },
+  "first_name": {
+    "text": "Nombre de pila",
+    "transcription": "/nˈombɾe ðe pˈila/"
+  },
+  "last_name": {
+    "text": "Apellido",
+    "transcription": "/ˌapeʎˈiðo/"
+  },
+  "friend": {
+    "text": "Amigo",
+    "transcription": "/amˈiɣo/"
+  },
+  "meet": {
+    "text": "Conocer",
+    "transcription": "/kˌonoθˈeɾ/"
+  },
+  "nice_to_meet_you": {
+    "text": "Encantado de conocerte",
+    "transcription": "/ˌenkantˈaðo ðe kˌonoθˈeɾte/"
+  },
+  "how_are_you": {
+    "text": "¿Cómo estás?",
+    "transcription": "/kˈomo estˈas/"
+  },
+  "fine": {
+    "text": "Bien",
+    "transcription": "/bjˈen/"
+  },
+  "see_you": {
+    "text": "Hasta luego",
+    "transcription": "/ˌasta luˈeɣo/"
+  },
+  "see_you_tomorrow": {
+    "text": "Hasta mañana",
+    "transcription": "/ˌasta maɲˈana/"
+  },
+  "im_from": {
+    "text": "Soy de",
+    "transcription": "/sˈoɪ ðˈe/"
+  },
+  "speak": {
+    "text": "Hablar",
+    "transcription": "/aβlˈaɾ/"
+  },
+  "understand": {
+    "text": "Entender",
+    "transcription": "/ˌentendˈeɾ/"
+  },
+  "repeat": {
+    "text": "Repetir",
+    "transcription": "/rˌepetˈiɾ/"
+  }
+}

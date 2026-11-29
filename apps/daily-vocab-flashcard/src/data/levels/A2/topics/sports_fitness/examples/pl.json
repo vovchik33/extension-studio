@@ -1,0 +1,122 @@
+{
+  "basketball": {
+    "one": "Jakiego sportu chcesz spróbować? — Koszykówka.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Koszykówka."
+  },
+  "volleyball": {
+    "one": "Jakiego sportu chcesz spróbować? — Siatkówka.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Siatkówka."
+  },
+  "badminton": {
+    "one": "Jakiego sportu chcesz spróbować? — Badminton.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Badminton."
+  },
+  "table_tennis": {
+    "one": "Jakiego sportu chcesz spróbować? — Tenis stołowy.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Tenis stołowy."
+  },
+  "handball": {
+    "one": "Jakiego sportu chcesz spróbować? — Piłka ręczna.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Piłka ręczna."
+  },
+  "cycling": {
+    "one": "Jakiego sportu chcesz spróbować? — Kolarstwo.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Kolarstwo."
+  },
+  "skating": {
+    "one": "Jakiego sportu chcesz spróbować? — Jazda na łyżwach.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Jazda na łyżwach."
+  },
+  "climbing": {
+    "one": "Jakiego sportu chcesz spróbować? — Wspinaczka.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Wspinaczka."
+  },
+  "rowing": {
+    "one": "Jakiego sportu chcesz spróbować? — Wioślarstwo.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Wioślarstwo."
+  },
+  "gymnastics": {
+    "one": "Jakiego sportu chcesz spróbować? — Gimnastyka.",
+    "two": "Co oglądaliśmy na igrzyskach olimpijskich? — Gimnastyka."
+  },
+  "helmet": {
+    "one": "Załóż kask, zanim wsiądziesz na rower.",
+    "two": "Ten kask jest na mnie za duży."
+  },
+  "racket": {
+    "one": "Co włożyć do torby sportowej? — Rakieta.",
+    "two": "Czy masz przy sobie coś takiego jak rakieta?"
+  },
+  "sports_bag": {
+    "one": "Co włożyć do torby sportowej? — Torba sportowa.",
+    "two": "Czy masz przy sobie coś takiego jak torba sportowa?"
+  },
+  "sports_shoes": {
+    "one": "Co włożyć do torby sportowej? — Buty sportowe.",
+    "two": "Czy masz przy sobie coś takiego jak buty sportowe?"
+  },
+  "water_bottle": {
+    "one": "Co włożyć do torby sportowej? — Bidon na wodę.",
+    "two": "Czy masz przy sobie coś takiego jak bidon na wodę?"
+  },
+  "jump_rope": {
+    "one": "Co włożyć do torby sportowej? — Skakanka.",
+    "two": "Czy masz przy sobie coś takiego jak skakanka?"
+  },
+  "exercise_mat": {
+    "one": "Co włożyć do torby sportowej? — Mata do ćwiczeń.",
+    "two": "Czy masz przy sobie coś takiego jak mata do ćwiczeń?"
+  },
+  "knee_pads": {
+    "one": "Co włożyć do torby sportowej? — Nakolanniki.",
+    "two": "Czy masz przy sobie coś takiego jak nakolanniki?"
+  },
+  "stopwatch": {
+    "one": "Co włożyć do torby sportowej? — Stoper.",
+    "two": "Czy masz przy sobie coś takiego jak stoper?"
+  },
+  "swim_goggles": {
+    "one": "Co włożyć do torby sportowej? — Okulary do pływania.",
+    "two": "Czy masz przy sobie coś takiego jak okulary do pływania?"
+  },
+  "training_session": {
+    "one": "O czym rozmawiali po treningu? — O tym: trening.",
+    "two": "Zapytaj w klubie o tę sprawę: trening."
+  },
+  "warm_up": {
+    "one": "O czym rozmawiali po treningu? — O tym: rozgrzewka.",
+    "two": "Zapytaj w klubie o tę sprawę: rozgrzewka."
+  },
+  "stretching": {
+    "one": "O czym rozmawiali po treningu? — O tym: rozciąganie.",
+    "two": "Zapytaj w klubie o tę sprawę: rozciąganie."
+  },
+  "strength_training": {
+    "one": "O czym rozmawiali po treningu? — O tym: trening siłowy.",
+    "two": "Zapytaj w klubie o tę sprawę: trening siłowy."
+  },
+  "match": {
+    "one": "O czym rozmawiali po treningu? — O tym: mecz.",
+    "two": "Zapytaj w klubie o tę sprawę: mecz."
+  },
+  "tournament": {
+    "one": "O czym rozmawiali po treningu? — O tym: turniej.",
+    "two": "Zapytaj w klubie o tę sprawę: turniej."
+  },
+  "coach": {
+    "one": "O czym rozmawiali po treningu? — O tym: trener.",
+    "two": "Zapytaj w klubie o tę sprawę: trener."
+  },
+  "teammate": {
+    "one": "O czym rozmawiali po treningu? — O tym: kolega z drużyny.",
+    "two": "Zapytaj w klubie o tę sprawę: kolega z drużyny."
+  },
+  "referee": {
+    "one": "O czym rozmawiali po treningu? — O tym: sędzia sportowy.",
+    "two": "Zapytaj w klubie o tę sprawę: sędzia sportowy."
+  },
+  "score": {
+    "one": "O czym rozmawiali po treningu? — O tym: wynik.",
+    "two": "Zapytaj w klubie o tę sprawę: wynik."
+  }
+}

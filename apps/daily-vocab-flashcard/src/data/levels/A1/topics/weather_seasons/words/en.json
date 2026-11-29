@@ -1,0 +1,122 @@
+{
+  "weather": {
+    "text": "Weather",
+    "transcription": "/wˈɛðə/"
+  },
+  "sun": {
+    "text": "Sun",
+    "transcription": "/sˈʌn/"
+  },
+  "rain": {
+    "text": "Rain",
+    "transcription": "/ɹˈeɪn/"
+  },
+  "snow": {
+    "text": "Snow",
+    "transcription": "/snˈəʊ/"
+  },
+  "wind": {
+    "text": "Wind",
+    "transcription": "/wˈɪnd/"
+  },
+  "cloud": {
+    "text": "Cloud",
+    "transcription": "/klˈaʊd/"
+  },
+  "sky": {
+    "text": "Sky",
+    "transcription": "/skˈaɪ/"
+  },
+  "storm": {
+    "text": "Storm",
+    "transcription": "/stˈɔːm/"
+  },
+  "fog": {
+    "text": "Fog",
+    "transcription": "/fˈɒɡ/"
+  },
+  "ice": {
+    "text": "Ice",
+    "transcription": "/ˈaɪs/"
+  },
+  "temperature": {
+    "text": "Temperature",
+    "transcription": "/tˈɛmpɹɪtʃə/"
+  },
+  "degree": {
+    "text": "Degree",
+    "transcription": "/dɪɡɹˈiː/"
+  },
+  "hot": {
+    "text": "Hot",
+    "transcription": "/hˈɒt/"
+  },
+  "cold": {
+    "text": "Cold",
+    "transcription": "/kˈəʊld/"
+  },
+  "warm": {
+    "text": "Warm",
+    "transcription": "/wˈɔːm/"
+  },
+  "cool": {
+    "text": "Cool",
+    "transcription": "/kˈuːl/"
+  },
+  "sunny": {
+    "text": "Sunny",
+    "transcription": "/sˈʌni/"
+  },
+  "rainy": {
+    "text": "Rainy",
+    "transcription": "/ɹˈeɪni/"
+  },
+  "snowy": {
+    "text": "Snowy",
+    "transcription": "/snˈəʊi/"
+  },
+  "windy": {
+    "text": "Windy",
+    "transcription": "/wˈɪndi/"
+  },
+  "cloudy": {
+    "text": "Cloudy",
+    "transcription": "/klˈaʊdi/"
+  },
+  "dry": {
+    "text": "Dry",
+    "transcription": "/dɹˈaɪ/"
+  },
+  "wet": {
+    "text": "Wet",
+    "transcription": "/wˈɛt/"
+  },
+  "season": {
+    "text": "Season",
+    "transcription": "/sˈiːzən/"
+  },
+  "spring": {
+    "text": "Spring",
+    "transcription": "/spɹˈɪŋ/"
+  },
+  "summer": {
+    "text": "Summer",
+    "transcription": "/sˈʌmə/"
+  },
+  "autumn": {
+    "text": "Autumn",
+    "transcription": "/ˈɔːtʌm/"
+  },
+  "winter": {
+    "text": "Winter",
+    "transcription": "/wˈɪntə/"
+  },
+  "today": {
+    "text": "Today",
+    "transcription": "/tədˈeɪ/"
+  },
+  "outside": {
+    "text": "Outside",
+    "transcription": "/aʊtsˈaɪd/"
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "take_off_coat": {
+    "one": "Quítate el abrigo y siéntate.",
+    "two": "¿Cómo puedo quitarme un abrigo?",
+    "three": "Necesito quitarme un abrigo en cuanto entre.",
+    "four": "Pensé que tendría que quitarme un abrigo porque la habitación está caliente.",
+    "five": "Pude quitarme un abrigo sin soltar mis bolsas.",
+    "six": "Puede que tenga que quitarme un abrigo antes de sentarme a la mesa.",
+    "seven": "Me gustaría quitarme un abrigo en cuanto entre.",
+    "eight": "¿Tendré que quitarme un abrigo porque la habitación está caliente?"
+  },
+  "take_off_plane": {
+    "one": "Despegamos en un avión pequeño al amanecer.",
+    "two": "¿Cómo puedo despegar en un avión?",
+    "three": "Necesito despegar en un avión antes del amanecer.",
+    "four": "Pensé que tendría que despegar en un avión con mal tiempo.",
+    "five": "Pude despegar en un avión desde un aeródromo pequeño.",
+    "six": "Puede que tenga que despegar en un avión después de un pequeño retraso.",
+    "seven": "Me gustaría despegar en un avión antes del amanecer.",
+    "eight": "¿Tendré que despegar en un avión con mal tiempo?"
+  },
+  "take_off_day": {
+    "one": "El viernes me tomo un día libre.",
+    "two": "¿Cómo puedo tomarme un día libre?",
+    "three": "Necesito tomarme un día libre para una celebración familiar.",
+    "four": "Pensé que tendría que tomarme un día libre a finales de mes.",
+    "five": "Pude tomarme un día libre con poca antelación.",
+    "six": "Puede que tenga que tomarme un día libre para terminar la mudanza.",
+    "seven": "Me gustaría tomarme un día libre para una celebración familiar.",
+    "eight": "¿Tendré que tomarme un día libre a finales de mes?"
+  },
+  "take_up_hobby": {
+    "one": "Empezó a pintar después de jubilarse.",
+    "two": "¿Cómo puedo empezar a pintar?",
+    "three": "Necesito empezar a pintar en mis noches libres.",
+    "four": "Pensé que tendría que empezar a pintar después de jubilarme.",
+    "five": "Pude empezar a pintar con un amigo del trabajo.",
+    "six": "Puede que tenga que empezar a pintar apuntándome a un curso del barrio.",
+    "seven": "Me gustaría empezar a pintar en mis noches libres.",
+    "eight": "¿Tendré que empezar a pintar después de jubilarme?"
+  },
+  "take_up_space": {
+    "one": "Esta mesa pequeña ocupa menos espacio.",
+    "two": "¿Cómo puedo ocupar menos espacio?",
+    "three": "Necesito ocupar menos espacio en nuestra oficina compartida.",
+    "four": "Pensé que tendría que ocupar menos espacio al preparar mi equipaje.",
+    "five": "Pude ocupar menos espacio moviendo mi silla.",
+    "six": "Puede que tenga que ocupar menos espacio en la mesa abarrotada.",
+    "seven": "Me gustaría ocupar menos espacio en nuestra oficina compartida.",
+    "eight": "¿Tendré que ocupar menos espacio al preparar mi equipaje?"
+  },
+  "take_up_offer": {
+    "one": "Decidimos aceptar su oferta de ayuda.",
+    "two": "¿Cómo puedo aceptar una oferta?",
+    "three": "Necesito aceptar una oferta antes de que caduque.",
+    "four": "Pensé que tendría que aceptar una oferta después de hablarlo con mi familia.",
+    "five": "Pude aceptar una oferta sin decidir precipitadamente.",
+    "six": "Puede que tenga que aceptar una oferta de otra empresa.",
+    "seven": "Me gustaría aceptar una oferta antes de que caduque.",
+    "eight": "¿Tendré que aceptar una oferta después de hablarlo con mi familia?"
+  },
+  "take_up_issue": {
+    "one": "Deberías plantear este problema al encargado.",
+    "two": "¿Cómo puedo plantear un problema a un encargado?",
+    "three": "Necesito plantear un problema a un encargado después de la reunión del equipo.",
+    "four": "Pensé que tendría que plantear un problema a un encargado en privado.",
+    "five": "Pude plantear un problema a un encargado antes del plazo límite.",
+    "six": "Puede que tenga que plantear un problema a un encargado porque el problema se repite.",
+    "seven": "Me gustaría plantear un problema a un encargado después de la reunión del equipo.",
+    "eight": "¿Tendré que plantear un problema a un encargado en privado?"
+  },
+  "take_down_notes": {
+    "one": "Toma notas durante la reunión, por favor.",
+    "two": "¿Cómo puedo tomar notas?",
+    "three": "Necesito tomar notas durante la clase.",
+    "four": "Pensé que tendría que tomar notas mientras escucho al ponente.",
+    "five": "Pude tomar notas en una libreta pequeña.",
+    "six": "Puede que tenga que tomar notas para un compañero ausente.",
+    "seven": "Me gustaría tomar notas durante la clase.",
+    "eight": "¿Tendré que tomar notas mientras escucho al ponente?"
+  },
+  "take_down_tent": {
+    "one": "Desmontamos la tienda de campaña antes de que empezara a llover.",
+    "two": "¿Cómo puedo desmontar una tienda de campaña?",
+    "three": "Necesito desmontar una tienda de campaña antes de que llegue la lluvia.",
+    "four": "Pensé que tendría que desmontar una tienda de campaña por mi cuenta.",
+    "five": "Pude desmontar una tienda de campaña en menos de diez minutos.",
+    "six": "Puede que tenga que desmontar una tienda de campaña al terminar el festival.",
+    "seven": "Me gustaría desmontar una tienda de campaña antes de que llegue la lluvia.",
+    "eight": "¿Tendré que desmontar una tienda de campaña por mi cuenta?"
+  },
+  "take_in_information": {
+    "one": "Dame un momento para asimilar toda esta información.",
+    "two": "¿Cómo puedo asimilar información nueva?",
+    "three": "Necesito asimilar información nueva antes de tomar una decisión.",
+    "four": "Pensé que tendría que asimilar información nueva durante una reunión intensa.",
+    "five": "Pude asimilar información nueva a mi ritmo.",
+    "six": "Puede que tenga que asimilar información nueva leyendo el informe otra vez.",
+    "seven": "Me gustaría asimilar información nueva antes de tomar una decisión.",
+    "eight": "¿Tendré que asimilar información nueva durante una reunión intensa?"
+  },
+  "take_in_guest": {
+    "one": "Acogieron a un huésped que había perdido el último tren.",
+    "two": "¿Cómo puedo acoger a un huésped?",
+    "three": "Necesito acoger a un huésped durante la tormenta.",
+    "four": "Pensé que tendría que acoger a un huésped con poca antelación.",
+    "five": "Pude acoger a un huésped en mi habitación libre.",
+    "six": "Puede que tenga que acoger a un huésped cuando los hoteles están llenos.",
+    "seven": "Me gustaría acoger a un huésped durante la tormenta.",
+    "eight": "¿Tendré que acoger a un huésped con poca antelación?"
+  },
+  "take_in_trousers": {
+    "one": "¿Puedes estrechar estos pantalones de cintura?",
+    "two": "¿Cómo puedo estrechar unos pantalones?",
+    "three": "Necesito estrechar unos pantalones antes de la boda.",
+    "four": "Pensé que tendría que estrechar unos pantalones unos centímetros.",
+    "five": "Pude estrechar unos pantalones usando mi máquina de coser.",
+    "six": "Puede que tenga que estrechar unos pantalones sin cambiar su largo.",
+    "seven": "Me gustaría estrechar unos pantalones antes de la boda.",
+    "eight": "¿Tendré que estrechar unos pantalones unos centímetros?"
+  },
+  "take_out_rubbish": {
+    "one": "No olvides sacar la basura esta noche.",
+    "two": "¿Cómo puedo sacar la basura?",
+    "three": "Necesito sacar la basura antes de salir para el trabajo.",
+    "four": "Pensé que tendría que sacar la basura por la puerta de atrás.",
+    "five": "Pude sacar la basura a pesar de lo pesada que era la bolsa.",
+    "six": "Puede que tenga que sacar la basura después de la fiesta.",
+    "seven": "Me gustaría sacar la basura antes de salir para el trabajo.",
+    "eight": "¿Tendré que sacar la basura por la puerta de atrás?"
+  },
+  "take_out_loan": {
+    "one": "Pidieron un préstamo para comprar un coche.",
+    "two": "¿Cómo puedo pedir un préstamo?",
+    "three": "Necesito pedir un préstamo para reparar el tejado.",
+    "four": "Pensé que tendría que pedir un préstamo con un interés bajo.",
+    "five": "Pude pedir un préstamo después de hablar con el banco.",
+    "six": "Puede que tenga que pedir un préstamo sin avalista.",
+    "seven": "Me gustaría pedir un préstamo para reparar el tejado.",
+    "eight": "¿Tendré que pedir un préstamo con un interés bajo?"
+  },
+  "take_out_friend": {
+    "one": "Esta noche voy a invitar a un amigo a cenar.",
+    "two": "¿Cómo puedo invitar a un amigo a cenar?",
+    "three": "Necesito invitar a un amigo a cenar en su cumpleaños.",
+    "four": "Pensé que tendría que invitar a un amigo a cenar el fin de semana.",
+    "five": "Pude invitar a un amigo a cenar para darle las gracias.",
+    "six": "Puede que tenga que invitar a un amigo a cenar después de una semana larga.",
+    "seven": "Me gustaría invitar a un amigo a cenar en su cumpleaños.",
+    "eight": "¿Tendré que invitar a un amigo a cenar el fin de semana?"
+  },
+  "take_back_purchase": {
+    "one": "Mañana devolveré esta chaqueta a la tienda.",
+    "two": "¿Cómo puedo devolver una compra a la tienda?",
+    "three": "Necesito devolver una compra a la tienda con el recibo.",
+    "four": "Pensé que tendría que devolver una compra a la tienda antes de que acabe el plazo de devolución.",
+    "five": "Pude devolver una compra a la tienda porque estaba dañada.",
+    "six": "Puede que tenga que devolver una compra a la tienda sin su embalaje original.",
+    "seven": "Me gustaría devolver una compra a la tienda con el recibo.",
+    "eight": "¿Tendré que devolver una compra a la tienda antes de que acabe el plazo de devolución?"
+  },
+  "take_back_words": {
+    "one": "Ojalá pudiera retirar su comentario grosero.",
+    "two": "¿Cómo puedo retirar un comentario grosero?",
+    "three": "Necesito retirar un comentario grosero antes de que alguien se moleste.",
+    "four": "Pensé que tendría que retirar un comentario grosero delante de todo el equipo.",
+    "five": "Pude retirar un comentario grosero después de calmarme.",
+    "six": "Puede que tenga que retirar un comentario grosero sin poner excusas.",
+    "seven": "Me gustaría retirar un comentario grosero antes de que alguien se moleste.",
+    "eight": "¿Tendré que retirar un comentario grosero delante de todo el equipo?"
+  },
+  "take_over_business": {
+    "one": "El año pasado se hizo cargo del negocio familiar.",
+    "two": "¿Cómo puedo hacerme cargo de un negocio?",
+    "three": "Necesito hacerme cargo de un negocio cuando se jubilen mis padres.",
+    "four": "Pensé que tendría que hacerme cargo de un negocio con un socio.",
+    "five": "Pude hacerme cargo de un negocio después de meses de planificación.",
+    "six": "Puede que tenga que hacerme cargo de un negocio sin cambiarle el nombre.",
+    "seven": "Me gustaría hacerme cargo de un negocio cuando se jubilen mis padres.",
+    "eight": "¿Tendré que hacerme cargo de un negocio con un socio?"
+  },
+  "take_over_shift": {
+    "one": "¿Puedes hacerte cargo de mi turno a las seis?",
+    "two": "¿Cómo puedo hacerme cargo de un turno?",
+    "three": "Necesito hacerme cargo de un turno a las seis.",
+    "four": "Pensé que tendría que hacerme cargo de un turno por un compañero enfermo.",
+    "five": "Pude hacerme cargo de un turno con muy poca antelación.",
+    "six": "Puede que tenga que hacerme cargo de un turno el sábado por la mañana.",
+    "seven": "Me gustaría hacerme cargo de un turno a las seis.",
+    "eight": "¿Tendré que hacerme cargo de un turno por un compañero enfermo?"
+  },
+  "take_on_responsibility": {
+    "one": "Está listo para asumir más responsabilidad.",
+    "two": "¿Cómo puedo asumir más responsabilidad?",
+    "three": "Necesito asumir más responsabilidad en mi nuevo puesto.",
+    "four": "Pensé que tendría que asumir más responsabilidad antes del próximo proyecto.",
+    "five": "Pude asumir más responsabilidad con el apoyo de mi equipo.",
+    "six": "Puede que tenga que asumir más responsabilidad sin trabajar más horas.",
+    "seven": "Me gustaría asumir más responsabilidad en mi nuevo puesto.",
+    "eight": "¿Tendré que asumir más responsabilidad antes del próximo proyecto?"
+  },
+  "take_on_staff": {
+    "one": "La tienda está contratando a nuevos empleados para el verano.",
+    "two": "¿Cómo puedo contratar a nuevos empleados?",
+    "three": "Necesito contratar a nuevos empleados antes de la temporada de verano.",
+    "four": "Pensé que tendría que contratar a nuevos empleados para la nueva sucursal.",
+    "five": "Pude contratar a nuevos empleados después de recibir más pedidos.",
+    "six": "Puede que tenga que contratar a nuevos empleados con contratos temporales.",
+    "seven": "Me gustaría contratar a nuevos empleados antes de la temporada de verano.",
+    "eight": "¿Tendré que contratar a nuevos empleados para la nueva sucursal?"
+  },
+  "take_on_opponent": {
+    "one": "Nuestro equipo se enfrentará mañana a un rival fuerte.",
+    "two": "¿Cómo puedo enfrentarme a un rival fuerte?",
+    "three": "Necesito enfrentarme a un rival fuerte en la ronda final.",
+    "four": "Pensé que tendría que enfrentarme a un rival fuerte sin mucho tiempo para prepararme.",
+    "five": "Pude enfrentarme a un rival fuerte ante una gran multitud.",
+    "six": "Puede que tenga que enfrentarme a un rival fuerte en su campo.",
+    "seven": "Me gustaría enfrentarme a un rival fuerte en la ronda final.",
+    "eight": "¿Tendré que enfrentarme a un rival fuerte sin mucho tiempo para prepararme?"
+  },
+  "take_after_parent": {
+    "one": "Se parece a su padre, sobre todo cuando se ríe.",
+    "two": "Se parece a su madre en muchas cosas.",
+    "three": "Podría parecerme a uno de los padres en mi aspecto.",
+    "four": "Pensé que podía parecerme a uno de los padres en mi forma de reír.",
+    "five": "Me preguntaba si podía parecerme a uno de los padres en mis hábitos.",
+    "six": "Puede que llegue a parecerme a uno de los padres más que mi hermano.",
+    "seven": "Me preocupaba la posibilidad de parecerme a uno de los padres en mi aspecto.",
+    "eight": "¿Podría parecerme a uno de los padres en mi forma de reír?"
+  },
+  "take_apart_radio": {
+    "one": "Desmontó la radio vieja para repararla.",
+    "two": "¿Cómo puedo desmontar una radio?",
+    "three": "Necesito desmontar una radio para encontrar el problema.",
+    "four": "Pensé que tendría que desmontar una radio sin dañar la carcasa.",
+    "five": "Pude desmontar una radio con un destornillador pequeño.",
+    "six": "Puede que tenga que desmontar una radio en la mesa de la cocina.",
+    "seven": "Me gustaría desmontar una radio para encontrar el problema.",
+    "eight": "¿Tendré que desmontar una radio sin dañar la carcasa?"
+  },
+  "take_away_plates": {
+    "one": "¿Puedo retirar los platos vacíos?",
+    "two": "¿Cómo puedo retirar los platos vacíos?",
+    "three": "Necesito retirar los platos vacíos cuando todos terminen.",
+    "four": "Pensé que tendría que retirar los platos vacíos sin interrumpir la conversación.",
+    "five": "Pude retirar los platos vacíos antes de servir el postre.",
+    "six": "Puede que tenga que retirar los platos vacíos de las mesas de fuera.",
+    "seven": "Me gustaría retirar los platos vacíos cuando todos terminen.",
+    "eight": "¿Tendré que retirar los platos vacíos sin interrumpir la conversación?"
+  },
+  "take_away_food": {
+    "one": "Pedimos comida para llevar.",
+    "two": "¿Cómo puedo llevarme comida de un restaurante?",
+    "three": "Necesito llevarme comida de un restaurante de camino a casa.",
+    "four": "Pensé que tendría que llevarme comida de un restaurante en lugar de comer allí.",
+    "five": "Pude llevarme comida de un restaurante en recipientes reutilizables.",
+    "six": "Puede que tenga que llevarme comida de un restaurante después de una reunión tardía.",
+    "seven": "Me gustaría llevarme comida de un restaurante de camino a casa.",
+    "eight": "¿Tendré que llevarme comida de un restaurante en lugar de comer allí?"
+  },
+  "take_away_pain": {
+    "one": "Nada parecía aliviar el dolor.",
+    "two": "¿Cómo puedo aliviar el dolor?",
+    "three": "Necesito aliviar el dolor sin empeorarlo.",
+    "four": "Pensé que tendría que aliviar el dolor por un rato.",
+    "five": "Pude aliviar el dolor ayudando a mi amigo a relajarse.",
+    "six": "Puede que tenga que aliviar el dolor después de un día difícil.",
+    "seven": "Me gustaría aliviar el dolor sin empeorarlo.",
+    "eight": "¿Tendré que aliviar el dolor por un rato?"
+  },
+  "take_aback_surprise": {
+    "one": "Me quedé sorprendido por la noticia de su mudanza.",
+    "two": "Nos quedamos sorprendidos por su anuncio inesperado.",
+    "three": "Podría quedarme sorprendido por la noticia durante la reunión.",
+    "four": "Pensé que podía quedarme sorprendido por la noticia a pesar de haber oído los rumores.",
+    "five": "Me preguntaba si podía quedarme sorprendido por la noticia delante de toda la familia.",
+    "six": "Puede que llegue a quedarme sorprendido por la noticia con tan poca antelación.",
+    "seven": "Me preocupaba la posibilidad de quedarme sorprendido por la noticia durante la reunión.",
+    "eight": "¿Podría quedarme sorprendido por la noticia a pesar de haber oído los rumores?"
+  },
+  "take_to_colleague": {
+    "one": "Todos simpatizaron enseguida con el nuevo compañero.",
+    "two": "¿Cómo puedo simpatizar con un nuevo compañero?",
+    "three": "Necesito simpatizar con un nuevo compañero después de trabajar juntos.",
+    "four": "Pensé que tendría que simpatizar con un nuevo compañero a pesar de nuestras personalidades distintas.",
+    "five": "Pude simpatizar con un nuevo compañero durante la primera semana.",
+    "six": "Puede que tenga que simpatizar con un nuevo compañero durante una comida juntos.",
+    "seven": "Me gustaría simpatizar con un nuevo compañero después de trabajar juntos.",
+    "eight": "¿Tendré que simpatizar con un nuevo compañero a pesar de nuestras personalidades distintas?"
+  },
+  "take_through_plan": {
+    "one": "¿Puedes explicarme el plan paso a paso otra vez?",
+    "two": "¿Cómo puedo explicar un plan paso a paso?",
+    "three": "Necesito explicar un plan paso a paso antes de empezar.",
+    "four": "Pensé que tendría que explicar un plan paso a paso por videollamada.",
+    "five": "Pude explicar un plan paso a paso con un esquema sencillo.",
+    "six": "Puede que tenga que explicar un plan paso a paso en solo unos minutos.",
+    "seven": "Me gustaría explicar un plan paso a paso antes de empezar.",
+    "eight": "¿Tendré que explicar un plan paso a paso por videollamada?"
+  }
+}

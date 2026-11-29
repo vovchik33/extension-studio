@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "one": "One single ticket to Oxford, please.",
+    "two": "Is a single ticket cheaper than a day pass?"
+  },
+  "return_ticket": {
+    "one": "Could you explain what the return ticket is?",
+    "two": "Is there information about the return ticket on the website?"
+  },
+  "day_pass": {
+    "one": "Could you explain what the day pass is?",
+    "two": "Is there information about the day pass on the website?"
+  },
+  "monthly_pass": {
+    "one": "Could you explain what the monthly pass is?",
+    "two": "Is there information about the monthly pass on the website?"
+  },
+  "student_fare": {
+    "one": "Could you explain what the student fare is?",
+    "two": "Is there information about the student fare on the website?"
+  },
+  "child_ticket": {
+    "one": "Could you explain what the child ticket is?",
+    "two": "Is there information about the child ticket on the website?"
+  },
+  "seat_reservation": {
+    "one": "Could you explain what the seat reservation is?",
+    "two": "Is there information about the seat reservation on the website?"
+  },
+  "mobile_ticket": {
+    "one": "Could you explain what the mobile ticket is?",
+    "two": "Is there information about the mobile ticket on the website?"
+  },
+  "zone": {
+    "one": "Could you explain what the fare zone is?",
+    "two": "Is there information about the fare zone on the website?"
+  },
+  "fine": {
+    "one": "Could you explain what the fine is?",
+    "two": "Is there information about the fine on the website?"
+  },
+  "tram": {
+    "one": "What are you looking for on the map? — The tram.",
+    "two": "Let’s ask at the information desk about the tram."
+  },
+  "underground": {
+    "one": "What are you looking for on the map? — The underground.",
+    "two": "Let’s ask at the information desk about the underground."
+  },
+  "ferry": {
+    "one": "What are you looking for on the map? — The ferry.",
+    "two": "Let’s ask at the information desk about the ferry."
+  },
+  "night_bus": {
+    "one": "What are you looking for on the map? — The night bus.",
+    "two": "Let’s ask at the information desk about the night bus."
+  },
+  "shuttle": {
+    "one": "What are you looking for on the map? — The shuttle bus.",
+    "two": "Let’s ask at the information desk about the shuttle bus."
+  },
+  "express_train": {
+    "one": "What are you looking for on the map? — The express train.",
+    "two": "Let’s ask at the information desk about the express train."
+  },
+  "regional_train": {
+    "one": "What are you looking for on the map? — The regional train.",
+    "two": "Let’s ask at the information desk about the regional train."
+  },
+  "connecting_train": {
+    "one": "What are you looking for on the map? — The connecting train.",
+    "two": "Let’s ask at the information desk about the connecting train."
+  },
+  "replacement_bus": {
+    "one": "What are you looking for on the map? — The replacement bus.",
+    "two": "Let’s ask at the information desk about the replacement bus."
+  },
+  "taxi_rank": {
+    "one": "What are you looking for on the map? — The taxi rank.",
+    "two": "Let’s ask at the information desk about the taxi rank."
+  },
+  "timetable": {
+    "one": "I have a question about the timetable. Can you help?",
+    "two": "Do they mention the timetable on the app?"
+  },
+  "departure_board": {
+    "one": "I have a question about the departure board. Can you help?",
+    "two": "Do they mention the departure board on the app?"
+  },
+  "ticket_office": {
+    "one": "I have a question about the ticket office. Can you help?",
+    "two": "Do they mention the ticket office on the app?"
+  },
+  "ticket_machine": {
+    "one": "I have a question about the ticket machine. Can you help?",
+    "two": "Do they mention the ticket machine on the app?"
+  },
+  "ticket_barrier": {
+    "one": "I have a question about the ticket barrier. Can you help?",
+    "two": "Do they mention the ticket barrier on the app?"
+  },
+  "announcement": {
+    "one": "I have a question about the announcement. Can you help?",
+    "two": "Do they mention the announcement on the app?"
+  },
+  "delay": {
+    "one": "I have a question about the delay. Can you help?",
+    "two": "Do they mention the delay on the app?"
+  },
+  "platform_change": {
+    "one": "I have a question about the platform change. Can you help?",
+    "two": "Do they mention the platform change on the app?"
+  },
+  "last_train": {
+    "one": "I have a question about the last train. Can you help?",
+    "two": "Do they mention the last train on the app?"
+  },
+  "rush_hour": {
+    "one": "I have a question about the rush hour. Can you help?",
+    "two": "Do they mention the rush hour on the app?"
+  }
+}

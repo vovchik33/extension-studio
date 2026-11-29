@@ -1,0 +1,122 @@
+{
+  "shop": {
+    "one": "Aquí está la tienda.",
+    "two": "¿Dónde está la tienda?"
+  },
+  "supermarket": {
+    "one": "Aquí está el supermercado.",
+    "two": "¿Dónde está el supermercado?"
+  },
+  "market": {
+    "one": "Aquí está el mercado.",
+    "two": "¿Dónde está el mercado?"
+  },
+  "price": {
+    "one": "Aquí está el precio.",
+    "two": "¿Dónde está el precio?"
+  },
+  "money": {
+    "one": "Necesito un poco de dinero.",
+    "two": "¿Dónde está mi dinero?"
+  },
+  "cash": {
+    "one": "Aquí está el efectivo.",
+    "two": "¿Dónde está el efectivo?"
+  },
+  "card": {
+    "one": "Aquí está la tarjeta.",
+    "two": "¿Dónde está la tarjeta?"
+  },
+  "receipt": {
+    "one": "Aquí está el recibo.",
+    "two": "¿Dónde está el recibo?"
+  },
+  "bag": {
+    "one": "Aquí está la bolsa.",
+    "two": "¿Dónde está la bolsa?"
+  },
+  "basket": {
+    "one": "Aquí está la cesta.",
+    "two": "¿Dónde está la cesta?"
+  },
+  "cart": {
+    "one": "Aquí está el carrito.",
+    "two": "¿Dónde está el carrito?"
+  },
+  "size": {
+    "one": "¿Qué talla necesitas?",
+    "two": "Esta es la talla correcta."
+  },
+  "clothes": {
+    "one": "Aquí está la ropa.",
+    "two": "¿Dónde está la ropa?"
+  },
+  "shirt": {
+    "one": "Aquí está la camisa.",
+    "two": "¿Dónde está la camisa?"
+  },
+  "trousers": {
+    "one": "Aquí están los pantalones.",
+    "two": "¿Dónde están los pantalones?"
+  },
+  "shoes": {
+    "one": "Aquí están los zapatos.",
+    "two": "¿Dónde están los zapatos?"
+  },
+  "dress": {
+    "one": "Aquí está el vestido.",
+    "two": "¿Dónde está el vestido?"
+  },
+  "jacket": {
+    "one": "Aquí está la chaqueta.",
+    "two": "¿Dónde está la chaqueta?"
+  },
+  "discount": {
+    "one": "¿Hay un descuento?",
+    "two": "Tengo un descuento del diez por ciento."
+  },
+  "change": {
+    "one": "Aquí está el cambio.",
+    "two": "¿Dónde está el cambio?"
+  },
+  "euro": {
+    "one": "Esta bolsa cuesta un euro.",
+    "two": "¿Tienes un euro?"
+  },
+  "buy": {
+    "one": "Compro pan aquí.",
+    "two": "¿Dónde puedo comprar una camisa?"
+  },
+  "sell": {
+    "one": "Aquí venden fruta.",
+    "two": "¿Vendes leche?"
+  },
+  "pay": {
+    "one": "Pago con tarjeta.",
+    "two": "¿Puedo pagar en efectivo?"
+  },
+  "cost": {
+    "one": "¿Cuánto cuesta?",
+    "two": "Esta camisa cuesta diez euros."
+  },
+  "cheap": {
+    "one": "Esta bolsa es barata.",
+    "two": "Quiero una camisa barata."
+  },
+  "expensive": {
+    "one": "Estos zapatos son caros.",
+    "two": "Esta tienda es cara."
+  },
+  "small": {
+    "one": "Esta camisa es demasiado pequeña.",
+    "two": "Necesito una bolsa pequeña."
+  },
+  "medium": {
+    "one": "Necesito una talla mediana.",
+    "two": "Esta bolsa es de tamaño mediano."
+  },
+  "large": {
+    "one": "Necesito una chaqueta grande.",
+    "two": "Esta tienda es grande."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "text": "Invitation",
+    "transcription": "/ɪnvɪtˈeɪʃən/"
+  },
+  "get_together": {
+    "text": "Get-together",
+    "transcription": "/ɡɛttəɡˈɛðə/"
+  },
+  "birthday_party": {
+    "text": "Birthday party",
+    "transcription": "/bˈɜːθdeɪ pˈɑːti/"
+  },
+  "host": {
+    "text": "Host",
+    "transcription": "/hˈəʊst/"
+  },
+  "guest_list": {
+    "text": "Guest list",
+    "transcription": "/ɡˈɛst lˈɪst/"
+  },
+  "meeting_point": {
+    "text": "Meeting point",
+    "transcription": "/mˈiːtɪŋ pˈɔɪnt/"
+  },
+  "celebration": {
+    "text": "Celebration",
+    "transcription": "/sˌɛləbɹˈeɪʃən/"
+  },
+  "gift": {
+    "text": "Gift",
+    "transcription": "/ɡˈɪft/"
+  },
+  "surprise": {
+    "text": "Surprise",
+    "transcription": "/səpɹˈaɪz/"
+  },
+  "congratulations": {
+    "text": "Congratulations",
+    "transcription": "/kəŋɡɹˈatʃʊlˈeɪʃənz/"
+  },
+  "invite": {
+    "text": "Invite someone",
+    "transcription": "/ɪnvˈaɪt sˈʌmwɒn/"
+  },
+  "accept": {
+    "text": "Accept an invitation",
+    "transcription": "/ɐksˈɛpt ɐn ɪnvɪtˈeɪʃən/"
+  },
+  "decline": {
+    "text": "Decline an invitation",
+    "transcription": "/dɪklˈaɪn ɐn ɪnvɪtˈeɪʃən/"
+  },
+  "suggest": {
+    "text": "Suggest an idea",
+    "transcription": "/sədʒˈɛst ɐn aɪdˈiə/"
+  },
+  "confirm": {
+    "text": "Confirm the plans",
+    "transcription": "/kənfˈɜːm ðə plˈanz/"
+  },
+  "reschedule": {
+    "text": "Reschedule a meeting",
+    "transcription": "/ɹɪʃˈɛdjuːl ɐ mˈiːtɪŋ/"
+  },
+  "cancel": {
+    "text": "Cancel a meeting",
+    "transcription": "/kˈansəl ɐ mˈiːtɪŋ/"
+  },
+  "bring_a_friend": {
+    "text": "Bring a friend",
+    "transcription": "/bɹˈɪŋ ɐ fɹˈɛnd/"
+  },
+  "arrive_on_time": {
+    "text": "Arrive on time",
+    "transcription": "/ɐɹˈaɪv ˌɒn tˈaɪm/"
+  },
+  "pick_someone_up": {
+    "text": "Pick someone up",
+    "transcription": "/pˈɪk sˈʌmwɒn ˈʌp/"
+  },
+  "this_weekend": {
+    "text": "This weekend",
+    "transcription": "/ðɪs wiːkˈɛnd/"
+  },
+  "next_weekend": {
+    "text": "Next weekend",
+    "transcription": "/nˈɛkst wiːkˈɛnd/"
+  },
+  "after_work": {
+    "text": "After work",
+    "transcription": "/ˈaftə wˈɜːk/"
+  },
+  "before_lunch": {
+    "text": "Before lunch",
+    "transcription": "/bɪfˌɔː lˈʌntʃ/"
+  },
+  "around_noon": {
+    "text": "Around noon",
+    "transcription": "/ɐɹˈaʊnd nˈuːn/"
+  },
+  "early_in_the_morning": {
+    "text": "Early in the morning",
+    "transcription": "/ˈɜːlɪ ɪnðə mˈɔːnɪŋ/"
+  },
+  "late_in_the_evening": {
+    "text": "Late in the evening",
+    "transcription": "/lˈeɪt ɪnðɪ ˈiːvnɪŋ/"
+  },
+  "in_half_an_hour": {
+    "text": "In half an hour",
+    "transcription": "/ɪn hˈɑːf ɐn ˈaʊə/"
+  },
+  "in_a_few_days": {
+    "text": "In a few days",
+    "transcription": "/ɪn ɐ fjˈuː dˈeɪz/"
+  },
+  "as_soon_as_possible": {
+    "text": "As soon as possible",
+    "transcription": "/az sˈuːn az pˈɒsɪbəl/"
+  }
+}

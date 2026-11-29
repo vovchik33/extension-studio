@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "one": "Put a little oil in the frying pan.",
+    "two": "This frying pan is too small for four eggs."
+  },
+  "saucepan": {
+    "one": "What did you put on the counter? — A saucepan.",
+    "two": "What should we get out before we start cooking? — A saucepan."
+  },
+  "lid": {
+    "one": "What did you put on the counter? — A lid.",
+    "two": "What should we get out before we start cooking? — A lid."
+  },
+  "cutting_board": {
+    "one": "What did you put on the counter? — A cutting board.",
+    "two": "What should we get out before we start cooking? — A cutting board."
+  },
+  "wooden_spoon": {
+    "one": "What did you put on the counter? — A wooden spoon.",
+    "two": "What should we get out before we start cooking? — A wooden spoon."
+  },
+  "whisk": {
+    "one": "What did you put on the counter? — A whisk.",
+    "two": "What should we get out before we start cooking? — A whisk."
+  },
+  "grater": {
+    "one": "What did you put on the counter? — A grater.",
+    "two": "What should we get out before we start cooking? — A grater."
+  },
+  "colander": {
+    "one": "What did you put on the counter? — A colander.",
+    "two": "What should we get out before we start cooking? — A colander."
+  },
+  "measuring_cup": {
+    "one": "What did you put on the counter? — A measuring cup.",
+    "two": "What should we get out before we start cooking? — A measuring cup."
+  },
+  "apron": {
+    "one": "What did you put on the counter? — An apron.",
+    "two": "What should we get out before we start cooking? — An apron."
+  },
+  "flour": {
+    "one": "We need flour for this recipe.",
+    "two": "What else should I add? — Flour."
+  },
+  "yeast": {
+    "one": "We need yeast for this recipe.",
+    "two": "What else should I add? — Yeast."
+  },
+  "olive_oil": {
+    "one": "We need olive oil for this recipe.",
+    "two": "What else should I add? — Olive oil."
+  },
+  "vinegar": {
+    "one": "We need vinegar for this recipe.",
+    "two": "What else should I add? — Vinegar."
+  },
+  "garlic": {
+    "one": "We need garlic for this recipe.",
+    "two": "What else should I add? — Garlic."
+  },
+  "cinnamon": {
+    "one": "We need cinnamon for this recipe.",
+    "two": "What else should I add? — Cinnamon."
+  },
+  "mustard": {
+    "one": "We need mustard for this recipe.",
+    "two": "What else should I add? — Mustard."
+  },
+  "cocoa": {
+    "one": "We need cocoa powder for this recipe.",
+    "two": "What else should I add? — Cocoa powder."
+  },
+  "lentils": {
+    "one": "We need lentils for this recipe.",
+    "two": "What else should I add? — Lentils."
+  },
+  "chickpeas": {
+    "one": "We need chickpeas for this recipe.",
+    "two": "What else should I add? — Chickpeas."
+  },
+  "slice": {
+    "one": "Can you show me how to slice this?",
+    "two": "Should I slice it now or wait a bit?"
+  },
+  "peel": {
+    "one": "Can you show me how to peel this?",
+    "two": "Should I peel it now or wait a bit?"
+  },
+  "chop": {
+    "one": "Can you show me how to chop this?",
+    "two": "Should I chop it now or wait a bit?"
+  },
+  "mix": {
+    "one": "Can you show me how to mix this?",
+    "two": "Should I mix it now or wait a bit?"
+  },
+  "whisk_verb": {
+    "one": "Can you show me how to beat this with a whisk?",
+    "two": "Should I beat it with a whisk now or wait a bit?"
+  },
+  "grate": {
+    "one": "Can you show me how to grate this?",
+    "two": "Should I grate it now or wait a bit?"
+  },
+  "fry": {
+    "one": "Can you show me how to fry this?",
+    "two": "Should I fry it now or wait a bit?"
+  },
+  "bake": {
+    "one": "Can you show me how to bake this?",
+    "two": "Should I bake it now or wait a bit?"
+  },
+  "steam": {
+    "one": "Can you show me how to steam this?",
+    "two": "Should I steam it now or wait a bit?"
+  },
+  "strain": {
+    "one": "Can you show me how to strain this?",
+    "two": "Should I strain it now or wait a bit?"
+  }
+}

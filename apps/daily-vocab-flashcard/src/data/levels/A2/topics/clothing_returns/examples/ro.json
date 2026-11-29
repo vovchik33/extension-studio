@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "one": "Caut ceva de genul acesta: bluză. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — O bluză."
+  },
+  "sweatshirt": {
+    "one": "Caut ceva de genul acesta: hanorac. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — Un hanorac."
+  },
+  "cardigan": {
+    "one": "Caut ceva de genul acesta: cardigan. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — Un cardigan."
+  },
+  "raincoat": {
+    "one": "Caut ceva de genul acesta: pelerină de ploaie. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — O pelerină de ploaie."
+  },
+  "tracksuit": {
+    "one": "Caut ceva de genul acesta: trening. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — Un trening."
+  },
+  "shorts": {
+    "one": "Caut ceva de genul acesta: pantaloni scurți. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — Pantaloni scurți."
+  },
+  "swimsuit": {
+    "one": "Caut ceva de genul acesta: costum de baie. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — Un costum de baie."
+  },
+  "scarf": {
+    "one": "Caut ceva de genul acesta: fular. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — Un fular."
+  },
+  "belt": {
+    "one": "Caut ceva de genul acesta: curea. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — O curea."
+  },
+  "ankle_boots": {
+    "one": "Caut ceva de genul acesta: ghete. Ce aveți pe albastru?",
+    "two": "Ce pui în bagaj pentru călătorie? — Ghete."
+  },
+  "button": {
+    "one": "Uită-te la acest detaliu de pe geacă: nasture.",
+    "two": "Ce e stricat la palton? — Nasture."
+  },
+  "zip": {
+    "one": "Uită-te la acest detaliu de pe geacă: fermoar.",
+    "two": "Ce e stricat la palton? — Fermoar."
+  },
+  "pocket": {
+    "one": "Uită-te la acest detaliu de pe geacă: buzunar.",
+    "two": "Ce e stricat la palton? — Buzunar."
+  },
+  "sleeve": {
+    "one": "Uită-te la acest detaliu de pe geacă: mânecă.",
+    "two": "Ce e stricat la palton? — Mânecă."
+  },
+  "collar": {
+    "one": "Uită-te la acest detaliu de pe geacă: guler.",
+    "two": "Ce e stricat la palton? — Guler."
+  },
+  "hood": {
+    "one": "Uită-te la acest detaliu de pe geacă: glugă.",
+    "two": "Ce e stricat la palton? — Glugă."
+  },
+  "lining": {
+    "one": "Uită-te la acest detaliu de pe geacă: căptușeală.",
+    "two": "Ce e stricat la palton? — Căptușeală."
+  },
+  "seam": {
+    "one": "Uită-te la acest detaliu de pe geacă: cusătură.",
+    "two": "Ce e stricat la palton? — Cusătură."
+  },
+  "care_label": {
+    "one": "Uită-te la acest detaliu de pe geacă: etichetă de întreținere.",
+    "two": "Ce e stricat la palton? — Etichetă de întreținere."
+  },
+  "price_tag": {
+    "one": "Uită-te la acest detaliu de pe geacă: etichetă de preț.",
+    "two": "Ce e stricat la palton? — Etichetă de preț."
+  },
+  "fitting_room": {
+    "one": "Unde sunt cabinele de probă?",
+    "two": "Mi-am lăsat geanta în cabina de probă."
+  },
+  "size_chart": {
+    "one": "Pot să întreb pe cineva despre următorul lucru înainte de comandă: tabel de mărimi?",
+    "two": "Ai găsit ceva pe site-ul magazinului despre următorul lucru: tabel de mărimi?"
+  },
+  "stock": {
+    "one": "Pot să întreb pe cineva despre următorul lucru înainte de comandă: stoc?",
+    "two": "Ai găsit ceva pe site-ul magazinului despre următorul lucru: stoc?"
+  },
+  "clearance": {
+    "one": "Pot să întreb pe cineva despre următorul lucru înainte de comandă: lichidare de stoc?",
+    "two": "Ai găsit ceva pe site-ul magazinului despre următorul lucru: lichidare de stoc?"
+  },
+  "defect": {
+    "one": "Pot să întreb pe cineva despre următorul lucru înainte de comandă: defect?",
+    "two": "Ai găsit ceva pe site-ul magazinului despre următorul lucru: defect?"
+  },
+  "return_item": {
+    "one": "Pot să întreb pe cineva despre următorul lucru înainte de comandă: retur?",
+    "two": "Ai găsit ceva pe site-ul magazinului despre următorul lucru: retur?"
+  },
+  "exchange": {
+    "one": "Pot să întreb pe cineva despre următorul lucru înainte de comandă: schimb de produs?",
+    "two": "Ai găsit ceva pe site-ul magazinului despre următorul lucru: schimb de produs?"
+  },
+  "refund": {
+    "one": "Pot să întreb pe cineva despre următorul lucru înainte de comandă: rambursare?",
+    "two": "Ai găsit ceva pe site-ul magazinului despre următorul lucru: rambursare?"
+  },
+  "store_credit": {
+    "one": "Pot să întreb pe cineva despre următorul lucru înainte de comandă: credit în magazin?",
+    "two": "Ai găsit ceva pe site-ul magazinului despre următorul lucru: credit în magazin?"
+  },
+  "return_period": {
+    "one": "Pot să întreb pe cineva despre următorul lucru înainte de comandă: perioadă de retur?",
+    "two": "Ai găsit ceva pe site-ul magazinului despre următorul lucru: perioadă de retur?"
+  }
+}

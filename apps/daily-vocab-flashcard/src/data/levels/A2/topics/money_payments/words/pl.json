@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "text": "Konto bankowe",
+    "transcription": "/kˈɔntɔ baŋkˈɔvɛ/"
+  },
+  "savings_account": {
+    "text": "Konto oszczędnościowe",
+    "transcription": "/kˈɔntɔː ˌɔʃtʃɛndnɔɕtɕˈɔvɛ/"
+  },
+  "account_number": {
+    "text": "Numer konta",
+    "transcription": "/nˈumɛr kˈɔnta/"
+  },
+  "balance": {
+    "text": "Saldo konta",
+    "transcription": "/sˈaldɔ kˈɔnta/"
+  },
+  "bank_statement": {
+    "text": "Wyciąg bankowy",
+    "transcription": "/vˈɨtɕɔŋɡ baŋkˈɔvɨ/"
+  },
+  "cash_machine": {
+    "text": "Bankomat",
+    "transcription": "/baŋkˈɔmat/"
+  },
+  "withdrawal": {
+    "text": "Wypłata gotówki",
+    "transcription": "/vɨpwˈata ɡɔtˈufki/"
+  },
+  "cash_deposit": {
+    "text": "Wpłata gotówki",
+    "transcription": "/fpwˈata ɡɔtˈufki/"
+  },
+  "bank_transfer": {
+    "text": "Przelew bankowy",
+    "transcription": "/pʃˈɛlɛv baŋkˈɔvɨ/"
+  },
+  "bank_fee": {
+    "text": "Opłata bankowa",
+    "transcription": "/ɔpwˈata baŋkˈɔva/"
+  },
+  "debit_card": {
+    "text": "Karta debetowa",
+    "transcription": "/kˈarta dˌɛbɛtˈɔva/"
+  },
+  "credit_card": {
+    "text": "Karta kredytowa",
+    "transcription": "/kˈarta krˌɛdɨtˈɔva/"
+  },
+  "pin": {
+    "text": "Kod PIN",
+    "transcription": "/kˈɔt pˈin/"
+  },
+  "contactless_payment": {
+    "text": "Płatność zbliżeniowa",
+    "transcription": "/pwˈatnɔʑdʑ zblˌiʒɛɲʲˈɔva/"
+  },
+  "card_terminal": {
+    "text": "Terminal płatniczy",
+    "transcription": "/tɛrmˈinal pwatɲˈitʃɨ/"
+  },
+  "online_payment": {
+    "text": "Płatność online",
+    "transcription": "/pwˈatnɔɕtɕ ɔnlˈinɛ/"
+  },
+  "payment_link": {
+    "text": "Link do płatności",
+    "transcription": "/lˈiŋɡ dɔ pwatnˈɔɕtɕi/"
+  },
+  "payment_confirmation": {
+    "text": "Potwierdzenie płatności",
+    "transcription": "/pˌɔtfʲɛrdʑˈɛɲʲɛ pwatnˈɔɕtɕi/"
+  },
+  "invoice": {
+    "text": "Faktura",
+    "transcription": "/faktˈura/"
+  },
+  "due_date": {
+    "text": "Termin płatności",
+    "transcription": "/tˈɛrmin pwatnˈɔɕtɕi/"
+  },
+  "budget": {
+    "text": "Budżet",
+    "transcription": "/bˈudʒɛt/"
+  },
+  "income": {
+    "text": "Dochód",
+    "transcription": "/dˈɔxut/"
+  },
+  "expenses": {
+    "text": "Wydatki",
+    "transcription": "/vɨdˈatki/"
+  },
+  "savings": {
+    "text": "Oszczędności",
+    "transcription": "/ˌɔʃtʃɛndnˈɔɕtɕi/"
+  },
+  "budget_limit": {
+    "text": "Limit wydatków",
+    "transcription": "/lˈimid vɨdˈatkuf/"
+  },
+  "pocket_money": {
+    "text": "Kieszonkowe",
+    "transcription": "/kʲˌɛʃɔŋkˈɔvɛ/"
+  },
+  "subscription": {
+    "text": "Subskrypcja",
+    "transcription": "/supskrˈɨptsja/"
+  },
+  "instalment": {
+    "text": "Rata",
+    "transcription": "/rˈata/"
+  },
+  "currency": {
+    "text": "Waluta",
+    "transcription": "/valˈuta/"
+  },
+  "exchange_rate": {
+    "text": "Kurs wymiany",
+    "transcription": "/kˈurz vɨmjˈanɨ/"
+  }
+}

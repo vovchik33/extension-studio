@@ -1,0 +1,302 @@
+{
+  "get_up_early": {
+    "one": "Lunea mă trezesc devreme.",
+    "two": "Cum pot să mă trezesc devreme?",
+    "three": "Trebuie să mă trezesc devreme pentru noul meu loc de muncă.",
+    "four": "Credeam că va trebui să mă trezesc devreme în timpul săptămânii.",
+    "five": "Am reușit să mă trezesc devreme ca să prind primul tren.",
+    "six": "S-ar putea să trebuiască să mă trezesc devreme când călătoresc.",
+    "seven": "Mi-ar plăcea să mă trezesc devreme pentru noul meu loc de muncă.",
+    "eight": "Va trebui să mă trezesc devreme în timpul săptămânii?"
+  },
+  "get_on_bus": {
+    "one": "Am urcat în autobuz în fața gării.",
+    "two": "Cum pot să urc în autobuz?",
+    "three": "Trebuie să urc în autobuz la gara centrală.",
+    "four": "Credeam că va trebui să urc în autobuz cu toate bagajele.",
+    "five": "Am reușit să urc în autobuz înainte să se închidă ușile.",
+    "six": "S-ar putea să trebuiască să urc în autobuz lângă aeroport.",
+    "seven": "Mi-ar plăcea să urc în autobuz la gara centrală.",
+    "eight": "Va trebui să urc în autobuz cu toate bagajele?"
+  },
+  "get_off_bus": {
+    "one": "Coboară din autobuz la următoarea stație.",
+    "two": "Cum pot să cobor din autobuz?",
+    "three": "Trebuie să cobor din autobuz în fața spitalului.",
+    "four": "Credeam că va trebui să cobor din autobuz cu o stație mai devreme.",
+    "five": "Am reușit să cobor din autobuz cu sora mea mai mică.",
+    "six": "S-ar putea să trebuiască să cobor din autobuz la centrul comercial.",
+    "seven": "Mi-ar plăcea să cobor din autobuz în fața spitalului.",
+    "eight": "Va trebui să cobor din autobuz cu o stație mai devreme?"
+  },
+  "get_in_car": {
+    "one": "Urcă în mașină. Începe să plouă.",
+    "two": "Cum pot să urc în mașină?",
+    "three": "Trebuie să urc în mașină înainte de furtună.",
+    "four": "Credeam că va trebui să urc în mașină cu cizmele pline de noroi.",
+    "five": "Am reușit să urc în mașină fără să trezesc bebelușul.",
+    "six": "S-ar putea să trebuiască să urc în mașină pe ușa pasagerului.",
+    "seven": "Mi-ar plăcea să urc în mașină înainte de furtună.",
+    "eight": "Va trebui să urc în mașină cu cizmele pline de noroi?"
+  },
+  "get_out_car": {
+    "one": "A coborât din mașină și a deschis poarta.",
+    "two": "Cum pot să cobor din mașină?",
+    "three": "Trebuie să cobor din mașină ca să deschid poarta.",
+    "four": "Credeam că va trebui să cobor din mașină pe un drum aglomerat.",
+    "five": "Am reușit să cobor din mașină fără ajutor.",
+    "six": "S-ar putea să trebuiască să cobor din mașină pe o ploaie torențială.",
+    "seven": "Mi-ar plăcea să cobor din mașină ca să deschid poarta.",
+    "eight": "Va trebui să cobor din mașină pe un drum aglomerat?"
+  },
+  "get_back_home": {
+    "one": "La ce oră te-ai întors acasă?",
+    "two": "Cum pot să mă întorc acasă?",
+    "three": "Trebuie să mă întorc acasă înainte de miezul nopții.",
+    "four": "Credeam că va trebui să mă întorc acasă cu taxiul.",
+    "five": "Am reușit să mă întorc acasă la timp pentru cină.",
+    "six": "S-ar putea să trebuiască să mă întorc acasă după concert.",
+    "seven": "Mi-ar plăcea să mă întorc acasă înainte de miezul nopții.",
+    "eight": "Va trebui să mă întorc acasă cu taxiul?"
+  },
+  "get_away_holiday": {
+    "one": "Am vrea să plecăm în weekend.",
+    "two": "Cum pot să plec în weekend?",
+    "three": "Trebuie să plec în weekend după o lună aglomerată.",
+    "four": "Credeam că va trebui să plec în weekend cu partenerul meu.",
+    "five": "Am reușit să plec în weekend fără să cheltuiesc mult.",
+    "six": "S-ar putea să trebuiască să plec în weekend înainte de aglomerația de vară.",
+    "seven": "Mi-ar plăcea să plec în weekend după o lună aglomerată.",
+    "eight": "Va trebui să plec în weekend cu partenerul meu?"
+  },
+  "get_away_noise": {
+    "one": "Hai să ne îndepărtăm puțin de zgomot.",
+    "two": "Cum pot să mă îndepărtez de zgomot?",
+    "three": "Trebuie să mă îndepărtez de zgomot ca să dau un telefon.",
+    "four": "Credeam că va trebui să mă îndepărtez de zgomot în timpul petrecerii.",
+    "five": "Am reușit să mă îndepărtez de zgomot ieșind în grădină.",
+    "six": "S-ar putea să trebuiască să mă îndepărtez de zgomot pentru câteva minute.",
+    "seven": "Mi-ar plăcea să mă îndepărtez de zgomot ca să dau un telefon.",
+    "eight": "Va trebui să mă îndepărtez de zgomot în timpul petrecerii?"
+  },
+  "get_away_with_cheating": {
+    "one": "Credea că poate scăpa nepedepsit după ce a copiat.",
+    "two": "Cum pot să scap nepedepsit după copiat?",
+    "three": "Aș putea să scap nepedepsit după copiat în timpul examenului.",
+    "four": "Credeam că aș putea să scap nepedepsit după copiat fără să observe nimeni.",
+    "five": "Mă întrebam dacă aș putea să scap nepedepsit după copiat pentru că sala era plină.",
+    "six": "Poate aș putea să scap nepedepsit după copiat într-un joc online.",
+    "seven": "Îmi era teamă că aș putea să scap nepedepsit după copiat în timpul examenului.",
+    "eight": "Aș putea să scap nepedepsit după copiat fără să observe nimeni?"
+  },
+  "get_along_with_neighbour": {
+    "one": "Mă înțeleg cu noul meu vecin.",
+    "two": "Cum pot să mă înțeleg cu un vecin?",
+    "three": "Trebuie să mă înțeleg cu un vecin într-o casă comună.",
+    "four": "Credeam că va trebui să mă înțeleg cu un vecin în ciuda programelor noastre diferite.",
+    "five": "Am reușit să mă înțeleg cu un vecin având răbdare.",
+    "six": "S-ar putea să trebuiască să mă înțeleg cu un vecin în timpul renovării.",
+    "seven": "Mi-ar plăcea să mă înțeleg cu un vecin într-o casă comună.",
+    "eight": "Va trebui să mă înțeleg cu un vecin în ciuda programelor noastre diferite?"
+  },
+  "get_over_cold": {
+    "one": "Mi-a luat o săptămână să mă recuperez după răceală.",
+    "two": "Cum pot să mă recuperez după o răceală?",
+    "three": "Trebuie să mă recuperez după o răceală înainte de vacanță.",
+    "four": "Credeam că va trebui să mă recuperez după o răceală în doar câteva zile.",
+    "five": "Am reușit să mă recuperez după o răceală la timp pentru nuntă.",
+    "six": "S-ar putea să trebuiască să mă recuperez după o răceală înainte să revin la serviciu.",
+    "seven": "Mi-ar plăcea să mă recuperez după o răceală înainte de vacanță.",
+    "eight": "Va trebui să mă recuperez după o răceală în doar câteva zile?"
+  },
+  "get_through_exam": {
+    "one": "A trecut examenul fără probleme.",
+    "two": "Cum pot să trec un examen?",
+    "three": "Trebuie să trec un examen fără ajutor suplimentar.",
+    "four": "Credeam că va trebui să trec un examen la a doua încercare.",
+    "five": "Am reușit să trec un examen în ciuda emoțiilor.",
+    "six": "S-ar putea să trebuiască să trec un examen cu un rezultat mai bun.",
+    "seven": "Mi-ar plăcea să trec un examen fără ajutor suplimentar.",
+    "eight": "Va trebui să trec un examen la a doua încercare?"
+  },
+  "get_through_operator": {
+    "one": "În sfârșit am luat legătura cu un operator.",
+    "two": "Cum pot să iau legătura cu un operator?",
+    "three": "Trebuie să iau legătura cu un operator înainte să se închidă biroul.",
+    "four": "Credeam că va trebui să iau legătura cu un operator după o așteptare lungă.",
+    "five": "Am reușit să iau legătura cu un operator pe linia de urgență.",
+    "six": "S-ar putea să trebuiască să iau legătura cu un operator din străinătate.",
+    "seven": "Mi-ar plăcea să iau legătura cu un operator înainte să se închidă biroul.",
+    "eight": "Va trebui să iau legătura cu un operator după o așteptare lungă?"
+  },
+  "get_down_ladder": {
+    "one": "Coboară cu grijă de pe scară.",
+    "two": "Cum pot să cobor de pe o scară?",
+    "three": "Trebuie să cobor de pe o scară fără să scap uneltele.",
+    "four": "Credeam că va trebui să cobor de pe o scară înainte să se întunece.",
+    "five": "Am reușit să cobor de pe o scară cu ajutorul cuiva.",
+    "six": "S-ar putea să trebuiască să cobor de pe o scară din cauza vântului puternic.",
+    "seven": "Mi-ar plăcea să cobor de pe o scară fără să scap uneltele.",
+    "eight": "Va trebui să cobor de pe o scară înainte să se întunece?"
+  },
+  "get_down_to_work": {
+    "one": "Trebuie să ne apucăm de lucru acum.",
+    "two": "Cum pot să mă apuc de lucru?",
+    "three": "Trebuie să mă apuc de lucru după pauza de cafea.",
+    "four": "Credeam că va trebui să mă apuc de lucru imediat ce ajung.",
+    "five": "Am reușit să mă apuc de lucru într-o cameră liniștită.",
+    "six": "S-ar putea să trebuiască să mă apuc de lucru înaintea tuturor.",
+    "seven": "Mi-ar plăcea să mă apuc de lucru după pauza de cafea.",
+    "eight": "Va trebui să mă apuc de lucru imediat ce ajung?"
+  },
+  "get_into_habit": {
+    "one": "Vreau să îmi formez obiceiul de a citi în fiecare seară.",
+    "two": "Cum pot să îmi formez obiceiul de a citi?",
+    "three": "Trebuie să îmi formez obiceiul de a citi înainte de culcare.",
+    "four": "Credeam că va trebui să îmi formez obiceiul de a citi în trenul spre serviciu.",
+    "five": "Am reușit să îmi formez obiceiul de a citi alegând cărți scurte.",
+    "six": "S-ar putea să trebuiască să îmi formez obiceiul de a citi în timpul verii.",
+    "seven": "Mi-ar plăcea să îmi formez obiceiul de a citi înainte de culcare.",
+    "eight": "Va trebui să îmi formez obiceiul de a citi în trenul spre serviciu?"
+  },
+  "get_out_of_chores": {
+    "one": "Încearcă mereu să scape de spălatul vaselor.",
+    "two": "Cum pot să scap de spălatul vaselor?",
+    "three": "Trebuie să scap de spălatul vaselor după masa în familie.",
+    "four": "Credeam că va trebui să scap de spălatul vaselor oferindu-mă să gătesc în schimb.",
+    "five": "Am reușit să scap de spălatul vaselor de ziua mea.",
+    "six": "S-ar putea să trebuiască să scap de spălatul vaselor fără să supăr pe nimeni.",
+    "seven": "Mi-ar plăcea să scap de spălatul vaselor după masa în familie.",
+    "eight": "Va trebui să scap de spălatul vaselor oferindu-mă să gătesc în schimb?"
+  },
+  "get_round_to_email": {
+    "one": "În sfârșit am găsit timp să răspund la e-mailul tău.",
+    "two": "Cum pot să găsesc în sfârșit timp să răspund la un e-mail?",
+    "three": "Trebuie să găsesc în sfârșit timp să răspund la un e-mail după prânz.",
+    "four": "Credeam că va trebui să găsesc în sfârșit timp să răspund la un e-mail înainte de sfârșitul săptămânii.",
+    "five": "Am reușit să găsesc în sfârșit timp să răspund la un e-mail într-o după-amiază liniștită.",
+    "six": "S-ar putea să trebuiască să găsesc în sfârșit timp să răspund la un e-mail după câteva reamintiri.",
+    "seven": "Mi-ar plăcea să găsesc în sfârșit timp să răspund la un e-mail după prânz.",
+    "eight": "Va trebui să găsesc în sfârșit timp să răspund la un e-mail înainte de sfârșitul săptămânii?"
+  },
+  "get_across_message": {
+    "one": "Imaginea ne-a ajutat să transmitem clar mesajul.",
+    "two": "Cum pot să transmit clar un mesaj?",
+    "three": "Trebuie să transmit clar un mesaj unui public numeros.",
+    "four": "Credeam că va trebui să transmit clar un mesaj fără cuvinte complicate.",
+    "five": "Am reușit să transmit clar un mesaj cu un desen simplu.",
+    "six": "S-ar putea să trebuiască să transmit clar un mesaj într-un videoclip scurt.",
+    "seven": "Mi-ar plăcea să transmit clar un mesaj unui public numeros.",
+    "eight": "Va trebui să transmit clar un mesaj fără cuvinte complicate?"
+  },
+  "get_ahead_work": {
+    "one": "Noile abilități au ajutat-o să avanseze la serviciu.",
+    "two": "Cum pot să avansez la serviciu?",
+    "three": "Trebuie să avansez la serviciu învățând încă o limbă.",
+    "four": "Credeam că va trebui să avansez la serviciu fără să lucrez în fiecare weekend.",
+    "five": "Am reușit să avansez la serviciu urmând un curs de formare.",
+    "six": "S-ar putea să trebuiască să avansez la serviciu într-o companie nouă.",
+    "seven": "Mi-ar plăcea să avansez la serviciu învățând încă o limbă.",
+    "eight": "Va trebui să avansez la serviciu fără să lucrez în fiecare weekend?"
+  },
+  "get_behind_studies": {
+    "one": "Am rămas în urmă cu temele de curs când am fost bolnav.",
+    "two": "Cum pot să rămân în urmă cu temele de curs?",
+    "three": "Aș putea să rămân în urmă cu temele de curs după ce lipsesc de la mai multe ore.",
+    "four": "Credeam că aș putea să rămân în urmă cu temele de curs în timp ce lucrez cu normă întreagă.",
+    "five": "Mă întrebam dacă aș putea să rămân în urmă cu temele de curs într-un semestru aglomerat.",
+    "six": "Poate aș putea să rămân în urmă cu temele de curs dacă nu îmi mai planific săptămâna.",
+    "seven": "Îmi era teamă că aș putea să rămân în urmă cu temele de curs după ce lipsesc de la mai multe ore.",
+    "eight": "Aș putea să rămân în urmă cu temele de curs în timp ce lucrez cu normă întreagă?"
+  },
+  "get_by_money": {
+    "one": "Reușesc să se descurce cu foarte puțini bani.",
+    "two": "Cum pot să mă descurc cu puțini bani?",
+    "three": "Trebuie să mă descurc cu puțini bani până la următorul salariu.",
+    "four": "Credeam că va trebui să mă descurc cu puțini bani cât timp caut de lucru.",
+    "five": "Am reușit să mă descurc cu puțini bani gătind acasă.",
+    "six": "S-ar putea să trebuiască să mă descurc cu puțini bani în timpul studiilor.",
+    "seven": "Mi-ar plăcea să mă descurc cu puțini bani până la următorul salariu.",
+    "eight": "Va trebui să mă descurc cu puțini bani cât timp caut de lucru?"
+  },
+  "get_together_friends": {
+    "one": "Ne întâlnim cu prietenii în fiecare vineri.",
+    "two": "Cum pot să mă întâlnesc cu prietenii?",
+    "three": "Trebuie să mă întâlnesc cu prietenii după serviciu.",
+    "four": "Credeam că va trebui să mă întâlnesc cu prietenii la sfârșitul lunii.",
+    "five": "Am reușit să mă întâlnesc cu prietenii la o cină aniversară.",
+    "six": "S-ar putea să trebuiască să mă întâlnesc cu prietenii în timpul sărbătorilor.",
+    "seven": "Mi-ar plăcea să mă întâlnesc cu prietenii după serviciu.",
+    "eight": "Va trebui să mă întâlnesc cu prietenii la sfârșitul lunii?"
+  },
+  "get_rid_of_clutter": {
+    "one": "Trebuie să scap de hainele acestea vechi.",
+    "two": "Cum pot să scap de hainele vechi?",
+    "three": "Trebuie să scap de hainele vechi înainte să mă mut.",
+    "four": "Credeam că va trebui să scap de hainele vechi donându-le.",
+    "five": "Am reușit să scap de hainele vechi ca să fac loc în dulap.",
+    "six": "S-ar putea să trebuiască să scap de hainele vechi în weekendul acesta.",
+    "seven": "Mi-ar plăcea să scap de hainele vechi înainte să mă mut.",
+    "eight": "Va trebui să scap de hainele vechi donându-le?"
+  },
+  "get_back_at_bully": {
+    "one": "Voia să se răzbune pe agresor.",
+    "two": "Cum pot să mă răzbun pe un agresor?",
+    "three": "Aș putea să mă răzbun pe un agresor fără să mă gândesc la consecințe.",
+    "four": "Credeam că aș putea să mă răzbun pe un agresor după ani de tăcere.",
+    "five": "Mă întrebam dacă aș putea să mă răzbun pe un agresor făcându-i o farsă.",
+    "six": "Poate aș putea să mă răzbun pe un agresor în timpul unei certe.",
+    "seven": "Îmi era teamă că aș putea să mă răzbun pe un agresor fără să mă gândesc la consecințe.",
+    "eight": "Aș putea să mă răzbun pe un agresor după ani de tăcere?"
+  },
+  "get_back_to_client": {
+    "one": "Voi reveni cu un răspuns la client în această după-amiază.",
+    "two": "Cum pot să revin cu un răspuns la un client?",
+    "three": "Trebuie să revin cu un răspuns la un client înainte să se închidă biroul.",
+    "four": "Credeam că va trebui să revin cu un răspuns la un client cu informațiile corecte.",
+    "five": "Am reușit să revin cu un răspuns la un client în decurs de o oră.",
+    "six": "S-ar putea să trebuiască să revin cu un răspuns la un client după ce verific prețul.",
+    "seven": "Mi-ar plăcea să revin cu un răspuns la un client înainte să se închidă biroul.",
+    "eight": "Va trebui să revin cu un răspuns la un client cu informațiile corecte?"
+  },
+  "get_on_with_work": {
+    "one": "Vă rog să nu mai vorbiți și să continuați sarcina.",
+    "two": "Cum pot să continui o sarcină?",
+    "three": "Trebuie să continui o sarcină fără alte întreruperi.",
+    "four": "Credeam că va trebui să continui o sarcină cât timp ceilalți sunt plecați.",
+    "five": "Am reușit să continui o sarcină după ședință.",
+    "six": "S-ar putea să trebuiască să continui o sarcină pe cont propriu.",
+    "seven": "Mi-ar plăcea să continui o sarcină fără alte întreruperi.",
+    "eight": "Va trebui să continui o sarcină cât timp ceilalți sunt plecați?"
+  },
+  "get_off_lightly": {
+    "one": "A scăpat ușor, doar cu un avertisment.",
+    "two": "Cum pot să scap cu o pedeapsă ușoară?",
+    "three": "Aș putea să scap cu o pedeapsă ușoară doar cu un avertisment.",
+    "four": "Credeam că aș putea să scap cu o pedeapsă ușoară pentru că era prima mea abatere.",
+    "five": "Mă întrebam dacă aș putea să scap cu o pedeapsă ușoară după ce explic greșeala.",
+    "six": "Poate aș putea să scap cu o pedeapsă ușoară în ciuda problemelor provocate.",
+    "seven": "Îmi era teamă că aș putea să scap cu o pedeapsă ușoară doar cu un avertisment.",
+    "eight": "Aș putea să scap cu o pedeapsă ușoară pentru că era prima mea abatere?"
+  },
+  "get_around_city": {
+    "one": "Este ușor să te deplasezi prin oraș cu bicicleta.",
+    "two": "Cum pot să mă deplasez prin oraș?",
+    "three": "Trebuie să mă deplasez prin oraș fără mașină.",
+    "four": "Credeam că va trebui să mă deplasez prin oraș cu transportul public.",
+    "five": "Am reușit să mă deplasez prin oraș cu ajutorul unei hărți.",
+    "six": "S-ar putea să trebuiască să mă deplasez prin oraș la ora de vârf.",
+    "seven": "Mi-ar plăcea să mă deplasez prin oraș fără mașină.",
+    "eight": "Va trebui să mă deplasez prin oraș cu transportul public?"
+  },
+  "get_at_food": {
+    "one": "Copiii nu pot ajunge la mâncarea de pe raftul acela.",
+    "two": "Cum pot să ajung la mâncarea de pe un raft înalt?",
+    "three": "Trebuie să ajung la mâncarea de pe un raft înalt fără o scară mică.",
+    "four": "Credeam că va trebui să ajung la mâncarea de pe un raft înalt mutând cutiile.",
+    "five": "Am reușit să ajung la mâncarea de pe un raft înalt cu ajutorul cuiva.",
+    "six": "S-ar putea să trebuiască să ajung la mâncarea de pe un raft înalt păstrându-mi echilibrul.",
+    "seven": "Mi-ar plăcea să ajung la mâncarea de pe un raft înalt fără o scară mică.",
+    "eight": "Va trebui să ajung la mâncarea de pe un raft înalt mutând cutiile?"
+  }
+}

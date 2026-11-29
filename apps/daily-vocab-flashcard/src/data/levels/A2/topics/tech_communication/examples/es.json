@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "one": "¿Has visto el cargador de mi móvil?",
+    "two": "Necesito un cargador nuevo para este portátil."
+  },
+  "battery": {
+    "one": "¿Qué necesitas para el ordenador? — La batería.",
+    "two": "¿Llevas la batería en la mochila?"
+  },
+  "screen": {
+    "one": "¿Qué necesitas para el ordenador? — La pantalla.",
+    "two": "¿Llevas la pantalla en la mochila?"
+  },
+  "headphones": {
+    "one": "¿Qué necesitas para el ordenador? — Los auriculares.",
+    "two": "¿Llevas los auriculares en la mochila?"
+  },
+  "microphone": {
+    "one": "¿Qué necesitas para el ordenador? — El micrófono.",
+    "two": "¿Llevas el micrófono en la mochila?"
+  },
+  "keyboard": {
+    "one": "¿Qué necesitas para el ordenador? — El teclado.",
+    "two": "¿Llevas el teclado en la mochila?"
+  },
+  "webcam": {
+    "one": "¿Qué necesitas para el ordenador? — La cámara web.",
+    "two": "¿Llevas la cámara web en la mochila?"
+  },
+  "printer": {
+    "one": "¿Qué necesitas para el ordenador? — La impresora.",
+    "two": "¿Llevas la impresora en la mochila?"
+  },
+  "usb_cable": {
+    "one": "¿Qué necesitas para el ordenador? — El cable USB.",
+    "two": "¿Llevas el cable USB en la mochila?"
+  },
+  "memory_card": {
+    "one": "¿Qué necesitas para el ordenador? — La tarjeta de memoria.",
+    "two": "¿Llevas la tarjeta de memoria en la mochila?"
+  },
+  "message": {
+    "one": "¿Qué ha mencionado por internet? — El mensaje.",
+    "two": "Mañana pregunta a Álex por el mensaje."
+  },
+  "email": {
+    "one": "¿Qué ha mencionado por internet? — El correo electrónico.",
+    "two": "Mañana pregunta a Álex por el correo electrónico."
+  },
+  "attachment": {
+    "one": "¿Qué ha mencionado por internet? — El archivo adjunto.",
+    "two": "Mañana pregunta a Álex por el archivo adjunto."
+  },
+  "link": {
+    "one": "¿Qué ha mencionado por internet? — El enlace.",
+    "two": "Mañana pregunta a Álex por el enlace."
+  },
+  "voice_message": {
+    "one": "¿Qué ha mencionado por internet? — El mensaje de voz.",
+    "two": "Mañana pregunta a Álex por el mensaje de voz."
+  },
+  "video_call": {
+    "one": "¿Qué ha mencionado por internet? — La videollamada.",
+    "two": "Mañana pregunta a Álex por la videollamada."
+  },
+  "group_chat": {
+    "one": "¿Qué ha mencionado por internet? — El chat de grupo.",
+    "two": "Mañana pregunta a Álex por el chat de grupo."
+  },
+  "screenshot": {
+    "one": "¿Qué ha mencionado por internet? — La captura de pantalla.",
+    "two": "Mañana pregunta a Álex por la captura de pantalla."
+  },
+  "username": {
+    "one": "¿Qué ha mencionado por internet? — El nombre de usuario.",
+    "two": "Mañana pregunta a Álex por el nombre de usuario."
+  },
+  "notification": {
+    "one": "¿Qué ha mencionado por internet? — La notificación.",
+    "two": "Mañana pregunta a Álex por la notificación."
+  },
+  "log_in": {
+    "one": "¿Puedo iniciar sesión desde el móvil?",
+    "two": "Ayer se me olvidó iniciar sesión."
+  },
+  "log_out": {
+    "one": "¿Puedo cerrar sesión desde el móvil?",
+    "two": "Ayer se me olvidó cerrar sesión."
+  },
+  "download": {
+    "one": "¿Puedo descargar un archivo desde el móvil?",
+    "two": "Ayer se me olvidó descargar un archivo."
+  },
+  "upload": {
+    "one": "¿Puedo subir un archivo desde el móvil?",
+    "two": "Ayer se me olvidó subir un archivo."
+  },
+  "delete": {
+    "one": "¿Puedo borrar un archivo desde el móvil?",
+    "two": "Ayer se me olvidó borrar un archivo."
+  },
+  "save": {
+    "one": "¿Puedo guardar un documento desde el móvil?",
+    "two": "Ayer se me olvidó guardar un documento."
+  },
+  "forward": {
+    "one": "¿Puedo reenviar un mensaje desde el móvil?",
+    "two": "Ayer se me olvidó reenviar un mensaje."
+  },
+  "share_link": {
+    "one": "¿Puedo compartir un enlace desde el móvil?",
+    "two": "Ayer se me olvidó compartir un enlace."
+  },
+  "mute": {
+    "one": "¿Puedo silenciar el micrófono desde el móvil?",
+    "two": "Ayer se me olvidó silenciar el micrófono."
+  },
+  "reset_password": {
+    "one": "¿Puedo restablecer una contraseña desde el móvil?",
+    "two": "Ayer se me olvidó restablecer una contraseña."
+  }
+}

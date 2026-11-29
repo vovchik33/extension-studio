@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "one": "En la visita, preguntemos por el alquiler.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — El alquiler."
+  },
+  "deposit": {
+    "one": "En la visita, preguntemos por la fianza.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — La fianza."
+  },
+  "lease": {
+    "one": "En la visita, preguntemos por el contrato de alquiler.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — El contrato de alquiler."
+  },
+  "monthly_costs": {
+    "one": "En la visita, preguntemos por los gastos mensuales.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — Los gastos mensuales."
+  },
+  "move_in_date": {
+    "one": "En la visita, preguntemos por la fecha de entrada.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — La fecha de entrada."
+  },
+  "parking_space": {
+    "one": "En la visita, preguntemos por la plaza de aparcamiento.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — La plaza de aparcamiento."
+  },
+  "storage_room": {
+    "one": "En la visita, preguntemos por el trastero.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — El trastero."
+  },
+  "shared_garden": {
+    "one": "En la visita, preguntemos por el jardín comunitario.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — El jardín comunitario."
+  },
+  "heating": {
+    "one": "En la visita, preguntemos por la calefacción.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — La calefacción."
+  },
+  "internet_connection": {
+    "one": "En la visita, preguntemos por la conexión a internet.",
+    "two": "¿Qué hay que mirar antes de mudarnos? — La conexión a internet."
+  },
+  "leak": {
+    "one": "Hay una fuga de agua debajo del fregadero.",
+    "two": "Llamé al casero por la fuga de agua."
+  },
+  "crack": {
+    "one": "¿Qué has notado en el piso? — La grieta.",
+    "two": "Avisa al casero sobre la grieta."
+  },
+  "broken_lock": {
+    "one": "¿Qué has notado en el piso? — La cerradura rota.",
+    "two": "Avisa al casero sobre la cerradura rota."
+  },
+  "blocked_drain": {
+    "one": "¿Qué has notado en el piso? — El desagüe atascado.",
+    "two": "Avisa al casero sobre el desagüe atascado."
+  },
+  "dripping_tap": {
+    "one": "¿Qué has notado en el piso? — El grifo que gotea.",
+    "two": "Avisa al casero sobre el grifo que gotea."
+  },
+  "loose_handle": {
+    "one": "¿Qué has notado en el piso? — El tirador flojo.",
+    "two": "Avisa al casero sobre el tirador flojo."
+  },
+  "broken_tile": {
+    "one": "¿Qué has notado en el piso? — La baldosa rota.",
+    "two": "Avisa al casero sobre la baldosa rota."
+  },
+  "power_cut": {
+    "one": "¿Qué has notado en el piso? — El corte de luz.",
+    "two": "Avisa al casero sobre el corte de luz."
+  },
+  "dampness": {
+    "one": "¿Qué has notado en el piso? — La humedad.",
+    "two": "Avisa al casero sobre la humedad."
+  },
+  "mould": {
+    "one": "¿Qué has notado en el piso? — El moho.",
+    "two": "Avisa al casero sobre el moho."
+  },
+  "hammer": {
+    "one": "¿Qué hay en la caja de herramientas? — El martillo.",
+    "two": "Trae el martillo antes de empezar el arreglo."
+  },
+  "screwdriver": {
+    "one": "¿Qué hay en la caja de herramientas? — El destornillador.",
+    "two": "Trae el destornillador antes de empezar el arreglo."
+  },
+  "wrench": {
+    "one": "¿Qué hay en la caja de herramientas? — La llave inglesa.",
+    "two": "Trae la llave inglesa antes de empezar el arreglo."
+  },
+  "pliers": {
+    "one": "¿Qué hay en la caja de herramientas? — Los alicates.",
+    "two": "Trae los alicates antes de empezar el arreglo."
+  },
+  "drill": {
+    "one": "¿Qué hay en la caja de herramientas? — El taladro.",
+    "two": "Trae el taladro antes de empezar el arreglo."
+  },
+  "measuring_tape": {
+    "one": "¿Qué hay en la caja de herramientas? — La cinta métrica.",
+    "two": "Trae la cinta métrica antes de empezar el arreglo."
+  },
+  "screw": {
+    "one": "¿Qué hay en la caja de herramientas? — El tornillo.",
+    "two": "Trae el tornillo antes de empezar el arreglo."
+  },
+  "nail": {
+    "one": "¿Qué hay en la caja de herramientas? — El clavo.",
+    "two": "Trae el clavo antes de empezar el arreglo."
+  },
+  "duct_tape": {
+    "one": "¿Qué hay en la caja de herramientas? — La cinta americana.",
+    "two": "Trae la cinta americana antes de empezar el arreglo."
+  },
+  "protective_gloves": {
+    "one": "¿Qué hay en la caja de herramientas? — Los guantes de protección.",
+    "two": "Trae los guantes de protección antes de empezar el arreglo."
+  }
+}

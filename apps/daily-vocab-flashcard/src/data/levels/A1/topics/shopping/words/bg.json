@@ -1,0 +1,122 @@
+{
+  "shop": {
+    "text": "Магазин",
+    "transcription": "/mˌɐɡazˈin/"
+  },
+  "supermarket": {
+    "text": "Супермаркет",
+    "transcription": "/sˌupermˈarket/"
+  },
+  "market": {
+    "text": "Пазар",
+    "transcription": "/pazˈar/"
+  },
+  "price": {
+    "text": "Цена",
+    "transcription": "/tsˈenɐ/"
+  },
+  "money": {
+    "text": "Пари",
+    "transcription": "/pˈariː/"
+  },
+  "cash": {
+    "text": "Пари в брой",
+    "transcription": "/pˈariː vbrˈoj/"
+  },
+  "card": {
+    "text": "Карта",
+    "transcription": "/kˈartɐ/"
+  },
+  "receipt": {
+    "text": "Касова бележка",
+    "transcription": "/kasˈovɐ belˈeʃkɐ/"
+  },
+  "bag": {
+    "text": "Чанта",
+    "transcription": "/tʃˈantɐ/"
+  },
+  "basket": {
+    "text": "Кошница",
+    "transcription": "/koʃnˈitsɐ/"
+  },
+  "cart": {
+    "text": "Количка за пазаруване",
+    "transcription": "/kolˈitʃkɐ zˌɐpɐzˌɐruvˈane/"
+  },
+  "size": {
+    "text": "Размер",
+    "transcription": "/razmˈer/"
+  },
+  "clothes": {
+    "text": "Дрехи",
+    "transcription": "/drˈeçiː/"
+  },
+  "shirt": {
+    "text": "Риза",
+    "transcription": "/rˈizɐ/"
+  },
+  "trousers": {
+    "text": "Панталон",
+    "transcription": "/pˌɐntaɫˈon/"
+  },
+  "shoes": {
+    "text": "Обувки",
+    "transcription": "/obˈufkiː/"
+  },
+  "dress": {
+    "text": "Рокля",
+    "transcription": "/rˈoklɐ/"
+  },
+  "jacket": {
+    "text": "Яке",
+    "transcription": "/jˈake/"
+  },
+  "discount": {
+    "text": "Отстъпка",
+    "transcription": "/otstˈəpkɐ/"
+  },
+  "change": {
+    "text": "Ресто",
+    "transcription": "/rˈesto/"
+  },
+  "euro": {
+    "text": "Евро",
+    "transcription": "/ˈevro/"
+  },
+  "buy": {
+    "text": "Купувам",
+    "transcription": "/kupˈuvɐm/"
+  },
+  "sell": {
+    "text": "Продавам",
+    "transcription": "/prodˈavɐm/"
+  },
+  "pay": {
+    "text": "Плащам",
+    "transcription": "/pɫˈaʃtɐm/"
+  },
+  "cost": {
+    "text": "Струвам",
+    "transcription": "/strˈuvɐm/"
+  },
+  "cheap": {
+    "text": "Евтин",
+    "transcription": "/ˈeftin/"
+  },
+  "expensive": {
+    "text": "Скъп",
+    "transcription": "/skˈəp/"
+  },
+  "small": {
+    "text": "Малък",
+    "transcription": "/mˈaɫək/"
+  },
+  "medium": {
+    "text": "Среден",
+    "transcription": "/srˈeden/"
+  },
+  "large": {
+    "text": "Голям",
+    "transcription": "/ɡˈolɐm/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "wake_up": {
+    "text": "Събуждам се",
+    "transcription": "/səbˈuʒdɐm se/"
+  },
+  "get_up": {
+    "text": "Ставам",
+    "transcription": "/stˈavɐm/"
+  },
+  "wash": {
+    "text": "Мия",
+    "transcription": "/mˈijɐ/"
+  },
+  "brush_teeth": {
+    "text": "Мия зъбите си",
+    "transcription": "/mˌijɐ zəbˈite siː/"
+  },
+  "shower": {
+    "text": "Вземам душ",
+    "transcription": "/vzˈemɐm dˈuʃ/"
+  },
+  "get_dressed": {
+    "text": "Обличам се",
+    "transcription": "/oblˈitʃɐm se/"
+  },
+  "eat": {
+    "text": "Ям",
+    "transcription": "/jˈam/"
+  },
+  "drink": {
+    "text": "Пия",
+    "transcription": "/pˈijɐ/"
+  },
+  "have_breakfast": {
+    "text": "Закусвам",
+    "transcription": "/zakˈusvɐm/"
+  },
+  "cook": {
+    "text": "Готвя",
+    "transcription": "/ɡˈotvʲɐ/"
+  },
+  "go": {
+    "text": "Отивам",
+    "transcription": "/otˈivɐm/"
+  },
+  "walk": {
+    "text": "Ходя пеша",
+    "transcription": "/xˈodʲɐ pˈeʃɐ/"
+  },
+  "run": {
+    "text": "Тичам",
+    "transcription": "/tˈitʃɐm/"
+  },
+  "work": {
+    "text": "Работя",
+    "transcription": "/rabˈotʲɐ/"
+  },
+  "study": {
+    "text": "Уча",
+    "transcription": "/ˈutʃɐ/"
+  },
+  "read": {
+    "text": "Чета",
+    "transcription": "/tʃˈetɐ/"
+  },
+  "write": {
+    "text": "Пиша",
+    "transcription": "/pˈiʃɐ/"
+  },
+  "listen": {
+    "text": "Слушам",
+    "transcription": "/sɫˈuʃɐm/"
+  },
+  "watch": {
+    "text": "Гледам",
+    "transcription": "/ɡlˈedɐm/"
+  },
+  "clean": {
+    "text": "Чистя",
+    "transcription": "/tʃˈistʲɐ/"
+  },
+  "shop": {
+    "text": "Пазарувам",
+    "transcription": "/pˌɐzarˈuvɐm/"
+  },
+  "sleep": {
+    "text": "Спя",
+    "transcription": "/spʲˈa/"
+  },
+  "rest": {
+    "text": "Почивам",
+    "transcription": "/potʃˈivɐm/"
+  },
+  "start": {
+    "text": "Започвам",
+    "transcription": "/zapˈotʃvɐm/"
+  },
+  "finish": {
+    "text": "Свършвам",
+    "transcription": "/svˈərʃvɐm/"
+  },
+  "open": {
+    "text": "Отварям",
+    "transcription": "/otvˈarʲɐm/"
+  },
+  "close": {
+    "text": "Затварям",
+    "transcription": "/zatvˈarʲɐm/"
+  },
+  "help": {
+    "text": "Помагам",
+    "transcription": "/pomˈaɡɐm/"
+  },
+  "wait": {
+    "text": "Чакам",
+    "transcription": "/tʃˈakɐm/"
+  },
+  "exercise": {
+    "text": "Правя упражнения",
+    "transcription": "/prˈavʲɐ ˌuprɐʒnenˈijɐ/"
+  }
+}

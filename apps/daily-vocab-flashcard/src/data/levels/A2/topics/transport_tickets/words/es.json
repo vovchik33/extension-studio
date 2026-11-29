@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "text": "Billete de ida",
+    "transcription": "/biʎˈete ðe ˈiða/"
+  },
+  "return_ticket": {
+    "text": "Billete de ida y vuelta",
+    "transcription": "/biʎˈete ðe ˈiða i βwˈelta/"
+  },
+  "day_pass": {
+    "text": "Abono de un día",
+    "transcription": "/aβˈono ðe ˈun dˈia/"
+  },
+  "monthly_pass": {
+    "text": "Abono mensual",
+    "transcription": "/aβˈono menswˈal/"
+  },
+  "student_fare": {
+    "text": "Tarifa de estudiante",
+    "transcription": "/taɾˈifa ðe ˌestuðjˈante/"
+  },
+  "child_ticket": {
+    "text": "Billete infantil",
+    "transcription": "/biʎˈete ˌinfantˈil/"
+  },
+  "seat_reservation": {
+    "text": "Reserva de asiento",
+    "transcription": "/resˈeɾβa ðe asjˈɛnto/"
+  },
+  "mobile_ticket": {
+    "text": "Billete móvil",
+    "transcription": "/biʎˈete mˈoβil/"
+  },
+  "zone": {
+    "text": "Zona tarifaria",
+    "transcription": "/θˈona tˌaɾifˈaɾja/"
+  },
+  "fine": {
+    "text": "Multa",
+    "transcription": "/mˈulta/"
+  },
+  "tram": {
+    "text": "Tranvía",
+    "transcription": "/tɾambˈia/"
+  },
+  "underground": {
+    "text": "Metro",
+    "transcription": "/mˈetɾo/"
+  },
+  "ferry": {
+    "text": "Ferri",
+    "transcription": "/fˈeri/"
+  },
+  "night_bus": {
+    "text": "Autobús nocturno",
+    "transcription": "/ˌaʊtoβˈus noktˈuɾno/"
+  },
+  "shuttle": {
+    "text": "Autobús lanzadera",
+    "transcription": "/ˌaʊtoβˈus lˌanθaðˈeɾa/"
+  },
+  "express_train": {
+    "text": "Tren expreso",
+    "transcription": "/tɾˈen ekspɾˈeso/"
+  },
+  "regional_train": {
+    "text": "Tren regional",
+    "transcription": "/tɾˈen rˌexjonˈal/"
+  },
+  "connecting_train": {
+    "text": "Tren de enlace",
+    "transcription": "/tɾˈen de enlˈaθe/"
+  },
+  "replacement_bus": {
+    "text": "Autobús de sustitución",
+    "transcription": "/ˌaʊtoβˈus ðe sˌustituθjˈon/"
+  },
+  "taxi_rank": {
+    "text": "Parada de taxis",
+    "transcription": "/paɾˈaða ðe tˈaksis/"
+  },
+  "timetable": {
+    "text": "Horario",
+    "transcription": "/oɾˈaɾjo/"
+  },
+  "departure_board": {
+    "text": "Panel de salidas",
+    "transcription": "/panˈel ðe salˈiðas/"
+  },
+  "ticket_office": {
+    "text": "Taquilla",
+    "transcription": "/takˈiʎa/"
+  },
+  "ticket_machine": {
+    "text": "Máquina expendedora de billetes",
+    "transcription": "/mˈakina ˌekspendeðˈoɾa ðe βiʎˈetes/"
+  },
+  "ticket_barrier": {
+    "text": "Torno de acceso",
+    "transcription": "/tˈoɾno ðe akθˈeso/"
+  },
+  "announcement": {
+    "text": "Aviso por megafonía",
+    "transcription": "/aβˈiso poɾ mˌeɣafonˈia/"
+  },
+  "delay": {
+    "text": "Retraso",
+    "transcription": "/retɾˈaso/"
+  },
+  "platform_change": {
+    "text": "Cambio de andén",
+    "transcription": "/kˈambjo ðe andˈen/"
+  },
+  "last_train": {
+    "text": "Último tren",
+    "transcription": "/ˈultimo tɾˈen/"
+  },
+  "rush_hour": {
+    "text": "Hora punta",
+    "transcription": "/ˈoɾa pˈunta/"
+  }
+}

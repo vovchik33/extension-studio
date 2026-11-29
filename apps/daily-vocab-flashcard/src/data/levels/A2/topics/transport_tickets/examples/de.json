@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "one": "Eine einfache Fahrkarte nach Oxford, bitte.",
+    "two": "Ist eine einfache Fahrkarte billiger als eine Tageskarte?"
+  },
+  "return_ticket": {
+    "one": "Können Sie mir sagen, was „Hin- und Rückfahrkarte“ bedeutet?",
+    "two": "Gibt es auf der Website Infos zu diesem Thema: Hin- und Rückfahrkarte?"
+  },
+  "day_pass": {
+    "one": "Können Sie mir sagen, was „Tageskarte“ bedeutet?",
+    "two": "Gibt es auf der Website Infos zu diesem Thema: Tageskarte?"
+  },
+  "monthly_pass": {
+    "one": "Können Sie mir sagen, was „Monatskarte“ bedeutet?",
+    "two": "Gibt es auf der Website Infos zu diesem Thema: Monatskarte?"
+  },
+  "student_fare": {
+    "one": "Können Sie mir sagen, was „Studierendentarif“ bedeutet?",
+    "two": "Gibt es auf der Website Infos zu diesem Thema: Studierendentarif?"
+  },
+  "child_ticket": {
+    "one": "Können Sie mir sagen, was „Kinderfahrkarte“ bedeutet?",
+    "two": "Gibt es auf der Website Infos zu diesem Thema: Kinderfahrkarte?"
+  },
+  "seat_reservation": {
+    "one": "Können Sie mir sagen, was „Sitzplatzreservierung“ bedeutet?",
+    "two": "Gibt es auf der Website Infos zu diesem Thema: Sitzplatzreservierung?"
+  },
+  "mobile_ticket": {
+    "one": "Können Sie mir sagen, was „Handyticket“ bedeutet?",
+    "two": "Gibt es auf der Website Infos zu diesem Thema: Handyticket?"
+  },
+  "zone": {
+    "one": "Können Sie mir sagen, was „Tarifzone“ bedeutet?",
+    "two": "Gibt es auf der Website Infos zu diesem Thema: Tarifzone?"
+  },
+  "fine": {
+    "one": "Können Sie mir sagen, was „Bußgeld“ bedeutet?",
+    "two": "Gibt es auf der Website Infos zu diesem Thema: Bußgeld?"
+  },
+  "tram": {
+    "one": "Was suchst du auf der Karte? — Die Straßenbahn.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: Straßenbahn."
+  },
+  "underground": {
+    "one": "Was suchst du auf der Karte? — Die U-Bahn.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: U-Bahn."
+  },
+  "ferry": {
+    "one": "Was suchst du auf der Karte? — Die Fähre.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: Fähre."
+  },
+  "night_bus": {
+    "one": "Was suchst du auf der Karte? — Der Nachtbus.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: Nachtbus."
+  },
+  "shuttle": {
+    "one": "Was suchst du auf der Karte? — Der Shuttlebus.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: Shuttlebus."
+  },
+  "express_train": {
+    "one": "Was suchst du auf der Karte? — Der Schnellzug.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: Schnellzug."
+  },
+  "regional_train": {
+    "one": "Was suchst du auf der Karte? — Der Regionalzug.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: Regionalzug."
+  },
+  "connecting_train": {
+    "one": "Was suchst du auf der Karte? — Der Anschlusszug.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: Anschlusszug."
+  },
+  "replacement_bus": {
+    "one": "Was suchst du auf der Karte? — Der Ersatzbus.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: Ersatzbus."
+  },
+  "taxi_rank": {
+    "one": "Was suchst du auf der Karte? — Der Taxistand.",
+    "two": "Fragen wir an der Auskunft nach diesem Punkt: Taxistand."
+  },
+  "timetable": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: Fahrplan. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: Fahrplan?"
+  },
+  "departure_board": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: Abfahrtstafel. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: Abfahrtstafel?"
+  },
+  "ticket_office": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: Fahrkartenschalter. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: Fahrkartenschalter?"
+  },
+  "ticket_machine": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: Fahrkartenautomat. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: Fahrkartenautomat?"
+  },
+  "ticket_barrier": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: Bahnsteigsperre. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: Bahnsteigsperre?"
+  },
+  "announcement": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: Durchsage. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: Durchsage?"
+  },
+  "delay": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: Verspätung. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: Verspätung?"
+  },
+  "platform_change": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: Gleiswechsel. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: Gleiswechsel?"
+  },
+  "last_train": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: letzte Zug. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: letzte Zug?"
+  },
+  "rush_hour": {
+    "one": "Ich habe eine Frage zu folgendem Punkt: Hauptverkehrszeit. Können Sie mir helfen?",
+    "two": "Steht zu diesem Punkt etwas in der App: Hauptverkehrszeit?"
+  }
+}

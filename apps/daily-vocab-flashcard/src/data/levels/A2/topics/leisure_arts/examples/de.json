@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "one": "Was schlägst du fürs Wochenende vor? — Das Brettspiel.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Brettspiel."
+  },
+  "jigsaw": {
+    "one": "Was schlägst du fürs Wochenende vor? — Das Puzzle.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Puzzle."
+  },
+  "crossword": {
+    "one": "Was schlägst du fürs Wochenende vor? — Das Kreuzworträtsel.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Kreuzworträtsel."
+  },
+  "photography": {
+    "one": "Was schlägst du fürs Wochenende vor? — Die Fotografie.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Fotografie."
+  },
+  "drawing": {
+    "one": "Was schlägst du fürs Wochenende vor? — Das Zeichnen.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Zeichnen."
+  },
+  "painting_hobby": {
+    "one": "Was schlägst du fürs Wochenende vor? — Das Malen.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Malen."
+  },
+  "knitting": {
+    "one": "Was schlägst du fürs Wochenende vor? — Das Stricken.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Stricken."
+  },
+  "gardening": {
+    "one": "Was schlägst du fürs Wochenende vor? — Die Gartenarbeit.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Gartenarbeit."
+  },
+  "dance_class": {
+    "one": "Was schlägst du fürs Wochenende vor? — Der Tanzkurs.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Tanzkurs."
+  },
+  "choir": {
+    "one": "Was schlägst du fürs Wochenende vor? — Der Chor.",
+    "two": "Was machst du gern in deiner Freizeit? — Ich mag zum Beispiel Folgendes: Chor."
+  },
+  "concert": {
+    "one": "Das Konzert beginnt um acht.",
+    "two": "Wie viel kosten die Karten für das Konzert?"
+  },
+  "exhibition": {
+    "one": "Was ist dieses Wochenende in der Stadt los? — Die Ausstellung.",
+    "two": "Wir könnten zusammen zu dieser Veranstaltung gehen: Ausstellung."
+  },
+  "festival": {
+    "one": "Was ist dieses Wochenende in der Stadt los? — Das Festival.",
+    "two": "Wir könnten zusammen zu dieser Veranstaltung gehen: Festival."
+  },
+  "play": {
+    "one": "Was ist dieses Wochenende in der Stadt los? — Das Theaterstück.",
+    "two": "Wir könnten zusammen zu dieser Veranstaltung gehen: Theaterstück."
+  },
+  "film_screening": {
+    "one": "Was ist dieses Wochenende in der Stadt los? — Die Filmvorführung.",
+    "two": "Wir könnten zusammen zu dieser Veranstaltung gehen: Filmvorführung."
+  },
+  "standup_show": {
+    "one": "Was ist dieses Wochenende in der Stadt los? — Die Stand-up-Show.",
+    "two": "Wir könnten zusammen zu dieser Veranstaltung gehen: Stand-up-Show."
+  },
+  "book_fair": {
+    "one": "Was ist dieses Wochenende in der Stadt los? — Die Buchmesse.",
+    "two": "Wir könnten zusammen zu dieser Veranstaltung gehen: Buchmesse."
+  },
+  "workshop": {
+    "one": "Was ist dieses Wochenende in der Stadt los? — Der Workshop.",
+    "two": "Wir könnten zusammen zu dieser Veranstaltung gehen: Workshop."
+  },
+  "reading_event": {
+    "one": "Was ist dieses Wochenende in der Stadt los? — Die Lesung.",
+    "two": "Wir könnten zusammen zu dieser Veranstaltung gehen: Lesung."
+  },
+  "street_performance": {
+    "one": "Was ist dieses Wochenende in der Stadt los? — Die Straßenaufführung.",
+    "two": "Wir könnten zusammen zu dieser Veranstaltung gehen: Straßenaufführung."
+  },
+  "scene": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Szene.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Szene."
+  },
+  "character": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Figur.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Figur."
+  },
+  "ending": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Ende.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Ende."
+  },
+  "review": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Rezension.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Rezension."
+  },
+  "subtitles": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Untertitel.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Untertitel."
+  },
+  "soundtrack": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Soundtrack.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Soundtrack."
+  },
+  "audience": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Publikum.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Publikum."
+  },
+  "stage": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Bühne.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Bühne."
+  },
+  "interval": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Pause.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Pause."
+  },
+  "opening_night": {
+    "one": "Worüber habt ihr nach der Vorstellung gesprochen? — Über Folgendes: Premiere.",
+    "two": "Vor der Vorstellung hat mir Alex davon erzählt: Premiere."
+  }
+}

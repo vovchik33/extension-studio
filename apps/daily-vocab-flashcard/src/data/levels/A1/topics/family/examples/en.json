@@ -1,0 +1,122 @@
+{
+  "mother": {
+    "one": "There is a mother in the photo.",
+    "two": "Where is the mother?"
+  },
+  "father": {
+    "one": "There is a father in the photo.",
+    "two": "Where is the father?"
+  },
+  "parents": {
+    "one": "There are parents in the photo.",
+    "two": "Where are the parents?"
+  },
+  "child": {
+    "one": "There is a child in the photo.",
+    "two": "Where is the child?"
+  },
+  "son": {
+    "one": "There is a son in the photo.",
+    "two": "Where is the son?"
+  },
+  "daughter": {
+    "one": "There is a daughter in the photo.",
+    "two": "Where is the daughter?"
+  },
+  "brother": {
+    "one": "There is a brother in the photo.",
+    "two": "Where is the brother?"
+  },
+  "sister": {
+    "one": "There is a sister in the photo.",
+    "two": "Where is the sister?"
+  },
+  "grandmother": {
+    "one": "There is a grandmother in the photo.",
+    "two": "Where is the grandmother?"
+  },
+  "grandfather": {
+    "one": "There is a grandfather in the photo.",
+    "two": "Where is the grandfather?"
+  },
+  "aunt": {
+    "one": "There is an aunt in the photo.",
+    "two": "Where is the aunt?"
+  },
+  "uncle": {
+    "one": "There is an uncle in the photo.",
+    "two": "Where is the uncle?"
+  },
+  "cousin": {
+    "one": "There is a cousin in the photo.",
+    "two": "Where is the cousin?"
+  },
+  "husband": {
+    "one": "There is a husband in the photo.",
+    "two": "Where is the husband?"
+  },
+  "wife": {
+    "one": "There is a wife in the photo.",
+    "two": "Where is the wife?"
+  },
+  "family": {
+    "one": "There is a family in the photo.",
+    "two": "Where is the family?"
+  },
+  "baby": {
+    "one": "There is a baby in the photo.",
+    "two": "Where is the baby?"
+  },
+  "boy": {
+    "one": "There is a boy in the photo.",
+    "two": "Where is the boy?"
+  },
+  "girl": {
+    "one": "There is a girl in the photo.",
+    "two": "Where is the girl?"
+  },
+  "man": {
+    "one": "There is a man in the photo.",
+    "two": "Where is the man?"
+  },
+  "woman": {
+    "one": "There is a woman in the photo.",
+    "two": "Where is the woman?"
+  },
+  "person": {
+    "one": "There is a person in the photo.",
+    "two": "Where is the person?"
+  },
+  "people": {
+    "one": "There are people in the photo.",
+    "two": "Where are the people?"
+  },
+  "adult": {
+    "one": "There is an adult in the photo.",
+    "two": "Where is the adult?"
+  },
+  "teenager": {
+    "one": "There is a teenager in the photo.",
+    "two": "Where is the teenager?"
+  },
+  "married": {
+    "one": "My brother is married.",
+    "two": "Are you married?"
+  },
+  "single": {
+    "one": "I am single.",
+    "two": "My uncle is single."
+  },
+  "young": {
+    "one": "My father is young.",
+    "two": "This is a young family."
+  },
+  "old": {
+    "one": "This is an old photo.",
+    "two": "My grandfather is old."
+  },
+  "age": {
+    "one": "What is your age?",
+    "two": "Write your age here."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "get_up_early": {
+    "text": "A se trezi devreme",
+    "transcription": "/a se trezʲˈi devrˈeme/"
+  },
+  "get_on_bus": {
+    "text": "A urca în autobuz",
+    "transcription": "/a urkˈa ɨn ˌaʊtobˈuz/"
+  },
+  "get_off_bus": {
+    "text": "A coborî din autobuz",
+    "transcription": "/a kˌoboɾˈɨ din ˌaʊtobˈuz/"
+  },
+  "get_in_car": {
+    "text": "A urca în mașină",
+    "transcription": "/a urkˈa ɨn maʃˈinə/"
+  },
+  "get_out_car": {
+    "text": "A coborî din mașină",
+    "transcription": "/a kˌoboɾˈɨ din maʃˈinə/"
+  },
+  "get_back_home": {
+    "text": "A se întoarce acasă",
+    "transcription": "/a se ɨntˈɔartʃe akˈasə/"
+  },
+  "get_away_holiday": {
+    "text": "A pleca în weekend",
+    "transcription": "/a plekˈa ɨn wˌeekˈend/"
+  },
+  "get_away_noise": {
+    "text": "A se îndepărta de zgomot",
+    "transcription": "/a se ˌɨndepˈərta de zɡˈomot/"
+  },
+  "get_away_with_cheating": {
+    "text": "A scăpa nepedepsit după copiat",
+    "transcription": "/a skəpˈa nˌepedepsˈit dˈupə kopjˈat/"
+  },
+  "get_along_with_neighbour": {
+    "text": "A se înțelege cu un vecin",
+    "transcription": "/a se ˌɨntselˈedʒe ku un vetʃˈin/"
+  },
+  "get_over_cold": {
+    "text": "A se recupera după o răceală",
+    "transcription": "/a se rˌekupeɾˈa dˈupə o rətʃˈealə/"
+  },
+  "get_through_exam": {
+    "text": "A trece un examen",
+    "transcription": "/a trˈetʃe un eɡzˈamen/"
+  },
+  "get_through_operator": {
+    "text": "A lua legătura cu un operator",
+    "transcription": "/a lwˈa lˌeɡətˈuɾa ku un ˌopeɾatˈor/"
+  },
+  "get_down_ladder": {
+    "text": "A coborî de pe o scară",
+    "transcription": "/a kˌoboɾˈɨ de pe o skˈaɾə/"
+  },
+  "get_down_to_work": {
+    "text": "A se apuca de lucru",
+    "transcription": "/a se ˌapukˈa de lˈukru/"
+  },
+  "get_into_habit": {
+    "text": "A-și forma obiceiul de a citi",
+    "transcription": "/ˌaʃʲʲ fˈorma ˌobitʃˈeiʊl dea tʃitʲˈi/"
+  },
+  "get_out_of_chores": {
+    "text": "A scăpa de spălatul vaselor",
+    "transcription": "/a skəpˈa de spəlˈatul vasˈelor/"
+  },
+  "get_round_to_email": {
+    "text": "A găsi în sfârșit timp pentru un răspuns la un e-mail",
+    "transcription": "/a ɡəsˈi ɨn sfɨrʃˈit tˈimp pˌentru un rəspˈuns la un jemˈaɪl/"
+  },
+  "get_across_message": {
+    "text": "A transmite clar un mesaj",
+    "transcription": "/a transmˈite klˈar un mesˈaʒ/"
+  },
+  "get_ahead_work": {
+    "text": "A avansa la serviciu",
+    "transcription": "/a avˈansa la servˈitʃjˈu/"
+  },
+  "get_behind_studies": {
+    "text": "A rămâne în urmă cu temele de curs",
+    "transcription": "/a rəmˈɨne ɨn ˈurmə ku temˈele de kˈurs/"
+  },
+  "get_by_money": {
+    "text": "A se descurca cu puțini bani",
+    "transcription": "/a se dˌeskurkˈa ku putsˈinʲʲ bˈanʲʲ/"
+  },
+  "get_together_friends": {
+    "text": "A se întâlni cu prietenii",
+    "transcription": "/a se ˌɨntɨlnʲˈi ku prjˈetenˌiɪ/"
+  },
+  "get_rid_of_clutter": {
+    "text": "A scăpa de hainele vechi",
+    "transcription": "/a skəpˈa de haɪnˈele vˈekʲ/"
+  },
+  "get_back_at_bully": {
+    "text": "A se răzbuna pe un agresor",
+    "transcription": "/a se rəzbˈuna pe un ˌaɡresˈor/"
+  },
+  "get_back_to_client": {
+    "text": "A reveni cu un răspuns la un client",
+    "transcription": "/a rˌevenʲˈi ku un rəspˈuns la un kljˈent/"
+  },
+  "get_on_with_work": {
+    "text": "A continua o sarcină",
+    "transcription": "/a kˌontinwˈa o sˈartʃinˌə/"
+  },
+  "get_off_lightly": {
+    "text": "A scăpa cu o pedeapsă ușoară",
+    "transcription": "/a skəpˈa ku o pedˈeapsə uʃˈɔaɾə/"
+  },
+  "get_around_city": {
+    "text": "A se deplasa prin oraș",
+    "transcription": "/a se deplˈasa prin oɾˈaʃ/"
+  },
+  "get_at_food": {
+    "text": "A ajunge la mâncarea de pe un raft înalt",
+    "transcription": "/a aʒˈuŋdʒe la mɨnkˈaɾea de pe un rˈaft ɨnˈalt/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "one": "My sister wants to become an accountant.",
+    "two": "The accountant checks the company’s bills every month."
+  },
+  "electrician": {
+    "one": "My brother works as electrician.",
+    "two": "What job would you like to do? — I’d like to be an electrician."
+  },
+  "plumber": {
+    "one": "My brother works as plumber.",
+    "two": "What job would you like to do? — I’d like to be a plumber."
+  },
+  "hairdresser": {
+    "one": "My brother works as hairdresser.",
+    "two": "What job would you like to do? — I’d like to be a hairdresser."
+  },
+  "mechanic": {
+    "one": "My brother works as mechanic.",
+    "two": "What job would you like to do? — I’d like to be a mechanic."
+  },
+  "cook_job": {
+    "one": "My brother works as cook.",
+    "two": "What job would you like to do? — I’d like to be a cook."
+  },
+  "cashier": {
+    "one": "My brother works as cashier.",
+    "two": "What job would you like to do? — I’d like to be a cashier."
+  },
+  "delivery_driver": {
+    "one": "My brother works as delivery driver.",
+    "two": "What job would you like to do? — I’d like to be a delivery driver."
+  },
+  "office_assistant": {
+    "one": "My brother works as office assistant.",
+    "two": "What job would you like to do? — I’d like to be an office assistant."
+  },
+  "sales_assistant": {
+    "one": "My brother works as sales assistant.",
+    "two": "What job would you like to do? — I’d like to be a sales assistant."
+  },
+  "job_ad": {
+    "one": "What are you discussing with the employer? — The job advert.",
+    "two": "Let’s talk about the job advert on the phone tomorrow."
+  },
+  "cv": {
+    "one": "What are you discussing with the employer? — The CV.",
+    "two": "Let’s talk about the CV on the phone tomorrow."
+  },
+  "cover_letter": {
+    "one": "What are you discussing with the employer? — The cover letter.",
+    "two": "Let’s talk about the cover letter on the phone tomorrow."
+  },
+  "interview": {
+    "one": "What are you discussing with the employer? — The job interview.",
+    "two": "Let’s talk about the job interview on the phone tomorrow."
+  },
+  "work_experience": {
+    "one": "What are you discussing with the employer? — The work experience.",
+    "two": "Let’s talk about the work experience on the phone tomorrow."
+  },
+  "training": {
+    "one": "What are you discussing with the employer? — The job training.",
+    "two": "Let’s talk about the job training on the phone tomorrow."
+  },
+  "employment_contract": {
+    "one": "What are you discussing with the employer? — The employment contract.",
+    "two": "Let’s talk about the employment contract on the phone tomorrow."
+  },
+  "salary": {
+    "one": "What are you discussing with the employer? — The salary.",
+    "two": "Let’s talk about the salary on the phone tomorrow."
+  },
+  "start_date": {
+    "one": "What are you discussing with the employer? — The start date.",
+    "two": "Let’s talk about the start date on the phone tomorrow."
+  },
+  "working_hours": {
+    "one": "What are you discussing with the employer? — The working hours.",
+    "two": "Let’s talk about the working hours on the phone tomorrow."
+  },
+  "team": {
+    "one": "What are we discussing at work today? — The team.",
+    "two": "Let’s put the team on the list for Monday."
+  },
+  "colleague": {
+    "one": "What are we discussing at work today? — The colleague.",
+    "two": "Let’s put the colleague on the list for Monday."
+  },
+  "manager": {
+    "one": "What are we discussing at work today? — The manager.",
+    "two": "Let’s put the manager on the list for Monday."
+  },
+  "client": {
+    "one": "What are we discussing at work today? — The client.",
+    "two": "Let’s put the client on the list for Monday."
+  },
+  "meeting": {
+    "one": "What are we discussing at work today? — The meeting.",
+    "two": "Let’s put the meeting on the list for Monday."
+  },
+  "task": {
+    "one": "What are we discussing at work today? — The task.",
+    "two": "Let’s put the task on the list for Monday."
+  },
+  "deadline": {
+    "one": "What are we discussing at work today? — The deadline.",
+    "two": "Let’s put the deadline on the list for Monday."
+  },
+  "report": {
+    "one": "What are we discussing at work today? — The report.",
+    "two": "Let’s put the report on the list for Monday."
+  },
+  "schedule": {
+    "one": "What are we discussing at work today? — The schedule.",
+    "two": "Let’s put the schedule on the list for Monday."
+  },
+  "shift": {
+    "one": "What are we discussing at work today? — The shift.",
+    "two": "Let’s put the shift on the list for Monday."
+  }
+}

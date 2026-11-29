@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "text": "Сковорода",
+    "transcription": "/skoβˈoroda/"
+  },
+  "saucepan": {
+    "text": "Каструлька",
+    "transcription": "/kast̪rˈuʎka/"
+  },
+  "lid": {
+    "text": "Кришка",
+    "transcription": "/krˈɪʃka/"
+  },
+  "cutting_board": {
+    "text": "Обробна дошка",
+    "transcription": "/obrˈobna dˈoʃka/"
+  },
+  "wooden_spoon": {
+    "text": "Дерев'яна ложка",
+    "transcription": "/dɛrˈɛβjana lˈoʃka/"
+  },
+  "whisk": {
+    "text": "Вінчик",
+    "transcription": "/βiːntʃˈɪk/"
+  },
+  "grater": {
+    "text": "Тертка",
+    "transcription": "/t̪ˈɛrt̪ka/"
+  },
+  "colander": {
+    "text": "Друшляк",
+    "transcription": "/druʃʎˈak/"
+  },
+  "measuring_cup": {
+    "text": "Мірна склянка",
+    "transcription": "/mˈiːrna skʎˈanka/"
+  },
+  "apron": {
+    "text": "Фартух",
+    "transcription": "/fˈart̪ux/"
+  },
+  "flour": {
+    "text": "Борошно",
+    "transcription": "/borˈoʃno/"
+  },
+  "yeast": {
+    "text": "Дріжджі",
+    "transcription": "/drˈiːʒdʒiː/"
+  },
+  "olive_oil": {
+    "text": "Оливкова олія",
+    "transcription": "/olˈɪfkoβa oʎˈiːja/"
+  },
+  "vinegar": {
+    "text": "Оцет",
+    "transcription": "/otsˈɛt̪/"
+  },
+  "garlic": {
+    "text": "Часник",
+    "transcription": "/tʃasnˈɪk/"
+  },
+  "cinnamon": {
+    "text": "Кориця",
+    "transcription": "/korˈɪtsja/"
+  },
+  "mustard": {
+    "text": "Гірчиця",
+    "transcription": "/hiːrtʃˈɪtsja/"
+  },
+  "cocoa": {
+    "text": "Какао-порошок",
+    "transcription": "/kakˈaoporoʃˈok/"
+  },
+  "lentils": {
+    "text": "Сочевиця",
+    "transcription": "/sotʃˈɛβɪtsja/"
+  },
+  "chickpeas": {
+    "text": "Нут",
+    "transcription": "/nˈut̪/"
+  },
+  "slice": {
+    "text": "Нарізати скибочками",
+    "transcription": "/narˈiːzat̪ɪ skɪbˈotʃkamɪ/"
+  },
+  "peel": {
+    "text": "Почистити",
+    "transcription": "/potʃˈɪst̪ɪt̪ɪ/"
+  },
+  "chop": {
+    "text": "Подрібнити",
+    "transcription": "/podrˈiːbnɪt̪ɪ/"
+  },
+  "mix": {
+    "text": "Перемішати",
+    "transcription": "/pɛrɪmˈiːʃat̪ɪ/"
+  },
+  "whisk_verb": {
+    "text": "Збити вінчиком",
+    "transcription": "/zbˈɪt̪ɪ βiːntʃˈɪkom/"
+  },
+  "grate": {
+    "text": "Натерти",
+    "transcription": "/nat̪ˈɛrt̪ɪ/"
+  },
+  "fry": {
+    "text": "Посмажити",
+    "transcription": "/posmˈaʒɪt̪ɪ/"
+  },
+  "bake": {
+    "text": "Спекти",
+    "transcription": "/spˈɛkt̪ɪ/"
+  },
+  "steam": {
+    "text": "Приготувати на парі",
+    "transcription": "/prɪhot̪ˈuβat̪ɪ nˈa pˈariː/"
+  },
+  "strain": {
+    "text": "Процідити",
+    "transcription": "/protsˈiːdɪt̪ɪ/"
+  }
+}

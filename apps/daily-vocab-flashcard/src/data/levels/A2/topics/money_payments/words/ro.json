@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "text": "Cont bancar",
+    "transcription": "/kˈont bankˈar/"
+  },
+  "savings_account": {
+    "text": "Cont de economii",
+    "transcription": "/kˈont de ˌekonˈomiɪ/"
+  },
+  "account_number": {
+    "text": "Număr de cont",
+    "transcription": "/nˈumər de kˈont/"
+  },
+  "balance": {
+    "text": "Sold al contului",
+    "transcription": "/sˈold al kˈontuluɪ/"
+  },
+  "bank_statement": {
+    "text": "Extras de cont",
+    "transcription": "/ekstrˈas de kˈont/"
+  },
+  "cash_machine": {
+    "text": "Bancomat",
+    "transcription": "/bˌankomˈat/"
+  },
+  "withdrawal": {
+    "text": "Retragere de numerar",
+    "transcription": "/retradʒˈeɾe de nˌumeɾˈar/"
+  },
+  "cash_deposit": {
+    "text": "Depunere de numerar",
+    "transcription": "/dˌepunˈeɾe de nˌumeɾˈar/"
+  },
+  "bank_transfer": {
+    "text": "Transfer bancar",
+    "transcription": "/transfˈer bankˈar/"
+  },
+  "bank_fee": {
+    "text": "Comision bancar",
+    "transcription": "/kˌomisjˈon bankˈar/"
+  },
+  "debit_card": {
+    "text": "Card de debit",
+    "transcription": "/kˈard de debˈit/"
+  },
+  "credit_card": {
+    "text": "Card de credit",
+    "transcription": "/kˈard de krˈedit/"
+  },
+  "pin": {
+    "text": "Cod PIN",
+    "transcription": "/kˈod pˈin/"
+  },
+  "contactless_payment": {
+    "text": "Plată fără contact",
+    "transcription": "/plˈatə fˈərə kontˈakt/"
+  },
+  "card_terminal": {
+    "text": "Terminal de plată",
+    "transcription": "/tˌerminˈal de plˈatə/"
+  },
+  "online_payment": {
+    "text": "Plată online",
+    "transcription": "/plˈatə onlˈine/"
+  },
+  "payment_link": {
+    "text": "Link de plată",
+    "transcription": "/lˈiŋk de plˈatə/"
+  },
+  "payment_confirmation": {
+    "text": "Confirmare a plății",
+    "transcription": "/kˌonfirmˈaɾe a plˈətsiɪ/"
+  },
+  "invoice": {
+    "text": "Factură",
+    "transcription": "/faktˈuɾə/"
+  },
+  "due_date": {
+    "text": "Dată scadentă",
+    "transcription": "/dˈatə skadˈentə/"
+  },
+  "budget": {
+    "text": "Buget",
+    "transcription": "/budʒˈet/"
+  },
+  "income": {
+    "text": "Venit",
+    "transcription": "/venˈit/"
+  },
+  "expenses": {
+    "text": "Cheltuieli",
+    "transcription": "/kˌeltwiˈelʲʲ/"
+  },
+  "savings": {
+    "text": "Economii",
+    "transcription": "/ˌekonˈomiɪ/"
+  },
+  "budget_limit": {
+    "text": "Limită de cheltuieli",
+    "transcription": "/lˈimitˌə de kˌeltwiˈelʲʲ/"
+  },
+  "pocket_money": {
+    "text": "Bani de buzunar",
+    "transcription": "/bˈanʲʲ de bˌuzunˈar/"
+  },
+  "subscription": {
+    "text": "Abonament",
+    "transcription": "/ˌabonamˈent/"
+  },
+  "instalment": {
+    "text": "Rată",
+    "transcription": "/rˈatə/"
+  },
+  "currency": {
+    "text": "Monedă",
+    "transcription": "/monˈedə/"
+  },
+  "exchange_rate": {
+    "text": "Curs de schimb",
+    "transcription": "/kˈurs de skˈimb/"
+  }
+}

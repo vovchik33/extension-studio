@@ -1,0 +1,126 @@
+{
+  "hello": {
+    "text": "Здравей",
+    "transcription": "/zdrɐˈvɛj/",
+    "cue": "👋"
+  },
+  "good_morning": {
+    "text": "Добро утро",
+    "transcription": "/doˈbro ˈutro/",
+    "cue": "🌅"
+  },
+  "thank_you": {
+    "text": "Благодаря",
+    "transcription": "/blɐɡoˈdɐrʲɐ/",
+    "cue": "💛"
+  },
+  "goodbye": {
+    "text": "Довиждане",
+    "transcription": "/doˈviʒdɐnɛ/",
+    "cue": "🧳"
+  },
+  "hi": {
+    "text": "Здрасти",
+    "transcription": "/zdrˈastiː/"
+  },
+  "good_afternoon": {
+    "text": "Добър ден",
+    "transcription": "/dˈobər dˈen/"
+  },
+  "good_evening": {
+    "text": "Добър вечер",
+    "transcription": "/dˈobər vˈetʃer/"
+  },
+  "good_night": {
+    "text": "Лека нощ",
+    "transcription": "/lˈekɐ nˈoʃt/"
+  },
+  "please": {
+    "text": "Моля",
+    "transcription": "/mˈolɐ/"
+  },
+  "youre_welcome": {
+    "text": "Няма защо",
+    "transcription": "/ɲˈamɐ zˈaʃto/"
+  },
+  "sorry": {
+    "text": "Съжалявам",
+    "transcription": "/sˌəʒalˈavɐm/"
+  },
+  "excuse_me": {
+    "text": "Извинете",
+    "transcription": "/ˌizvinˈete/"
+  },
+  "yes": {
+    "text": "Да",
+    "transcription": "/dˈa/"
+  },
+  "no": {
+    "text": "Не",
+    "transcription": "/nˈe/"
+  },
+  "okay": {
+    "text": "Добре",
+    "transcription": "/dˈobre/"
+  },
+  "welcome": {
+    "text": "Добре дошли",
+    "transcription": "/dˈobre dˈoʃliː/"
+  },
+  "name": {
+    "text": "Име",
+    "transcription": "/ˈime/"
+  },
+  "first_name": {
+    "text": "Собствено име",
+    "transcription": "/sopstvˈeno ˈime/"
+  },
+  "last_name": {
+    "text": "Фамилия",
+    "transcription": "/fˌɐmilˈijɐ/"
+  },
+  "friend": {
+    "text": "Приятел",
+    "transcription": "/prijˈateɫ/"
+  },
+  "meet": {
+    "text": "Запознавам се",
+    "transcription": "/zˌɐpoznˈavɐm se/"
+  },
+  "nice_to_meet_you": {
+    "text": "Приятно ми е",
+    "transcription": "/prijˈatno miː e/"
+  },
+  "how_are_you": {
+    "text": "Как си?",
+    "transcription": "/kˈak siː/"
+  },
+  "fine": {
+    "text": "Добре",
+    "transcription": "/dˈobre/"
+  },
+  "see_you": {
+    "text": "До скоро",
+    "transcription": "/doskˈoro/"
+  },
+  "see_you_tomorrow": {
+    "text": "До утре",
+    "transcription": "/doˈutre/"
+  },
+  "im_from": {
+    "text": "Аз съм от",
+    "transcription": "/ˈas səm ˈot/"
+  },
+  "speak": {
+    "text": "Говоря",
+    "transcription": "/ɡovˈorʲɐ/"
+  },
+  "understand": {
+    "text": "Разбирам",
+    "transcription": "/razbˈirɐm/"
+  },
+  "repeat": {
+    "text": "Повтарям",
+    "transcription": "/poftˈarʲɐm/"
+  }
+}

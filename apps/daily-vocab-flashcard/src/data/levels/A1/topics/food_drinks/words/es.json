@@ -1,0 +1,122 @@
+{
+  "water": {
+    "text": "Agua",
+    "transcription": "/ˈaɣwa/"
+  },
+  "tea": {
+    "text": "Té",
+    "transcription": "/tˈe/"
+  },
+  "coffee": {
+    "text": "Café",
+    "transcription": "/kafˈe/"
+  },
+  "milk": {
+    "text": "Leche",
+    "transcription": "/lˈetʃe/"
+  },
+  "juice": {
+    "text": "Zumo",
+    "transcription": "/θˈumo/"
+  },
+  "bread": {
+    "text": "Pan",
+    "transcription": "/pˈan/"
+  },
+  "rice": {
+    "text": "Arroz",
+    "transcription": "/arˈoθ/"
+  },
+  "pasta": {
+    "text": "Pasta",
+    "transcription": "/pˈasta/"
+  },
+  "potato": {
+    "text": "Patata",
+    "transcription": "/patˈata/"
+  },
+  "egg": {
+    "text": "Huevo",
+    "transcription": "/wˈeβo/"
+  },
+  "cheese": {
+    "text": "Queso",
+    "transcription": "/kˈeso/"
+  },
+  "butter": {
+    "text": "Mantequilla",
+    "transcription": "/mˌantekˈiʎa/"
+  },
+  "yogurt": {
+    "text": "Yogur",
+    "transcription": "/ʝoɣˈuɾ/"
+  },
+  "meat": {
+    "text": "Carne",
+    "transcription": "/kˈaɾne/"
+  },
+  "chicken": {
+    "text": "Pollo",
+    "transcription": "/pˈoʎo/"
+  },
+  "fish": {
+    "text": "Pescado",
+    "transcription": "/peskˈaðo/"
+  },
+  "apple": {
+    "text": "Manzana",
+    "transcription": "/manθˈana/"
+  },
+  "banana": {
+    "text": "Plátano",
+    "transcription": "/plˈatano/"
+  },
+  "orange": {
+    "text": "Naranja",
+    "transcription": "/naɾˈaŋxa/"
+  },
+  "tomato": {
+    "text": "Tomate",
+    "transcription": "/tomˈate/"
+  },
+  "carrot": {
+    "text": "Zanahoria",
+    "transcription": "/θˌanaˈoɾja/"
+  },
+  "salad": {
+    "text": "Ensalada",
+    "transcription": "/ˌensalˈaða/"
+  },
+  "soup": {
+    "text": "Sopa",
+    "transcription": "/sˈopa/"
+  },
+  "sandwich": {
+    "text": "Sándwich",
+    "transcription": "/sˈandwitʃ/"
+  },
+  "breakfast": {
+    "text": "Desayuno",
+    "transcription": "/dˌesaʝˈuno/"
+  },
+  "lunch": {
+    "text": "Comida",
+    "transcription": "/komˈiða/"
+  },
+  "dinner": {
+    "text": "Cena",
+    "transcription": "/θˈena/"
+  },
+  "sugar": {
+    "text": "Azúcar",
+    "transcription": "/aθˈukaɾ/"
+  },
+  "salt": {
+    "text": "Sal",
+    "transcription": "/sˈal/"
+  },
+  "chocolate": {
+    "text": "Chocolate",
+    "transcription": "/tʃˌokolˈate/"
+  }
+}

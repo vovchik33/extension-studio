@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "text": "Bluzka",
+    "transcription": "/blˈuska/"
+  },
+  "sweatshirt": {
+    "text": "Bluza dresowa",
+    "transcription": "/blˈuza drɛsˈɔva/"
+  },
+  "cardigan": {
+    "text": "Kardigan",
+    "transcription": "/kardʲˈiɡan/"
+  },
+  "raincoat": {
+    "text": "Płaszcz przeciwdeszczowy",
+    "transcription": "/pwˈaʃtʃ pʃˌɛtɕivdɛʃtʃˈɔvɨ/"
+  },
+  "tracksuit": {
+    "text": "Dres",
+    "transcription": "/drˈɛs/"
+  },
+  "shorts": {
+    "text": "Krótkie spodenki",
+    "transcription": "/krˈutkʲɛ spɔdˈɛŋki/"
+  },
+  "swimsuit": {
+    "text": "Strój kąpielowy",
+    "transcription": "/strˈuj kˌɔmpʲɛlˈɔvɨ/"
+  },
+  "scarf": {
+    "text": "Szalik",
+    "transcription": "/ʃˈalik/"
+  },
+  "belt": {
+    "text": "Pasek",
+    "transcription": "/pˈasɛk/"
+  },
+  "ankle_boots": {
+    "text": "Botki",
+    "transcription": "/bˈɔtki/"
+  },
+  "button": {
+    "text": "Guzik",
+    "transcription": "/ɡˈuzik/"
+  },
+  "zip": {
+    "text": "Zamek błyskawiczny",
+    "transcription": "/zˈamɛɡ bwˌɨskavˈitʃnɨ/"
+  },
+  "pocket": {
+    "text": "Kieszeń",
+    "transcription": "/kʲˈɛʃɛɲ/"
+  },
+  "sleeve": {
+    "text": "Rękaw",
+    "transcription": "/rˈɛŋkaf/"
+  },
+  "collar": {
+    "text": "Kołnierz",
+    "transcription": "/kˈɔwɲʲɛʃ/"
+  },
+  "hood": {
+    "text": "Kaptur",
+    "transcription": "/kˈaptur/"
+  },
+  "lining": {
+    "text": "Podszewka",
+    "transcription": "/pɔtʃˈɛfka/"
+  },
+  "seam": {
+    "text": "Szew",
+    "transcription": "/ʃˈɛf/"
+  },
+  "care_label": {
+    "text": "Metka z instrukcją prania",
+    "transcription": "/mˈɛtka z instrˈuktsjɔ̃ prˈaɲʲa/"
+  },
+  "price_tag": {
+    "text": "Metka z ceną",
+    "transcription": "/mˈɛtka s tsˈɛnɔ̃/"
+  },
+  "fitting_room": {
+    "text": "Przymierzalnia",
+    "transcription": "/pʃˌɨmjɛʒˈalɲʲa/"
+  },
+  "size_chart": {
+    "text": "Tabela rozmiarów",
+    "transcription": "/tabˈɛla rɔzmʲˈaruf/"
+  },
+  "stock": {
+    "text": "Stan magazynowy",
+    "transcription": "/stˈan mˌaɡazɨnˈɔvɨ/"
+  },
+  "clearance": {
+    "text": "Wyprzedaż",
+    "transcription": "/vɨpʃˈɛdaʃ/"
+  },
+  "defect": {
+    "text": "Wada",
+    "transcription": "/vˈada/"
+  },
+  "return_item": {
+    "text": "Zwrot towaru",
+    "transcription": "/zvrˈɔt tɔvˈaru/"
+  },
+  "exchange": {
+    "text": "Wymiana towaru",
+    "transcription": "/vɨmjˈana tɔvˈaru/"
+  },
+  "refund": {
+    "text": "Zwrot pieniędzy",
+    "transcription": "/zvrˈɔt pʲɛɲʲˈɛndʑɨ/"
+  },
+  "store_credit": {
+    "text": "Saldo do wykorzystania w sklepie",
+    "transcription": "/sˈaldɔ dɔ vˌɨkɔʒɨstˈaɲʲa f sklˈɛpʲɛ/"
+  },
+  "return_period": {
+    "text": "Termin zwrotu",
+    "transcription": "/tˈɛrmin zvrˈɔtu/"
+  }
+}

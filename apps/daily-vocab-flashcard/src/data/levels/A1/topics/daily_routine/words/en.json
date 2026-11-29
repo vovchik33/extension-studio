@@ -1,0 +1,122 @@
+{
+  "wake_up": {
+    "text": "Wake up",
+    "transcription": "/wˈeɪk ˈʌp/"
+  },
+  "get_up": {
+    "text": "Get up",
+    "transcription": "/ɡɛt ˈʌp/"
+  },
+  "wash": {
+    "text": "Wash",
+    "transcription": "/wˈɒʃ/"
+  },
+  "brush_teeth": {
+    "text": "Brush teeth",
+    "transcription": "/bɹˈʌʃ tˈiːθ/"
+  },
+  "shower": {
+    "text": "Take a shower",
+    "transcription": "/tˈeɪk ɐ ʃˈaʊə/"
+  },
+  "get_dressed": {
+    "text": "Get dressed",
+    "transcription": "/ɡɛt dɹˈɛst/"
+  },
+  "eat": {
+    "text": "Eat",
+    "transcription": "/ˈiːt/"
+  },
+  "drink": {
+    "text": "Drink",
+    "transcription": "/dɹˈɪŋk/"
+  },
+  "have_breakfast": {
+    "text": "Have breakfast",
+    "transcription": "/hav bɹˈɛkfəst/"
+  },
+  "cook": {
+    "text": "Cook",
+    "transcription": "/kˈʊk/"
+  },
+  "go": {
+    "text": "Go",
+    "transcription": "/ɡˈəʊ/"
+  },
+  "walk": {
+    "text": "Walk",
+    "transcription": "/wˈɔːk/"
+  },
+  "run": {
+    "text": "Run",
+    "transcription": "/ɹˈʌn/"
+  },
+  "work": {
+    "text": "Work",
+    "transcription": "/wˈɜːk/"
+  },
+  "study": {
+    "text": "Study",
+    "transcription": "/stˈʌdi/"
+  },
+  "read": {
+    "text": "Read",
+    "transcription": "/ɹˈiːd/"
+  },
+  "write": {
+    "text": "Write",
+    "transcription": "/ɹˈaɪt/"
+  },
+  "listen": {
+    "text": "Listen",
+    "transcription": "/lˈɪsən/"
+  },
+  "watch": {
+    "text": "Watch",
+    "transcription": "/wˈɒtʃ/"
+  },
+  "clean": {
+    "text": "Clean",
+    "transcription": "/klˈiːn/"
+  },
+  "shop": {
+    "text": "Shop",
+    "transcription": "/ʃˈɒp/"
+  },
+  "sleep": {
+    "text": "Sleep",
+    "transcription": "/slˈiːp/"
+  },
+  "rest": {
+    "text": "Rest",
+    "transcription": "/ɹˈɛst/"
+  },
+  "start": {
+    "text": "Start",
+    "transcription": "/stˈɑːt/"
+  },
+  "finish": {
+    "text": "Finish",
+    "transcription": "/fˈɪnɪʃ/"
+  },
+  "open": {
+    "text": "Open",
+    "transcription": "/ˈəʊpən/"
+  },
+  "close": {
+    "text": "Close",
+    "transcription": "/klˈəʊs/"
+  },
+  "help": {
+    "text": "Help",
+    "transcription": "/hˈɛlp/"
+  },
+  "wait": {
+    "text": "Wait",
+    "transcription": "/wˈeɪt/"
+  },
+  "exercise": {
+    "text": "Exercise",
+    "transcription": "/ˈɛksəsˌaɪz/"
+  }
+}

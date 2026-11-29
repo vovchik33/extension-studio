@@ -1,0 +1,302 @@
+{
+  "get_up_early": {
+    "one": "W poniedziałki wstaję wcześnie.",
+    "two": "Jak mogę wstawać wcześnie?",
+    "three": "Muszę wstawać wcześnie do nowej pracy.",
+    "four": "Myślałem, że będę musiał wstawać wcześnie w dni robocze.",
+    "five": "Udało mi się wstawać wcześnie żeby zdążyć na pierwszy pociąg.",
+    "six": "Możliwe, że będę musiał wstawać wcześnie podczas podróży.",
+    "seven": "Chciałbym wstawać wcześnie do nowej pracy.",
+    "eight": "Czy będę musiał wstawać wcześnie w dni robocze?"
+  },
+  "get_on_bus": {
+    "one": "Wsiedliśmy do autobusu przed dworcem.",
+    "two": "Jak mogę wsiąść do autobusu?",
+    "three": "Muszę wsiąść do autobusu na dworcu głównym.",
+    "four": "Myślałem, że będę musiał wsiąść do autobusu z całym bagażem.",
+    "five": "Udało mi się wsiąść do autobusu zanim zamknęły się drzwi.",
+    "six": "Możliwe, że będę musiał wsiąść do autobusu niedaleko lotniska.",
+    "seven": "Chciałbym wsiąść do autobusu na dworcu głównym.",
+    "eight": "Czy będę musiał wsiąść do autobusu z całym bagażem?"
+  },
+  "get_off_bus": {
+    "one": "Wysiądź z autobusu na następnym przystanku.",
+    "two": "Jak mogę wysiąść z autobusu?",
+    "three": "Muszę wysiąść z autobusu przed szpitalem.",
+    "four": "Myślałem, że będę musiał wysiąść z autobusu jeden przystanek wcześniej.",
+    "five": "Udało mi się wysiąść z autobusu z młodszą siostrą.",
+    "six": "Możliwe, że będę musiał wysiąść z autobusu przy centrum handlowym.",
+    "seven": "Chciałbym wysiąść z autobusu przed szpitalem.",
+    "eight": "Czy będę musiał wysiąść z autobusu jeden przystanek wcześniej?"
+  },
+  "get_in_car": {
+    "one": "Wsiądź do samochodu. Zaczyna padać.",
+    "two": "Jak mogę wsiąść do samochodu?",
+    "three": "Muszę wsiąść do samochodu przed burzą.",
+    "four": "Myślałem, że będę musiał wsiąść do samochodu w zabłoconych butach.",
+    "five": "Udało mi się wsiąść do samochodu nie budząc dziecka.",
+    "six": "Możliwe, że będę musiał wsiąść do samochodu przez drzwi pasażera.",
+    "seven": "Chciałbym wsiąść do samochodu przed burzą.",
+    "eight": "Czy będę musiał wsiąść do samochodu w zabłoconych butach?"
+  },
+  "get_out_car": {
+    "one": "Wysiadła z samochodu i otworzyła bramę.",
+    "two": "Jak mogę wysiąść z samochodu?",
+    "three": "Muszę wysiąść z samochodu żeby otworzyć bramę.",
+    "four": "Myślałem, że będę musiał wysiąść z samochodu na ruchliwej drodze.",
+    "five": "Udało mi się wysiąść z samochodu bez pomocy.",
+    "six": "Możliwe, że będę musiał wysiąść z samochodu w ulewnym deszczu.",
+    "seven": "Chciałbym wysiąść z samochodu żeby otworzyć bramę.",
+    "eight": "Czy będę musiał wysiąść z samochodu na ruchliwej drodze?"
+  },
+  "get_back_home": {
+    "one": "O której wróciłeś do domu?",
+    "two": "Jak mogę wrócić do domu?",
+    "three": "Muszę wrócić do domu przed północą.",
+    "four": "Myślałem, że będę musiał wrócić do domu taksówką.",
+    "five": "Udało mi się wrócić do domu na czas na kolację.",
+    "six": "Możliwe, że będę musiał wrócić do domu po koncercie.",
+    "seven": "Chciałbym wrócić do domu przed północą.",
+    "eight": "Czy będę musiał wrócić do domu taksówką?"
+  },
+  "get_away_holiday": {
+    "one": "Chcielibyśmy wyjechać na weekend.",
+    "two": "Jak mogę wyjechać na weekend?",
+    "three": "Muszę wyjechać na weekend po pracowitym miesiącu.",
+    "four": "Myślałem, że będę musiał wyjechać na weekend z moim partnerem.",
+    "five": "Udało mi się wyjechać na weekend nie wydając dużo.",
+    "six": "Możliwe, że będę musiał wyjechać na weekend przed letnim szczytem sezonu.",
+    "seven": "Chciałbym wyjechać na weekend po pracowitym miesiącu.",
+    "eight": "Czy będę musiał wyjechać na weekend z moim partnerem?"
+  },
+  "get_away_noise": {
+    "one": "Oddalmy się na chwilę od hałasu.",
+    "two": "Jak mogę oddalić się od hałasu?",
+    "three": "Muszę oddalić się od hałasu żeby zadzwonić.",
+    "four": "Myślałem, że będę musiał oddalić się od hałasu podczas imprezy.",
+    "five": "Udało mi się oddalić się od hałasu wychodząc do ogrodu.",
+    "six": "Możliwe, że będę musiał oddalić się od hałasu na kilka minut.",
+    "seven": "Chciałbym oddalić się od hałasu żeby zadzwonić.",
+    "eight": "Czy będę musiał oddalić się od hałasu podczas imprezy?"
+  },
+  "get_away_with_cheating": {
+    "one": "Myślał, że uniknie kary za ściąganie.",
+    "two": "Jak mogę uniknąć kary za ściąganie?",
+    "three": "Mógłbym uniknąć kary za ściąganie podczas egzaminu.",
+    "four": "Myślałem, że mógłbym uniknąć kary za ściąganie niezauważenie.",
+    "five": "Zastanawiałem się, czy mógłbym uniknąć kary za ściąganie z powodu tłoku w sali.",
+    "six": "Może mógłbym uniknąć kary za ściąganie w grze internetowej.",
+    "seven": "Obawiałem się, że mógłbym uniknąć kary za ściąganie podczas egzaminu.",
+    "eight": "Czy mógłbym uniknąć kary za ściąganie niezauważenie?"
+  },
+  "get_along_with_neighbour": {
+    "one": "Dogaduję się z nowym sąsiadem.",
+    "two": "Jak mogę dogadywać się z sąsiadem?",
+    "three": "Muszę dogadywać się z sąsiadem we wspólnym domu.",
+    "four": "Myślałem, że będę musiał dogadywać się z sąsiadem mimo różnych planów dnia.",
+    "five": "Udało mi się dogadywać się z sąsiadem dzięki cierpliwości.",
+    "six": "Możliwe, że będę musiał dogadywać się z sąsiadem podczas remontu.",
+    "seven": "Chciałbym dogadywać się z sąsiadem we wspólnym domu.",
+    "eight": "Czy będę musiał dogadywać się z sąsiadem mimo różnych planów dnia?"
+  },
+  "get_over_cold": {
+    "one": "Potrzebowałem tygodnia, żeby wyleczyć się z przeziębienia.",
+    "two": "Jak mogę wyleczyć się z przeziębienia?",
+    "three": "Muszę wyleczyć się z przeziębienia przed wakacjami.",
+    "four": "Myślałem, że będę musiał wyleczyć się z przeziębienia w zaledwie kilka dni.",
+    "five": "Udało mi się wyleczyć się z przeziębienia na czas przed ślubem.",
+    "six": "Możliwe, że będę musiał wyleczyć się z przeziębienia przed powrotem do pracy.",
+    "seven": "Chciałbym wyleczyć się z przeziębienia przed wakacjami.",
+    "eight": "Czy będę musiał wyleczyć się z przeziębienia w zaledwie kilka dni?"
+  },
+  "get_through_exam": {
+    "one": "Zdała egzamin bez żadnych problemów.",
+    "two": "Jak mogę zdać egzamin?",
+    "three": "Muszę zdać egzamin bez dodatkowej pomocy.",
+    "four": "Myślałem, że będę musiał zdać egzamin za drugim podejściem.",
+    "five": "Udało mi się zdać egzamin mimo zdenerwowania.",
+    "six": "Możliwe, że będę musiał zdać egzamin z lepszym wynikiem.",
+    "seven": "Chciałbym zdać egzamin bez dodatkowej pomocy.",
+    "eight": "Czy będę musiał zdać egzamin za drugim podejściem?"
+  },
+  "get_through_operator": {
+    "one": "W końcu dodzwoniłem się do konsultanta.",
+    "two": "Jak mogę dodzwonić się do konsultanta?",
+    "three": "Muszę dodzwonić się do konsultanta przed zamknięciem biura.",
+    "four": "Myślałem, że będę musiał dodzwonić się do konsultanta po długim oczekiwaniu.",
+    "five": "Udało mi się dodzwonić się do konsultanta na linii alarmowej.",
+    "six": "Możliwe, że będę musiał dodzwonić się do konsultanta z zagranicy.",
+    "seven": "Chciałbym dodzwonić się do konsultanta przed zamknięciem biura.",
+    "eight": "Czy będę musiał dodzwonić się do konsultanta po długim oczekiwaniu?"
+  },
+  "get_down_ladder": {
+    "one": "Zejdź ostrożnie z drabiny.",
+    "two": "Jak mogę zejść z drabiny?",
+    "three": "Muszę zejść z drabiny nie upuszczając narzędzi.",
+    "four": "Myślałem, że będę musiał zejść z drabiny zanim się ściemni.",
+    "five": "Udało mi się zejść z drabiny z czyjąś pomocą.",
+    "six": "Możliwe, że będę musiał zejść z drabiny z powodu silnego wiatru.",
+    "seven": "Chciałbym zejść z drabiny nie upuszczając narzędzi.",
+    "eight": "Czy będę musiał zejść z drabiny zanim się ściemni?"
+  },
+  "get_down_to_work": {
+    "one": "Musimy teraz zabrać się do pracy.",
+    "two": "Jak mogę zabrać się do pracy?",
+    "three": "Muszę zabrać się do pracy po przerwie na kawę.",
+    "four": "Myślałem, że będę musiał zabrać się do pracy zaraz po przyjściu.",
+    "five": "Udało mi się zabrać się do pracy w cichym pokoju.",
+    "six": "Możliwe, że będę musiał zabrać się do pracy przed wszystkimi innymi.",
+    "seven": "Chciałbym zabrać się do pracy po przerwie na kawę.",
+    "eight": "Czy będę musiał zabrać się do pracy zaraz po przyjściu?"
+  },
+  "get_into_habit": {
+    "one": "Chcę wyrobić sobie nawyk czytania co wieczór.",
+    "two": "Jak mogę wyrobić sobie nawyk czytania?",
+    "three": "Muszę wyrobić sobie nawyk czytania przed snem.",
+    "four": "Myślałem, że będę musiał wyrobić sobie nawyk czytania w pociągu do pracy.",
+    "five": "Udało mi się wyrobić sobie nawyk czytania wybierając krótkie książki.",
+    "six": "Możliwe, że będę musiał wyrobić sobie nawyk czytania podczas lata.",
+    "seven": "Chciałbym wyrobić sobie nawyk czytania przed snem.",
+    "eight": "Czy będę musiał wyrobić sobie nawyk czytania w pociągu do pracy?"
+  },
+  "get_out_of_chores": {
+    "one": "Zawsze próbuje wymigać się od zmywania.",
+    "two": "Jak mogę wymigać się od zmywania?",
+    "three": "Muszę wymigać się od zmywania po rodzinnym obiedzie.",
+    "four": "Myślałem, że będę musiał wymigać się od zmywania oferując zamiast tego gotowanie.",
+    "five": "Udało mi się wymigać się od zmywania w moje urodziny.",
+    "six": "Możliwe, że będę musiał wymigać się od zmywania nikogo nie denerwując.",
+    "seven": "Chciałbym wymigać się od zmywania po rodzinnym obiedzie.",
+    "eight": "Czy będę musiał wymigać się od zmywania oferując zamiast tego gotowanie?"
+  },
+  "get_round_to_email": {
+    "one": "W końcu znalazłem czas, żeby odpowiedzieć na twój e-mail.",
+    "two": "Jak mogę w końcu znaleźć czas na odpowiedź na e-mail?",
+    "three": "Muszę w końcu znaleźć czas na odpowiedź na e-mail po obiedzie.",
+    "four": "Myślałem, że będę musiał w końcu znaleźć czas na odpowiedź na e-mail przed końcem tygodnia.",
+    "five": "Udało mi się w końcu znaleźć czas na odpowiedź na e-mail w spokojne popołudnie.",
+    "six": "Możliwe, że będę musiał w końcu znaleźć czas na odpowiedź na e-mail po kilku przypomnieniach.",
+    "seven": "Chciałbym w końcu znaleźć czas na odpowiedź na e-mail po obiedzie.",
+    "eight": "Czy będę musiał w końcu znaleźć czas na odpowiedź na e-mail przed końcem tygodnia?"
+  },
+  "get_across_message": {
+    "one": "Obraz pomógł nam przekazać wiadomość w zrozumiały sposób.",
+    "two": "Jak mogę przekazać wiadomość w zrozumiały sposób?",
+    "three": "Muszę przekazać wiadomość w zrozumiały sposób dużej publiczności.",
+    "four": "Myślałem, że będę musiał przekazać wiadomość w zrozumiały sposób bez używania trudnych słów.",
+    "five": "Udało mi się przekazać wiadomość w zrozumiały sposób za pomocą prostego rysunku.",
+    "six": "Możliwe, że będę musiał przekazać wiadomość w zrozumiały sposób w krótkim filmie.",
+    "seven": "Chciałbym przekazać wiadomość w zrozumiały sposób dużej publiczności.",
+    "eight": "Czy będę musiał przekazać wiadomość w zrozumiały sposób bez używania trudnych słów?"
+  },
+  "get_ahead_work": {
+    "one": "Nowe umiejętności pomogły jej robić postępy w pracy.",
+    "two": "Jak mogę robić postępy w pracy?",
+    "three": "Muszę robić postępy w pracy ucząc się kolejnego języka.",
+    "four": "Myślałem, że będę musiał robić postępy w pracy bez pracy w każdy weekend.",
+    "five": "Udało mi się robić postępy w pracy kończąc kurs szkoleniowy.",
+    "six": "Możliwe, że będę musiał robić postępy w pracy w nowej firmie.",
+    "seven": "Chciałbym robić postępy w pracy ucząc się kolejnego języka.",
+    "eight": "Czy będę musiał robić postępy w pracy bez pracy w każdy weekend?"
+  },
+  "get_behind_studies": {
+    "one": "Gdy byłem chory, miałem zaległości w zadaniach na kursie.",
+    "two": "Jak mogę mieć zaległości w zadaniach na kursie?",
+    "three": "Mógłbym mieć zaległości w zadaniach na kursie po opuszczeniu kilku zajęć.",
+    "four": "Myślałem, że mógłbym mieć zaległości w zadaniach na kursie pracując na pełny etat.",
+    "five": "Zastanawiałem się, czy mógłbym mieć zaległości w zadaniach na kursie w trakcie pracowitego semestru.",
+    "six": "Może mógłbym mieć zaległości w zadaniach na kursie jeśli przestanę planować tydzień.",
+    "seven": "Obawiałem się, że mógłbym mieć zaległości w zadaniach na kursie po opuszczeniu kilku zajęć.",
+    "eight": "Czy mógłbym mieć zaległości w zadaniach na kursie pracując na pełny etat?"
+  },
+  "get_by_money": {
+    "one": "Radzą sobie za bardzo małe pieniądze.",
+    "two": "Jak mogę radzić sobie za małe pieniądze?",
+    "three": "Muszę radzić sobie za małe pieniądze do następnej wypłaty.",
+    "four": "Myślałem, że będę musiał radzić sobie za małe pieniądze gdy szukam pracy.",
+    "five": "Udało mi się radzić sobie za małe pieniądze gotując w domu.",
+    "six": "Możliwe, że będę musiał radzić sobie za małe pieniądze podczas studiów.",
+    "seven": "Chciałbym radzić sobie za małe pieniądze do następnej wypłaty.",
+    "eight": "Czy będę musiał radzić sobie za małe pieniądze gdy szukam pracy?"
+  },
+  "get_together_friends": {
+    "one": "Spotykamy się z przyjaciółmi w każdy piątek.",
+    "two": "Jak mogę spotkać się z przyjaciółmi?",
+    "three": "Muszę spotkać się z przyjaciółmi po pracy.",
+    "four": "Myślałem, że będę musiał spotkać się z przyjaciółmi pod koniec miesiąca.",
+    "five": "Udało mi się spotkać się z przyjaciółmi na kolację urodzinową.",
+    "six": "Możliwe, że będę musiał spotkać się z przyjaciółmi podczas świąt.",
+    "seven": "Chciałbym spotkać się z przyjaciółmi po pracy.",
+    "eight": "Czy będę musiał spotkać się z przyjaciółmi pod koniec miesiąca?"
+  },
+  "get_rid_of_clutter": {
+    "one": "Muszę pozbyć się tych starych ubrań.",
+    "two": "Jak mogę pozbyć się starych ubrań?",
+    "three": "Muszę pozbyć się starych ubrań przed przeprowadzką.",
+    "four": "Myślałem, że będę musiał pozbyć się starych ubrań oddając je na cele charytatywne.",
+    "five": "Udało mi się pozbyć się starych ubrań żeby zrobić miejsce w szafie.",
+    "six": "Możliwe, że będę musiał pozbyć się starych ubrań w ten weekend.",
+    "seven": "Chciałbym pozbyć się starych ubrań przed przeprowadzką.",
+    "eight": "Czy będę musiał pozbyć się starych ubrań oddając je na cele charytatywne?"
+  },
+  "get_back_at_bully": {
+    "one": "Chciała zemścić się na prześladowcy.",
+    "two": "Jak mogę zemścić się na prześladowcy?",
+    "three": "Mógłbym zemścić się na prześladowcy nie myśląc o konsekwencjach.",
+    "four": "Myślałem, że mógłbym zemścić się na prześladowcy po latach milczenia.",
+    "five": "Zastanawiałem się, czy mógłbym zemścić się na prześladowcy robiąc mu psikusa.",
+    "six": "Może mógłbym zemścić się na prześladowcy podczas kłótni.",
+    "seven": "Obawiałem się, że mógłbym zemścić się na prześladowcy nie myśląc o konsekwencjach.",
+    "eight": "Czy mógłbym zemścić się na prześladowcy po latach milczenia?"
+  },
+  "get_back_to_client": {
+    "one": "Odezwę się ponownie do klienta po południu.",
+    "two": "Jak mogę odezwać się ponownie do klienta?",
+    "three": "Muszę odezwać się ponownie do klienta przed zamknięciem biura.",
+    "four": "Myślałem, że będę musiał odezwać się ponownie do klienta z poprawnymi informacjami.",
+    "five": "Udało mi się odezwać się ponownie do klienta w ciągu godziny.",
+    "six": "Możliwe, że będę musiał odezwać się ponownie do klienta po sprawdzeniu ceny.",
+    "seven": "Chciałbym odezwać się ponownie do klienta przed zamknięciem biura.",
+    "eight": "Czy będę musiał odezwać się ponownie do klienta z poprawnymi informacjami?"
+  },
+  "get_on_with_work": {
+    "one": "Proszę przestać rozmawiać i kontynuować zadanie.",
+    "two": "Jak mogę kontynuować zadanie?",
+    "three": "Muszę kontynuować zadanie bez kolejnych przerw.",
+    "four": "Myślałem, że będę musiał kontynuować zadanie pod nieobecność innych.",
+    "five": "Udało mi się kontynuować zadanie po spotkaniu.",
+    "six": "Możliwe, że będę musiał kontynuować zadanie samodzielnie.",
+    "seven": "Chciałbym kontynuować zadanie bez kolejnych przerw.",
+    "eight": "Czy będę musiał kontynuować zadanie pod nieobecność innych?"
+  },
+  "get_off_lightly": {
+    "one": "Uszło mu to na sucho — dostał tylko ostrzeżenie.",
+    "two": "Jak mogę dostać łagodną karę?",
+    "three": "Mógłbym dostać łagodną karę dostając tylko ostrzeżenie.",
+    "four": "Myślałem, że mógłbym dostać łagodną karę ponieważ było to moje pierwsze wykroczenie.",
+    "five": "Zastanawiałem się, czy mógłbym dostać łagodną karę po wyjaśnieniu błędu.",
+    "six": "Może mógłbym dostać łagodną karę mimo spowodowania wielu kłopotów.",
+    "seven": "Obawiałem się, że mógłbym dostać łagodną karę dostając tylko ostrzeżenie.",
+    "eight": "Czy mógłbym dostać łagodną karę ponieważ było to moje pierwsze wykroczenie?"
+  },
+  "get_around_city": {
+    "one": "Po mieście łatwo poruszać się rowerem.",
+    "two": "Jak mogę poruszać się po mieście?",
+    "three": "Muszę poruszać się po mieście bez samochodu.",
+    "four": "Myślałem, że będę musiał poruszać się po mieście komunikacją miejską.",
+    "five": "Udało mi się poruszać się po mieście z pomocą mapy.",
+    "six": "Możliwe, że będę musiał poruszać się po mieście w godzinach szczytu.",
+    "seven": "Chciałbym poruszać się po mieście bez samochodu.",
+    "eight": "Czy będę musiał poruszać się po mieście komunikacją miejską?"
+  },
+  "get_at_food": {
+    "one": "Dzieci nie mogą dostać się do jedzenia na tej półce.",
+    "two": "Jak mogę dostać się do jedzenia na wysokiej półce?",
+    "three": "Muszę dostać się do jedzenia na wysokiej półce bez drabinki.",
+    "four": "Myślałem, że będę musiał dostać się do jedzenia na wysokiej półce przesuwając pudełka.",
+    "five": "Udało mi się dostać się do jedzenia na wysokiej półce z czyjąś pomocą.",
+    "six": "Możliwe, że będę musiał dostać się do jedzenia na wysokiej półce utrzymując równowagę.",
+    "seven": "Chciałbym dostać się do jedzenia na wysokiej półce bez drabinki.",
+    "eight": "Czy będę musiał dostać się do jedzenia na wysokiej półce przesuwając pudełka?"
+  }
+}

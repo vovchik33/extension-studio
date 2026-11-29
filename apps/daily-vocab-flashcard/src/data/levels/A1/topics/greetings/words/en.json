@@ -1,0 +1,126 @@
+{
+  "hello": {
+    "text": "Hello",
+    "transcription": "/həˈləʊ/",
+    "cue": "👋"
+  },
+  "good_morning": {
+    "text": "Good morning",
+    "transcription": "/ɡʊd ˈmɔːnɪŋ/",
+    "cue": "🌅"
+  },
+  "thank_you": {
+    "text": "Thank you",
+    "transcription": "/θæŋk juː/",
+    "cue": "💛"
+  },
+  "goodbye": {
+    "text": "Goodbye",
+    "transcription": "/ɡʊdˈbaɪ/",
+    "cue": "🧳"
+  },
+  "hi": {
+    "text": "Hi",
+    "transcription": "/hˈaɪ/"
+  },
+  "good_afternoon": {
+    "text": "Good afternoon",
+    "transcription": "/ɡˈʊd ˌaftənˈuːn/"
+  },
+  "good_evening": {
+    "text": "Good evening",
+    "transcription": "/ɡˈʊd ˈiːvnɪŋ/"
+  },
+  "good_night": {
+    "text": "Good night",
+    "transcription": "/ɡˈʊd nˈaɪt/"
+  },
+  "please": {
+    "text": "Please",
+    "transcription": "/plˈiːz/"
+  },
+  "youre_welcome": {
+    "text": "You're welcome",
+    "transcription": "/jɔː wˈɛlkʌm/"
+  },
+  "sorry": {
+    "text": "Sorry",
+    "transcription": "/sˈɒɹi/"
+  },
+  "excuse_me": {
+    "text": "Excuse me",
+    "transcription": "/ɛkskjˈuːs mˌiː/"
+  },
+  "yes": {
+    "text": "Yes",
+    "transcription": "/jˈɛs/"
+  },
+  "no": {
+    "text": "No",
+    "transcription": "/nˈəʊ/"
+  },
+  "okay": {
+    "text": "Okay",
+    "transcription": "/əʊkˈeɪ/"
+  },
+  "welcome": {
+    "text": "Welcome",
+    "transcription": "/wˈɛlkʌm/"
+  },
+  "name": {
+    "text": "Name",
+    "transcription": "/nˈeɪm/"
+  },
+  "first_name": {
+    "text": "First name",
+    "transcription": "/fˈɜːst nˈeɪm/"
+  },
+  "last_name": {
+    "text": "Last name",
+    "transcription": "/lˈast nˈeɪm/"
+  },
+  "friend": {
+    "text": "Friend",
+    "transcription": "/fɹˈɛnd/"
+  },
+  "meet": {
+    "text": "Meet",
+    "transcription": "/mˈiːt/"
+  },
+  "nice_to_meet_you": {
+    "text": "Nice to meet you",
+    "transcription": "/nˈaɪs tə mˈiːt juː/"
+  },
+  "how_are_you": {
+    "text": "How are you?",
+    "transcription": "/hˈaʊ ɑː juː/"
+  },
+  "fine": {
+    "text": "Fine",
+    "transcription": "/fˈaɪn/"
+  },
+  "see_you": {
+    "text": "See you",
+    "transcription": "/sˈiː juː/"
+  },
+  "see_you_tomorrow": {
+    "text": "See you tomorrow",
+    "transcription": "/sˈiː juː təmˈɒɹəʊ/"
+  },
+  "im_from": {
+    "text": "I'm from",
+    "transcription": "/aɪm fɹˈɒm/"
+  },
+  "speak": {
+    "text": "Speak",
+    "transcription": "/spˈiːk/"
+  },
+  "understand": {
+    "text": "Understand",
+    "transcription": "/ˌʌndəstˈand/"
+  },
+  "repeat": {
+    "text": "Repeat",
+    "transcription": "/ɹɪpˈiːt/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "text": "Einladung",
+    "transcription": "/ˈaɪnlˌɑdʊŋ/"
+  },
+  "get_together": {
+    "text": "Treffen",
+    "transcription": "/tɾˈɛfən/"
+  },
+  "birthday_party": {
+    "text": "Geburtstagsfeier",
+    "transcription": "/ɡəbˌʊɐtstaksfˈaɪɜ/"
+  },
+  "host": {
+    "text": "Gastgeber",
+    "transcription": "/ɡˈastɡeːbɜ/"
+  },
+  "guest_list": {
+    "text": "Gästeliste",
+    "transcription": "/ɡˌɛstəlˈɪstə/"
+  },
+  "meeting_point": {
+    "text": "Treffpunkt",
+    "transcription": "/tɾˈɛfpʊŋkt/"
+  },
+  "celebration": {
+    "text": "Feier",
+    "transcription": "/fˈaɪɜ/"
+  },
+  "gift": {
+    "text": "Geschenk",
+    "transcription": "/ɡəʃˈɛŋk/"
+  },
+  "surprise": {
+    "text": "Überraschung",
+    "transcription": "/ˌyːbɜrˈaʃʊŋ/"
+  },
+  "congratulations": {
+    "text": "Glückwünsche",
+    "transcription": "/ɡlˈʏkvʏnʃə/"
+  },
+  "invite": {
+    "text": "Jemanden einladen",
+    "transcription": "/jˈeːmandən ˈaɪnlˌɑːdən/"
+  },
+  "accept": {
+    "text": "Eine Einladung annehmen",
+    "transcription": "/ˌaɪnə ˈaɪnlˌɑdʊŋ ˈaneːmən/"
+  },
+  "decline": {
+    "text": "Eine Einladung ablehnen",
+    "transcription": "/ˌaɪnə ˈaɪnlˌɑdʊŋ ˈaplˌeːnən/"
+  },
+  "suggest": {
+    "text": "Eine Idee vorschlagen",
+    "transcription": "/ˌaɪnə iːdˈeː fˈoːɾʃlˌɑːɡən/"
+  },
+  "confirm": {
+    "text": "Pläne bestätigen",
+    "transcription": "/plˈɛːnə bəʃtˈɛːtɪɡən/"
+  },
+  "reschedule": {
+    "text": "Ein Treffen verschieben",
+    "transcription": "/aɪn tɾˈɛfən fɛɾʃˈiːbən/"
+  },
+  "cancel": {
+    "text": "Ein Treffen absagen",
+    "transcription": "/aɪn tɾˈɛfən ˈapzˌɑːɡən/"
+  },
+  "bring_a_friend": {
+    "text": "Einen Freund mitbringen",
+    "transcription": "/ˌaɪnən frˈɔønt mˈɪtbɾˌɪŋən/"
+  },
+  "arrive_on_time": {
+    "text": "Pünktlich ankommen",
+    "transcription": "/pˈʏŋktlɪç ˈankˌɔmən/"
+  },
+  "pick_someone_up": {
+    "text": "Jemanden abholen",
+    "transcription": "/jˈeːmandən ˈaphˌoːlən/"
+  },
+  "this_weekend": {
+    "text": "Dieses Wochenende",
+    "transcription": "/dˌiːzəs vˈɔxənəndə/"
+  },
+  "next_weekend": {
+    "text": "Nächstes Wochenende",
+    "transcription": "/nˈɛçstəs vˈɔxənəndə/"
+  },
+  "after_work": {
+    "text": "Nach der Arbeit",
+    "transcription": "/nɑːx dɛɾ ˈaɾbaɪt/"
+  },
+  "before_lunch": {
+    "text": "Vor dem Mittagessen",
+    "transcription": "/fˌɔɾ deːm mˈɪtaɡˌɛsən/"
+  },
+  "around_noon": {
+    "text": "Gegen Mittag",
+    "transcription": "/ɡˌeːɡən mˈɪtɑːk/"
+  },
+  "early_in_the_morning": {
+    "text": "Früh am Morgen",
+    "transcription": "/frˈyː am mˈɔɾɡən/"
+  },
+  "late_in_the_evening": {
+    "text": "Spät am Abend",
+    "transcription": "/ʃpˈɛːt am ˈɑːbənt/"
+  },
+  "in_half_an_hour": {
+    "text": "In einer halben Stunde",
+    "transcription": "/ɪn ˌaɪnɜ hˈalbən ʃtˈʊndə/"
+  },
+  "in_a_few_days": {
+    "text": "In ein paar Tagen",
+    "transcription": "/ɪn aɪn pˈɑːɾ tˈɑːɡən/"
+  },
+  "as_soon_as_possible": {
+    "text": "So bald wie möglich",
+    "transcription": "/zoː bˈalt viː mˈøːklɪç/"
+  }
+}

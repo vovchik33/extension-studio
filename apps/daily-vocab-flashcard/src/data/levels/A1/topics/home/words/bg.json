@@ -1,0 +1,122 @@
+{
+  "house": {
+    "text": "Къща",
+    "transcription": "/kˈəʃtɐ/"
+  },
+  "apartment": {
+    "text": "Апартамент",
+    "transcription": "/ˌɐpɐrtamˈent/"
+  },
+  "room": {
+    "text": "Стая",
+    "transcription": "/stˈajɐ/"
+  },
+  "kitchen": {
+    "text": "Кухня",
+    "transcription": "/kˈuxɲɐ/"
+  },
+  "bathroom": {
+    "text": "Баня",
+    "transcription": "/bˈaɲɐ/"
+  },
+  "bedroom": {
+    "text": "Спалня",
+    "transcription": "/spˈaɫɲɐ/"
+  },
+  "living_room": {
+    "text": "Хол",
+    "transcription": "/xˈoɫ/"
+  },
+  "door": {
+    "text": "Врата",
+    "transcription": "/vrˈatɐ/"
+  },
+  "window": {
+    "text": "Прозорец",
+    "transcription": "/prozˈorets/"
+  },
+  "wall": {
+    "text": "Стена",
+    "transcription": "/stˈenɐ/"
+  },
+  "floor": {
+    "text": "Под",
+    "transcription": "/pˈot/"
+  },
+  "ceiling": {
+    "text": "Таван",
+    "transcription": "/tavˈan/"
+  },
+  "table": {
+    "text": "Маса",
+    "transcription": "/mˈasɐ/"
+  },
+  "chair": {
+    "text": "Стол",
+    "transcription": "/stˈoɫ/"
+  },
+  "bed": {
+    "text": "Легло",
+    "transcription": "/lˈeɡɫo/"
+  },
+  "sofa": {
+    "text": "Диван",
+    "transcription": "/divˈan/"
+  },
+  "wardrobe": {
+    "text": "Гардероб",
+    "transcription": "/ɡˌɐrderˈop/"
+  },
+  "shelf": {
+    "text": "Рафт",
+    "transcription": "/rˈaft/"
+  },
+  "lamp": {
+    "text": "Лампа",
+    "transcription": "/ɫˈampɐ/"
+  },
+  "light": {
+    "text": "Светлина",
+    "transcription": "/svetlˈinɐ/"
+  },
+  "fridge": {
+    "text": "Хладилник",
+    "transcription": "/xɫadˈiɫnik/"
+  },
+  "oven": {
+    "text": "Фурна",
+    "transcription": "/fˈurnɐ/"
+  },
+  "stove": {
+    "text": "Печка",
+    "transcription": "/pˈetʃkɐ/"
+  },
+  "sink": {
+    "text": "Мивка",
+    "transcription": "/mˈifkɐ/"
+  },
+  "shower": {
+    "text": "Душ",
+    "transcription": "/dˈuʃ/"
+  },
+  "toilet": {
+    "text": "Тоалетна",
+    "transcription": "/tˌoalˈetnɐ/"
+  },
+  "towel": {
+    "text": "Кърпа",
+    "transcription": "/kˈərpɐ/"
+  },
+  "mirror": {
+    "text": "Огледало",
+    "transcription": "/ˌoɡledˈaɫo/"
+  },
+  "cup": {
+    "text": "Чаша",
+    "transcription": "/tʃˈaʃɐ/"
+  },
+  "plate": {
+    "text": "Чиния",
+    "transcription": "/tʃinˈijɐ/"
+  }
+}

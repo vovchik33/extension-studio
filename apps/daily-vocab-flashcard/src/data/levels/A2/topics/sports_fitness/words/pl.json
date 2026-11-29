@@ -1,0 +1,122 @@
+{
+  "basketball": {
+    "text": "Koszykówka",
+    "transcription": "/kˌɔʃɨkˈufka/"
+  },
+  "volleyball": {
+    "text": "Siatkówka",
+    "transcription": "/ɕatkˈufka/"
+  },
+  "badminton": {
+    "text": "Badminton",
+    "transcription": "/bˈadmintɔn/"
+  },
+  "table_tennis": {
+    "text": "Tenis stołowy",
+    "transcription": "/tˈɛɲis stɔwˈɔvɨ/"
+  },
+  "handball": {
+    "text": "Piłka ręczna",
+    "transcription": "/pˈiwka rˈɛntʃna/"
+  },
+  "cycling": {
+    "text": "Kolarstwo",
+    "transcription": "/kɔlˈarstfɔ/"
+  },
+  "skating": {
+    "text": "Jazda na łyżwach",
+    "transcription": "/jˈazda na wˈɨʒvax/"
+  },
+  "climbing": {
+    "text": "Wspinaczka",
+    "transcription": "/fspinˈatʃka/"
+  },
+  "rowing": {
+    "text": "Wioślarstwo",
+    "transcription": "/vʲɔɕlˈarstfɔ/"
+  },
+  "gymnastics": {
+    "text": "Gimnastyka",
+    "transcription": "/ɡʲimnˈastɨkˌa/"
+  },
+  "helmet": {
+    "text": "Kask",
+    "transcription": "/kˈask/"
+  },
+  "racket": {
+    "text": "Rakieta",
+    "transcription": "/rakʲˈɛta/"
+  },
+  "sports_bag": {
+    "text": "Torba sportowa",
+    "transcription": "/tˈɔrba spɔrtˈɔva/"
+  },
+  "sports_shoes": {
+    "text": "Buty sportowe",
+    "transcription": "/bˈutɨ spɔrtˈɔvɛ/"
+  },
+  "water_bottle": {
+    "text": "Bidon na wodę",
+    "transcription": "/bʲˈidɔn na vˈɔdɛ/"
+  },
+  "jump_rope": {
+    "text": "Skakanka",
+    "transcription": "/skakˈaŋka/"
+  },
+  "exercise_mat": {
+    "text": "Mata do ćwiczeń",
+    "transcription": "/mˈata dɔ tɕfˈitʃɛɲ/"
+  },
+  "knee_pads": {
+    "text": "Nakolanniki",
+    "transcription": "/nˌakɔlanɲˈiki/"
+  },
+  "stopwatch": {
+    "text": "Stoper",
+    "transcription": "/stˈɔpɛr/"
+  },
+  "swim_goggles": {
+    "text": "Okulary do pływania",
+    "transcription": "/ˌɔkulˈarɨ dɔ pwɨvˈaɲʲa/"
+  },
+  "training_session": {
+    "text": "Trening",
+    "transcription": "/trˈɛɲiŋk/"
+  },
+  "warm_up": {
+    "text": "Rozgrzewka",
+    "transcription": "/rɔzɡʒˈɛfka/"
+  },
+  "stretching": {
+    "text": "Rozciąganie",
+    "transcription": "/rˌɔstɕɔŋɡˈaɲʲɛ/"
+  },
+  "strength_training": {
+    "text": "Trening siłowy",
+    "transcription": "/trˈɛɲiŋk ɕiwˈɔvɨ/"
+  },
+  "match": {
+    "text": "Mecz",
+    "transcription": "/mˈɛtʃ/"
+  },
+  "tournament": {
+    "text": "Turniej",
+    "transcription": "/tˈurɲʲɛj/"
+  },
+  "coach": {
+    "text": "Trener",
+    "transcription": "/trˈɛnɛr/"
+  },
+  "teammate": {
+    "text": "Kolega z drużyny",
+    "transcription": "/kɔlˈɛɡa z druʒˈɨnɨ/"
+  },
+  "referee": {
+    "text": "Sędzia sportowy",
+    "transcription": "/sˈɛɲdʑa spɔrtˈɔvɨ/"
+  },
+  "score": {
+    "text": "Wynik",
+    "transcription": "/vˈɨɲik/"
+  }
+}

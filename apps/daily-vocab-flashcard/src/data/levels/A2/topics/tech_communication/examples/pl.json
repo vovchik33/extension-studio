@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "one": "Widziałeś ładowarkę do mojego telefonu?",
+    "two": "Potrzebuję nowej ładowarki do tego laptopa."
+  },
+  "battery": {
+    "one": "Czego potrzebujesz do komputera? — Tego: akumulator.",
+    "two": "Czy masz w torbie taką rzecz jak akumulator?"
+  },
+  "screen": {
+    "one": "Czego potrzebujesz do komputera? — Tego: ekran.",
+    "two": "Czy masz w torbie taką rzecz jak ekran?"
+  },
+  "headphones": {
+    "one": "Czego potrzebujesz do komputera? — Tego: słuchawki.",
+    "two": "Czy masz w torbie taką rzecz jak słuchawki?"
+  },
+  "microphone": {
+    "one": "Czego potrzebujesz do komputera? — Tego: mikrofon.",
+    "two": "Czy masz w torbie taką rzecz jak mikrofon?"
+  },
+  "keyboard": {
+    "one": "Czego potrzebujesz do komputera? — Tego: klawiatura.",
+    "two": "Czy masz w torbie taką rzecz jak klawiatura?"
+  },
+  "webcam": {
+    "one": "Czego potrzebujesz do komputera? — Tego: kamera internetowa.",
+    "two": "Czy masz w torbie taką rzecz jak kamera internetowa?"
+  },
+  "printer": {
+    "one": "Czego potrzebujesz do komputera? — Tego: drukarka.",
+    "two": "Czy masz w torbie taką rzecz jak drukarka?"
+  },
+  "usb_cable": {
+    "one": "Czego potrzebujesz do komputera? — Tego: kabel USB.",
+    "two": "Czy masz w torbie taką rzecz jak kabel USB?"
+  },
+  "memory_card": {
+    "one": "Czego potrzebujesz do komputera? — Tego: karta pamięci.",
+    "two": "Czy masz w torbie taką rzecz jak karta pamięci?"
+  },
+  "message": {
+    "one": "O czym wspomniała w internecie? — O tym: wiadomość.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: wiadomość."
+  },
+  "email": {
+    "one": "O czym wspomniała w internecie? — O tym: e-mail.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: e-mail."
+  },
+  "attachment": {
+    "one": "O czym wspomniała w internecie? — O tym: załącznik.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: załącznik."
+  },
+  "link": {
+    "one": "O czym wspomniała w internecie? — O tym: link.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: link."
+  },
+  "voice_message": {
+    "one": "O czym wspomniała w internecie? — O tym: wiadomość głosowa.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: wiadomość głosowa."
+  },
+  "video_call": {
+    "one": "O czym wspomniała w internecie? — O tym: rozmowa wideo.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: rozmowa wideo."
+  },
+  "group_chat": {
+    "one": "O czym wspomniała w internecie? — O tym: czat grupowy.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: czat grupowy."
+  },
+  "screenshot": {
+    "one": "O czym wspomniała w internecie? — O tym: zrzut ekranu.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: zrzut ekranu."
+  },
+  "username": {
+    "one": "O czym wspomniała w internecie? — O tym: nazwa użytkownika.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: nazwa użytkownika."
+  },
+  "notification": {
+    "one": "O czym wspomniała w internecie? — O tym: powiadomienie.",
+    "two": "Jutro zapytaj Alexa o tę rzecz: powiadomienie."
+  },
+  "log_in": {
+    "one": "Czy mogę zalogować się z telefonu?",
+    "two": "Wczoraj zapomniałem zalogować się."
+  },
+  "log_out": {
+    "one": "Czy mogę wylogować się z telefonu?",
+    "two": "Wczoraj zapomniałem wylogować się."
+  },
+  "download": {
+    "one": "Czy mogę pobrać plik z telefonu?",
+    "two": "Wczoraj zapomniałem pobrać plik."
+  },
+  "upload": {
+    "one": "Czy mogę przesłać plik z telefonu?",
+    "two": "Wczoraj zapomniałem przesłać plik."
+  },
+  "delete": {
+    "one": "Czy mogę usunąć plik z telefonu?",
+    "two": "Wczoraj zapomniałem usunąć plik."
+  },
+  "save": {
+    "one": "Czy mogę zapisać dokument z telefonu?",
+    "two": "Wczoraj zapomniałem zapisać dokument."
+  },
+  "forward": {
+    "one": "Czy mogę przekazać wiadomość dalej z telefonu?",
+    "two": "Wczoraj zapomniałem przekazać wiadomość dalej."
+  },
+  "share_link": {
+    "one": "Czy mogę udostępnić link z telefonu?",
+    "two": "Wczoraj zapomniałem udostępnić link."
+  },
+  "mute": {
+    "one": "Czy mogę wyciszyć mikrofon z telefonu?",
+    "two": "Wczoraj zapomniałem wyciszyć mikrofon."
+  },
+  "reset_password": {
+    "one": "Czy mogę zresetować hasło z telefonu?",
+    "two": "Wczoraj zapomniałem zresetować hasło."
+  }
+}

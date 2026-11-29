@@ -1,0 +1,122 @@
+{
+  "get_up_early": {
+    "text": "Get up early",
+    "transcription": "/ɡɛt ˌʌp ˈɜːlɪ/"
+  },
+  "get_on_bus": {
+    "text": "Get on the bus",
+    "transcription": "/ɡɛt ɒnðə bˈʌs/"
+  },
+  "get_off_bus": {
+    "text": "Get off the bus",
+    "transcription": "/ɡɛt ˈɒf ðə bˈʌs/"
+  },
+  "get_in_car": {
+    "text": "Get in the car",
+    "transcription": "/ɡɛt ɪnðə kˈɑː/"
+  },
+  "get_out_car": {
+    "text": "Get out of the car",
+    "transcription": "/ɡɛt ˌaʊtəv ðə kˈɑː/"
+  },
+  "get_back_home": {
+    "text": "Get back home",
+    "transcription": "/ɡɛt bˈak hˈəʊm/"
+  },
+  "get_away_holiday": {
+    "text": "Get away for the weekend",
+    "transcription": "/ɡɛt ɐwˈeɪ fəðə wiːkˈɛnd/"
+  },
+  "get_away_noise": {
+    "text": "Get away from the noise",
+    "transcription": "/ɡɛt ɐwˈeɪ fɹʌmðə nˈɔɪz/"
+  },
+  "get_away_with_cheating": {
+    "text": "Get away with cheating",
+    "transcription": "/ɡɛt ɐwˈeɪ wɪð tʃˈiːtɪŋ/"
+  },
+  "get_along_with_neighbour": {
+    "text": "Get along with a neighbour",
+    "transcription": "/ɡɛt ɐlˈɒŋ wɪð ɐ nˈeɪbə/"
+  },
+  "get_over_cold": {
+    "text": "Get over a cold",
+    "transcription": "/ɡɛt ˌəʊvəɹ ɐ kˈəʊld/"
+  },
+  "get_through_exam": {
+    "text": "Get through an exam",
+    "transcription": "/ɡɛt θɹuː ɐn ɛɡzˈam/"
+  },
+  "get_through_operator": {
+    "text": "Get through to an operator",
+    "transcription": "/ɡɛt θɹuː tʊ ɐn ˈɒpəɹˌeɪtə/"
+  },
+  "get_down_ladder": {
+    "text": "Get down from a ladder",
+    "transcription": "/ɡɛt dˌaʊn fɹɒm ɐ lˈadə/"
+  },
+  "get_down_to_work": {
+    "text": "Get down to work",
+    "transcription": "/ɡɛt dˌaʊn tə wˈɜːk/"
+  },
+  "get_into_habit": {
+    "text": "Get into the habit of reading",
+    "transcription": "/ɡɛt ˌɪntʊ ðə hˈabɪt ɒv ɹˈiːdɪŋ/"
+  },
+  "get_out_of_chores": {
+    "text": "Get out of doing the washing-up",
+    "transcription": "/ɡɛt ˌaʊtəv dˌuːɪŋ ðə wˈɒʃɪŋˈʌp/"
+  },
+  "get_round_to_email": {
+    "text": "Get round to answering an email",
+    "transcription": "/ɡɛt ɹˈaʊnd tʊ ˈansəɹɪŋ ɐn ˈiːmeɪl/"
+  },
+  "get_across_message": {
+    "text": "Get a message across",
+    "transcription": "/ɡɛt ɐ mˈɛsɪdʒ əkɹˈɒs/"
+  },
+  "get_ahead_work": {
+    "text": "Get ahead at work",
+    "transcription": "/ɡɛt ɐhˈɛd at wˈɜːk/"
+  },
+  "get_behind_studies": {
+    "text": "Get behind with coursework",
+    "transcription": "/ɡɛt bɪhˌaɪnd wɪð kˈɔːsjuːˌɜːk/"
+  },
+  "get_by_money": {
+    "text": "Get by on little money",
+    "transcription": "/ɡɛt baɪ ˌɒn lˈɪtəl mˈʌni/"
+  },
+  "get_together_friends": {
+    "text": "Get together with friends",
+    "transcription": "/ɡɛt təɡˌɛðə wɪð fɹˈɛndz/"
+  },
+  "get_rid_of_clutter": {
+    "text": "Get rid of old clothes",
+    "transcription": "/ɡɛt ɹˈɪd ɒv ˈəʊld klˈəʊðz/"
+  },
+  "get_back_at_bully": {
+    "text": "Get back at a bully",
+    "transcription": "/ɡɛt bˈak atə bˈʊlɪ/"
+  },
+  "get_back_to_client": {
+    "text": "Get back to a client",
+    "transcription": "/ɡɛt bˈak tʊ ɐ klˈaɪənt/"
+  },
+  "get_on_with_work": {
+    "text": "Get on with a task",
+    "transcription": "/ɡɛt ˌɒn wɪð ɐ tˈask/"
+  },
+  "get_off_lightly": {
+    "text": "Get off lightly",
+    "transcription": "/ɡɛt ˈɒf lˈaɪtli/"
+  },
+  "get_around_city": {
+    "text": "Get around the city",
+    "transcription": "/ɡɛt ɐɹˈaʊnd ðə sˈɪti/"
+  },
+  "get_at_food": {
+    "text": "Get at the food on a high shelf",
+    "transcription": "/ɡɛt at ðə fˈuːd ˌɒn ɐ hˈaɪ ʃˈɛlf/"
+  }
+}

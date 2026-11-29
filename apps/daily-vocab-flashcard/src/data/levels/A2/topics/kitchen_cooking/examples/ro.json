@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "one": "Pune puțin ulei în tigaie.",
+    "two": "Tigaia asta e prea mică pentru patru ouă."
+  },
+  "saucepan": {
+    "one": "Ce ai pus pe blat? — O crăticioară.",
+    "two": "Ce ne trebuie înainte să începem să gătim? — O crăticioară."
+  },
+  "lid": {
+    "one": "Ce ai pus pe blat? — Un capac.",
+    "two": "Ce ne trebuie înainte să începem să gătim? — Un capac."
+  },
+  "cutting_board": {
+    "one": "Ce ai pus pe blat? — Un tocător.",
+    "two": "Ce ne trebuie înainte să începem să gătim? — Un tocător."
+  },
+  "wooden_spoon": {
+    "one": "Ce ai pus pe blat? — O lingură de lemn.",
+    "two": "Ce ne trebuie înainte să începem să gătim? — O lingură de lemn."
+  },
+  "whisk": {
+    "one": "Ce ai pus pe blat? — Un tel.",
+    "two": "Ce ne trebuie înainte să începem să gătim? — Un tel."
+  },
+  "grater": {
+    "one": "Ce ai pus pe blat? — O răzătoare.",
+    "two": "Ce ne trebuie înainte să începem să gătim? — O răzătoare."
+  },
+  "colander": {
+    "one": "Ce ai pus pe blat? — O strecurătoare.",
+    "two": "Ce ne trebuie înainte să începem să gătim? — O strecurătoare."
+  },
+  "measuring_cup": {
+    "one": "Ce ai pus pe blat? — O cană gradată.",
+    "two": "Ce ne trebuie înainte să începem să gătim? — O cană gradată."
+  },
+  "apron": {
+    "one": "Ce ai pus pe blat? — Un șorț.",
+    "two": "Ce ne trebuie înainte să începem să gătim? — Un șorț."
+  },
+  "flour": {
+    "one": "Pentru rețeta asta ne trebuie făină.",
+    "two": "Ce să mai adaug? — Făină."
+  },
+  "yeast": {
+    "one": "Pentru rețeta asta ne trebuie drojdie.",
+    "two": "Ce să mai adaug? — Drojdie."
+  },
+  "olive_oil": {
+    "one": "Pentru rețeta asta ne trebuie ulei de măsline.",
+    "two": "Ce să mai adaug? — Ulei de măsline."
+  },
+  "vinegar": {
+    "one": "Pentru rețeta asta ne trebuie oțet.",
+    "two": "Ce să mai adaug? — Oțet."
+  },
+  "garlic": {
+    "one": "Pentru rețeta asta ne trebuie usturoi.",
+    "two": "Ce să mai adaug? — Usturoi."
+  },
+  "cinnamon": {
+    "one": "Pentru rețeta asta ne trebuie scorțișoară.",
+    "two": "Ce să mai adaug? — Scorțișoară."
+  },
+  "mustard": {
+    "one": "Pentru rețeta asta ne trebuie muștar.",
+    "two": "Ce să mai adaug? — Muștar."
+  },
+  "cocoa": {
+    "one": "Pentru rețeta asta ne trebuie pudră de cacao.",
+    "two": "Ce să mai adaug? — Pudră de cacao."
+  },
+  "lentils": {
+    "one": "Pentru rețeta asta ne trebuie linte.",
+    "two": "Ce să mai adaug? — Linte."
+  },
+  "chickpeas": {
+    "one": "Pentru rețeta asta ne trebuie năut.",
+    "two": "Ce să mai adaug? — Năut."
+  },
+  "slice": {
+    "one": "Poți să-mi arăți cum pot tăia felii asta?",
+    "two": "Pot tăia felii asta acum sau să mai aștept puțin?"
+  },
+  "peel": {
+    "one": "Poți să-mi arăți cum pot curăța de coajă asta?",
+    "two": "Pot curăța de coajă asta acum sau să mai aștept puțin?"
+  },
+  "chop": {
+    "one": "Poți să-mi arăți cum pot toca asta?",
+    "two": "Pot toca asta acum sau să mai aștept puțin?"
+  },
+  "mix": {
+    "one": "Poți să-mi arăți cum pot amesteca asta?",
+    "two": "Pot amesteca asta acum sau să mai aștept puțin?"
+  },
+  "whisk_verb": {
+    "one": "Poți să-mi arăți cum pot bate cu telul asta?",
+    "two": "Pot bate cu telul asta acum sau să mai aștept puțin?"
+  },
+  "grate": {
+    "one": "Poți să-mi arăți cum pot rade asta?",
+    "two": "Pot rade asta acum sau să mai aștept puțin?"
+  },
+  "fry": {
+    "one": "Poți să-mi arăți cum pot prăji asta?",
+    "two": "Pot prăji asta acum sau să mai aștept puțin?"
+  },
+  "bake": {
+    "one": "Poți să-mi arăți cum pot coace asta?",
+    "two": "Pot coace asta acum sau să mai aștept puțin?"
+  },
+  "steam": {
+    "one": "Poți să-mi arăți cum pot găti la abur asta?",
+    "two": "Pot găti la abur asta acum sau să mai aștept puțin?"
+  },
+  "strain": {
+    "one": "Poți să-mi arăți cum pot strecura asta?",
+    "two": "Pot strecura asta acum sau să mai aștept puțin?"
+  }
+}

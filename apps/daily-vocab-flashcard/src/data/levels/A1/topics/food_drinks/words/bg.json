@@ -1,0 +1,122 @@
+{
+  "water": {
+    "text": "Вода",
+    "transcription": "/vˈodɐ/"
+  },
+  "tea": {
+    "text": "Чай",
+    "transcription": "/tʃˈaj/"
+  },
+  "coffee": {
+    "text": "Кафе",
+    "transcription": "/kˈafe/"
+  },
+  "milk": {
+    "text": "Мляко",
+    "transcription": "/mlˈako/"
+  },
+  "juice": {
+    "text": "Сок",
+    "transcription": "/sˈok/"
+  },
+  "bread": {
+    "text": "Хляб",
+    "transcription": "/xlˈap/"
+  },
+  "rice": {
+    "text": "Ориз",
+    "transcription": "/orˈis/"
+  },
+  "pasta": {
+    "text": "Паста",
+    "transcription": "/pˈastɐ/"
+  },
+  "potato": {
+    "text": "Картоф",
+    "transcription": "/kartˈof/"
+  },
+  "egg": {
+    "text": "Яйце",
+    "transcription": "/jˈajtse/"
+  },
+  "cheese": {
+    "text": "Сирене",
+    "transcription": "/sirˈene/"
+  },
+  "butter": {
+    "text": "Масло",
+    "transcription": "/mˈasɫo/"
+  },
+  "yogurt": {
+    "text": "Кисело мляко",
+    "transcription": "/kisˈeɫo mlˈako/"
+  },
+  "meat": {
+    "text": "Месо",
+    "transcription": "/mˈeso/"
+  },
+  "chicken": {
+    "text": "Пилешко месо",
+    "transcription": "/pilˈeʃko mˈeso/"
+  },
+  "fish": {
+    "text": "Риба",
+    "transcription": "/rˈibɐ/"
+  },
+  "apple": {
+    "text": "Ябълка",
+    "transcription": "/jabˈəɫkɐ/"
+  },
+  "banana": {
+    "text": "Банан",
+    "transcription": "/banˈan/"
+  },
+  "orange": {
+    "text": "Портокал",
+    "transcription": "/pˌortokˈaɫ/"
+  },
+  "tomato": {
+    "text": "Домат",
+    "transcription": "/domˈat/"
+  },
+  "carrot": {
+    "text": "Морков",
+    "transcription": "/mˈorkof/"
+  },
+  "salad": {
+    "text": "Салата",
+    "transcription": "/saɫˈatɐ/"
+  },
+  "soup": {
+    "text": "Супа",
+    "transcription": "/sˈupɐ/"
+  },
+  "sandwich": {
+    "text": "Сандвич",
+    "transcription": "/sˈandvitʃ/"
+  },
+  "breakfast": {
+    "text": "Закуска",
+    "transcription": "/zakˈuskɐ/"
+  },
+  "lunch": {
+    "text": "Обяд",
+    "transcription": "/ˈobʲɐt/"
+  },
+  "dinner": {
+    "text": "Вечеря",
+    "transcription": "/vetʃˈerʲɐ/"
+  },
+  "sugar": {
+    "text": "Захар",
+    "transcription": "/zaxˈar/"
+  },
+  "salt": {
+    "text": "Сол",
+    "transcription": "/sˈoɫ/"
+  },
+  "chocolate": {
+    "text": "Шоколад",
+    "transcription": "/ʃokˈoɫɐt/"
+  }
+}

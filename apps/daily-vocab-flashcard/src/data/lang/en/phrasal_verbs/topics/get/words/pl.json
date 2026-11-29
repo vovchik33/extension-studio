@@ -1,0 +1,122 @@
+{
+  "get_up_early": {
+    "text": "Wstawać wcześnie",
+    "transcription": "/fstˈavatɕ ftʃˈɛɕɲʲɛ/"
+  },
+  "get_on_bus": {
+    "text": "Wsiąść do autobusu",
+    "transcription": "/fɕˈɔ̃ʑdʑ dɔː ˌawtɔbˈusu/"
+  },
+  "get_off_bus": {
+    "text": "Wysiąść z autobusu",
+    "transcription": "/vˈɨɕɔ̃ʑdʑ z ˌawtɔbˈusu/"
+  },
+  "get_in_car": {
+    "text": "Wsiąść do samochodu",
+    "transcription": "/fɕˈɔ̃ʑdʑ dɔ sˌamɔxˈɔdu/"
+  },
+  "get_out_car": {
+    "text": "Wysiąść z samochodu",
+    "transcription": "/vˈɨɕɔ̃ɕtɕ s sˌamɔxˈɔdu/"
+  },
+  "get_back_home": {
+    "text": "Wrócić do domu",
+    "transcription": "/vrˈutɕidʑ dɔ dˈɔmu/"
+  },
+  "get_away_holiday": {
+    "text": "Wyjechać na weekend",
+    "transcription": "/vɨjˈɛxatɕ na wˈikɛnt/"
+  },
+  "get_away_noise": {
+    "text": "Oddalić się od hałasu",
+    "transcription": "/ɔddˈalitɕ ɕɛ ɔt xawˈasu/"
+  },
+  "get_away_with_cheating": {
+    "text": "Uniknąć kary za ściąganie",
+    "transcription": "/uɲˈiknɔɲtɕ kˈarɨ za ɕtɕɔŋɡˈaɲʲɛ/"
+  },
+  "get_along_with_neighbour": {
+    "text": "Dogadywać się z sąsiadem",
+    "transcription": "/dˌɔɡadˈɨvatɕ ɕɛ s sɔ̃ɕˈadɛm/"
+  },
+  "get_over_cold": {
+    "text": "Wyleczyć się z przeziębienia",
+    "transcription": "/vɨlˈɛtʃɨtɕ ɕɛ s pʃˌɛʑɛmbjˈɛɲʲa/"
+  },
+  "get_through_exam": {
+    "text": "Zdać egzamin",
+    "transcription": "/zdˈatɕ ɛɡzˈamin/"
+  },
+  "get_through_operator": {
+    "text": "Dodzwonić się do konsultanta",
+    "transcription": "/dɔdʑvˈɔɲitɕ ɕɛ dɔ kˌɔnsultˈanta/"
+  },
+  "get_down_ladder": {
+    "text": "Zejść z drabiny",
+    "transcription": "/zˈɛjʑdʑ z drabʲˈinɨ/"
+  },
+  "get_down_to_work": {
+    "text": "Zabrać się do pracy",
+    "transcription": "/zˈabratɕ ɕɛ dɔ prˈatsɨ/"
+  },
+  "get_into_habit": {
+    "text": "Wyrobić sobie nawyk czytania",
+    "transcription": "/vɨrˈɔbʲitɕ sˈɔbjɛ nˈavɨk tʃɨtˈaɲʲa/"
+  },
+  "get_out_of_chores": {
+    "text": "Wymigać się od zmywania",
+    "transcription": "/vɨmˈiɡatɕ ɕɛ ɔd zmɨvˈaɲʲa/"
+  },
+  "get_round_to_email": {
+    "text": "W końcu znaleźć czas na odpowiedź na e-mail",
+    "transcription": "/f kˈɔɲtsu znˈalɛɕtɕ tʃˈas na ɔtpˈɔvʲɛtɕ na ˈimɛjl/"
+  },
+  "get_across_message": {
+    "text": "Przekazać wiadomość w zrozumiały sposób",
+    "transcription": "/pʃɛkˈazadʑ vʲadˈɔmɔʑdʑ w zrˌɔzumjˈawɨ spˈɔsup/"
+  },
+  "get_ahead_work": {
+    "text": "Robić postępy w pracy",
+    "transcription": "/rˈɔbʲitɕ pɔstˈɛmpɨ f prˈatsɨ/"
+  },
+  "get_behind_studies": {
+    "text": "Mieć zaległości w zadaniach na kursie",
+    "transcription": "/mʲˈɛdʑ zˌalɛɡwˈɔɕtɕi w zadˈaɲʲax na kˈurɕɛ/"
+  },
+  "get_by_money": {
+    "text": "Radzić sobie za małe pieniądze",
+    "transcription": "/rˈadʑitɕ sˈɔbjɛ za mˈawɛ pʲɛɲʲˈɔndʑɛ/"
+  },
+  "get_together_friends": {
+    "text": "Spotkać się z przyjaciółmi",
+    "transcription": "/spˈɔtkatɕ ɕɛ s pʃˌɨjatɕˈuwmi/"
+  },
+  "get_rid_of_clutter": {
+    "text": "Pozbyć się starych ubrań",
+    "transcription": "/pˈɔzbɨtɕ ɕɛ stˈarɨx ˈubraɲ/"
+  },
+  "get_back_at_bully": {
+    "text": "Zemścić się na prześladowcy",
+    "transcription": "/zˈɛmɕtɕitɕ ɕɛ na pʃˌɛɕladˈɔftsɨ/"
+  },
+  "get_back_to_client": {
+    "text": "Odezwać się ponownie do klienta",
+    "transcription": "/ɔdˈɛzvatɕ ɕɛ pɔnˈɔvɲʲɛ dɔ kljˈɛnta/"
+  },
+  "get_on_with_work": {
+    "text": "Kontynuować zadanie",
+    "transcription": "/kˌɔntɨnuˈɔvadʑ zadˈaɲʲɛ/"
+  },
+  "get_off_lightly": {
+    "text": "Dostać łagodną karę",
+    "transcription": "/dˈɔstatɕ waɡˈɔdnɔ̃ kˈarɛ/"
+  },
+  "get_around_city": {
+    "text": "Poruszać się po mieście",
+    "transcription": "/pɔrˈuʃatɕ ɕɛ pɔ mʲˈɛɕtɕɛ/"
+  },
+  "get_at_food": {
+    "text": "Dostać się do jedzenia na wysokiej półce",
+    "transcription": "/dˈɔstatɕ ɕɛ dɔ jɛdʑˈɛɲʲa na vɨsˈɔkʲɛj pˈuwtsɛ/"
+  }
+}

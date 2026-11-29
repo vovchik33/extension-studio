@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "text": "Patelnia",
+    "transcription": "/patˈɛlɲʲa/"
+  },
+  "saucepan": {
+    "text": "Rondelek",
+    "transcription": "/rɔndˈɛlɛk/"
+  },
+  "lid": {
+    "text": "Pokrywka",
+    "transcription": "/pɔkrˈɨfka/"
+  },
+  "cutting_board": {
+    "text": "Deska do krojenia",
+    "transcription": "/dˈɛska dɔ krɔjˈɛɲʲa/"
+  },
+  "wooden_spoon": {
+    "text": "Drewniana łyżka",
+    "transcription": "/drɛvɲʲˈana wˈɨʃka/"
+  },
+  "whisk": {
+    "text": "Trzepaczka",
+    "transcription": "/tʃɛpˈatʃka/"
+  },
+  "grater": {
+    "text": "Tarka",
+    "transcription": "/tˈarka/"
+  },
+  "colander": {
+    "text": "Durszlak",
+    "transcription": "/dˈurʃlak/"
+  },
+  "measuring_cup": {
+    "text": "Miarka kuchenna",
+    "transcription": "/mʲˈarka kuxˈɛnna/"
+  },
+  "apron": {
+    "text": "Fartuch",
+    "transcription": "/fˈartux/"
+  },
+  "flour": {
+    "text": "Mąka",
+    "transcription": "/mˈɔŋka/"
+  },
+  "yeast": {
+    "text": "Drożdże",
+    "transcription": "/drˈɔʒdʒɛ/"
+  },
+  "olive_oil": {
+    "text": "Oliwa z oliwek",
+    "transcription": "/ɔlˈiva z ɔlˈivɛk/"
+  },
+  "vinegar": {
+    "text": "Ocet",
+    "transcription": "/ˈɔtsɛt/"
+  },
+  "garlic": {
+    "text": "Czosnek",
+    "transcription": "/tʃˈɔsnɛk/"
+  },
+  "cinnamon": {
+    "text": "Cynamon",
+    "transcription": "/tsɨnˈamɔn/"
+  },
+  "mustard": {
+    "text": "Musztarda",
+    "transcription": "/muʃtˈarda/"
+  },
+  "cocoa": {
+    "text": "Kakao w proszku",
+    "transcription": "/kakˈaɔ f prˈɔʃku/"
+  },
+  "lentils": {
+    "text": "Soczewica",
+    "transcription": "/sˌɔtʃɛvˈitsa/"
+  },
+  "chickpeas": {
+    "text": "Ciecierzyca",
+    "transcription": "/tɕˌɛtɕɛʒˈɨtsa/"
+  },
+  "slice": {
+    "text": "Pokroić w plasterki",
+    "transcription": "/pɔkrˈɔitɕ f plastˈɛrki/"
+  },
+  "peel": {
+    "text": "Obrać",
+    "transcription": "/ˈɔbratɕ/"
+  },
+  "chop": {
+    "text": "Posiekać",
+    "transcription": "/pɔɕˈɛkatɕ/"
+  },
+  "mix": {
+    "text": "Wymieszać",
+    "transcription": "/vɨmjˈɛʃatɕ/"
+  },
+  "whisk_verb": {
+    "text": "Ubić trzepaczką",
+    "transcription": "/ˈubʲitɕ tʃɛpˈatʃkɔ̃/"
+  },
+  "grate": {
+    "text": "Zetrzeć na tarce",
+    "transcription": "/zˈɛtʃɛtɕ na tˈartsɛ/"
+  },
+  "fry": {
+    "text": "Usmażyć",
+    "transcription": "/usmˈaʒɨtɕ/"
+  },
+  "bake": {
+    "text": "Upiec",
+    "transcription": "/ˈupʲɛts/"
+  },
+  "steam": {
+    "text": "Ugotować na parze",
+    "transcription": "/ˌuɡɔtˈɔvatɕ na pˈaʒɛ/"
+  },
+  "strain": {
+    "text": "Odcedzić",
+    "transcription": "/ɔttsˈɛdʑitɕ/"
+  }
+}

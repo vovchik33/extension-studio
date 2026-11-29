@@ -1,0 +1,122 @@
+{
+  "city": {
+    "text": "Ciudad",
+    "transcription": "/θjuðˈad/"
+  },
+  "town": {
+    "text": "Pueblo",
+    "transcription": "/pwˈeβlo/"
+  },
+  "village": {
+    "text": "Aldea",
+    "transcription": "/alðˈea/"
+  },
+  "street": {
+    "text": "Calle",
+    "transcription": "/kˈaʎe/"
+  },
+  "road": {
+    "text": "Carretera",
+    "transcription": "/kˌaretˈeɾa/"
+  },
+  "square": {
+    "text": "Plaza",
+    "transcription": "/plˈaθa/"
+  },
+  "park": {
+    "text": "Parque",
+    "transcription": "/pˈaɾke/"
+  },
+  "bank": {
+    "text": "Banco",
+    "transcription": "/bˈanko/"
+  },
+  "hospital": {
+    "text": "Hospital",
+    "transcription": "/ˌospitˈal/"
+  },
+  "pharmacy": {
+    "text": "Farmacia",
+    "transcription": "/faɾmˈaθja/"
+  },
+  "school": {
+    "text": "Escuela",
+    "transcription": "/eskwˈela/"
+  },
+  "university": {
+    "text": "Universidad",
+    "transcription": "/ˌuniβˌeɾsiðˈad/"
+  },
+  "restaurant": {
+    "text": "Restaurante",
+    "transcription": "/rˌestaʊɾˈante/"
+  },
+  "cafe": {
+    "text": "Cafetería",
+    "transcription": "/kˌafeteɾˈia/"
+  },
+  "supermarket": {
+    "text": "Supermercado",
+    "transcription": "/sˌupeɾmeɾkˈaðo/"
+  },
+  "bakery": {
+    "text": "Panadería",
+    "transcription": "/pˌanaðeɾˈia/"
+  },
+  "post_office": {
+    "text": "Oficina de correos",
+    "transcription": "/ˌofiθˈina ðe korˈeos/"
+  },
+  "library": {
+    "text": "Biblioteca",
+    "transcription": "/bˌiβliotˈeka/"
+  },
+  "museum": {
+    "text": "Museo",
+    "transcription": "/musˈeo/"
+  },
+  "cinema": {
+    "text": "Cine",
+    "transcription": "/θˈine/"
+  },
+  "shop": {
+    "text": "Tienda",
+    "transcription": "/tjˈɛnda/"
+  },
+  "church": {
+    "text": "Iglesia",
+    "transcription": "/iɣlˈesja/"
+  },
+  "station": {
+    "text": "Estación",
+    "transcription": "/ˌestaθjˈon/"
+  },
+  "bridge": {
+    "text": "Puente",
+    "transcription": "/pwˈɛnte/"
+  },
+  "corner": {
+    "text": "Esquina",
+    "transcription": "/eskˈina/"
+  },
+  "entrance": {
+    "text": "Entrada",
+    "transcription": "/entɾˈaða/"
+  },
+  "exit": {
+    "text": "Salida",
+    "transcription": "/salˈiða/"
+  },
+  "left": {
+    "text": "A la izquierda",
+    "transcription": "/a la iθkjˈeɾða/"
+  },
+  "right": {
+    "text": "A la derecha",
+    "transcription": "/a la ðeɾˈetʃa/"
+  },
+  "straight_ahead": {
+    "text": "Todo recto",
+    "transcription": "/tˈoðo rˈekto/"
+  }
+}

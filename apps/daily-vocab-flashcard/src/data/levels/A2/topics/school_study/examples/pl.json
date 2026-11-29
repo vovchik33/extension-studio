@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Matematyka.",
+    "two": "Co macie w czwartki? — Matematyka."
+  },
+  "history": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Historia.",
+    "two": "Co macie w czwartki? — Historia."
+  },
+  "geography": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Geografia.",
+    "two": "Co macie w czwartki? — Geografia."
+  },
+  "biology": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Biologia.",
+    "two": "Co macie w czwartki? — Biologia."
+  },
+  "chemistry": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Chemia.",
+    "two": "Co macie w czwartki? — Chemia."
+  },
+  "physics": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Fizyka.",
+    "two": "Co macie w czwartki? — Fizyka."
+  },
+  "literature": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Literatura.",
+    "two": "Co macie w czwartki? — Literatura."
+  },
+  "computing": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Informatyka.",
+    "two": "Co macie w czwartki? — Informatyka."
+  },
+  "art_class": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Plastyka.",
+    "two": "Co macie w czwartki? — Plastyka."
+  },
+  "physical_education": {
+    "one": "Jaki jest twój ulubiony przedmiot? — Wychowanie fizyczne.",
+    "two": "Co macie w czwartki? — Wychowanie fizyczne."
+  },
+  "notebook": {
+    "one": "Wpisz datę u góry strony w zeszycie.",
+    "two": "Zostawiłam zeszyt w domu."
+  },
+  "textbook": {
+    "one": "W mojej torbie zmieści się jeszcze jedna rzecz: podręcznik.",
+    "two": "Co masz na ławce? — Podręcznik."
+  },
+  "dictionary": {
+    "one": "W mojej torbie zmieści się jeszcze jedna rzecz: słownik.",
+    "two": "Co masz na ławce? — Słownik."
+  },
+  "folder": {
+    "one": "W mojej torbie zmieści się jeszcze jedna rzecz: teczka.",
+    "two": "Co masz na ławce? — Teczka."
+  },
+  "ruler": {
+    "one": "W mojej torbie zmieści się jeszcze jedna rzecz: linijka.",
+    "two": "Co masz na ławce? — Linijka."
+  },
+  "eraser": {
+    "one": "W mojej torbie zmieści się jeszcze jedna rzecz: gumka do mazania.",
+    "two": "Co masz na ławce? — Gumka do mazania."
+  },
+  "highlighter": {
+    "one": "W mojej torbie zmieści się jeszcze jedna rzecz: zakreślacz.",
+    "two": "Co masz na ławce? — Zakreślacz."
+  },
+  "calculator": {
+    "one": "W mojej torbie zmieści się jeszcze jedna rzecz: kalkulator.",
+    "two": "Co masz na ławce? — Kalkulator."
+  },
+  "glue_stick": {
+    "one": "W mojej torbie zmieści się jeszcze jedna rzecz: klej w sztyfcie.",
+    "two": "Co masz na ławce? — Klej w sztyfcie."
+  },
+  "pencil_case": {
+    "one": "W mojej torbie zmieści się jeszcze jedna rzecz: piórnik.",
+    "two": "Co masz na ławce? — Piórnik."
+  },
+  "homework": {
+    "one": "O czym mówił ci nauczyciel? — O tym: praca domowa.",
+    "two": "Przed lekcją musimy omówić tę sprawę: praca domowa."
+  },
+  "exercise_task": {
+    "one": "O czym mówił ci nauczyciel? — O tym: ćwiczenie.",
+    "two": "Przed lekcją musimy omówić tę sprawę: ćwiczenie."
+  },
+  "project": {
+    "one": "O czym mówił ci nauczyciel? — O tym: projekt.",
+    "two": "Przed lekcją musimy omówić tę sprawę: projekt."
+  },
+  "group_work": {
+    "one": "O czym mówił ci nauczyciel? — O tym: praca w grupie.",
+    "two": "Przed lekcją musimy omówić tę sprawę: praca w grupie."
+  },
+  "presentation": {
+    "one": "O czym mówił ci nauczyciel? — O tym: prezentacja.",
+    "two": "Przed lekcją musimy omówić tę sprawę: prezentacja."
+  },
+  "oral_exam": {
+    "one": "O czym mówił ci nauczyciel? — O tym: egzamin ustny.",
+    "two": "Przed lekcją musimy omówić tę sprawę: egzamin ustny."
+  },
+  "written_exam": {
+    "one": "O czym mówił ci nauczyciel? — O tym: egzamin pisemny.",
+    "two": "Przed lekcją musimy omówić tę sprawę: egzamin pisemny."
+  },
+  "revision": {
+    "one": "O czym mówił ci nauczyciel? — O tym: powtórka.",
+    "two": "Przed lekcją musimy omówić tę sprawę: powtórka."
+  },
+  "grade": {
+    "one": "O czym mówił ci nauczyciel? — O tym: ocena.",
+    "two": "Przed lekcją musimy omówić tę sprawę: ocena."
+  },
+  "certificate": {
+    "one": "O czym mówił ci nauczyciel? — O tym: zaświadczenie.",
+    "two": "Przed lekcją musimy omówić tę sprawę: zaświadczenie."
+  }
+}

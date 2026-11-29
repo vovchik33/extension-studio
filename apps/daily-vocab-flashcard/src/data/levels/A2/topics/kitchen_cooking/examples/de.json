@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "one": "Gib etwas Öl in die Bratpfanne.",
+    "two": "Diese Bratpfanne ist zu klein für vier Eier."
+  },
+  "saucepan": {
+    "one": "Was steht oder liegt auf der Arbeitsplatte? — Der Kochtopf.",
+    "two": "Was brauchen wir gleich zum Kochen? — Der Kochtopf."
+  },
+  "lid": {
+    "one": "Was steht oder liegt auf der Arbeitsplatte? — Der Deckel.",
+    "two": "Was brauchen wir gleich zum Kochen? — Der Deckel."
+  },
+  "cutting_board": {
+    "one": "Was steht oder liegt auf der Arbeitsplatte? — Das Schneidebrett.",
+    "two": "Was brauchen wir gleich zum Kochen? — Das Schneidebrett."
+  },
+  "wooden_spoon": {
+    "one": "Was steht oder liegt auf der Arbeitsplatte? — Der Holzlöffel.",
+    "two": "Was brauchen wir gleich zum Kochen? — Der Holzlöffel."
+  },
+  "whisk": {
+    "one": "Was steht oder liegt auf der Arbeitsplatte? — Der Schneebesen.",
+    "two": "Was brauchen wir gleich zum Kochen? — Der Schneebesen."
+  },
+  "grater": {
+    "one": "Was steht oder liegt auf der Arbeitsplatte? — Die Reibe.",
+    "two": "Was brauchen wir gleich zum Kochen? — Die Reibe."
+  },
+  "colander": {
+    "one": "Was steht oder liegt auf der Arbeitsplatte? — Das Küchensieb.",
+    "two": "Was brauchen wir gleich zum Kochen? — Das Küchensieb."
+  },
+  "measuring_cup": {
+    "one": "Was steht oder liegt auf der Arbeitsplatte? — Der Messbecher.",
+    "two": "Was brauchen wir gleich zum Kochen? — Der Messbecher."
+  },
+  "apron": {
+    "one": "Was steht oder liegt auf der Arbeitsplatte? — Die Schürze.",
+    "two": "Was brauchen wir gleich zum Kochen? — Die Schürze."
+  },
+  "flour": {
+    "one": "Für dieses Rezept brauchen wir Mehl.",
+    "two": "Was soll ich noch dazugeben? — Mehl."
+  },
+  "yeast": {
+    "one": "Für dieses Rezept brauchen wir Hefe.",
+    "two": "Was soll ich noch dazugeben? — Hefe."
+  },
+  "olive_oil": {
+    "one": "Für dieses Rezept brauchen wir Olivenöl.",
+    "two": "Was soll ich noch dazugeben? — Olivenöl."
+  },
+  "vinegar": {
+    "one": "Für dieses Rezept brauchen wir Essig.",
+    "two": "Was soll ich noch dazugeben? — Essig."
+  },
+  "garlic": {
+    "one": "Für dieses Rezept brauchen wir Knoblauch.",
+    "two": "Was soll ich noch dazugeben? — Knoblauch."
+  },
+  "cinnamon": {
+    "one": "Für dieses Rezept brauchen wir Zimt.",
+    "two": "Was soll ich noch dazugeben? — Zimt."
+  },
+  "mustard": {
+    "one": "Für dieses Rezept brauchen wir Senf.",
+    "two": "Was soll ich noch dazugeben? — Senf."
+  },
+  "cocoa": {
+    "one": "Für dieses Rezept brauchen wir Kakaopulver.",
+    "two": "Was soll ich noch dazugeben? — Kakaopulver."
+  },
+  "lentils": {
+    "one": "Für dieses Rezept brauchen wir Linsen.",
+    "two": "Was soll ich noch dazugeben? — Linsen."
+  },
+  "chickpeas": {
+    "one": "Für dieses Rezept brauchen wir Kichererbsen.",
+    "two": "Was soll ich noch dazugeben? — Kichererbsen."
+  },
+  "slice": {
+    "one": "Kannst du mir zeigen, wie ich das in Scheiben schneiden kann?",
+    "two": "Soll ich das jetzt in Scheiben schneiden oder noch kurz warten?"
+  },
+  "peel": {
+    "one": "Kannst du mir zeigen, wie ich das schälen kann?",
+    "two": "Soll ich das jetzt schälen oder noch kurz warten?"
+  },
+  "chop": {
+    "one": "Kannst du mir zeigen, wie ich das hacken kann?",
+    "two": "Soll ich das jetzt hacken oder noch kurz warten?"
+  },
+  "mix": {
+    "one": "Kannst du mir zeigen, wie ich das mischen kann?",
+    "two": "Soll ich das jetzt mischen oder noch kurz warten?"
+  },
+  "whisk_verb": {
+    "one": "Kannst du mir zeigen, wie ich das mit dem Schneebesen schlagen kann?",
+    "two": "Soll ich das jetzt mit dem Schneebesen schlagen oder noch kurz warten?"
+  },
+  "grate": {
+    "one": "Kannst du mir zeigen, wie ich das reiben kann?",
+    "two": "Soll ich das jetzt reiben oder noch kurz warten?"
+  },
+  "fry": {
+    "one": "Kannst du mir zeigen, wie ich das braten kann?",
+    "two": "Soll ich das jetzt braten oder noch kurz warten?"
+  },
+  "bake": {
+    "one": "Kannst du mir zeigen, wie ich das backen kann?",
+    "two": "Soll ich das jetzt backen oder noch kurz warten?"
+  },
+  "steam": {
+    "one": "Kannst du mir zeigen, wie ich das dämpfen kann?",
+    "two": "Soll ich das jetzt dämpfen oder noch kurz warten?"
+  },
+  "strain": {
+    "one": "Kannst du mir zeigen, wie ich das abseihen kann?",
+    "two": "Soll ich das jetzt abseihen oder noch kurz warten?"
+  }
+}

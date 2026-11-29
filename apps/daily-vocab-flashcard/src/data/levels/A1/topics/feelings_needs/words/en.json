@@ -1,0 +1,122 @@
+{
+  "happy": {
+    "text": "Happy",
+    "transcription": "/ˈhæpi/"
+  },
+  "sad": {
+    "text": "Sad",
+    "transcription": "/sæd/"
+  },
+  "tired": {
+    "text": "Tired",
+    "transcription": "/ˈtaɪəd/"
+  },
+  "hungry": {
+    "text": "Hungry",
+    "transcription": "/ˈhʌŋɡri/"
+  },
+  "thirsty": {
+    "text": "Thirsty",
+    "transcription": "/ˈθɜːsti/"
+  },
+  "ill": {
+    "text": "Ill",
+    "transcription": "/ɪl/"
+  },
+  "well": {
+    "text": "Well",
+    "transcription": "/wel/"
+  },
+  "afraid": {
+    "text": "Afraid",
+    "transcription": "/əˈfreɪd/"
+  },
+  "angry": {
+    "text": "Angry",
+    "transcription": "/ˈæŋɡri/"
+  },
+  "calm": {
+    "text": "Calm",
+    "transcription": "/kɑːm/"
+  },
+  "bored": {
+    "text": "Bored",
+    "transcription": "/bɔːd/"
+  },
+  "excited": {
+    "text": "Excited",
+    "transcription": "/ɪkˈsaɪtɪd/"
+  },
+  "worried": {
+    "text": "Worried",
+    "transcription": "/ˈwʌrid/"
+  },
+  "busy": {
+    "text": "Busy",
+    "transcription": "/ˈbɪzi/"
+  },
+  "free": {
+    "text": "Free",
+    "transcription": "/friː/"
+  },
+  "ready": {
+    "text": "Ready",
+    "transcription": "/ˈredi/"
+  },
+  "comfortable": {
+    "text": "Comfortable",
+    "transcription": "/ˈkʌmftəbəl/"
+  },
+  "uncomfortable": {
+    "text": "Uncomfortable",
+    "transcription": "/ʌnˈkʌmftəbəl/"
+  },
+  "cold": {
+    "text": "Cold",
+    "transcription": "/kˈəʊld/"
+  },
+  "hot": {
+    "text": "Hot",
+    "transcription": "/hˈɒt/"
+  },
+  "need": {
+    "text": "Need",
+    "transcription": "/nˈiːd/"
+  },
+  "want": {
+    "text": "Want",
+    "transcription": "/wˈɒnt/"
+  },
+  "like": {
+    "text": "Like",
+    "transcription": "/lˈaɪk/"
+  },
+  "love": {
+    "text": "Love",
+    "transcription": "/lˈʌv/"
+  },
+  "hate": {
+    "text": "Hate",
+    "transcription": "/hˈeɪt/"
+  },
+  "prefer": {
+    "text": "Prefer",
+    "transcription": "/pɹɪfˈɜː/"
+  },
+  "feel": {
+    "text": "Feel",
+    "transcription": "/fˈiːl/"
+  },
+  "pain": {
+    "text": "Pain",
+    "transcription": "/pˈeɪn/"
+  },
+  "help": {
+    "text": "Help",
+    "transcription": "/hˈɛlp/"
+  },
+  "problem": {
+    "text": "Problem",
+    "transcription": "/pɹˈɒbləm/"
+  }
+}

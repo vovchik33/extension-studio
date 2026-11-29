@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "text": "Настільна гра",
+    "transcription": "/nast̪ˈiːʎna hrˈa/"
+  },
+  "jigsaw": {
+    "text": "Пазл",
+    "transcription": "/pˈazl/"
+  },
+  "crossword": {
+    "text": "Кросворд",
+    "transcription": "/krˈozβord/"
+  },
+  "photography": {
+    "text": "Фотографія",
+    "transcription": "/fot̪ohrˈafiːja/"
+  },
+  "drawing": {
+    "text": "Малювання олівцем",
+    "transcription": "/maʎˈuβanɲa oʎˈiːftsɛm/"
+  },
+  "painting_hobby": {
+    "text": "Живопис",
+    "transcription": "/ʒɪβˈopɪs/"
+  },
+  "knitting": {
+    "text": "В’язання спицями",
+    "transcription": "/βjazˈanɲa spɪtsjˈamɪ/"
+  },
+  "gardening": {
+    "text": "Садівництво",
+    "transcription": "/sadˈiːβnɪdzd̪βo/"
+  },
+  "dance_class": {
+    "text": "Заняття з танців",
+    "transcription": "/zaɲˈat̪t̪ja s t̪ˈantsiːβ/"
+  },
+  "choir": {
+    "text": "Хор",
+    "transcription": "/xˈor/"
+  },
+  "concert": {
+    "text": "Концерт",
+    "transcription": "/kontsˈɛrt̪/"
+  },
+  "exhibition": {
+    "text": "Виставка",
+    "transcription": "/βɪst̪ˈafka/"
+  },
+  "festival": {
+    "text": "Фестиваль",
+    "transcription": "/fɛst̪ˈɪβaʎ/"
+  },
+  "play": {
+    "text": "Театральна п’єса",
+    "transcription": "/t̪ɛˈat̪raʎna pjˈɛsa/"
+  },
+  "film_screening": {
+    "text": "Кінопоказ",
+    "transcription": "/kiːnopˈokaz/"
+  },
+  "standup_show": {
+    "text": "Стендап-шоу",
+    "transcription": "/st̪ɛndˈapʃˈou/"
+  },
+  "book_fair": {
+    "text": "Книжковий ярмарок",
+    "transcription": "/knɪʃkˈoβɪj jarmarˈok/"
+  },
+  "workshop": {
+    "text": "Майстер-клас",
+    "transcription": "/mˈajst̪ɛrklˈas/"
+  },
+  "reading_event": {
+    "text": "Публічне читання",
+    "transcription": "/pubʎˈiːtʃnɛ tʃɪt̪ˈanɲa/"
+  },
+  "street_performance": {
+    "text": "Вуличний виступ",
+    "transcription": "/βulˈɪtʃnɪj βɪst̪ˈup/"
+  },
+  "scene": {
+    "text": "Сцена з фільму",
+    "transcription": "/stsˈɛna s fˈiːʎmu/"
+  },
+  "character": {
+    "text": "Персонаж",
+    "transcription": "/pɛrsˈonaʒ/"
+  },
+  "ending": {
+    "text": "Кінцівка",
+    "transcription": "/kiːntsˈiːfka/"
+  },
+  "review": {
+    "text": "Рецензія",
+    "transcription": "/rɛtsˈɛnziːja/"
+  },
+  "subtitles": {
+    "text": "Субтитри",
+    "transcription": "/supt̪ˈɪt̪rɪ/"
+  },
+  "soundtrack": {
+    "text": "Саундтрек",
+    "transcription": "/sauntt̪rˈɛk/"
+  },
+  "audience": {
+    "text": "Публіка",
+    "transcription": "/pubʎˈiːka/"
+  },
+  "stage": {
+    "text": "Театральна сцена",
+    "transcription": "/t̪ɛˈat̪raʎna stsˈɛna/"
+  },
+  "interval": {
+    "text": "Антракт",
+    "transcription": "/ant̪rˈakt̪/"
+  },
+  "opening_night": {
+    "text": "Прем’єра",
+    "transcription": "/prɛmjˈɛra/"
+  }
+}

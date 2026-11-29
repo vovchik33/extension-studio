@@ -1,0 +1,122 @@
+{
+  "bus": {
+    "text": "Автобус",
+    "transcription": "/aft̪ˈobus/"
+  },
+  "train": {
+    "text": "Поїзд",
+    "transcription": "/pˈojiːzd/"
+  },
+  "plane": {
+    "text": "Літак",
+    "transcription": "/ʎiːt̪ˈak/"
+  },
+  "taxi": {
+    "text": "Таксі",
+    "transcription": "/t̪ˈaksiː/"
+  },
+  "car": {
+    "text": "Автомобіль",
+    "transcription": "/aft̪omˈobiːʎ/"
+  },
+  "bicycle": {
+    "text": "Велосипед",
+    "transcription": "/βɛlosˈɪpɛd/"
+  },
+  "boat": {
+    "text": "Човен",
+    "transcription": "/tʃˈoβɛn/"
+  },
+  "ticket": {
+    "text": "Квиток",
+    "transcription": "/ɡβɪt̪ˈok/"
+  },
+  "station": {
+    "text": "Вокзал",
+    "transcription": "/βˈoɡzal/"
+  },
+  "airport": {
+    "text": "Аеропорт",
+    "transcription": "/aɪrˈoport̪/"
+  },
+  "stop": {
+    "text": "Автобусна зупинка",
+    "transcription": "/aft̪ˈobusna zupˈɪnka/"
+  },
+  "platform": {
+    "text": "Перон",
+    "transcription": "/pˈɛron/"
+  },
+  "seat": {
+    "text": "Місце",
+    "transcription": "/mˈiːstsɛ/"
+  },
+  "journey": {
+    "text": "Подорож",
+    "transcription": "/podˈoroʒ/"
+  },
+  "trip": {
+    "text": "Екскурсія",
+    "transcription": "/ɛkskˈursiːja/"
+  },
+  "suitcase": {
+    "text": "Валіза",
+    "transcription": "/βaʎˈiːza/"
+  },
+  "luggage": {
+    "text": "Багаж",
+    "transcription": "/bˈahaʒ/"
+  },
+  "passport": {
+    "text": "Паспорт",
+    "transcription": "/paspˈort̪/"
+  },
+  "map": {
+    "text": "Карта",
+    "transcription": "/kˈart̪a/"
+  },
+  "arrive": {
+    "text": "Прибувати",
+    "transcription": "/prɪbˈuβat̪ɪ/"
+  },
+  "leave": {
+    "text": "Вирушати",
+    "transcription": "/βɪrˈuʃat̪ɪ/"
+  },
+  "travel": {
+    "text": "Подорожувати",
+    "transcription": "/podorˈoʒuβat̪ɪ/"
+  },
+  "wait": {
+    "text": "Чекати",
+    "transcription": "/tʃɛkˈat̪ɪ/"
+  },
+  "board": {
+    "text": "Сідати",
+    "transcription": "/siːdˈat̪ɪ/"
+  },
+  "drive": {
+    "text": "Керувати автомобілем",
+    "transcription": "/kɛrˈuβat̪ɪ aft̪omˈobiːlɛm/"
+  },
+  "fly": {
+    "text": "Летіти",
+    "transcription": "/lɛt̪ˈiːt̪ɪ/"
+  },
+  "ride": {
+    "text": "Їздити",
+    "transcription": "/jiːzdˈɪt̪ɪ/"
+  },
+  "walk": {
+    "text": "Ходити пішки",
+    "transcription": "/xodˈɪt̪ɪ pˈiːʃkɪ/"
+  },
+  "return": {
+    "text": "Повертатися",
+    "transcription": "/poβɪrt̪ˈat̪ɪsja/"
+  },
+  "late": {
+    "text": "Із запізненням",
+    "transcription": "/ˈiːz zapiːznˈɛnɲam/"
+  }
+}

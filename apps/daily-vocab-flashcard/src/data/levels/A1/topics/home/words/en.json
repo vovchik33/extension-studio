@@ -1,0 +1,122 @@
+{
+  "house": {
+    "text": "House",
+    "transcription": "/haʊs/"
+  },
+  "apartment": {
+    "text": "Apartment",
+    "transcription": "/əˈpɑːtmənt/"
+  },
+  "room": {
+    "text": "Room",
+    "transcription": "/ruːm/"
+  },
+  "kitchen": {
+    "text": "Kitchen",
+    "transcription": "/ˈkɪtʃɪn/"
+  },
+  "bathroom": {
+    "text": "Bathroom",
+    "transcription": "/ˈbɑːθruːm/"
+  },
+  "bedroom": {
+    "text": "Bedroom",
+    "transcription": "/ˈbedruːm/"
+  },
+  "living_room": {
+    "text": "Living room",
+    "transcription": "/ˈlɪvɪŋ ruːm/"
+  },
+  "door": {
+    "text": "Door",
+    "transcription": "/dɔː/"
+  },
+  "window": {
+    "text": "Window",
+    "transcription": "/ˈwɪndəʊ/"
+  },
+  "wall": {
+    "text": "Wall",
+    "transcription": "/wɔːl/"
+  },
+  "floor": {
+    "text": "Floor",
+    "transcription": "/flɔː/"
+  },
+  "ceiling": {
+    "text": "Ceiling",
+    "transcription": "/ˈsiːlɪŋ/"
+  },
+  "table": {
+    "text": "Table",
+    "transcription": "/ˈteɪbəl/"
+  },
+  "chair": {
+    "text": "Chair",
+    "transcription": "/tʃeə/"
+  },
+  "bed": {
+    "text": "Bed",
+    "transcription": "/bed/"
+  },
+  "sofa": {
+    "text": "Sofa",
+    "transcription": "/ˈsəʊfə/"
+  },
+  "wardrobe": {
+    "text": "Wardrobe",
+    "transcription": "/ˈwɔːdrəʊb/"
+  },
+  "shelf": {
+    "text": "Shelf",
+    "transcription": "/ʃelf/"
+  },
+  "lamp": {
+    "text": "Lamp",
+    "transcription": "/læmp/"
+  },
+  "light": {
+    "text": "Light",
+    "transcription": "/laɪt/"
+  },
+  "fridge": {
+    "text": "Fridge",
+    "transcription": "/frɪdʒ/"
+  },
+  "oven": {
+    "text": "Oven",
+    "transcription": "/ˈʌvən/"
+  },
+  "stove": {
+    "text": "Stove",
+    "transcription": "/stəʊv/"
+  },
+  "sink": {
+    "text": "Sink",
+    "transcription": "/sɪŋk/"
+  },
+  "shower": {
+    "text": "Shower",
+    "transcription": "/ˈʃaʊə/"
+  },
+  "toilet": {
+    "text": "Toilet",
+    "transcription": "/ˈtɔɪlət/"
+  },
+  "towel": {
+    "text": "Towel",
+    "transcription": "/ˈtaʊəl/"
+  },
+  "mirror": {
+    "text": "Mirror",
+    "transcription": "/ˈmɪrə/"
+  },
+  "cup": {
+    "text": "Cup",
+    "transcription": "/kʌp/"
+  },
+  "plate": {
+    "text": "Plate",
+    "transcription": "/pleɪt/"
+  }
+}

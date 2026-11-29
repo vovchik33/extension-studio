@@ -1,0 +1,122 @@
+{
+  "one": {
+    "text": "One",
+    "transcription": "/wʌn/"
+  },
+  "two": {
+    "text": "Two",
+    "transcription": "/tuː/"
+  },
+  "three": {
+    "text": "Three",
+    "transcription": "/θriː/"
+  },
+  "four": {
+    "text": "Four",
+    "transcription": "/fɔː/"
+  },
+  "five": {
+    "text": "Five",
+    "transcription": "/faɪv/"
+  },
+  "six": {
+    "text": "Six",
+    "transcription": "/sɪks/"
+  },
+  "seven": {
+    "text": "Seven",
+    "transcription": "/ˈsevən/"
+  },
+  "eight": {
+    "text": "Eight",
+    "transcription": "/eɪt/"
+  },
+  "nine": {
+    "text": "Nine",
+    "transcription": "/naɪn/"
+  },
+  "ten": {
+    "text": "Ten",
+    "transcription": "/ten/"
+  },
+  "monday": {
+    "text": "Monday",
+    "transcription": "/ˈmʌndeɪ/"
+  },
+  "tuesday": {
+    "text": "Tuesday",
+    "transcription": "/ˈtjuːzdeɪ/"
+  },
+  "wednesday": {
+    "text": "Wednesday",
+    "transcription": "/ˈwenzdeɪ/"
+  },
+  "thursday": {
+    "text": "Thursday",
+    "transcription": "/ˈθɜːzdeɪ/"
+  },
+  "friday": {
+    "text": "Friday",
+    "transcription": "/ˈfraɪdeɪ/"
+  },
+  "saturday": {
+    "text": "Saturday",
+    "transcription": "/ˈsætədeɪ/"
+  },
+  "sunday": {
+    "text": "Sunday",
+    "transcription": "/ˈsʌndeɪ/"
+  },
+  "today": {
+    "text": "Today",
+    "transcription": "/tədˈeɪ/"
+  },
+  "tomorrow": {
+    "text": "Tomorrow",
+    "transcription": "/təmˈɒɹəʊ/"
+  },
+  "yesterday": {
+    "text": "Yesterday",
+    "transcription": "/jˈɛstədˌeɪ/"
+  },
+  "time": {
+    "text": "Time",
+    "transcription": "/tˈaɪm/"
+  },
+  "hour": {
+    "text": "Hour",
+    "transcription": "/ˈaʊə/"
+  },
+  "minute": {
+    "text": "Minute",
+    "transcription": "/mˈɪnɪt/"
+  },
+  "day": {
+    "text": "Day",
+    "transcription": "/dˈeɪ/"
+  },
+  "week": {
+    "text": "Week",
+    "transcription": "/wˈiːk/"
+  },
+  "month": {
+    "text": "Month",
+    "transcription": "/mˈʌnθ/"
+  },
+  "year": {
+    "text": "Year",
+    "transcription": "/jˈiə/"
+  },
+  "morning": {
+    "text": "Morning",
+    "transcription": "/mˈɔːnɪŋ/"
+  },
+  "evening": {
+    "text": "Evening",
+    "transcription": "/ˈiːvnɪŋ/"
+  },
+  "night": {
+    "text": "Night",
+    "transcription": "/nˈaɪt/"
+  }
+}

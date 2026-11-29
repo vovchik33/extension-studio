@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "one": "Let’s ask about the rent at the viewing.",
+    "two": "What should we check before we move in? — The rent."
+  },
+  "deposit": {
+    "one": "Let’s ask about the security deposit at the viewing.",
+    "two": "What should we check before we move in? — The security deposit."
+  },
+  "lease": {
+    "one": "Let’s ask about the rental agreement at the viewing.",
+    "two": "What should we check before we move in? — The rental agreement."
+  },
+  "monthly_costs": {
+    "one": "Let’s ask about the monthly costs at the viewing.",
+    "two": "What should we check before we move in? — The monthly costs."
+  },
+  "move_in_date": {
+    "one": "Let’s ask about the move-in date at the viewing.",
+    "two": "What should we check before we move in? — The move-in date."
+  },
+  "parking_space": {
+    "one": "Let’s ask about the parking space at the viewing.",
+    "two": "What should we check before we move in? — The parking space."
+  },
+  "storage_room": {
+    "one": "Let’s ask about the storage room at the viewing.",
+    "two": "What should we check before we move in? — The storage room."
+  },
+  "shared_garden": {
+    "one": "Let’s ask about the shared garden at the viewing.",
+    "two": "What should we check before we move in? — The shared garden."
+  },
+  "heating": {
+    "one": "Let’s ask about the heating at the viewing.",
+    "two": "What should we check before we move in? — The heating."
+  },
+  "internet_connection": {
+    "one": "Let’s ask about the internet connection at the viewing.",
+    "two": "What should we check before we move in? — The internet connection."
+  },
+  "leak": {
+    "one": "There’s a leak under the sink.",
+    "two": "I called the landlord about the leak."
+  },
+  "crack": {
+    "one": "What did you notice in the flat? — A crack.",
+    "two": "Tell the landlord about the crack."
+  },
+  "broken_lock": {
+    "one": "What did you notice in the flat? — A broken lock.",
+    "two": "Tell the landlord about the broken lock."
+  },
+  "blocked_drain": {
+    "one": "What did you notice in the flat? — A blocked drain.",
+    "two": "Tell the landlord about the blocked drain."
+  },
+  "dripping_tap": {
+    "one": "What did you notice in the flat? — A dripping tap.",
+    "two": "Tell the landlord about the dripping tap."
+  },
+  "loose_handle": {
+    "one": "What did you notice in the flat? — A loose handle.",
+    "two": "Tell the landlord about the loose handle."
+  },
+  "broken_tile": {
+    "one": "What did you notice in the flat? — A broken tile.",
+    "two": "Tell the landlord about the broken tile."
+  },
+  "power_cut": {
+    "one": "What did you notice in the flat? — A power cut.",
+    "two": "Tell the landlord about the power cut."
+  },
+  "dampness": {
+    "one": "What did you notice in the flat? — Dampness.",
+    "two": "Tell the landlord about the dampness."
+  },
+  "mould": {
+    "one": "What did you notice in the flat? — Mould.",
+    "two": "Tell the landlord about the mould."
+  },
+  "hammer": {
+    "one": "What’s in the toolbox? — A hammer.",
+    "two": "Bring a hammer before you start the repair."
+  },
+  "screwdriver": {
+    "one": "What’s in the toolbox? — A screwdriver.",
+    "two": "Bring a screwdriver before you start the repair."
+  },
+  "wrench": {
+    "one": "What’s in the toolbox? — A spanner.",
+    "two": "Bring a spanner before you start the repair."
+  },
+  "pliers": {
+    "one": "What’s in the toolbox? — Pliers.",
+    "two": "Bring pliers before you start the repair."
+  },
+  "drill": {
+    "one": "What’s in the toolbox? — A drill.",
+    "two": "Bring a drill before you start the repair."
+  },
+  "measuring_tape": {
+    "one": "What’s in the toolbox? — A tape measure.",
+    "two": "Bring a tape measure before you start the repair."
+  },
+  "screw": {
+    "one": "What’s in the toolbox? — A screw.",
+    "two": "Bring a screw before you start the repair."
+  },
+  "nail": {
+    "one": "What’s in the toolbox? — A nail.",
+    "two": "Bring a nail before you start the repair."
+  },
+  "duct_tape": {
+    "one": "What’s in the toolbox? — Duct tape.",
+    "two": "Bring duct tape before you start the repair."
+  },
+  "protective_gloves": {
+    "one": "What’s in the toolbox? — Protective gloves.",
+    "two": "Bring protective gloves before you start the repair."
+  }
+}

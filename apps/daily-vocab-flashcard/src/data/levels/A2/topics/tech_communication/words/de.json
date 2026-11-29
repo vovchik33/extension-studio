@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "text": "Ladegerät",
+    "transcription": "/lˈɑdeːɡərˌɛːt/"
+  },
+  "battery": {
+    "text": "Akku",
+    "transcription": "/ˈakuː/"
+  },
+  "screen": {
+    "text": "Bildschirm",
+    "transcription": "/bˈɪltʃɪɾm/"
+  },
+  "headphones": {
+    "text": "Kopfhörer",
+    "transcription": "/kˈɔpfhøːrɜ/"
+  },
+  "microphone": {
+    "text": "Mikrofon",
+    "transcription": "/mˌiːkɾoːfˈoːn/"
+  },
+  "keyboard": {
+    "text": "Tastatur",
+    "transcription": "/tˌastatˈuːɾ/"
+  },
+  "webcam": {
+    "text": "Webcam",
+    "transcription": "/vˈɛpkɑːm/"
+  },
+  "printer": {
+    "text": "Drucker",
+    "transcription": "/dɾˈʊkɜ/"
+  },
+  "usb_cable": {
+    "text": "USB-Kabel",
+    "transcription": "/ˌuːˌɛsbˈeːkˈɑbəl/"
+  },
+  "memory_card": {
+    "text": "Speicherkarte",
+    "transcription": "/ʃpˈaɪçɜkˌaɾtə/"
+  },
+  "message": {
+    "text": "Nachricht",
+    "transcription": "/nˈaxrɪçt/"
+  },
+  "email": {
+    "text": "E-Mail",
+    "transcription": "/ˈiːmeɪl/"
+  },
+  "attachment": {
+    "text": "Anhang",
+    "transcription": "/ˈanhˌaŋ/"
+  },
+  "link": {
+    "text": "Link",
+    "transcription": "/lˈɪŋk/"
+  },
+  "voice_message": {
+    "text": "Sprachnachricht",
+    "transcription": "/ʃpɾˈɑːxnaxrˌɪçt/"
+  },
+  "video_call": {
+    "text": "Videoanruf",
+    "transcription": "/vˈiːdeːˌoːanrˌuːf/"
+  },
+  "group_chat": {
+    "text": "Gruppenchat",
+    "transcription": "/ɡɾˌʊpənçˈɑːt/"
+  },
+  "screenshot": {
+    "text": "Screenshot",
+    "transcription": "/ˈskʁiːnʃɔt/"
+  },
+  "username": {
+    "text": "Benutzername",
+    "transcription": "/bənˈʊtsɜnˌɑːmə/"
+  },
+  "notification": {
+    "text": "Benachrichtigung",
+    "transcription": "/bənˈaxrɪçtˌɪɡʊŋ/"
+  },
+  "log_in": {
+    "text": "Sich anmelden",
+    "transcription": "/zɪç ˈanmˌɛldən/"
+  },
+  "log_out": {
+    "text": "Sich abmelden",
+    "transcription": "/zɪç ˈapmˌɛldən/"
+  },
+  "download": {
+    "text": "Eine Datei herunterladen",
+    "transcription": "/ˌaɪnə datˈaɪ hɛrˈʊntɜlˌɑːdən/"
+  },
+  "upload": {
+    "text": "Eine Datei hochladen",
+    "transcription": "/ˌaɪnə datˈaɪ hˈoːxlˌɑːdən/"
+  },
+  "delete": {
+    "text": "Eine Datei löschen",
+    "transcription": "/ˌaɪnə datˈaɪ lˈœʃən/"
+  },
+  "save": {
+    "text": "Ein Dokument speichern",
+    "transcription": "/aɪn dˌoːkuːmˈɛnt ʃpˈaɪçɜn/"
+  },
+  "forward": {
+    "text": "Eine Nachricht weiterleiten",
+    "transcription": "/ˌaɪnə nˈaxrɪçt vˈaɪtɜlˌaɪtən/"
+  },
+  "share_link": {
+    "text": "Einen Link teilen",
+    "transcription": "/ˌaɪnən lˈɪŋk tˈaɪlən/"
+  },
+  "mute": {
+    "text": "Mikrofon stummschalten",
+    "transcription": "/mˌiːkɾoːfˈoːn ʃtˈʊmʃaltən/"
+  },
+  "reset_password": {
+    "text": "Ein Passwort zurücksetzen",
+    "transcription": "/aɪn pˈasvɔɾt tsuːrˈʏkzˌɛtsən/"
+  }
+}

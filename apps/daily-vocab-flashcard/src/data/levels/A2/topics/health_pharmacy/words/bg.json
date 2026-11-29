@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "text": "Главоболие",
+    "transcription": "/ɡɫˌɐvobolˈie/"
+  },
+  "sore_throat": {
+    "text": "Болки в гърлото",
+    "transcription": "/bˈoɫkiː vɡərɫˈoto/"
+  },
+  "runny_nose": {
+    "text": "Хрема",
+    "transcription": "/xrˈemɐ/"
+  },
+  "cough": {
+    "text": "Кашлица",
+    "transcription": "/kaʃlˈitsɐ/"
+  },
+  "fever": {
+    "text": "Висока температура",
+    "transcription": "/visˈokɐ tˌemperatˈurɐ/"
+  },
+  "earache": {
+    "text": "Болки в ухото",
+    "transcription": "/bˈoɫkiː vuxˈoto/"
+  },
+  "stomachache": {
+    "text": "Болки в корема",
+    "transcription": "/bˈoɫkiː fkorˈemɐ/"
+  },
+  "nausea": {
+    "text": "Гадене",
+    "transcription": "/ɡadˈene/"
+  },
+  "rash": {
+    "text": "Обрив",
+    "transcription": "/ˈobrif/"
+  },
+  "dizziness": {
+    "text": "Замайване",
+    "transcription": "/zˌɐmajvˈane/"
+  },
+  "thermometer": {
+    "text": "Термометър",
+    "transcription": "/tˌermomˈetər/"
+  },
+  "bandage": {
+    "text": "Бинт",
+    "transcription": "/bˈint/"
+  },
+  "plaster": {
+    "text": "Лепенка",
+    "transcription": "/lepˈenkɐ/"
+  },
+  "cough_syrup": {
+    "text": "Сироп за кашлица",
+    "transcription": "/sirˈop zˌɐkaʃlˈitsɐ/"
+  },
+  "throat_lozenges": {
+    "text": "Таблетки за смучене",
+    "transcription": "/tablˈetkiː zˌɐsmutʃˈene/"
+  },
+  "eye_drops": {
+    "text": "Капки за очи",
+    "transcription": "/kˈapkiː zaˈotʃiː/"
+  },
+  "nasal_spray": {
+    "text": "Спрей за нос",
+    "transcription": "/sprˈej zˈanos/"
+  },
+  "ointment": {
+    "text": "Мехлем",
+    "transcription": "/mexlˈem/"
+  },
+  "painkiller": {
+    "text": "Обезболяващо",
+    "transcription": "/ˌobezbˌolavˈaʃto/"
+  },
+  "first_aid_kit": {
+    "text": "Аптечка",
+    "transcription": "/aptˈetʃkɐ/"
+  },
+  "appointment": {
+    "text": "Час за преглед",
+    "transcription": "/tʃˈas zaprˈeɡlet/"
+  },
+  "health_card": {
+    "text": "Здравноосигурителна карта",
+    "transcription": "/zdrˌɐvnoˌosiɡˌuritˈeɫnɐ kˈartɐ/"
+  },
+  "waiting_room": {
+    "text": "Чакалня",
+    "transcription": "/tʃakˈalnʲɐ/"
+  },
+  "medical_form": {
+    "text": "Медицински формуляр",
+    "transcription": "/mˌeditsˈinski formˈulɐr/"
+  },
+  "checkup": {
+    "text": "Профилактичен преглед",
+    "transcription": "/prˌofiɫaktˈitʃen prˈeɡlet/"
+  },
+  "blood_test": {
+    "text": "Кръвно изследване",
+    "transcription": "/krˈəvno ˌissledvˈane/"
+  },
+  "blood_pressure": {
+    "text": "Кръвно налягане",
+    "transcription": "/krˈəvno nˌɐlaɡˈane/"
+  },
+  "allergy": {
+    "text": "Алергия",
+    "transcription": "/ˌɐlerɡˈijɐ/"
+  },
+  "prescription": {
+    "text": "Рецепта",
+    "transcription": "/retsˈeptɐ/"
+  },
+  "sick_note": {
+    "text": "Болничен лист",
+    "transcription": "/boɫnˈitʃen lˈist/"
+  }
+}

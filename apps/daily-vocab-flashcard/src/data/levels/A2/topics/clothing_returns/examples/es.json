@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "one": "Busco algo así: blusa. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — La blusa."
+  },
+  "sweatshirt": {
+    "one": "Busco algo así: sudadera. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — La sudadera."
+  },
+  "cardigan": {
+    "one": "Busco algo así: chaqueta de punto. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — La chaqueta de punto."
+  },
+  "raincoat": {
+    "one": "Busco algo así: impermeable. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — El impermeable."
+  },
+  "tracksuit": {
+    "one": "Busco algo así: chándal. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — El chándal."
+  },
+  "shorts": {
+    "one": "Busco algo así: pantalones cortos. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — Los pantalones cortos."
+  },
+  "swimsuit": {
+    "one": "Busco algo así: bañador. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — El bañador."
+  },
+  "scarf": {
+    "one": "Busco algo así: bufanda. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — La bufanda."
+  },
+  "belt": {
+    "one": "Busco algo así: cinturón. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — El cinturón."
+  },
+  "ankle_boots": {
+    "one": "Busco algo así: botines. ¿Qué tienen en azul?",
+    "two": "¿Qué te llevas de viaje? — Los botines."
+  },
+  "button": {
+    "one": "Mira el botón de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — El botón."
+  },
+  "zip": {
+    "one": "Mira la cremallera de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — La cremallera."
+  },
+  "pocket": {
+    "one": "Mira el bolsillo de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — El bolsillo."
+  },
+  "sleeve": {
+    "one": "Mira la manga de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — La manga."
+  },
+  "collar": {
+    "one": "Mira el cuello de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — El cuello."
+  },
+  "hood": {
+    "one": "Mira la capucha de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — La capucha."
+  },
+  "lining": {
+    "one": "Mira el forro de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — El forro."
+  },
+  "seam": {
+    "one": "Mira la costura de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — La costura."
+  },
+  "care_label": {
+    "one": "Mira la etiqueta de lavado de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — La etiqueta de lavado."
+  },
+  "price_tag": {
+    "one": "Mira la etiqueta del precio de esta chaqueta.",
+    "two": "¿Qué parte del abrigo está estropeada? — La etiqueta del precio."
+  },
+  "fitting_room": {
+    "one": "¿Dónde están los probadores?",
+    "two": "Me he dejado el bolso en el probador."
+  },
+  "size_chart": {
+    "one": "¿Puedo preguntar a alguien por la tabla de tallas antes de hacer el pedido?",
+    "two": "¿Has encontrado algo sobre la tabla de tallas en la web de la tienda?"
+  },
+  "stock": {
+    "one": "¿Puedo preguntar a alguien por las existencias antes de hacer el pedido?",
+    "two": "¿Has encontrado algo sobre las existencias en la web de la tienda?"
+  },
+  "clearance": {
+    "one": "¿Puedo preguntar a alguien por la liquidación antes de hacer el pedido?",
+    "two": "¿Has encontrado algo sobre la liquidación en la web de la tienda?"
+  },
+  "defect": {
+    "one": "¿Puedo preguntar a alguien por el defecto antes de hacer el pedido?",
+    "two": "¿Has encontrado algo sobre el defecto en la web de la tienda?"
+  },
+  "return_item": {
+    "one": "¿Puedo preguntar a alguien por la devolución antes de hacer el pedido?",
+    "two": "¿Has encontrado algo sobre la devolución en la web de la tienda?"
+  },
+  "exchange": {
+    "one": "¿Puedo preguntar a alguien por el cambio de un artículo antes de hacer el pedido?",
+    "two": "¿Has encontrado algo sobre el cambio de un artículo en la web de la tienda?"
+  },
+  "refund": {
+    "one": "¿Puedo preguntar a alguien por el reembolso antes de hacer el pedido?",
+    "two": "¿Has encontrado algo sobre el reembolso en la web de la tienda?"
+  },
+  "store_credit": {
+    "one": "¿Puedo preguntar a alguien por el saldo a favor en tienda antes de hacer el pedido?",
+    "two": "¿Has encontrado algo sobre el saldo a favor en tienda en la web de la tienda?"
+  },
+  "return_period": {
+    "one": "¿Puedo preguntar a alguien por el plazo de devolución antes de hacer el pedido?",
+    "two": "¿Has encontrado algo sobre el plazo de devolución en la web de la tienda?"
+  }
+}

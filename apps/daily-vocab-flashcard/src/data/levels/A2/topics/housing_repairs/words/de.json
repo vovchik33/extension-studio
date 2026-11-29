@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "text": "Miete",
+    "transcription": "/mˈiːtə/"
+  },
+  "deposit": {
+    "text": "Kaution",
+    "transcription": "/kaʊtsjˈoːn/"
+  },
+  "lease": {
+    "text": "Mietvertrag",
+    "transcription": "/mˈiːtfɛɾtɾˌɑːk/"
+  },
+  "monthly_costs": {
+    "text": "Monatlichen Kosten",
+    "transcription": "/mˈoːnɑːtlˌɪçən kˈɔstən/"
+  },
+  "move_in_date": {
+    "text": "Einzugstermin",
+    "transcription": "/ˈaɪntsˌuːkstɜmˌiːn/"
+  },
+  "parking_space": {
+    "text": "Parkplatz",
+    "transcription": "/pˈaɾkplats/"
+  },
+  "storage_room": {
+    "text": "Abstellraum",
+    "transcription": "/ˈapʃtˌɛlraʊm/"
+  },
+  "shared_garden": {
+    "text": "Gemeinschaftsgarten",
+    "transcription": "/ɡəmˈaɪnʃaftsɡˌaɾtən/"
+  },
+  "heating": {
+    "text": "Heizung",
+    "transcription": "/hˈaɪtsʊŋ/"
+  },
+  "internet_connection": {
+    "text": "Internetanschluss",
+    "transcription": "/ˈɪntɜnˌeːtanʃlˌʊs/"
+  },
+  "leak": {
+    "text": "Wasserleck",
+    "transcription": "/vˈasɜlˌɛk/"
+  },
+  "crack": {
+    "text": "Riss",
+    "transcription": "/rˈɪs/"
+  },
+  "broken_lock": {
+    "text": "Kaputte Schloss",
+    "transcription": "/kˈɑpʊtə ʃlˈɔs/"
+  },
+  "blocked_drain": {
+    "text": "Verstopfte Abfluss",
+    "transcription": "/fɛɾʃtˈɔpftə ˈapflˌʊs/"
+  },
+  "dripping_tap": {
+    "text": "Tropfende Wasserhahn",
+    "transcription": "/tɾˈɔpfəndə vˈasɜhˌɑːn/"
+  },
+  "loose_handle": {
+    "text": "Lockere Griff",
+    "transcription": "/lˈɔkərə ɡɾˈɪf/"
+  },
+  "broken_tile": {
+    "text": "Kaputte Fliese",
+    "transcription": "/kˈɑpʊtə flˈiːzə/"
+  },
+  "power_cut": {
+    "text": "Stromausfall",
+    "transcription": "/ʃtɾˈoːmaʊsfˌal/"
+  },
+  "dampness": {
+    "text": "Feuchtigkeit",
+    "transcription": "/fˈɔøçtɪçkˌaɪt/"
+  },
+  "mould": {
+    "text": "Schimmel",
+    "transcription": "/ʃˈɪməl/"
+  },
+  "hammer": {
+    "text": "Hammer",
+    "transcription": "/hˈamɜ/"
+  },
+  "screwdriver": {
+    "text": "Schraubendreher",
+    "transcription": "/ʃrˈaʊbəndɾˌeːɜ/"
+  },
+  "wrench": {
+    "text": "Rollgabelschlüssel",
+    "transcription": "/rˈɔlɡɑːbəlʃlˌʏsəl/"
+  },
+  "pliers": {
+    "text": "Zange",
+    "transcription": "/tsˈaŋə/"
+  },
+  "drill": {
+    "text": "Bohrmaschine",
+    "transcription": "/bˌoːɾmaʃˈiːnə/"
+  },
+  "measuring_tape": {
+    "text": "Maßband",
+    "transcription": "/mˈasbant/"
+  },
+  "screw": {
+    "text": "Schraube",
+    "transcription": "/ʃrˈaʊbə/"
+  },
+  "nail": {
+    "text": "Nagel",
+    "transcription": "/nˈɑɡəl/"
+  },
+  "duct_tape": {
+    "text": "Gewebeband",
+    "transcription": "/ɡəvˈeːbeːbˌant/"
+  },
+  "protective_gloves": {
+    "text": "Schutzhandschuhe",
+    "transcription": "/ʃˈʊtshantʃˌuːə/"
+  }
+}

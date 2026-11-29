@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "text": "Головний біль",
+    "transcription": "/holˈoβnɪj bˈiːʎ/"
+  },
+  "sore_throat": {
+    "text": "Біль у горлі",
+    "transcription": "/bˈiːʎ ˈu hˈorʎiː/"
+  },
+  "runny_nose": {
+    "text": "Нежить",
+    "transcription": "/nˈɛʒɪt/"
+  },
+  "cough": {
+    "text": "Кашель",
+    "transcription": "/kˈaʃɛʎ/"
+  },
+  "fever": {
+    "text": "Підвищена температура",
+    "transcription": "/piːdβˈɪʃtʃɛna t̪ɛmpɪrˈat̪ura/"
+  },
+  "earache": {
+    "text": "Біль у вусі",
+    "transcription": "/bˈiːʎ ˈu βˈusiː/"
+  },
+  "stomachache": {
+    "text": "Біль у животі",
+    "transcription": "/bˈiːʎ ˈu ʒɪβˈot̪iː/"
+  },
+  "nausea": {
+    "text": "Нудота",
+    "transcription": "/nudˈot̪a/"
+  },
+  "rash": {
+    "text": "Висип",
+    "transcription": "/βɪsˈɪp/"
+  },
+  "dizziness": {
+    "text": "Запаморочення",
+    "transcription": "/zapamˈorotʃɛnɲa/"
+  },
+  "thermometer": {
+    "text": "Термометр",
+    "transcription": "/t̪ɛrmˈomɛt̪r/"
+  },
+  "bandage": {
+    "text": "Бинт",
+    "transcription": "/bˈɪnt̪/"
+  },
+  "plaster": {
+    "text": "Пластир",
+    "transcription": "/plˈast̪ɪr/"
+  },
+  "cough_syrup": {
+    "text": "Сироп від кашлю",
+    "transcription": "/sɪrˈob βˈiːt kˈaʃʎu/"
+  },
+  "throat_lozenges": {
+    "text": "Льодяники для горла",
+    "transcription": "/ʎodjˈanɪkɪ dʎˈa hˈorla/"
+  },
+  "eye_drops": {
+    "text": "Очні краплі",
+    "transcription": "/ˈotʃɲiː krˈapʎiː/"
+  },
+  "nasal_spray": {
+    "text": "Назальний спрей",
+    "transcription": "/nazˈaʎnɪj sprˈɛj/"
+  },
+  "ointment": {
+    "text": "Мазь",
+    "transcription": "/mˈaz/"
+  },
+  "painkiller": {
+    "text": "Знеболювальне",
+    "transcription": "/znɛboʎˈuβaʎnɛ/"
+  },
+  "first_aid_kit": {
+    "text": "Аптечка",
+    "transcription": "/apt̪ˈɛtʃka/"
+  },
+  "appointment": {
+    "text": "Запис на прийом",
+    "transcription": "/zˈapɪs nˈa prˈɪjom/"
+  },
+  "health_card": {
+    "text": "Картка медичного страхування",
+    "transcription": "/kˈart̪ka mɛdˈɪtʃnoho st̪raxˈuβanɲa/"
+  },
+  "waiting_room": {
+    "text": "Зала очікування",
+    "transcription": "/zˈala otʃiːkˈuβanɲa/"
+  },
+  "medical_form": {
+    "text": "Медична анкета",
+    "transcription": "/mɛdˈɪtʃna ankˈɛt̪a/"
+  },
+  "checkup": {
+    "text": "Профілактичний огляд",
+    "transcription": "/profiːlˈakt̪ɪtʃnɪj ˈohʎad/"
+  },
+  "blood_test": {
+    "text": "Аналіз крові",
+    "transcription": "/anˈaʎiːs krˈoβiː/"
+  },
+  "blood_pressure": {
+    "text": "Артеріальний тиск",
+    "transcription": "/art̪ɪrˈiːaʎnɪj t̪ˈɪsk/"
+  },
+  "allergy": {
+    "text": "Алергія",
+    "transcription": "/alˈɛrhiːja/"
+  },
+  "prescription": {
+    "text": "Рецепт",
+    "transcription": "/rɛtsˈɛpt̪/"
+  },
+  "sick_note": {
+    "text": "Довідка про непрацездатність",
+    "transcription": "/doβˈiːtka prˈo nɛpratsˈɛzdat̪ɲiːst/"
+  }
+}

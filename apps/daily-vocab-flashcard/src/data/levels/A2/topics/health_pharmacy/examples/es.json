@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "one": "Me duele la cabeza desde esta mañana.",
+    "two": "El dolor de cabeza se me pasó después de comer."
+  },
+  "sore_throat": {
+    "one": "Tengo dolor de garganta desde ayer.",
+    "two": "¿Qué síntoma le preocupa más? — El dolor de garganta."
+  },
+  "runny_nose": {
+    "one": "Tengo goteo nasal desde ayer.",
+    "two": "¿Qué síntoma le preocupa más? — El goteo nasal."
+  },
+  "cough": {
+    "one": "Tengo tos desde ayer.",
+    "two": "¿Qué síntoma le preocupa más? — La tos."
+  },
+  "fever": {
+    "one": "Tengo fiebre desde ayer.",
+    "two": "¿Qué síntoma le preocupa más? — La fiebre."
+  },
+  "earache": {
+    "one": "Tengo dolor de oído desde ayer.",
+    "two": "¿Qué síntoma le preocupa más? — El dolor de oído."
+  },
+  "stomachache": {
+    "one": "Tengo dolor de barriga desde ayer.",
+    "two": "¿Qué síntoma le preocupa más? — El dolor de barriga."
+  },
+  "nausea": {
+    "one": "Tengo náuseas desde ayer.",
+    "two": "¿Qué síntoma le preocupa más? — Las náuseas."
+  },
+  "rash": {
+    "one": "Tengo erupción cutánea desde ayer.",
+    "two": "¿Qué síntoma le preocupa más? — La erupción cutánea."
+  },
+  "dizziness": {
+    "one": "Tengo mareo desde ayer.",
+    "two": "¿Qué síntoma le preocupa más? — El mareo."
+  },
+  "thermometer": {
+    "one": "Busco termómetro. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — El termómetro."
+  },
+  "bandage": {
+    "one": "Busco venda. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — La venda."
+  },
+  "plaster": {
+    "one": "Busco tirita. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — La tirita."
+  },
+  "cough_syrup": {
+    "one": "Busco jarabe para la tos. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — El jarabe para la tos."
+  },
+  "throat_lozenges": {
+    "one": "Busco pastillas para chupar. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — Las pastillas para chupar."
+  },
+  "eye_drops": {
+    "one": "Busco gotas para los ojos. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — Las gotas para los ojos."
+  },
+  "nasal_spray": {
+    "one": "Busco espray nasal. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — El espray nasal."
+  },
+  "ointment": {
+    "one": "Busco pomada. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — La pomada."
+  },
+  "painkiller": {
+    "one": "Busco analgésico. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — El analgésico."
+  },
+  "first_aid_kit": {
+    "one": "Busco botiquín. ¿Hay existencias?",
+    "two": "¿Qué has comprado en la farmacia? — El botiquín."
+  },
+  "appointment": {
+    "one": "Tengo una pregunta sobre la cita médica.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: la cita médica."
+  },
+  "health_card": {
+    "one": "Tengo una pregunta sobre la tarjeta sanitaria.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: la tarjeta sanitaria."
+  },
+  "waiting_room": {
+    "one": "Tengo una pregunta sobre la sala de espera.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: la sala de espera."
+  },
+  "medical_form": {
+    "one": "Tengo una pregunta sobre el formulario médico.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: el formulario médico."
+  },
+  "checkup": {
+    "one": "Tengo una pregunta sobre la revisión médica.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: la revisión médica."
+  },
+  "blood_test": {
+    "one": "Tengo una pregunta sobre el análisis de sangre.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: el análisis de sangre."
+  },
+  "blood_pressure": {
+    "one": "Tengo una pregunta sobre la presión arterial.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: la presión arterial."
+  },
+  "allergy": {
+    "one": "Tengo una pregunta sobre la alergia.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: la alergia."
+  },
+  "prescription": {
+    "one": "Tengo una pregunta sobre la receta médica.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: la receta médica."
+  },
+  "sick_note": {
+    "one": "Tengo una pregunta sobre el justificante médico.",
+    "two": "¿De qué hablasteis en la consulta? — De esto: el justificante médico."
+  }
+}

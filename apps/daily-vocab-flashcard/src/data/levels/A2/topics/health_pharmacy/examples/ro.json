@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "one": "Mă doare capul de azi-dimineață.",
+    "two": "După prânz mi-a trecut durerea de cap."
+  },
+  "sore_throat": {
+    "one": "Am durere în gât de ieri.",
+    "two": "Ce simptom vă îngrijorează cel mai mult? — Durere în gât."
+  },
+  "runny_nose": {
+    "one": "Am nas care curge de ieri.",
+    "two": "Ce simptom vă îngrijorează cel mai mult? — Nas care curge."
+  },
+  "cough": {
+    "one": "Am tuse de ieri.",
+    "two": "Ce simptom vă îngrijorează cel mai mult? — Tuse."
+  },
+  "fever": {
+    "one": "Am febră de ieri.",
+    "two": "Ce simptom vă îngrijorează cel mai mult? — Febră."
+  },
+  "earache": {
+    "one": "Am durere de ureche de ieri.",
+    "two": "Ce simptom vă îngrijorează cel mai mult? — Durere de ureche."
+  },
+  "stomachache": {
+    "one": "Am durere de burtă de ieri.",
+    "two": "Ce simptom vă îngrijorează cel mai mult? — Durere de burtă."
+  },
+  "nausea": {
+    "one": "Am greață de ieri.",
+    "two": "Ce simptom vă îngrijorează cel mai mult? — Greață."
+  },
+  "rash": {
+    "one": "Am erupție pe piele de ieri.",
+    "two": "Ce simptom vă îngrijorează cel mai mult? — Erupție pe piele."
+  },
+  "dizziness": {
+    "one": "Am amețeală de ieri.",
+    "two": "Ce simptom vă îngrijorează cel mai mult? — Amețeală."
+  },
+  "thermometer": {
+    "one": "Caut un termometru. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — Un termometru."
+  },
+  "bandage": {
+    "one": "Caut un bandaj. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — Un bandaj."
+  },
+  "plaster": {
+    "one": "Caut un plasture. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — Un plasture."
+  },
+  "cough_syrup": {
+    "one": "Caut sirop de tuse. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — Sirop de tuse."
+  },
+  "throat_lozenges": {
+    "one": "Caut pastile de supt. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — Pastile de supt."
+  },
+  "eye_drops": {
+    "one": "Caut picături pentru ochi. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — Picături pentru ochi."
+  },
+  "nasal_spray": {
+    "one": "Caut un spray nazal. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — Un spray nazal."
+  },
+  "ointment": {
+    "one": "Caut un unguent. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — Un unguent."
+  },
+  "painkiller": {
+    "one": "Caut un calmant. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — Un calmant."
+  },
+  "first_aid_kit": {
+    "one": "Caut o trusă de prim ajutor. Aveți pe stoc?",
+    "two": "Ce ai cumpărat de la farmacie? — O trusă de prim ajutor."
+  },
+  "appointment": {
+    "one": "Am o întrebare despre următorul lucru: programare la medic.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: programare la medic."
+  },
+  "health_card": {
+    "one": "Am o întrebare despre următorul lucru: card de sănătate.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: card de sănătate."
+  },
+  "waiting_room": {
+    "one": "Am o întrebare despre următorul lucru: sală de așteptare.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: sală de așteptare."
+  },
+  "medical_form": {
+    "one": "Am o întrebare despre următorul lucru: formular medical.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: formular medical."
+  },
+  "checkup": {
+    "one": "Am o întrebare despre următorul lucru: control medical.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: control medical."
+  },
+  "blood_test": {
+    "one": "Am o întrebare despre următorul lucru: analiză de sânge.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: analiză de sânge."
+  },
+  "blood_pressure": {
+    "one": "Am o întrebare despre următorul lucru: tensiune arterială.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: tensiune arterială."
+  },
+  "allergy": {
+    "one": "Am o întrebare despre următorul lucru: alergie.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: alergie."
+  },
+  "prescription": {
+    "one": "Am o întrebare despre următorul lucru: rețetă medicală.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: rețetă medicală."
+  },
+  "sick_note": {
+    "one": "Am o întrebare despre următorul lucru: certificat medical.",
+    "two": "Despre ce ați vorbit la clinică? — Despre asta: certificat medical."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "city": {
+    "text": "Град",
+    "transcription": "/ɡrˈat/"
+  },
+  "town": {
+    "text": "Малък град",
+    "transcription": "/mˈaɫək ɡrˈat/"
+  },
+  "village": {
+    "text": "Село",
+    "transcription": "/sˈeɫo/"
+  },
+  "street": {
+    "text": "Улица",
+    "transcription": "/ulˈitsɐ/"
+  },
+  "road": {
+    "text": "Път",
+    "transcription": "/pˈət/"
+  },
+  "square": {
+    "text": "Площад",
+    "transcription": "/pɫoʃtˈat/"
+  },
+  "park": {
+    "text": "Парк",
+    "transcription": "/pˈark/"
+  },
+  "bank": {
+    "text": "Банка",
+    "transcription": "/bˈankɐ/"
+  },
+  "hospital": {
+    "text": "Болница",
+    "transcription": "/boɫnˈitsɐ/"
+  },
+  "pharmacy": {
+    "text": "Аптека",
+    "transcription": "/aptˈekɐ/"
+  },
+  "school": {
+    "text": "Училище",
+    "transcription": "/utʃˈiliʃtˌe/"
+  },
+  "university": {
+    "text": "Университет",
+    "transcription": "/ˌunivˌersitˈet/"
+  },
+  "restaurant": {
+    "text": "Ресторант",
+    "transcription": "/rˌestorˈant/"
+  },
+  "cafe": {
+    "text": "Кафене",
+    "transcription": "/kafˈene/"
+  },
+  "supermarket": {
+    "text": "Супермаркет",
+    "transcription": "/sˌupermˈarket/"
+  },
+  "bakery": {
+    "text": "Пекарна",
+    "transcription": "/pekˈarnɐ/"
+  },
+  "post_office": {
+    "text": "Поща",
+    "transcription": "/pˈoʃtɐ/"
+  },
+  "library": {
+    "text": "Библиотека",
+    "transcription": "/bˌibliotˈekɐ/"
+  },
+  "museum": {
+    "text": "Музей",
+    "transcription": "/muzˈej/"
+  },
+  "cinema": {
+    "text": "Кино",
+    "transcription": "/kˈino/"
+  },
+  "shop": {
+    "text": "Магазин",
+    "transcription": "/mˌɐɡazˈin/"
+  },
+  "church": {
+    "text": "Църква",
+    "transcription": "/tsˈərkvɐ/"
+  },
+  "station": {
+    "text": "Гара",
+    "transcription": "/ɡˈarɐ/"
+  },
+  "bridge": {
+    "text": "Мост",
+    "transcription": "/mˈost/"
+  },
+  "corner": {
+    "text": "Ъгъл",
+    "transcription": "/ˈəɡəɫ/"
+  },
+  "entrance": {
+    "text": "Вход",
+    "transcription": "/fxˈot/"
+  },
+  "exit": {
+    "text": "Изход",
+    "transcription": "/ˈisxot/"
+  },
+  "left": {
+    "text": "Наляво",
+    "transcription": "/nalˈavo/"
+  },
+  "right": {
+    "text": "Надясно",
+    "transcription": "/nadʲˈasno/"
+  },
+  "straight_ahead": {
+    "text": "Направо",
+    "transcription": "/naprˈavo/"
+  }
+}

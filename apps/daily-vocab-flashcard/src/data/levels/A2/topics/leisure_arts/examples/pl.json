@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "one": "Co proponujesz na weekend? — Gra planszowa.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak gra planszowa."
+  },
+  "jigsaw": {
+    "one": "Co proponujesz na weekend? — Układanka.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak układanka."
+  },
+  "crossword": {
+    "one": "Co proponujesz na weekend? — Krzyżówka.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak krzyżówka."
+  },
+  "photography": {
+    "one": "Co proponujesz na weekend? — Fotografia.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak fotografia."
+  },
+  "drawing": {
+    "one": "Co proponujesz na weekend? — Rysowanie.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak rysowanie."
+  },
+  "painting_hobby": {
+    "one": "Co proponujesz na weekend? — Malowanie.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak malowanie."
+  },
+  "knitting": {
+    "one": "Co proponujesz na weekend? — Robienie na drutach.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak robienie na drutach."
+  },
+  "gardening": {
+    "one": "Co proponujesz na weekend? — Ogrodnictwo.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak ogrodnictwo."
+  },
+  "dance_class": {
+    "one": "Co proponujesz na weekend? — Zajęcia taneczne.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak zajęcia taneczne."
+  },
+  "choir": {
+    "one": "Co proponujesz na weekend? — Chór.",
+    "two": "Co lubisz robić w wolnym czasie? — Lubię takie zajęcie jak chór."
+  },
+  "concert": {
+    "one": "Koncert zaczyna się o ósmej.",
+    "two": "Ile kosztują bilety na koncert?"
+  },
+  "exhibition": {
+    "one": "Co się dzieje w mieście w ten weekend? — Wystawa.",
+    "two": "Możemy pójść razem na takie wydarzenie: wystawa."
+  },
+  "festival": {
+    "one": "Co się dzieje w mieście w ten weekend? — Festiwal.",
+    "two": "Możemy pójść razem na takie wydarzenie: festiwal."
+  },
+  "play": {
+    "one": "Co się dzieje w mieście w ten weekend? — Sztuka teatralna.",
+    "two": "Możemy pójść razem na takie wydarzenie: sztuka teatralna."
+  },
+  "film_screening": {
+    "one": "Co się dzieje w mieście w ten weekend? — Seans filmowy.",
+    "two": "Możemy pójść razem na takie wydarzenie: seans filmowy."
+  },
+  "standup_show": {
+    "one": "Co się dzieje w mieście w ten weekend? — Występ stand-upowy.",
+    "two": "Możemy pójść razem na takie wydarzenie: występ stand-upowy."
+  },
+  "book_fair": {
+    "one": "Co się dzieje w mieście w ten weekend? — Targi książki.",
+    "two": "Możemy pójść razem na takie wydarzenie: targi książki."
+  },
+  "workshop": {
+    "one": "Co się dzieje w mieście w ten weekend? — Warsztaty.",
+    "two": "Możemy pójść razem na takie wydarzenie: warsztaty."
+  },
+  "reading_event": {
+    "one": "Co się dzieje w mieście w ten weekend? — Publiczne czytanie.",
+    "two": "Możemy pójść razem na takie wydarzenie: publiczne czytanie."
+  },
+  "street_performance": {
+    "one": "Co się dzieje w mieście w ten weekend? — Występ uliczny.",
+    "two": "Możemy pójść razem na takie wydarzenie: występ uliczny."
+  },
+  "scene": {
+    "one": "O czym rozmawialiście po występie? — O tym: scena z filmu.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: scena z filmu."
+  },
+  "character": {
+    "one": "O czym rozmawialiście po występie? — O tym: postać.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: postać."
+  },
+  "ending": {
+    "one": "O czym rozmawialiście po występie? — O tym: zakończenie.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: zakończenie."
+  },
+  "review": {
+    "one": "O czym rozmawialiście po występie? — O tym: recenzja.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: recenzja."
+  },
+  "subtitles": {
+    "one": "O czym rozmawialiście po występie? — O tym: napisy.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: napisy."
+  },
+  "soundtrack": {
+    "one": "O czym rozmawialiście po występie? — O tym: ścieżka dźwiękowa.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: ścieżka dźwiękowa."
+  },
+  "audience": {
+    "one": "O czym rozmawialiście po występie? — O tym: publiczność.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: publiczność."
+  },
+  "stage": {
+    "one": "O czym rozmawialiście po występie? — O tym: scena teatralna.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: scena teatralna."
+  },
+  "interval": {
+    "one": "O czym rozmawialiście po występie? — O tym: antrakt.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: antrakt."
+  },
+  "opening_night": {
+    "one": "O czym rozmawialiście po występie? — O tym: premiera.",
+    "two": "Przed występem Alex opowiedział mi o tej rzeczy: premiera."
+  }
+}

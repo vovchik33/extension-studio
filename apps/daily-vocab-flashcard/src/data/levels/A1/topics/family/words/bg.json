@@ -1,0 +1,122 @@
+{
+  "mother": {
+    "text": "Майка",
+    "transcription": "/mˈajkɐ/"
+  },
+  "father": {
+    "text": "Баща",
+    "transcription": "/baʃtˈa/"
+  },
+  "parents": {
+    "text": "Родители",
+    "transcription": "/rˌoditˈeliː/"
+  },
+  "child": {
+    "text": "Дете",
+    "transcription": "/dˈete/"
+  },
+  "son": {
+    "text": "Син",
+    "transcription": "/sˈin/"
+  },
+  "daughter": {
+    "text": "Дъщеря",
+    "transcription": "/dəʃtˈerʲɐ/"
+  },
+  "brother": {
+    "text": "Брат",
+    "transcription": "/brˈat/"
+  },
+  "sister": {
+    "text": "Сестра",
+    "transcription": "/sˈestrɐ/"
+  },
+  "grandmother": {
+    "text": "Баба",
+    "transcription": "/bˈabɐ/"
+  },
+  "grandfather": {
+    "text": "Дядо",
+    "transcription": "/dʲˈado/"
+  },
+  "aunt": {
+    "text": "Леля",
+    "transcription": "/lˈelɐ/"
+  },
+  "uncle": {
+    "text": "Чичо",
+    "transcription": "/tʃˈitʃo/"
+  },
+  "cousin": {
+    "text": "Братовчед",
+    "transcription": "/brˌɐtoftʃˈet/"
+  },
+  "husband": {
+    "text": "Съпруг",
+    "transcription": "/səprˈuk/"
+  },
+  "wife": {
+    "text": "Съпруга",
+    "transcription": "/səprˈuɡɐ/"
+  },
+  "family": {
+    "text": "Семейство",
+    "transcription": "/semˈejstvo/"
+  },
+  "baby": {
+    "text": "Бебе",
+    "transcription": "/bˈebe/"
+  },
+  "boy": {
+    "text": "Момче",
+    "transcription": "/mˈomtʃe/"
+  },
+  "girl": {
+    "text": "Момиче",
+    "transcription": "/momˈitʃe/"
+  },
+  "man": {
+    "text": "Мъж",
+    "transcription": "/mˈəʃ/"
+  },
+  "woman": {
+    "text": "Жена",
+    "transcription": "/ʒˈenɐ/"
+  },
+  "person": {
+    "text": "Човек",
+    "transcription": "/tʃovˈek/"
+  },
+  "people": {
+    "text": "Хора",
+    "transcription": "/xˈorɐ/"
+  },
+  "adult": {
+    "text": "Възрастен",
+    "transcription": "/vəzrˈasten/"
+  },
+  "teenager": {
+    "text": "Тийнейджър",
+    "transcription": "/tijnˈejdʒər/"
+  },
+  "married": {
+    "text": "Женен",
+    "transcription": "/ʒˈenen/"
+  },
+  "single": {
+    "text": "Неженен",
+    "transcription": "/neʒˈenen/"
+  },
+  "young": {
+    "text": "Млад",
+    "transcription": "/mɫˈat/"
+  },
+  "old": {
+    "text": "Стар",
+    "transcription": "/stˈar/"
+  },
+  "age": {
+    "text": "Възраст",
+    "transcription": "/vˈəzrɐst/"
+  }
+}

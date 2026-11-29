@@ -1,0 +1,122 @@
+{
+  "water": {
+    "one": "Bebo agua por la mañana.",
+    "two": "¿Me das un poco de agua, por favor?"
+  },
+  "tea": {
+    "one": "Bebo té por la mañana.",
+    "two": "¿Me das un poco de té, por favor?"
+  },
+  "coffee": {
+    "one": "Bebo café por la mañana.",
+    "two": "¿Me das un poco de café, por favor?"
+  },
+  "milk": {
+    "one": "Bebo leche por la mañana.",
+    "two": "¿Me das un poco de leche, por favor?"
+  },
+  "juice": {
+    "one": "Bebo zumo por la mañana.",
+    "two": "¿Me das un poco de zumo, por favor?"
+  },
+  "bread": {
+    "one": "Quiero pan.",
+    "two": "¿Tienes pan?"
+  },
+  "rice": {
+    "one": "Quiero arroz.",
+    "two": "¿Tienes arroz?"
+  },
+  "pasta": {
+    "one": "Quiero pasta.",
+    "two": "¿Tienes pasta?"
+  },
+  "potato": {
+    "one": "Quiero una patata.",
+    "two": "¿Tienes una patata?"
+  },
+  "egg": {
+    "one": "Quiero un huevo.",
+    "two": "¿Tienes un huevo?"
+  },
+  "cheese": {
+    "one": "Quiero queso.",
+    "two": "¿Tienes queso?"
+  },
+  "butter": {
+    "one": "Quiero mantequilla.",
+    "two": "¿Tienes mantequilla?"
+  },
+  "yogurt": {
+    "one": "Quiero un yogur.",
+    "two": "¿Tienes un yogur?"
+  },
+  "meat": {
+    "one": "Quiero carne.",
+    "two": "¿Tienes carne?"
+  },
+  "chicken": {
+    "one": "Quiero pollo.",
+    "two": "¿Tienes pollo?"
+  },
+  "fish": {
+    "one": "Quiero pescado.",
+    "two": "¿Tienes pescado?"
+  },
+  "apple": {
+    "one": "Quiero una manzana.",
+    "two": "¿Tienes una manzana?"
+  },
+  "banana": {
+    "one": "Quiero un plátano.",
+    "two": "¿Tienes un plátano?"
+  },
+  "orange": {
+    "one": "Quiero una naranja.",
+    "two": "¿Tienes una naranja?"
+  },
+  "tomato": {
+    "one": "Quiero un tomate.",
+    "two": "¿Tienes un tomate?"
+  },
+  "carrot": {
+    "one": "Quiero una zanahoria.",
+    "two": "¿Tienes una zanahoria?"
+  },
+  "salad": {
+    "one": "Quiero una ensalada.",
+    "two": "¿Tienes una ensalada?"
+  },
+  "soup": {
+    "one": "Quiero sopa.",
+    "two": "¿Tienes sopa?"
+  },
+  "sandwich": {
+    "one": "Quiero un sándwich.",
+    "two": "¿Tienes un sándwich?"
+  },
+  "breakfast": {
+    "one": "Quiero desayuno.",
+    "two": "¿Tienes desayuno?"
+  },
+  "lunch": {
+    "one": "Quiero comida.",
+    "two": "¿Tienes comida?"
+  },
+  "dinner": {
+    "one": "Quiero cena.",
+    "two": "¿Tienes cena?"
+  },
+  "sugar": {
+    "one": "Quiero azúcar.",
+    "two": "¿Tienes azúcar?"
+  },
+  "salt": {
+    "one": "Quiero sal.",
+    "two": "¿Tienes sal?"
+  },
+  "chocolate": {
+    "one": "Quiero chocolate.",
+    "two": "¿Tienes chocolate?"
+  }
+}

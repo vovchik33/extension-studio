@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "one": "Meine Schwester möchte Buchhalterin werden.",
+    "two": "Der Buchhalter prüft jeden Monat die Rechnungen der Firma."
+  },
+  "electrician": {
+    "one": "Mein Bruder arbeitet als Elektriker.",
+    "two": "Welchen Beruf möchtest du ausüben? — Elektriker."
+  },
+  "plumber": {
+    "one": "Mein Bruder arbeitet als Klempner.",
+    "two": "Welchen Beruf möchtest du ausüben? — Klempner."
+  },
+  "hairdresser": {
+    "one": "Mein Bruder arbeitet als Friseur.",
+    "two": "Welchen Beruf möchtest du ausüben? — Friseur."
+  },
+  "mechanic": {
+    "one": "Mein Bruder arbeitet als Automechaniker.",
+    "two": "Welchen Beruf möchtest du ausüben? — Automechaniker."
+  },
+  "cook_job": {
+    "one": "Mein Bruder arbeitet als Koch.",
+    "two": "Welchen Beruf möchtest du ausüben? — Koch."
+  },
+  "cashier": {
+    "one": "Mein Bruder arbeitet als Kassierer.",
+    "two": "Welchen Beruf möchtest du ausüben? — Kassierer."
+  },
+  "delivery_driver": {
+    "one": "Mein Bruder arbeitet als Paketzusteller.",
+    "two": "Welchen Beruf möchtest du ausüben? — Paketzusteller."
+  },
+  "office_assistant": {
+    "one": "Mein Bruder arbeitet als Bürohilfe.",
+    "two": "Welchen Beruf möchtest du ausüben? — Bürohilfe."
+  },
+  "sales_assistant": {
+    "one": "Mein Bruder arbeitet als Verkäufer.",
+    "two": "Welchen Beruf möchtest du ausüben? — Verkäufer."
+  },
+  "job_ad": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: Stellenanzeige.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: Stellenanzeige."
+  },
+  "cv": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: Lebenslauf.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: Lebenslauf."
+  },
+  "cover_letter": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: Anschreiben.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: Anschreiben."
+  },
+  "interview": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: Vorstellungsgespräch.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: Vorstellungsgespräch."
+  },
+  "work_experience": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: Berufserfahrung.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: Berufserfahrung."
+  },
+  "training": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: berufliche Schulung.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: berufliche Schulung."
+  },
+  "employment_contract": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: Arbeitsvertrag.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: Arbeitsvertrag."
+  },
+  "salary": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: Gehalt.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: Gehalt."
+  },
+  "start_date": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: Arbeitsbeginn.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: Arbeitsbeginn."
+  },
+  "working_hours": {
+    "one": "Worüber sprichst du mit dem Arbeitgeber? — Über Folgendes: Arbeitszeiten.",
+    "two": "Lass uns morgen über diesen Punkt telefonieren: Arbeitszeiten."
+  },
+  "team": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Team.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Team."
+  },
+  "colleague": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Kollege.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Kollege."
+  },
+  "manager": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Vorgesetzte.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Vorgesetzte."
+  },
+  "client": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Kunde.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Kunde."
+  },
+  "meeting": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Besprechung.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Besprechung."
+  },
+  "task": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Aufgabe.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Aufgabe."
+  },
+  "deadline": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Frist.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Frist."
+  },
+  "report": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Bericht.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Bericht."
+  },
+  "schedule": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Zeitplan.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Zeitplan."
+  },
+  "shift": {
+    "one": "Worüber sprechen wir heute bei der Arbeit? — Über diesen Punkt: Schicht.",
+    "two": "Setzen wir Folgendes auf die Liste für Montag: Schicht."
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "go_ahead_plan": {
+    "one": "Decidimos seguir adelante con el plan.",
+    "two": "¿Cómo puedo seguir adelante con un plan?",
+    "three": "Necesito seguir adelante con un plan a pesar del retraso.",
+    "four": "Pensé que tendría que seguir adelante con un plan después de la reunión.",
+    "five": "Pude seguir adelante con un plan a pesar del retraso.",
+    "six": "Puede que tenga que seguir adelante con un plan después de la reunión.",
+    "seven": "Me gustaría seguir adelante con un plan a pesar del retraso.",
+    "eight": "¿Tendré que seguir adelante con un plan después de la reunión?"
+  },
+  "go_along_with_idea": {
+    "one": "Esta vez aceptaré tu idea.",
+    "two": "¿Cómo puedo aceptar una idea?",
+    "three": "Necesito aceptar una idea después de escuchar los motivos.",
+    "four": "Pensé que tendría que aceptar una idea por el bien del equipo.",
+    "five": "Pude aceptar una idea después de escuchar los motivos.",
+    "six": "Puede que tenga que aceptar una idea por el bien del equipo.",
+    "seven": "Me gustaría aceptar una idea después de escuchar los motivos.",
+    "eight": "¿Tendré que aceptar una idea por el bien del equipo?"
+  },
+  "go_around_city": {
+    "one": "Recorrimos la ciudad con un guía local.",
+    "two": "¿Cómo puedo recorrer la ciudad?",
+    "three": "Necesito recorrer la ciudad antes de comer.",
+    "four": "Pensé que tendría que recorrer la ciudad a pie.",
+    "five": "Pude recorrer la ciudad antes de comer.",
+    "six": "Puede que tenga que recorrer la ciudad a pie.",
+    "seven": "Me gustaría recorrer la ciudad antes de comer.",
+    "eight": "¿Tendré que recorrer la ciudad a pie?"
+  },
+  "go_around_rumour": {
+    "one": "Circula un rumor sobre el nuevo encargado.",
+    "two": "¿Podría el rumor circular por la oficina?",
+    "three": "El rumor podría circular muy deprisa.",
+    "four": "Pensé que el rumor podía circular por la oficina.",
+    "five": "No pensaba que el rumor pudiera circular muy deprisa.",
+    "six": "Puede que el rumor llegue a circular por la oficina.",
+    "seven": "Creo que el rumor podría circular muy deprisa.",
+    "eight": "¿Puede el rumor circular por la oficina?"
+  },
+  "go_away_holiday": {
+    "one": "Se van de vacaciones todos los agostos.",
+    "two": "¿Cómo puedo irme de vacaciones?",
+    "three": "Necesito irme de vacaciones una semana.",
+    "four": "Pensé que tendría que irme de vacaciones con mi familia.",
+    "five": "Pude irme de vacaciones una semana.",
+    "six": "Puede que tenga que irme de vacaciones con mi familia.",
+    "seven": "Me gustaría irme de vacaciones una semana.",
+    "eight": "¿Tendré que irme de vacaciones con mi familia?"
+  },
+  "go_back_home": {
+    "one": "Volví a casa a por las llaves.",
+    "two": "¿Cómo puedo volver a casa?",
+    "three": "Necesito volver a casa en tren.",
+    "four": "Pensé que tendría que volver a casa antes de que anochezca.",
+    "five": "Pude volver a casa en tren.",
+    "six": "Puede que tenga que volver a casa antes de que anochezca.",
+    "seven": "Me gustaría volver a casa en tren.",
+    "eight": "¿Tendré que volver a casa antes de que anochezca?"
+  },
+  "go_back_on_promise": {
+    "one": "Nunca falta a sus promesas.",
+    "two": "¿Podría faltar a una promesa?",
+    "three": "Puede que llegue a faltar a una promesa sin darme cuenta.",
+    "four": "Pensé que podía faltar a una promesa bajo presión.",
+    "five": "No pensaba que iba a faltar a una promesa sin darme cuenta.",
+    "six": "Podría faltar a una promesa bajo presión.",
+    "seven": "Probablemente llegaría a faltar a una promesa sin darme cuenta.",
+    "eight": "¿Podría faltar a una promesa bajo presión?"
+  },
+  "go_by_time": {
+    "one": "El tiempo pasa deprisa cuando te diviertes.",
+    "two": "¿Podría el tiempo pasar sin que nadie lo note?",
+    "three": "El tiempo podría pasar muy despacio.",
+    "four": "Pensé que el tiempo podía pasar sin que nadie lo note.",
+    "five": "No pensaba que el tiempo pudiera pasar muy despacio.",
+    "six": "Puede que el tiempo llegue a pasar sin que nadie lo note.",
+    "seven": "Creo que el tiempo podría pasar muy despacio.",
+    "eight": "¿Puede el tiempo pasar sin que nadie lo note?"
+  },
+  "go_by_rules": {
+    "one": "Tenemos que seguir las reglas de esta competición.",
+    "two": "¿Cómo puedo seguir las reglas?",
+    "three": "Necesito seguir las reglas en cada situación.",
+    "four": "Pensé que tendría que seguir las reglas incluso cuando es difícil.",
+    "five": "Pude seguir las reglas en cada situación.",
+    "six": "Puede que tenga que seguir las reglas incluso cuando es difícil.",
+    "seven": "Me gustaría seguir las reglas en cada situación.",
+    "eight": "¿Tendré que seguir las reglas incluso cuando es difícil?"
+  },
+  "go_down_stairs": {
+    "one": "Baja las escaleras y gira a la izquierda.",
+    "two": "¿Cómo puedo bajar las escaleras?",
+    "three": "Necesito bajar las escaleras sin hacer ruido.",
+    "four": "Pensé que tendría que bajar las escaleras con una maleta.",
+    "five": "Pude bajar las escaleras sin hacer ruido.",
+    "six": "Puede que tenga que bajar las escaleras con una maleta.",
+    "seven": "Me gustaría bajar las escaleras sin hacer ruido.",
+    "eight": "¿Tendré que bajar las escaleras con una maleta?"
+  },
+  "go_down_price": {
+    "one": "El precio de este portátil ha bajado.",
+    "two": "¿Podría el precio bajar después de las fiestas?",
+    "three": "El precio podría bajar un diez por ciento.",
+    "four": "Pensé que el precio podía bajar después de las fiestas.",
+    "five": "No pensaba que el precio pudiera bajar un diez por ciento.",
+    "six": "Puede que el precio llegue a bajar después de las fiestas.",
+    "seven": "Creo que el precio podría bajar un diez por ciento.",
+    "eight": "¿Puede el precio bajar después de las fiestas?"
+  },
+  "go_down_well": {
+    "one": "La noticia del día libre extra fue bien recibida.",
+    "two": "¿Podría la noticia ser bien recibida por el personal?",
+    "three": "La noticia podría ser bien recibida en la reunión.",
+    "four": "Pensé que la noticia podía ser bien recibida por el personal.",
+    "five": "No pensaba que la noticia pudiera ser bien recibida en la reunión.",
+    "six": "Puede que la noticia llegue a ser bien recibida por el personal.",
+    "seven": "Creo que la noticia podría ser bien recibida en la reunión.",
+    "eight": "¿Puede la noticia ser bien recibida por el personal?"
+  },
+  "go_for_walk": {
+    "one": "Vamos a salir a pasear después de comer.",
+    "two": "¿Cómo puedo salir a pasear?",
+    "three": "Necesito salir a pasear antes de desayunar.",
+    "four": "Pensé que tendría que salir a pasear junto al río.",
+    "five": "Pude salir a pasear antes de desayunar.",
+    "six": "Puede que tenga que salir a pasear junto al río.",
+    "seven": "Me gustaría salir a pasear antes de desayunar.",
+    "eight": "¿Tendré que salir a pasear junto al río?"
+  },
+  "go_for_job": {
+    "one": "Deberías presentarte a ese puesto en el museo.",
+    "two": "¿Cómo puedo presentarme a un puesto?",
+    "three": "Necesito presentarme a un puesto con más responsabilidad.",
+    "four": "Pensé que tendría que presentarme a un puesto en otra ciudad.",
+    "five": "Pude presentarme a un puesto con más responsabilidad.",
+    "six": "Puede que tenga que presentarme a un puesto en otra ciudad.",
+    "seven": "Me gustaría presentarme a un puesto con más responsabilidad.",
+    "eight": "¿Tendré que presentarme a un puesto en otra ciudad?"
+  },
+  "go_in_room": {
+    "one": "Llama antes de entrar en la habitación, por favor.",
+    "two": "¿Cómo puedo entrar en una habitación?",
+    "three": "Necesito entrar en una habitación por la puerta lateral.",
+    "four": "Pensé que tendría que entrar en una habitación sin molestar a nadie.",
+    "five": "Pude entrar en una habitación por la puerta lateral.",
+    "six": "Puede que tenga que entrar en una habitación sin molestar a nadie.",
+    "seven": "Me gustaría entrar en una habitación por la puerta lateral.",
+    "eight": "¿Tendré que entrar en una habitación sin molestar a nadie?"
+  },
+  "go_into_details": {
+    "one": "Ahora no tenemos tiempo para entrar en todos los detalles.",
+    "two": "¿Cómo puedo entrar en los detalles?",
+    "three": "Necesito entrar en los detalles por escrito.",
+    "four": "Pensé que tendría que entrar en los detalles durante la entrevista.",
+    "five": "Pude entrar en los detalles por escrito.",
+    "six": "Puede que tenga que entrar en los detalles durante la entrevista.",
+    "seven": "Me gustaría entrar en los detalles por escrito.",
+    "eight": "¿Tendré que entrar en los detalles durante la entrevista?"
+  },
+  "go_off_alarm": {
+    "one": "La alarma sonó a las seis esta mañana.",
+    "two": "¿Podría la alarma sonar en plena noche?",
+    "three": "La alarma podría sonar sin avisar.",
+    "four": "Pensé que la alarma podía sonar en plena noche.",
+    "five": "No pensaba que la alarma pudiera sonar sin avisar.",
+    "six": "Puede que la alarma llegue a sonar en plena noche.",
+    "seven": "Creo que la alarma podría sonar sin avisar.",
+    "eight": "¿Puede la alarma sonar en plena noche?"
+  },
+  "go_off_food": {
+    "one": "La leche se estropeó porque la dejamos fuera.",
+    "two": "¿Podría la leche estropearse cuando hace calor?",
+    "three": "La leche podría estropearse antes de la fecha de la botella.",
+    "four": "Pensé que la leche podía estropearse cuando hace calor.",
+    "five": "No pensaba que la leche pudiera estropearse antes de la fecha de la botella.",
+    "six": "Puede que la leche llegue a estropearse cuando hace calor.",
+    "seven": "Creo que la leche podría estropearse antes de la fecha de la botella.",
+    "eight": "¿Puede la leche estropearse cuando hace calor?"
+  },
+  "go_off_person": {
+    "one": "Dejé de sentir simpatía por él después de que me mintiera.",
+    "two": "¿Podría dejar de sentir simpatía por alguien?",
+    "three": "Puede que llegue a dejar de sentir simpatía por alguien con el tiempo.",
+    "four": "Pensé que podía dejar de sentir simpatía por alguien después de un comentario grosero.",
+    "five": "No pensaba que iba a dejar de sentir simpatía por alguien con el tiempo.",
+    "six": "Podría dejar de sentir simpatía por alguien después de un comentario grosero.",
+    "seven": "Probablemente llegaría a dejar de sentir simpatía por alguien con el tiempo.",
+    "eight": "¿Podría dejar de sentir simpatía por alguien después de un comentario grosero?"
+  },
+  "go_on_work": {
+    "one": "Siguió trabajando después de que se fueran los demás.",
+    "two": "¿Cómo puedo seguir trabajando?",
+    "three": "Necesito seguir trabajando sin descanso.",
+    "four": "Pensé que tendría que seguir trabajando hasta medianoche.",
+    "five": "Pude seguir trabajando sin descanso.",
+    "six": "Puede que tenga que seguir trabajando hasta medianoche.",
+    "seven": "Me gustaría seguir trabajando sin descanso.",
+    "eight": "¿Tendré que seguir trabajando hasta medianoche?"
+  },
+  "go_on_happen": {
+    "one": "¿Qué ocurre delante de la estación?",
+    "two": "¿Podría algo ocurrir entre bastidores?",
+    "three": "Algo podría ocurrir sin que lo sepamos.",
+    "four": "Pensé que algo podía ocurrir entre bastidores.",
+    "five": "No pensaba que algo pudiera ocurrir sin que lo sepamos.",
+    "six": "Puede que algo llegue a ocurrir entre bastidores.",
+    "seven": "Creo que algo podría ocurrir sin que lo sepamos.",
+    "eight": "¿Puede algo ocurrir entre bastidores?"
+  },
+  "go_out_friends": {
+    "one": "Los viernes solemos salir con amigos.",
+    "two": "¿Cómo puedo salir con amigos?",
+    "three": "Necesito salir con amigos a cenar.",
+    "four": "Pensé que tendría que salir con amigos después del trabajo.",
+    "five": "Pude salir con amigos a cenar.",
+    "six": "Puede que tenga que salir con amigos después del trabajo.",
+    "seven": "Me gustaría salir con amigos a cenar.",
+    "eight": "¿Tendré que salir con amigos después del trabajo?"
+  },
+  "go_out_light": {
+    "one": "La luz se apagó durante la tormenta.",
+    "two": "¿Podría la luz apagarse sin avisar?",
+    "three": "La luz podría apagarse durante el espectáculo.",
+    "four": "Pensé que la luz podía apagarse sin avisar.",
+    "five": "No pensaba que la luz pudiera apagarse durante el espectáculo.",
+    "six": "Puede que la luz llegue a apagarse sin avisar.",
+    "seven": "Creo que la luz podría apagarse durante el espectáculo.",
+    "eight": "¿Puede la luz apagarse sin avisar?"
+  },
+  "go_out_with_partner": {
+    "one": "Salieron juntos durante dos años.",
+    "two": "¿Podría salir con alguien?",
+    "three": "Puede que llegue a salir con alguien mientras estudio en el extranjero.",
+    "four": "Pensé que podía salir con alguien de otra ciudad.",
+    "five": "No pensaba que iba a salir con alguien mientras estudio en el extranjero.",
+    "six": "Podría salir con alguien de otra ciudad.",
+    "seven": "Probablemente llegaría a salir con alguien mientras estudio en el extranjero.",
+    "eight": "¿Podría salir con alguien de otra ciudad?"
+  },
+  "go_over_notes": {
+    "one": "Repasé mis apuntes antes del examen.",
+    "two": "¿Cómo puedo repasar mis apuntes?",
+    "three": "Necesito repasar mis apuntes una vez más.",
+    "four": "Pensé que tendría que repasar mis apuntes con un compañero de clase.",
+    "five": "Pude repasar mis apuntes una vez más.",
+    "six": "Puede que tenga que repasar mis apuntes con un compañero de clase.",
+    "seven": "Me gustaría repasar mis apuntes una vez más.",
+    "eight": "¿Tendré que repasar mis apuntes con un compañero de clase?"
+  },
+  "go_through_documents": {
+    "one": "Revisa los documentos con cuidado, por favor.",
+    "two": "¿Cómo puedo revisar los documentos?",
+    "three": "Necesito revisar los documentos con mi abogado.",
+    "four": "Pensé que tendría que revisar los documentos antes de firmar.",
+    "five": "Pude revisar los documentos con mi abogado.",
+    "six": "Puede que tenga que revisar los documentos antes de firmar.",
+    "seven": "Me gustaría revisar los documentos con mi abogado.",
+    "eight": "¿Tendré que revisar los documentos antes de firmar?"
+  },
+  "go_through_difficult_time": {
+    "one": "Pasó por una época difícil al perder el trabajo.",
+    "two": "¿Podría pasar por una época difícil?",
+    "three": "Puede que llegue a pasar por una época difícil durante mis estudios.",
+    "four": "Pensé que podía pasar por una época difícil sin apoyo.",
+    "five": "No pensaba que iba a pasar por una época difícil durante mis estudios.",
+    "six": "Podría pasar por una época difícil sin apoyo.",
+    "seven": "Probablemente llegaría a pasar por una época difícil durante mis estudios.",
+    "eight": "¿Podría pasar por una época difícil sin apoyo?"
+  },
+  "go_through_with_plan": {
+    "one": "Estaba nerviosa, pero llevó el plan hasta el final.",
+    "two": "¿Cómo puedo llevar un plan hasta el final?",
+    "three": "Necesito llevar un plan hasta el final sin cambiar nada.",
+    "four": "Pensé que tendría que llevar un plan hasta el final a pesar de mis dudas.",
+    "five": "Pude llevar un plan hasta el final sin cambiar nada.",
+    "six": "Puede que tenga que llevar un plan hasta el final a pesar de mis dudas.",
+    "seven": "Me gustaría llevar un plan hasta el final sin cambiar nada.",
+    "eight": "¿Tendré que llevar un plan hasta el final a pesar de mis dudas?"
+  },
+  "go_up_price": {
+    "one": "El precio del café ha vuelto a subir.",
+    "two": "¿Podría el precio subir el mes que viene?",
+    "three": "El precio podría subir casi sin avisar.",
+    "four": "Pensé que el precio podía subir el mes que viene.",
+    "five": "No pensaba que el precio pudiera subir casi sin avisar.",
+    "six": "Puede que el precio llegue a subir el mes que viene.",
+    "seven": "Creo que el precio podría subir casi sin avisar.",
+    "eight": "¿Puede el precio subir el mes que viene?"
+  },
+  "go_without_lunch": {
+    "one": "Tuve que quedarme sin comer porque la reunión se alargó.",
+    "two": "¿Cómo puedo quedarme sin comer?",
+    "three": "Necesito quedarme sin comer hasta última hora de la tarde.",
+    "four": "Pensé que tendría que quedarme sin comer en un viaje largo.",
+    "five": "Pude quedarme sin comer hasta última hora de la tarde.",
+    "six": "Puede que tenga que quedarme sin comer en un viaje largo.",
+    "seven": "Me gustaría quedarme sin comer hasta última hora de la tarde.",
+    "eight": "¿Tendré que quedarme sin comer en un viaje largo?"
+  }
+}

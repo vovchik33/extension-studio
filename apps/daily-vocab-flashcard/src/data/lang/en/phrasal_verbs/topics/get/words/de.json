@@ -1,0 +1,122 @@
+{
+  "get_up_early": {
+    "text": "Früh aufstehen",
+    "transcription": "/frˈyː ˈaʊfʃtˌeːən/"
+  },
+  "get_on_bus": {
+    "text": "In den Bus einsteigen",
+    "transcription": "/ɪn deːn bˈʊs ˈaɪnʃtˌaɪɡən/"
+  },
+  "get_off_bus": {
+    "text": "Aus dem Bus aussteigen",
+    "transcription": "/ˌaʊs deːm bˈʊs ˈaʊsʃtˌaɪɡən/"
+  },
+  "get_in_car": {
+    "text": "Ins Auto einsteigen",
+    "transcription": "/ɪns ˈaʊtoː ˈaɪnʃtˌaɪɡən/"
+  },
+  "get_out_car": {
+    "text": "Aus dem Auto aussteigen",
+    "transcription": "/ˌaʊs deːm ˈaʊtoː ˈaʊsʃtˌaɪɡən/"
+  },
+  "get_back_home": {
+    "text": "Nach Hause zurückkommen",
+    "transcription": "/nɑːx hˈaʊzə tsuːrˈʏkkˌɔmən/"
+  },
+  "get_away_holiday": {
+    "text": "Übers Wochenende wegfahren",
+    "transcription": "/ˌyːbɜs vˈɔxənəndə vˈɛkfɑːrən/"
+  },
+  "get_away_noise": {
+    "text": "Vom Lärm wegkommen",
+    "transcription": "/fɔm lˈɛɾm vˈɛkkɔmən/"
+  },
+  "get_away_with_cheating": {
+    "text": "Mit Schummeln davonkommen",
+    "transcription": "/mɪt ʃˈʊməln dɑːfˈɔnkˌɔmən/"
+  },
+  "get_along_with_neighbour": {
+    "text": "Mit einem Nachbarn auskommen",
+    "transcription": "/mɪt ˌaɪnəm nˈaxbaɾn ˈaʊskˌɔmən/"
+  },
+  "get_over_cold": {
+    "text": "Eine Erkältung überwinden",
+    "transcription": "/ˌaɪnə ɛɾkˈɛltʊŋ ˌyːbɜvˈɪndən/"
+  },
+  "get_through_exam": {
+    "text": "Eine Prüfung bestehen",
+    "transcription": "/ˌaɪnə pɾˈyːfʊŋ bəʃtˈeːən/"
+  },
+  "get_through_operator": {
+    "text": "Zu einem Mitarbeiter durchkommen",
+    "transcription": "/tsuː ˌaɪnəm mˈɪtˌaɾbaɪtɜ dˈʊɐçkˌɔmən/"
+  },
+  "get_down_ladder": {
+    "text": "Von einer Leiter herunterkommen",
+    "transcription": "/fɔn ˌaɪnɜ lˈaɪtɜ hɛrˈʊntɜkˌɔmən/"
+  },
+  "get_down_to_work": {
+    "text": "Sich an die Arbeit machen",
+    "transcription": "/zɪç an diː ˈaɾbaɪt mˈaxən/"
+  },
+  "get_into_habit": {
+    "text": "Sich das Lesen angewöhnen",
+    "transcription": "/zɪç das lˈeːzən ˈanɡəvˌøːnən/"
+  },
+  "get_out_of_chores": {
+    "text": "Sich vor dem Abwasch drücken",
+    "transcription": "/zɪç fˌɔɾ deːm ˈapvˌaʃ dɾˈʏkən/"
+  },
+  "get_round_to_email": {
+    "text": "Endlich dazu kommen, eine E-Mail zu beantworten",
+    "transcription": "/ˈɛntlɪç dɑːtsˈuː kˈɔmən ˌaɪnə ˈeːmˈeɪl tsuː bəˈantvɔɾtən/"
+  },
+  "get_across_message": {
+    "text": "Eine Botschaft verständlich vermitteln",
+    "transcription": "/ˌaɪnə bˈoːtʃaft fɛɾʃtˈɛntlɪç fɛɾmˈɪtəln/"
+  },
+  "get_ahead_work": {
+    "text": "Im Beruf vorankommen",
+    "transcription": "/ɪm bərˈuːf fˈoːrˌankˌɔmən/"
+  },
+  "get_behind_studies": {
+    "text": "Mit den Kursaufgaben in Rückstand geraten",
+    "transcription": "/mɪt deːn kˈʊɐzaʊfɡˌɑːbən ɪn rˈʏkstant ɡərˈɑːtən/"
+  },
+  "get_by_money": {
+    "text": "Mit wenig Geld auskommen",
+    "transcription": "/mɪt vˈeːnɪç ɡˈɛlt ˈaʊskˌɔmən/"
+  },
+  "get_together_friends": {
+    "text": "Sich mit Freunden treffen",
+    "transcription": "/zɪç mɪt frˈɔøndən tɾˈɛfən/"
+  },
+  "get_rid_of_clutter": {
+    "text": "Alte Kleidung loswerden",
+    "transcription": "/ˈaltə klˈaɪdʊŋ lˈɔsvɜdən/"
+  },
+  "get_back_at_bully": {
+    "text": "Sich an einem Schläger rächen",
+    "transcription": "/zɪç an ˌaɪnəm ʃlˈɛːɡɜ rˈɛçən/"
+  },
+  "get_back_to_client": {
+    "text": "Sich bei einem Kunden zurückmelden",
+    "transcription": "/zɪç baɪ ˌaɪnəm kˈʊndən tsuːrˈʏkmˌɛldən/"
+  },
+  "get_on_with_work": {
+    "text": "Mit einer Aufgabe weitermachen",
+    "transcription": "/mɪt ˌaɪnɜ ˈaʊfɡˌɑːbə vˈaɪtɜmˌaxən/"
+  },
+  "get_off_lightly": {
+    "text": "Mit einer milden Strafe davonkommen",
+    "transcription": "/mɪt ˌaɪnɜ mˈɪldən ʃtɾˈɑːfə dɑːfˈɔnkˌɔmən/"
+  },
+  "get_around_city": {
+    "text": "Sich in der Stadt fortbewegen",
+    "transcription": "/zɪç ɪn dɛɾ ʃtˈat fˈɔɾtbeːvˌeːɡən/"
+  },
+  "get_at_food": {
+    "text": "An das Essen auf einem hohen Regal kommen",
+    "transcription": "/an das ˈɛsən aʊf ˌaɪnəm hˈoːən reːɡˈɑːl kˈɔmən/"
+  }
+}

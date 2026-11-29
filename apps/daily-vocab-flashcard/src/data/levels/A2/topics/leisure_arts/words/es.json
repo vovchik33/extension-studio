@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "text": "Juego de mesa",
+    "transcription": "/xwˈeɣo ðe mˈesa/"
+  },
+  "jigsaw": {
+    "text": "Puzle",
+    "transcription": "/pˈuθle/"
+  },
+  "crossword": {
+    "text": "Crucigrama",
+    "transcription": "/kɾˌuθiɣɾˈama/"
+  },
+  "photography": {
+    "text": "Fotografía",
+    "transcription": "/fˌotoɣɾafˈia/"
+  },
+  "drawing": {
+    "text": "Dibujo",
+    "transcription": "/diβˈuxo/"
+  },
+  "painting_hobby": {
+    "text": "Pintura",
+    "transcription": "/pintˈuɾa/"
+  },
+  "knitting": {
+    "text": "Tejido a dos agujas",
+    "transcription": "/texˈiðo a ðˈos aɣˈuxas/"
+  },
+  "gardening": {
+    "text": "Jardinería",
+    "transcription": "/xˌaɾðineɾˈia/"
+  },
+  "dance_class": {
+    "text": "Clase de baile",
+    "transcription": "/klˈase ðe βˈaɪle/"
+  },
+  "choir": {
+    "text": "Coro",
+    "transcription": "/kˈoɾo/"
+  },
+  "concert": {
+    "text": "Concierto",
+    "transcription": "/konθjˈeɾto/"
+  },
+  "exhibition": {
+    "text": "Exposición",
+    "transcription": "/ˌeksposiθjˈon/"
+  },
+  "festival": {
+    "text": "Festival",
+    "transcription": "/fˌestiβˈal/"
+  },
+  "play": {
+    "text": "Obra de teatro",
+    "transcription": "/ˈoβɾa ðe teˈatɾo/"
+  },
+  "film_screening": {
+    "text": "Proyección de cine",
+    "transcription": "/pɾˌoʝekθjˈon de θˈine/"
+  },
+  "standup_show": {
+    "text": "Espectáculo de monólogos",
+    "transcription": "/ˌespektˈakulo ðe monˈoloɣos/"
+  },
+  "book_fair": {
+    "text": "Feria del libro",
+    "transcription": "/fˈeɾja ðel lˈiβɾo/"
+  },
+  "workshop": {
+    "text": "Taller",
+    "transcription": "/taʎˈeɾ/"
+  },
+  "reading_event": {
+    "text": "Lectura pública",
+    "transcription": "/lektˈuɾa pˈuβlika/"
+  },
+  "street_performance": {
+    "text": "Actuación callejera",
+    "transcription": "/ˌaktwaθjˈon kˌaʎexˈeɾa/"
+  },
+  "scene": {
+    "text": "Escena",
+    "transcription": "/esθˈena/"
+  },
+  "character": {
+    "text": "Personaje",
+    "transcription": "/pˌeɾsonˈaxe/"
+  },
+  "ending": {
+    "text": "Final",
+    "transcription": "/finˈal/"
+  },
+  "review": {
+    "text": "Reseña",
+    "transcription": "/resˈeɲa/"
+  },
+  "subtitles": {
+    "text": "Subtítulos",
+    "transcription": "/subtˈitulos/"
+  },
+  "soundtrack": {
+    "text": "Banda sonora",
+    "transcription": "/bˈanda sonˈoɾa/"
+  },
+  "audience": {
+    "text": "Público",
+    "transcription": "/pˈuβliko/"
+  },
+  "stage": {
+    "text": "Escenario",
+    "transcription": "/ˌesθenˈaɾjo/"
+  },
+  "interval": {
+    "text": "Entreacto",
+    "transcription": "/ˌentɾeˈakto/"
+  },
+  "opening_night": {
+    "text": "Estreno",
+    "transcription": "/estɾˈeno/"
+  }
+}

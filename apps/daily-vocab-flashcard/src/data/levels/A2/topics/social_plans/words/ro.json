@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "text": "Invitație",
+    "transcription": "/ˌinvitˈatsje/"
+  },
+  "get_together": {
+    "text": "Întâlnire cu prietenii",
+    "transcription": "/ˌɨntɨlnˈiɾe ku prjˈetenˌiɪ/"
+  },
+  "birthday_party": {
+    "text": "Petrecere de ziua de naștere",
+    "transcription": "/pˌetretʃˈeɾe de zˈiwa de naʃtˈeɾe/"
+  },
+  "host": {
+    "text": "Gazdă",
+    "transcription": "/ɡˈazdə/"
+  },
+  "guest_list": {
+    "text": "Listă de invitați",
+    "transcription": "/lˈistə de ˌinvitˈatsʲʲ/"
+  },
+  "meeting_point": {
+    "text": "Punct de întâlnire",
+    "transcription": "/pˈunkt de ˌɨntɨlnˈiɾe/"
+  },
+  "celebration": {
+    "text": "Sărbătoare",
+    "transcription": "/sˌərbətˈɔaɾe/"
+  },
+  "gift": {
+    "text": "Cadou",
+    "transcription": "/kadˈoʊ/"
+  },
+  "surprise": {
+    "text": "Surpriză",
+    "transcription": "/surprˈizə/"
+  },
+  "congratulations": {
+    "text": "Felicitări",
+    "transcription": "/fˌelitʃitˈəɾʲʲ/"
+  },
+  "invite": {
+    "text": "A invita pe cineva",
+    "transcription": "/a ˌinvitˈa pe tʃˌinevˈa/"
+  },
+  "accept": {
+    "text": "A accepta o invitație",
+    "transcription": "/a aktʃˈepta o ˌinvitˈatsje/"
+  },
+  "decline": {
+    "text": "A refuza o invitație",
+    "transcription": "/a rˌefuzˈa o ˌinvitˈatsje/"
+  },
+  "suggest": {
+    "text": "A propune o idee",
+    "transcription": "/a propˈune o idˈee/"
+  },
+  "confirm": {
+    "text": "A confirma planurile",
+    "transcription": "/a konfˈirma planˈurile/"
+  },
+  "reschedule": {
+    "text": "A reprograma o întâlnire",
+    "transcription": "/a reproɡrˈama o ˌɨntɨlnˈiɾe/"
+  },
+  "cancel": {
+    "text": "A anula o întâlnire",
+    "transcription": "/a anˈula o ˌɨntɨlnˈiɾe/"
+  },
+  "bring_a_friend": {
+    "text": "A aduce un prieten",
+    "transcription": "/a adˈutʃe un prjˈeten/"
+  },
+  "arrive_on_time": {
+    "text": "A ajunge la timp",
+    "transcription": "/a aʒˈuŋdʒe la tˈimp/"
+  },
+  "pick_someone_up": {
+    "text": "A lua pe cineva",
+    "transcription": "/a lwˈa pe tʃˌinevˈa/"
+  },
+  "this_weekend": {
+    "text": "În weekendul acesta",
+    "transcription": "/ɨn wˌeekˈendul atʃˈesta/"
+  },
+  "next_weekend": {
+    "text": "În weekendul viitor",
+    "transcription": "/ɨn wˌeekˈendul viɪtˈor/"
+  },
+  "after_work": {
+    "text": "După muncă",
+    "transcription": "/dˈupə mˈunkə/"
+  },
+  "before_lunch": {
+    "text": "Înainte de prânz",
+    "transcription": "/ˌɨnaˈinte de prˈɨnz/"
+  },
+  "around_noon": {
+    "text": "Pe la prânz",
+    "transcription": "/pe la prˈɨnz/"
+  },
+  "early_in_the_morning": {
+    "text": "Dimineața devreme",
+    "transcription": "/dˌiminˈeatsa devrˈeme/"
+  },
+  "late_in_the_evening": {
+    "text": "Seara târziu",
+    "transcription": "/sˈeaɾa tɨrzˈiu/"
+  },
+  "in_half_an_hour": {
+    "text": "Peste o jumătate de oră",
+    "transcription": "/pˈeste o ʒˌumətˈate de ˈorə/"
+  },
+  "in_a_few_days": {
+    "text": "Peste câteva zile",
+    "transcription": "/pˈeste kˌɨtevˈa zˈile/"
+  },
+  "as_soon_as_possible": {
+    "text": "Cât mai curând posibil",
+    "transcription": "/kˈɨt maɪ kuɾˈɨnd posˈibil/"
+  }
+}

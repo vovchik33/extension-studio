@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "one": "Co stąd widać? — Wzgórze.",
+    "two": "Co widać na moim zdjęciu? — Wzgórze."
+  },
+  "valley": {
+    "one": "Co stąd widać? — Dolina.",
+    "two": "Co widać na moim zdjęciu? — Dolina."
+  },
+  "forest": {
+    "one": "Co stąd widać? — Las.",
+    "two": "Co widać na moim zdjęciu? — Las."
+  },
+  "meadow": {
+    "one": "Co stąd widać? — Łąka.",
+    "two": "Co widać na moim zdjęciu? — Łąka."
+  },
+  "lake": {
+    "one": "Co stąd widać? — Jezioro.",
+    "two": "Co widać na moim zdjęciu? — Jezioro."
+  },
+  "waterfall": {
+    "one": "Co stąd widać? — Wodospad.",
+    "two": "Co widać na moim zdjęciu? — Wodospad."
+  },
+  "stream": {
+    "one": "Co stąd widać? — Strumień.",
+    "two": "Co widać na moim zdjęciu? — Strumień."
+  },
+  "cave": {
+    "one": "Co stąd widać? — Jaskinia.",
+    "two": "Co widać na moim zdjęciu? — Jaskinia."
+  },
+  "cliff": {
+    "one": "Co stąd widać? — Klif.",
+    "two": "Co widać na moim zdjęciu? — Klif."
+  },
+  "beach": {
+    "one": "Co stąd widać? — Plaża.",
+    "two": "Co widać na moim zdjęciu? — Plaża."
+  },
+  "trail": {
+    "one": "Ten szlak prowadzi do jeziora.",
+    "two": "Idź szlakiem aż do mostu."
+  },
+  "trail_marker": {
+    "one": "Co zaznaczono na mapie turystycznej? — Znak szlaku.",
+    "two": "Co widziałeś po drodze? — Znak szlaku."
+  },
+  "picnic_area": {
+    "one": "Co zaznaczono na mapie turystycznej? — Miejsce na piknik.",
+    "two": "Co widziałeś po drodze? — Miejsce na piknik."
+  },
+  "mountain_hut": {
+    "one": "Co zaznaczono na mapie turystycznej? — Schronisko górskie.",
+    "two": "Co widziałeś po drodze? — Schronisko górskie."
+  },
+  "lookout_tower": {
+    "one": "Co zaznaczono na mapie turystycznej? — Wieża widokowa.",
+    "two": "Co widziałeś po drodze? — Wieża widokowa."
+  },
+  "footbridge": {
+    "one": "Co zaznaczono na mapie turystycznej? — Kładka dla pieszych.",
+    "two": "Co widziałeś po drodze? — Kładka dla pieszych."
+  },
+  "stepping_stones": {
+    "one": "Co zaznaczono na mapie turystycznej? — Kamienie do przejścia.",
+    "two": "Co widziałeś po drodze? — Kamienie do przejścia."
+  },
+  "information_sign": {
+    "one": "Co zaznaczono na mapie turystycznej? — Tablica informacyjna.",
+    "two": "Co widziałeś po drodze? — Tablica informacyjna."
+  },
+  "nature_reserve": {
+    "one": "Co zaznaczono na mapie turystycznej? — Rezerwat przyrody.",
+    "two": "Co widziałeś po drodze? — Rezerwat przyrody."
+  },
+  "water_fountain": {
+    "one": "Co zaznaczono na mapie turystycznej? — Poidełko.",
+    "two": "Co widziałeś po drodze? — Poidełko."
+  },
+  "recycling": {
+    "one": "Nasza klasa robi projekt na temat „recykling”.",
+    "two": "Widziałeś plakat na temat „recykling”?"
+  },
+  "food_waste": {
+    "one": "Nasza klasa robi projekt na temat „odpady żywnościowe”.",
+    "two": "Widziałeś plakat na temat „odpady żywnościowe”?"
+  },
+  "plastic_waste": {
+    "one": "Nasza klasa robi projekt na temat „odpady z plastiku”.",
+    "two": "Widziałeś plakat na temat „odpady z plastiku”?"
+  },
+  "packaging": {
+    "one": "Nasza klasa robi projekt na temat „opakowania”.",
+    "two": "Widziałeś plakat na temat „opakowania”?"
+  },
+  "litter": {
+    "one": "Nasza klasa robi projekt na temat „śmieci w miejscach publicznych”.",
+    "two": "Widziałeś plakat na temat „śmieci w miejscach publicznych”?"
+  },
+  "compost": {
+    "one": "Nasza klasa robi projekt na temat „kompost”.",
+    "two": "Widziałeś plakat na temat „kompost”?"
+  },
+  "clean_air": {
+    "one": "Nasza klasa robi projekt na temat „czyste powietrze”.",
+    "two": "Widziałeś plakat na temat „czyste powietrze”?"
+  },
+  "water_pollution": {
+    "one": "Nasza klasa robi projekt na temat „zanieczyszczenie wody”.",
+    "two": "Widziałeś plakat na temat „zanieczyszczenie wody”?"
+  },
+  "solar_energy": {
+    "one": "Nasza klasa robi projekt na temat „energia słoneczna”.",
+    "two": "Widziałeś plakat na temat „energia słoneczna”?"
+  },
+  "water_saving": {
+    "one": "Nasza klasa robi projekt na temat „oszczędzanie wody”.",
+    "two": "Widziałeś plakat na temat „oszczędzanie wody”?"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "text": "Single ticket",
+    "transcription": "/sˈɪŋɡəl tˈɪkɪt/"
+  },
+  "return_ticket": {
+    "text": "Return ticket",
+    "transcription": "/ɹɪtˈɜːn tˈɪkɪt/"
+  },
+  "day_pass": {
+    "text": "Day pass",
+    "transcription": "/dˈeɪ pˈas/"
+  },
+  "monthly_pass": {
+    "text": "Monthly pass",
+    "transcription": "/mˈʌnθli pˈas/"
+  },
+  "student_fare": {
+    "text": "Student fare",
+    "transcription": "/stjˈuːdənt fˈeə/"
+  },
+  "child_ticket": {
+    "text": "Child ticket",
+    "transcription": "/tʃˈaɪld tˈɪkɪt/"
+  },
+  "seat_reservation": {
+    "text": "Seat reservation",
+    "transcription": "/sˈiːt ɹˌɛzəvˈeɪʃən/"
+  },
+  "mobile_ticket": {
+    "text": "Mobile ticket",
+    "transcription": "/mˈəʊbaɪl tˈɪkɪt/"
+  },
+  "zone": {
+    "text": "Fare zone",
+    "transcription": "/fˈeə zˈəʊn/"
+  },
+  "fine": {
+    "text": "Fine",
+    "transcription": "/fˈaɪn/"
+  },
+  "tram": {
+    "text": "Tram",
+    "transcription": "/tɹˈam/"
+  },
+  "underground": {
+    "text": "Underground",
+    "transcription": "/ˌʌndəɡɹˈaʊnd/"
+  },
+  "ferry": {
+    "text": "Ferry",
+    "transcription": "/fˈɛɹi/"
+  },
+  "night_bus": {
+    "text": "Night bus",
+    "transcription": "/nˈaɪt bˈʌs/"
+  },
+  "shuttle": {
+    "text": "Shuttle bus",
+    "transcription": "/ʃˈʌtəl bˈʌs/"
+  },
+  "express_train": {
+    "text": "Express train",
+    "transcription": "/ɛkspɹˈɛs tɹˈeɪn/"
+  },
+  "regional_train": {
+    "text": "Regional train",
+    "transcription": "/ɹˈiːdʒənəl tɹˈeɪn/"
+  },
+  "connecting_train": {
+    "text": "Connecting train",
+    "transcription": "/kənˈɛktɪŋ tɹˈeɪn/"
+  },
+  "replacement_bus": {
+    "text": "Replacement bus",
+    "transcription": "/ɹɪplˈeɪsmənt bˈʌs/"
+  },
+  "taxi_rank": {
+    "text": "Taxi rank",
+    "transcription": "/tˈaksi ɹˈaŋk/"
+  },
+  "timetable": {
+    "text": "Timetable",
+    "transcription": "/tˈaɪmteɪbəl/"
+  },
+  "departure_board": {
+    "text": "Departure board",
+    "transcription": "/dɪpˈɑːtʃə bˈɔːd/"
+  },
+  "ticket_office": {
+    "text": "Ticket office",
+    "transcription": "/tˈɪkɪt ˈɒfɪs/"
+  },
+  "ticket_machine": {
+    "text": "Ticket machine",
+    "transcription": "/tˈɪkɪt məʃˈiːn/"
+  },
+  "ticket_barrier": {
+    "text": "Ticket barrier",
+    "transcription": "/tˈɪkɪt bˈaɹiə/"
+  },
+  "announcement": {
+    "text": "Announcement",
+    "transcription": "/ɐnˈaʊnsmənt/"
+  },
+  "delay": {
+    "text": "Delay",
+    "transcription": "/dɪlˈeɪ/"
+  },
+  "platform_change": {
+    "text": "Platform change",
+    "transcription": "/plˈatfɔːm tʃˈeɪndʒ/"
+  },
+  "last_train": {
+    "text": "Last train",
+    "transcription": "/lˈast tɹˈeɪn/"
+  },
+  "rush_hour": {
+    "text": "Rush hour",
+    "transcription": "/ɹˈʌʃ ˈaʊə/"
+  }
+}

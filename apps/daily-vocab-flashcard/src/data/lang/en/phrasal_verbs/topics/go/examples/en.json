@@ -1,0 +1,302 @@
+{
+  "go_ahead_plan": {
+    "one": "We decided to go ahead with the plan.",
+    "two": "How can I go ahead with a plan?",
+    "three": "I need to go ahead with a plan despite the delay.",
+    "four": "I thought I would have to go ahead with a plan after the meeting.",
+    "five": "I was able to go ahead with a plan despite the delay.",
+    "six": "I might have to go ahead with a plan after the meeting.",
+    "seven": "I would like to go ahead with a plan despite the delay.",
+    "eight": "Will I have to go ahead with a plan after the meeting?"
+  },
+  "go_along_with_idea": {
+    "one": "I’ll go along with your idea this time.",
+    "two": "How can I go along with an idea?",
+    "three": "I need to go along with an idea after hearing the reasons.",
+    "four": "I thought I would have to go along with an idea for the team's sake.",
+    "five": "I was able to go along with an idea after hearing the reasons.",
+    "six": "I might have to go along with an idea for the team's sake.",
+    "seven": "I would like to go along with an idea after hearing the reasons.",
+    "eight": "Will I have to go along with an idea for the team's sake?"
+  },
+  "go_around_city": {
+    "one": "We went around the city with a local guide.",
+    "two": "How can I go around the city?",
+    "three": "I need to go around the city before lunch.",
+    "four": "I thought I would have to go around the city on foot.",
+    "five": "I was able to go around the city before lunch.",
+    "six": "I might have to go around the city on foot.",
+    "seven": "I would like to go around the city before lunch.",
+    "eight": "Will I have to go around the city on foot?"
+  },
+  "go_around_rumour": {
+    "one": "A rumour is going around about the new manager.",
+    "two": "Could the rumour go around around the office?",
+    "three": "The rumour could go around very quickly.",
+    "four": "I thought the rumour could go around around the office.",
+    "five": "I did not think the rumour could go around very quickly.",
+    "six": "The rumour might go around around the office.",
+    "seven": "I think the rumour might go around very quickly.",
+    "eight": "Can the rumour go around around the office?"
+  },
+  "go_away_holiday": {
+    "one": "They go away on holiday every August.",
+    "two": "How can I go away on holiday?",
+    "three": "I need to go away on holiday for a week.",
+    "four": "I thought I would have to go away on holiday with my family.",
+    "five": "I was able to go away on holiday for a week.",
+    "six": "I might have to go away on holiday with my family.",
+    "seven": "I would like to go away on holiday for a week.",
+    "eight": "Will I have to go away on holiday with my family?"
+  },
+  "go_back_home": {
+    "one": "I went back home to get my keys.",
+    "two": "How can I go back home?",
+    "three": "I need to go back home by train.",
+    "four": "I thought I would have to go back home before dark.",
+    "five": "I was able to go back home by train.",
+    "six": "I might have to go back home before dark.",
+    "seven": "I would like to go back home by train.",
+    "eight": "Will I have to go back home before dark?"
+  },
+  "go_back_on_promise": {
+    "one": "She never goes back on a promise.",
+    "two": "Could I go back on a promise?",
+    "three": "I might go back on a promise without realising it.",
+    "four": "I thought I could go back on a promise under pressure.",
+    "five": "I did not think I would go back on a promise without realising it.",
+    "six": "I could go back on a promise under pressure.",
+    "seven": "I would probably go back on a promise without realising it.",
+    "eight": "Could I go back on a promise under pressure?"
+  },
+  "go_by_time": {
+    "one": "Time goes by quickly when you’re having fun.",
+    "two": "Could time go by without anyone noticing?",
+    "three": "Time could go by very slowly.",
+    "four": "I thought time could go by without anyone noticing.",
+    "five": "I did not think time could go by very slowly.",
+    "six": "Time might go by without anyone noticing.",
+    "seven": "I think time might go by very slowly.",
+    "eight": "Can time go by without anyone noticing?"
+  },
+  "go_by_rules": {
+    "one": "We have to go by the rules in this competition.",
+    "two": "How can I go by the rules?",
+    "three": "I need to go by the rules in every situation.",
+    "four": "I thought I would have to go by the rules even when it is difficult.",
+    "five": "I was able to go by the rules in every situation.",
+    "six": "I might have to go by the rules even when it is difficult.",
+    "seven": "I would like to go by the rules in every situation.",
+    "eight": "Will I have to go by the rules even when it is difficult?"
+  },
+  "go_down_stairs": {
+    "one": "Go down the stairs and turn left.",
+    "two": "How can I go down the stairs?",
+    "three": "I need to go down the stairs without making a noise.",
+    "four": "I thought I would have to go down the stairs with a suitcase.",
+    "five": "I was able to go down the stairs without making a noise.",
+    "six": "I might have to go down the stairs with a suitcase.",
+    "seven": "I would like to go down the stairs without making a noise.",
+    "eight": "Will I have to go down the stairs with a suitcase?"
+  },
+  "go_down_price": {
+    "one": "The price of this laptop has gone down.",
+    "two": "Could the price go down after the holidays?",
+    "three": "The price could go down by ten per cent.",
+    "four": "I thought the price could go down after the holidays.",
+    "five": "I did not think the price could go down by ten per cent.",
+    "six": "The price might go down after the holidays.",
+    "seven": "I think the price might go down by ten per cent.",
+    "eight": "Can the price go down after the holidays?"
+  },
+  "go_down_well": {
+    "one": "The news of the extra holiday went down well.",
+    "two": "Could the news go down well with the staff?",
+    "three": "The news could go down well at the meeting.",
+    "four": "I thought the news could go down well with the staff.",
+    "five": "I did not think the news could go down well at the meeting.",
+    "six": "The news might go down well with the staff.",
+    "seven": "I think the news might go down well at the meeting.",
+    "eight": "Can the news go down well with the staff?"
+  },
+  "go_for_walk": {
+    "one": "Let’s go for a walk after lunch.",
+    "two": "How can I go for a walk?",
+    "three": "I need to go for a walk before breakfast.",
+    "four": "I thought I would have to go for a walk along the river.",
+    "five": "I was able to go for a walk before breakfast.",
+    "six": "I might have to go for a walk along the river.",
+    "seven": "I would like to go for a walk before breakfast.",
+    "eight": "Will I have to go for a walk along the river?"
+  },
+  "go_for_job": {
+    "one": "You should go for that job at the museum.",
+    "two": "How can I go for a job?",
+    "three": "I need to go for a job with more responsibility.",
+    "four": "I thought I would have to go for a job in another city.",
+    "five": "I was able to go for a job with more responsibility.",
+    "six": "I might have to go for a job in another city.",
+    "seven": "I would like to go for a job with more responsibility.",
+    "eight": "Will I have to go for a job in another city?"
+  },
+  "go_in_room": {
+    "one": "Please knock before you go into the room.",
+    "two": "How can I go into a room?",
+    "three": "I need to go into a room through the side door.",
+    "four": "I thought I would have to go into a room without disturbing anyone.",
+    "five": "I was able to go into a room through the side door.",
+    "six": "I might have to go into a room without disturbing anyone.",
+    "seven": "I would like to go into a room through the side door.",
+    "eight": "Will I have to go into a room without disturbing anyone?"
+  },
+  "go_into_details": {
+    "one": "We don’t have time to go into all the details now.",
+    "two": "How can I go into the details?",
+    "three": "I need to go into the details in writing.",
+    "four": "I thought I would have to go into the details during the interview.",
+    "five": "I was able to go into the details in writing.",
+    "six": "I might have to go into the details during the interview.",
+    "seven": "I would like to go into the details in writing.",
+    "eight": "Will I have to go into the details during the interview?"
+  },
+  "go_off_alarm": {
+    "one": "My alarm went off at six this morning.",
+    "two": "Could the alarm go off in the middle of the night?",
+    "three": "The alarm could go off without warning.",
+    "four": "I thought the alarm could go off in the middle of the night.",
+    "five": "I did not think the alarm could go off without warning.",
+    "six": "The alarm might go off in the middle of the night.",
+    "seven": "I think the alarm might go off without warning.",
+    "eight": "Can the alarm go off in the middle of the night?"
+  },
+  "go_off_food": {
+    "one": "The milk went off because we left it outside.",
+    "two": "Could the milk go off in warm weather?",
+    "three": "The milk could go off before the date on the bottle.",
+    "four": "I thought the milk could go off in warm weather.",
+    "five": "I did not think the milk could go off before the date on the bottle.",
+    "six": "The milk might go off in warm weather.",
+    "seven": "I think the milk might go off before the date on the bottle.",
+    "eight": "Can the milk go off in warm weather?"
+  },
+  "go_off_person": {
+    "one": "I went off him after he lied to me.",
+    "two": "Could I go off someone?",
+    "three": "I might go off someone over time.",
+    "four": "I thought I could go off someone after a rude comment.",
+    "five": "I did not think I would go off someone over time.",
+    "six": "I could go off someone after a rude comment.",
+    "seven": "I would probably go off someone over time.",
+    "eight": "Could I go off someone after a rude comment?"
+  },
+  "go_on_work": {
+    "one": "She went on working after everyone else left.",
+    "two": "How can I go on working?",
+    "three": "I need to go on working without a break.",
+    "four": "I thought I would have to go on working until midnight.",
+    "five": "I was able to go on working without a break.",
+    "six": "I might have to go on working until midnight.",
+    "seven": "I would like to go on working without a break.",
+    "eight": "Will I have to go on working until midnight?"
+  },
+  "go_on_happen": {
+    "one": "What’s going on outside the station?",
+    "two": "Could something be going on behind the scenes?",
+    "three": "Something could be going on without our knowledge.",
+    "four": "I thought something could be going on behind the scenes.",
+    "five": "I did not think something could be going on without our knowledge.",
+    "six": "Something might be going on behind the scenes.",
+    "seven": "I think something might be going on without our knowledge.",
+    "eight": "Can something be going on behind the scenes?"
+  },
+  "go_out_friends": {
+    "one": "We often go out with friends on Fridays.",
+    "two": "How can I go out with friends?",
+    "three": "I need to go out with friends for a meal.",
+    "four": "I thought I would have to go out with friends after work.",
+    "five": "I was able to go out with friends for a meal.",
+    "six": "I might have to go out with friends after work.",
+    "seven": "I would like to go out with friends for a meal.",
+    "eight": "Will I have to go out with friends after work?"
+  },
+  "go_out_light": {
+    "one": "The light went out during the storm.",
+    "two": "Could the light go out without warning?",
+    "three": "The light could go out during the show.",
+    "four": "I thought the light could go out without warning.",
+    "five": "I did not think the light could go out during the show.",
+    "six": "The light might go out without warning.",
+    "seven": "I think the light might go out during the show.",
+    "eight": "Can the light go out without warning?"
+  },
+  "go_out_with_partner": {
+    "one": "They went out with each other for two years.",
+    "two": "Could I go out with someone?",
+    "three": "I might go out with someone while studying abroad.",
+    "four": "I thought I could go out with someone from another city.",
+    "five": "I did not think I would go out with someone while studying abroad.",
+    "six": "I could go out with someone from another city.",
+    "seven": "I would probably go out with someone while studying abroad.",
+    "eight": "Could I go out with someone from another city?"
+  },
+  "go_over_notes": {
+    "one": "I went over my notes before the exam.",
+    "two": "How can I go over my notes?",
+    "three": "I need to go over my notes one more time.",
+    "four": "I thought I would have to go over my notes with a classmate.",
+    "five": "I was able to go over my notes one more time.",
+    "six": "I might have to go over my notes with a classmate.",
+    "seven": "I would like to go over my notes one more time.",
+    "eight": "Will I have to go over my notes with a classmate?"
+  },
+  "go_through_documents": {
+    "one": "Please go through the documents carefully.",
+    "two": "How can I go through the documents?",
+    "three": "I need to go through the documents with my lawyer.",
+    "four": "I thought I would have to go through the documents before signing.",
+    "five": "I was able to go through the documents with my lawyer.",
+    "six": "I might have to go through the documents before signing.",
+    "seven": "I would like to go through the documents with my lawyer.",
+    "eight": "Will I have to go through the documents before signing?"
+  },
+  "go_through_difficult_time": {
+    "one": "He went through a difficult time after losing his job.",
+    "two": "Could I go through a difficult time?",
+    "three": "I might go through a difficult time during my studies.",
+    "four": "I thought I could go through a difficult time without support.",
+    "five": "I did not think I would go through a difficult time during my studies.",
+    "six": "I could go through a difficult time without support.",
+    "seven": "I would probably go through a difficult time during my studies.",
+    "eight": "Could I go through a difficult time without support?"
+  },
+  "go_through_with_plan": {
+    "one": "She was nervous but went through with the plan.",
+    "two": "How can I go through with a plan?",
+    "three": "I need to go through with a plan without changing anything.",
+    "four": "I thought I would have to go through with a plan despite my doubts.",
+    "five": "I was able to go through with a plan without changing anything.",
+    "six": "I might have to go through with a plan despite my doubts.",
+    "seven": "I would like to go through with a plan without changing anything.",
+    "eight": "Will I have to go through with a plan despite my doubts?"
+  },
+  "go_up_price": {
+    "one": "The price of coffee has gone up again.",
+    "two": "Could the price go up next month?",
+    "three": "The price could go up without much warning.",
+    "four": "I thought the price could go up next month.",
+    "five": "I did not think the price could go up without much warning.",
+    "six": "The price might go up next month.",
+    "seven": "I think the price might go up without much warning.",
+    "eight": "Can the price go up next month?"
+  },
+  "go_without_lunch": {
+    "one": "I had to go without lunch because the meeting ran late.",
+    "two": "How can I go without lunch?",
+    "three": "I need to go without lunch until late afternoon.",
+    "four": "I thought I would have to go without lunch on a long journey.",
+    "five": "I was able to go without lunch until late afternoon.",
+    "six": "I might have to go without lunch on a long journey.",
+    "seven": "I would like to go without lunch until late afternoon.",
+    "eight": "Will I have to go without lunch on a long journey?"
+  }
+}

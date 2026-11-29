@@ -1,0 +1,122 @@
+{
+  "one": {
+    "text": "Один",
+    "transcription": "/ˈodɪn/"
+  },
+  "two": {
+    "text": "Два",
+    "transcription": "/dβˈa/"
+  },
+  "three": {
+    "text": "Три",
+    "transcription": "/t̪rˈɪ/"
+  },
+  "four": {
+    "text": "Чотири",
+    "transcription": "/tʃot̪ˈɪrɪ/"
+  },
+  "five": {
+    "text": "П’ять",
+    "transcription": "/pjˈat/"
+  },
+  "six": {
+    "text": "Шість",
+    "transcription": "/ʃˈiːst/"
+  },
+  "seven": {
+    "text": "Сім",
+    "transcription": "/sˈiːm/"
+  },
+  "eight": {
+    "text": "Вісім",
+    "transcription": "/βˈiːsiːm/"
+  },
+  "nine": {
+    "text": "Дев’ять",
+    "transcription": "/dˈɛβjat/"
+  },
+  "ten": {
+    "text": "Десять",
+    "transcription": "/dˈɛsjat/"
+  },
+  "monday": {
+    "text": "Понеділок",
+    "transcription": "/ponɪdˈiːlok/"
+  },
+  "tuesday": {
+    "text": "Вівторок",
+    "transcription": "/βiːft̪ˈorok/"
+  },
+  "wednesday": {
+    "text": "Середа",
+    "transcription": "/sɛrˈɛda/"
+  },
+  "thursday": {
+    "text": "Четвер",
+    "transcription": "/tʃɛd̪βˈɛr/"
+  },
+  "friday": {
+    "text": "П’ятниця",
+    "transcription": "/pjat̪nˈɪtsja/"
+  },
+  "saturday": {
+    "text": "Субота",
+    "transcription": "/subˈot̪a/"
+  },
+  "sunday": {
+    "text": "Неділя",
+    "transcription": "/nɛdˈiːʎa/"
+  },
+  "today": {
+    "text": "Сьогодні",
+    "transcription": "/sʲohˈodɲiː/"
+  },
+  "tomorrow": {
+    "text": "Завтра",
+    "transcription": "/zˈaft̪ra/"
+  },
+  "yesterday": {
+    "text": "Учора",
+    "transcription": "/utʃˈora/"
+  },
+  "time": {
+    "text": "Час",
+    "transcription": "/tʃˈas/"
+  },
+  "hour": {
+    "text": "Година",
+    "transcription": "/hodˈɪna/"
+  },
+  "minute": {
+    "text": "Хвилина",
+    "transcription": "/ɣβɪlˈɪna/"
+  },
+  "day": {
+    "text": "День",
+    "transcription": "/dˈɛɲ/"
+  },
+  "week": {
+    "text": "Тиждень",
+    "transcription": "/t̪ˈɪʒdɛɲ/"
+  },
+  "month": {
+    "text": "Місяць",
+    "transcription": "/mˈiːsjats/"
+  },
+  "year": {
+    "text": "Рік",
+    "transcription": "/rˈiːk/"
+  },
+  "morning": {
+    "text": "Ранок",
+    "transcription": "/ranˈok/"
+  },
+  "evening": {
+    "text": "Вечір",
+    "transcription": "/βˈɛtʃiːr/"
+  },
+  "night": {
+    "text": "Ніч",
+    "transcription": "/ɲˈiːtʃ/"
+  }
+}

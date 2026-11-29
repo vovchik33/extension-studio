@@ -1,0 +1,122 @@
+{
+  "bus": {
+    "text": "Autobús",
+    "transcription": "/ˌaʊtoβˈus/"
+  },
+  "train": {
+    "text": "Tren",
+    "transcription": "/tɾˈen/"
+  },
+  "plane": {
+    "text": "Avión",
+    "transcription": "/aβjˈon/"
+  },
+  "taxi": {
+    "text": "Taxi",
+    "transcription": "/tˈaksi/"
+  },
+  "car": {
+    "text": "Coche",
+    "transcription": "/kˈotʃe/"
+  },
+  "bicycle": {
+    "text": "Bicicleta",
+    "transcription": "/bˌiθiklˈeta/"
+  },
+  "boat": {
+    "text": "Barco",
+    "transcription": "/bˈaɾko/"
+  },
+  "ticket": {
+    "text": "Billete",
+    "transcription": "/biʎˈete/"
+  },
+  "station": {
+    "text": "Estación",
+    "transcription": "/ˌestaθjˈon/"
+  },
+  "airport": {
+    "text": "Aeropuerto",
+    "transcription": "/ˌaeɾopwˈeɾto/"
+  },
+  "stop": {
+    "text": "Parada de autobús",
+    "transcription": "/paɾˈaða ðe ˌaʊtoβˈus/"
+  },
+  "platform": {
+    "text": "Andén",
+    "transcription": "/andˈen/"
+  },
+  "seat": {
+    "text": "Asiento",
+    "transcription": "/asjˈɛnto/"
+  },
+  "journey": {
+    "text": "Viaje",
+    "transcription": "/bjˈaxe/"
+  },
+  "trip": {
+    "text": "Excursión",
+    "transcription": "/ˌekskuɾsjˈon/"
+  },
+  "suitcase": {
+    "text": "Maleta",
+    "transcription": "/malˈeta/"
+  },
+  "luggage": {
+    "text": "Equipaje",
+    "transcription": "/ˌekipˈaxe/"
+  },
+  "passport": {
+    "text": "Pasaporte",
+    "transcription": "/pˌasapˈoɾte/"
+  },
+  "map": {
+    "text": "Mapa",
+    "transcription": "/mˈapa/"
+  },
+  "arrive": {
+    "text": "Llegar",
+    "transcription": "/ʎeɣˈaɾ/"
+  },
+  "leave": {
+    "text": "Salir",
+    "transcription": "/salˈiɾ/"
+  },
+  "travel": {
+    "text": "Viajar",
+    "transcription": "/bjaxˈaɾ/"
+  },
+  "wait": {
+    "text": "Esperar",
+    "transcription": "/ˌespeɾˈaɾ/"
+  },
+  "board": {
+    "text": "Subir",
+    "transcription": "/suβˈiɾ/"
+  },
+  "drive": {
+    "text": "Conducir",
+    "transcription": "/kˌonduθˈiɾ/"
+  },
+  "fly": {
+    "text": "Volar",
+    "transcription": "/bolˈaɾ/"
+  },
+  "ride": {
+    "text": "Montar",
+    "transcription": "/montˈaɾ/"
+  },
+  "walk": {
+    "text": "Caminar",
+    "transcription": "/kˌaminˈaɾ/"
+  },
+  "return": {
+    "text": "Volver",
+    "transcription": "/bolβˈeɾ/"
+  },
+  "late": {
+    "text": "Con retraso",
+    "transcription": "/kon retɾˈaso/"
+  }
+}

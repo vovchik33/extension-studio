@@ -1,0 +1,122 @@
+{
+  "city": {
+    "one": "Where is the city?",
+    "two": "There is a city near here."
+  },
+  "town": {
+    "one": "Where is the town?",
+    "two": "There is a town near here."
+  },
+  "village": {
+    "one": "Where is the village?",
+    "two": "There is a village near here."
+  },
+  "street": {
+    "one": "Where is the street?",
+    "two": "There is a street near here."
+  },
+  "road": {
+    "one": "Where is the road?",
+    "two": "There is a road near here."
+  },
+  "square": {
+    "one": "Where is the square?",
+    "two": "There is a square near here."
+  },
+  "park": {
+    "one": "Where is the park?",
+    "two": "There is a park near here."
+  },
+  "bank": {
+    "one": "Where is the bank?",
+    "two": "There is a bank near here."
+  },
+  "hospital": {
+    "one": "Where is the hospital?",
+    "two": "There is a hospital near here."
+  },
+  "pharmacy": {
+    "one": "Where is the pharmacy?",
+    "two": "There is a pharmacy near here."
+  },
+  "school": {
+    "one": "Where is the school?",
+    "two": "There is a school near here."
+  },
+  "university": {
+    "one": "Where is the university?",
+    "two": "There is a university near here."
+  },
+  "restaurant": {
+    "one": "Where is the restaurant?",
+    "two": "There is a restaurant near here."
+  },
+  "cafe": {
+    "one": "Where is the café?",
+    "two": "There is a café near here."
+  },
+  "supermarket": {
+    "one": "Where is the supermarket?",
+    "two": "There is a supermarket near here."
+  },
+  "bakery": {
+    "one": "Where is the bakery?",
+    "two": "There is a bakery near here."
+  },
+  "post_office": {
+    "one": "Where is the post office?",
+    "two": "There is a post office near here."
+  },
+  "library": {
+    "one": "Where is the library?",
+    "two": "There is a library near here."
+  },
+  "museum": {
+    "one": "Where is the museum?",
+    "two": "There is a museum near here."
+  },
+  "cinema": {
+    "one": "Where is the cinema?",
+    "two": "There is a cinema near here."
+  },
+  "shop": {
+    "one": "Where is the shop?",
+    "two": "There is a shop near here."
+  },
+  "church": {
+    "one": "Where is the church?",
+    "two": "There is a church near here."
+  },
+  "station": {
+    "one": "Where is the station?",
+    "two": "There is a station near here."
+  },
+  "bridge": {
+    "one": "Where is the bridge?",
+    "two": "There is a bridge near here."
+  },
+  "corner": {
+    "one": "Where is the corner?",
+    "two": "There is a corner near here."
+  },
+  "entrance": {
+    "one": "Where is the entrance?",
+    "two": "There is an entrance near here."
+  },
+  "exit": {
+    "one": "Where is the exit?",
+    "two": "There is an exit near here."
+  },
+  "left": {
+    "one": "Turn left here.",
+    "two": "The shop is on the left."
+  },
+  "right": {
+    "one": "Turn right at the bank.",
+    "two": "The hotel is on the right."
+  },
+  "straight_ahead": {
+    "one": "Go straight ahead.",
+    "two": "The station is straight ahead."
+  }
+}

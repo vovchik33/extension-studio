@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "one": "Gracias por la invitación. Me encantaría ir.",
+    "two": "¿Has recibido mi invitación a la fiesta?"
+  },
+  "get_together": {
+    "one": "¿De qué hablaban antes de la fiesta? — De esto: la quedada.",
+    "two": "Sam me escribió un mensaje sobre la quedada."
+  },
+  "birthday_party": {
+    "one": "¿De qué hablaban antes de la fiesta? — De esto: la fiesta de cumpleaños.",
+    "two": "Sam me escribió un mensaje sobre la fiesta de cumpleaños."
+  },
+  "host": {
+    "one": "¿De qué hablaban antes de la fiesta? — De esto: el anfitrión.",
+    "two": "Sam me escribió un mensaje sobre el anfitrión."
+  },
+  "guest_list": {
+    "one": "¿De qué hablaban antes de la fiesta? — De esto: la lista de invitados.",
+    "two": "Sam me escribió un mensaje sobre la lista de invitados."
+  },
+  "meeting_point": {
+    "one": "¿De qué hablaban antes de la fiesta? — De esto: el punto de encuentro.",
+    "two": "Sam me escribió un mensaje sobre el punto de encuentro."
+  },
+  "celebration": {
+    "one": "¿De qué hablaban antes de la fiesta? — De esto: la celebración.",
+    "two": "Sam me escribió un mensaje sobre la celebración."
+  },
+  "gift": {
+    "one": "¿De qué hablaban antes de la fiesta? — De esto: el regalo.",
+    "two": "Sam me escribió un mensaje sobre el regalo."
+  },
+  "surprise": {
+    "one": "¿De qué hablaban antes de la fiesta? — De esto: la sorpresa.",
+    "two": "Sam me escribió un mensaje sobre la sorpresa."
+  },
+  "congratulations": {
+    "one": "¿De qué hablaban antes de la fiesta? — De esto: las felicitaciones.",
+    "two": "Sam me escribió un mensaje sobre las felicitaciones."
+  },
+  "invite": {
+    "one": "Me gustaría invitar a alguien.",
+    "two": "¿Tengo que invitar a alguien yo o lo haces tú?"
+  },
+  "accept": {
+    "one": "Me gustaría aceptar una invitación.",
+    "two": "¿Tengo que aceptar una invitación yo o lo haces tú?"
+  },
+  "decline": {
+    "one": "Me gustaría rechazar una invitación.",
+    "two": "¿Tengo que rechazar una invitación yo o lo haces tú?"
+  },
+  "suggest": {
+    "one": "Me gustaría proponer una idea.",
+    "two": "¿Tengo que proponer una idea yo o lo haces tú?"
+  },
+  "confirm": {
+    "one": "Me gustaría confirmar los planes.",
+    "two": "¿Tengo que confirmar los planes yo o lo haces tú?"
+  },
+  "reschedule": {
+    "one": "Me gustaría cambiar la fecha de una cita.",
+    "two": "¿Tengo que cambiar la fecha de una cita yo o lo haces tú?"
+  },
+  "cancel": {
+    "one": "Me gustaría cancelar una cita.",
+    "two": "¿Tengo que cancelar una cita yo o lo haces tú?"
+  },
+  "bring_a_friend": {
+    "one": "Me gustaría llevar a un amigo.",
+    "two": "¿Tengo que llevar a un amigo yo o lo haces tú?"
+  },
+  "arrive_on_time": {
+    "one": "Me gustaría llegar a tiempo.",
+    "two": "¿Tengo que llegar a tiempo yo o lo haces tú?"
+  },
+  "pick_someone_up": {
+    "one": "Me gustaría recoger a alguien.",
+    "two": "¿Tengo que recoger a alguien yo o lo haces tú?"
+  },
+  "this_weekend": {
+    "one": "¿Podemos hablar este fin de semana?",
+    "two": "Puedo llamarte este fin de semana."
+  },
+  "next_weekend": {
+    "one": "¿Podemos hablar próximo fin de semana?",
+    "two": "Puedo llamarte próximo fin de semana."
+  },
+  "after_work": {
+    "one": "¿Podemos hablar después del trabajo?",
+    "two": "Puedo llamarte después del trabajo."
+  },
+  "before_lunch": {
+    "one": "¿Podemos hablar antes de comer?",
+    "two": "Puedo llamarte antes de comer."
+  },
+  "around_noon": {
+    "one": "¿Podemos hablar sobre el mediodía?",
+    "two": "Puedo llamarte sobre el mediodía."
+  },
+  "early_in_the_morning": {
+    "one": "¿Podemos hablar temprano por la mañana?",
+    "two": "Puedo llamarte temprano por la mañana."
+  },
+  "late_in_the_evening": {
+    "one": "¿Podemos hablar a última hora de la tarde?",
+    "two": "Puedo llamarte a última hora de la tarde."
+  },
+  "in_half_an_hour": {
+    "one": "¿Podemos hablar dentro de media hora?",
+    "two": "Puedo llamarte dentro de media hora."
+  },
+  "in_a_few_days": {
+    "one": "¿Podemos hablar dentro de unos días?",
+    "two": "Puedo llamarte dentro de unos días."
+  },
+  "as_soon_as_possible": {
+    "one": "¿Podemos hablar lo antes posible?",
+    "two": "Puedo llamarte lo antes posible."
+  }
+}

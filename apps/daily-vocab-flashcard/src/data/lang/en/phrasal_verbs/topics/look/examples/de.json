@@ -1,0 +1,302 @@
+{
+  "look_after_child": {
+    "one": "Kannst du heute Nachmittag auf die Kinder aufpassen?",
+    "two": "Wie kann ich auf ein Kind aufpassen?",
+    "three": "Ich muss für ein paar Stunden auf ein Kind aufpassen.",
+    "four": "Ich dachte, ich müsste in Abwesenheit der Eltern auf ein Kind aufpassen.",
+    "five": "Ich konnte für ein paar Stunden auf ein Kind aufpassen.",
+    "six": "Vielleicht muss ich in Abwesenheit der Eltern auf ein Kind aufpassen.",
+    "seven": "Ich würde für ein paar Stunden gern auf ein Kind aufpassen.",
+    "eight": "Muss ich in Abwesenheit der Eltern auf ein Kind aufpassen?"
+  },
+  "look_ahead_week": {
+    "one": "Lass uns für die nächste Woche vorausplanen und unsere Arbeit organisieren.",
+    "two": "Wie kann ich für die nächste Woche vorausplanen?",
+    "three": "Ich muss mit meinem Team für die nächste Woche vorausplanen.",
+    "four": "Ich dachte, ich müsste vor dem Wochenende für die nächste Woche vorausplanen.",
+    "five": "Ich konnte mit meinem Team für die nächste Woche vorausplanen.",
+    "six": "Vielleicht muss ich vor dem Wochenende für die nächste Woche vorausplanen.",
+    "seven": "Ich würde mit meinem Team gern für die nächste Woche vorausplanen.",
+    "eight": "Muss ich vor dem Wochenende für die nächste Woche vorausplanen?"
+  },
+  "look_around_flat": {
+    "one": "Wir besichtigten die Wohnung vor der Unterzeichnung des Mietvertrags.",
+    "two": "Wie kann ich eine Wohnung besichtigen?",
+    "three": "Ich muss bei Tageslicht eine Wohnung besichtigen.",
+    "four": "Ich dachte, ich müsste mit dem Eigentümer eine Wohnung besichtigen.",
+    "five": "Ich konnte bei Tageslicht eine Wohnung besichtigen.",
+    "six": "Vielleicht muss ich mit dem Eigentümer eine Wohnung besichtigen.",
+    "seven": "Ich würde bei Tageslicht gern eine Wohnung besichtigen.",
+    "eight": "Muss ich mit dem Eigentümer eine Wohnung besichtigen?"
+  },
+  "look_around_shop": {
+    "one": "Ich sehe mich nur im Laden um, danke.",
+    "two": "Wie kann ich mich in einem Laden umsehen?",
+    "three": "Ich muss mich beim Warten auf einen Freund in einem Laden umsehen.",
+    "four": "Ich dachte, ich müsste mich ohne einen Einkauf in einem Laden umsehen.",
+    "five": "Ich konnte mich beim Warten auf einen Freund in einem Laden umsehen.",
+    "six": "Vielleicht muss ich mich ohne einen Einkauf in einem Laden umsehen.",
+    "seven": "Ich würde mich beim Warten auf einen Freund gern in einem Laden umsehen.",
+    "eight": "Muss ich mich ohne einen Einkauf in einem Laden umsehen?"
+  },
+  "look_at_problem": {
+    "one": "Wir müssen dieses Problem aus einem anderen Blickwinkel betrachten.",
+    "two": "Wie kann ich ein Problem betrachten?",
+    "three": "Ich muss mit einem Experten ein Problem betrachten.",
+    "four": "Ich dachte, ich müsste genauer ein Problem betrachten.",
+    "five": "Ich konnte mit einem Experten ein Problem betrachten.",
+    "six": "Vielleicht muss ich genauer ein Problem betrachten.",
+    "seven": "Ich würde mit einem Experten gern ein Problem betrachten.",
+    "eight": "Muss ich genauer ein Problem betrachten?"
+  },
+  "look_at_bill": {
+    "one": "Wenn der Motor beschädigt ist, müssen wir mit einer hohen Rechnung rechnen.",
+    "two": "Könnte ich mit einer hohen Rechnung rechnen müssen?",
+    "three": "Vielleicht könnte ich ohne Versicherung mit einer hohen Rechnung rechnen müssen.",
+    "four": "Ich dachte, ich könnte nach den Reparaturen mit einer hohen Rechnung rechnen müssen.",
+    "five": "Ich dachte nicht, dass ich ohne Versicherung mit einer hohen Rechnung rechnen müssen würde.",
+    "six": "Ich könnte nach den Reparaturen mit einer hohen Rechnung rechnen müssen.",
+    "seven": "Ich würde ohne Versicherung wahrscheinlich mit einer hohen Rechnung rechnen müssen.",
+    "eight": "Könnte ich nach den Reparaturen mit einer hohen Rechnung rechnen müssen?"
+  },
+  "look_back_holiday": {
+    "one": "Wir blicken mit großer Freude auf diesen Urlaub zurück.",
+    "two": "Wie kann ich auf einen Urlaub zurückblicken?",
+    "three": "Ich muss viele Jahre später auf einen Urlaub zurückblicken.",
+    "four": "Ich dachte, ich müsste mit einem Lächeln auf einen Urlaub zurückblicken.",
+    "five": "Ich konnte viele Jahre später auf einen Urlaub zurückblicken.",
+    "six": "Vielleicht muss ich mit einem Lächeln auf einen Urlaub zurückblicken.",
+    "seven": "Ich würde viele Jahre später gern auf einen Urlaub zurückblicken.",
+    "eight": "Muss ich mit einem Lächeln auf einen Urlaub zurückblicken?"
+  },
+  "look_down_ground": {
+    "one": "Er schaute auf den Boden hinunter und sagte nichts.",
+    "two": "Wie kann ich auf den Boden hinunterschauen?",
+    "three": "Ich muss zur Kontrolle meines Tritts auf den Boden hinunterschauen.",
+    "four": "Ich dachte, ich müsste vom Balkon aus auf den Boden hinunterschauen.",
+    "five": "Ich konnte zur Kontrolle meines Tritts auf den Boden hinunterschauen.",
+    "six": "Vielleicht muss ich vom Balkon aus auf den Boden hinunterschauen.",
+    "seven": "Ich würde zur Kontrolle meines Tritts gern auf den Boden hinunterschauen.",
+    "eight": "Muss ich vom Balkon aus auf den Boden hinunterschauen?"
+  },
+  "look_down_on_person": {
+    "one": "Sie sieht nie auf Leute herab, die weniger verdienen.",
+    "two": "Könnte ich auf jemanden herabsehen?",
+    "three": "Vielleicht könnte ich wegen seiner Herkunft auf jemanden herabsehen.",
+    "four": "Ich dachte, ich könnte unbemerkt auf jemanden herabsehen.",
+    "five": "Ich dachte nicht, dass ich wegen seiner Herkunft auf jemanden herabsehen würde.",
+    "six": "Ich könnte unbemerkt auf jemanden herabsehen.",
+    "seven": "Ich würde wegen seiner Herkunft wahrscheinlich auf jemanden herabsehen.",
+    "eight": "Könnte ich unbemerkt auf jemanden herabsehen?"
+  },
+  "look_for_keys": {
+    "one": "Ich suche schon den ganzen Morgen meine Schlüssel.",
+    "two": "Wie kann ich meine Schlüssel suchen?",
+    "three": "Ich muss vor dem Aufbruch meine Schlüssel suchen.",
+    "four": "Ich dachte, ich müsste in meinen Manteltaschen meine Schlüssel suchen.",
+    "five": "Ich konnte vor dem Aufbruch meine Schlüssel suchen.",
+    "six": "Vielleicht muss ich in meinen Manteltaschen meine Schlüssel suchen.",
+    "seven": "Ich würde vor dem Aufbruch gern meine Schlüssel suchen.",
+    "eight": "Muss ich in meinen Manteltaschen meine Schlüssel suchen?"
+  },
+  "look_forward_friends": {
+    "one": "Ich freue mich darauf, meine Freunde am Samstag wiederzusehen.",
+    "two": "Könnte ich mich auf ein Wiedersehen mit Freunden freuen?",
+    "three": "Vielleicht könnte ich mich an den Feiertagen auf ein Wiedersehen mit Freunden freuen.",
+    "four": "Ich dachte, ich könnte mich nach einer langen Reise auf ein Wiedersehen mit Freunden freuen.",
+    "five": "Ich dachte nicht, dass ich mich an den Feiertagen auf ein Wiedersehen mit Freunden freuen würde.",
+    "six": "Ich könnte mich nach einer langen Reise auf ein Wiedersehen mit Freunden freuen.",
+    "seven": "Ich würde mich an den Feiertagen wahrscheinlich auf ein Wiedersehen mit Freunden freuen.",
+    "eight": "Könnte ich mich nach einer langen Reise auf ein Wiedersehen mit Freunden freuen?"
+  },
+  "look_in_on_neighbour": {
+    "one": "Kannst du bei unserem älteren Nachbarn vorbeischauen?",
+    "two": "Wie kann ich bei einem Nachbarn vorbeischauen?",
+    "three": "Ich muss zur Kontrolle, ob alles in Ordnung ist bei einem Nachbarn vorbeischauen.",
+    "four": "Ich dachte, ich müsste auf dem Heimweg bei einem Nachbarn vorbeischauen.",
+    "five": "Ich konnte zur Kontrolle, ob alles in Ordnung ist bei einem Nachbarn vorbeischauen.",
+    "six": "Vielleicht muss ich auf dem Heimweg bei einem Nachbarn vorbeischauen.",
+    "seven": "Ich würde zur Kontrolle, ob alles in Ordnung ist gern bei einem Nachbarn vorbeischauen.",
+    "eight": "Muss ich auf dem Heimweg bei einem Nachbarn vorbeischauen?"
+  },
+  "look_into_problem": {
+    "one": "Der Vorgesetzte versprach, dem Problem nachzugehen.",
+    "two": "Wie kann ich einem Problem nachgehen?",
+    "three": "Ich muss mit dem Technikteam einem Problem nachgehen.",
+    "four": "Ich dachte, ich müsste vor meiner Antwort einem Problem nachgehen.",
+    "five": "Ich konnte mit dem Technikteam einem Problem nachgehen.",
+    "six": "Vielleicht muss ich vor meiner Antwort einem Problem nachgehen.",
+    "seven": "Ich würde mit dem Technikteam gern einem Problem nachgehen.",
+    "eight": "Muss ich vor meiner Antwort einem Problem nachgehen?"
+  },
+  "look_on_watching": {
+    "one": "Mehrere Leute sahen tatenlos zu.",
+    "two": "Könnte ich tatenlos zusehen?",
+    "three": "Vielleicht könnte ich während eines Streits tatenlos zusehen.",
+    "four": "Ich dachte, ich könnte aus der Ferne tatenlos zusehen.",
+    "five": "Ich dachte nicht, dass ich während eines Streits tatenlos zusehen würde.",
+    "six": "Ich könnte aus der Ferne tatenlos zusehen.",
+    "seven": "Ich würde während eines Streits wahrscheinlich tatenlos zusehen.",
+    "eight": "Könnte ich aus der Ferne tatenlos zusehen?"
+  },
+  "look_on_as_friend": {
+    "one": "Ich habe sie immer als Freundin betrachtet.",
+    "two": "Wie kann ich jemanden als Freund betrachten?",
+    "three": "Ich muss trotz unserer Unterschiede jemanden als Freund betrachten.",
+    "four": "Ich dachte, ich müsste nach gemeinsamer Arbeit jemanden als Freund betrachten.",
+    "five": "Ich konnte trotz unserer Unterschiede jemanden als Freund betrachten.",
+    "six": "Vielleicht muss ich nach gemeinsamer Arbeit jemanden als Freund betrachten.",
+    "seven": "Ich würde trotz unserer Unterschiede gern jemanden als Freund betrachten.",
+    "eight": "Muss ich nach gemeinsamer Arbeit jemanden als Freund betrachten?"
+  },
+  "look_onto_garden": {
+    "one": "Die Wohnung blickt auf einen schönen Garten.",
+    "two": "Könnte die Wohnung hinter dem Haus auf einen Garten blicken?",
+    "three": "Die Wohnung könnte statt auf die Hauptstraße auf einen Garten blicken.",
+    "four": "Ich dachte, die Wohnung könnte hinter dem Haus auf einen Garten blicken.",
+    "five": "Ich hätte nicht gedacht, dass die Wohnung statt auf die Hauptstraße auf einen Garten blicken könnte.",
+    "six": "Vielleicht könnte die Wohnung hinter dem Haus auf einen Garten blicken.",
+    "seven": "Ich denke, dass die Wohnung statt auf die Hauptstraße auf einen Garten blicken könnte.",
+    "eight": "Kann die Wohnung hinter dem Haus auf einen Garten blicken?"
+  },
+  "look_out_window": {
+    "one": "Sie schaute aus dem Fenster, um nach dem Wetter zu sehen.",
+    "two": "Wie kann ich aus dem Fenster schauen?",
+    "three": "Ich muss bei einem Geräusch aus dem Fenster schauen.",
+    "four": "Ich dachte, ich müsste vor dem Anziehen aus dem Fenster schauen.",
+    "five": "Ich konnte bei einem Geräusch aus dem Fenster schauen.",
+    "six": "Vielleicht muss ich vor dem Anziehen aus dem Fenster schauen.",
+    "seven": "Ich würde bei einem Geräusch gern aus dem Fenster schauen.",
+    "eight": "Muss ich vor dem Anziehen aus dem Fenster schauen?"
+  },
+  "look_out_for_traffic": {
+    "one": "Achte auf den Verkehr, wenn du diese Straße überquerst.",
+    "two": "Wie kann ich auf den Verkehr achten?",
+    "three": "Ich muss beim Radfahren auf den Verkehr achten.",
+    "four": "Ich dachte, ich müsste an der belebten Kreuzung auf den Verkehr achten.",
+    "five": "Ich konnte beim Radfahren auf den Verkehr achten.",
+    "six": "Vielleicht muss ich an der belebten Kreuzung auf den Verkehr achten.",
+    "seven": "Ich würde beim Radfahren gern auf den Verkehr achten.",
+    "eight": "Muss ich an der belebten Kreuzung auf den Verkehr achten?"
+  },
+  "look_out_for_friend": {
+    "one": "Wir geben immer aufeinander acht.",
+    "two": "Wie kann ich auf einen Freund achtgeben?",
+    "three": "Ich muss in einer schwierigen Zeit auf einen Freund achtgeben.",
+    "four": "Ich dachte, ich müsste in einer neuen Stadt auf einen Freund achtgeben.",
+    "five": "Ich konnte in einer schwierigen Zeit auf einen Freund achtgeben.",
+    "six": "Vielleicht muss ich in einer neuen Stadt auf einen Freund achtgeben.",
+    "seven": "Ich würde in einer schwierigen Zeit gern auf einen Freund achtgeben.",
+    "eight": "Muss ich in einer neuen Stadt auf einen Freund achtgeben?"
+  },
+  "look_over_report": {
+    "one": "Kannst du meinen Bericht überfliegen, bevor ich ihn abschicke?",
+    "two": "Wie kann ich einen Bericht überfliegen?",
+    "three": "Ich muss vor der Besprechung einen Bericht überfliegen.",
+    "four": "Ich dachte, ich müsste auf offensichtliche Fehler einen Bericht überfliegen.",
+    "five": "Ich konnte vor der Besprechung einen Bericht überfliegen.",
+    "six": "Vielleicht muss ich auf offensichtliche Fehler einen Bericht überfliegen.",
+    "seven": "Ich würde vor der Besprechung gern einen Bericht überfliegen.",
+    "eight": "Muss ich auf offensichtliche Fehler einen Bericht überfliegen?"
+  },
+  "look_over_wall": {
+    "one": "Er stellte sich auf eine Kiste, um über die Mauer zu schauen.",
+    "two": "Wie kann ich über eine Mauer schauen?",
+    "three": "Ich muss ohne Leiter über eine Mauer schauen.",
+    "four": "Ich dachte, ich müsste vom Weg aus über eine Mauer schauen.",
+    "five": "Ich konnte ohne Leiter über eine Mauer schauen.",
+    "six": "Vielleicht muss ich vom Weg aus über eine Mauer schauen.",
+    "seven": "Ich würde ohne Leiter gern über eine Mauer schauen.",
+    "eight": "Muss ich vom Weg aus über eine Mauer schauen?"
+  },
+  "look_through_applications": {
+    "one": "Wir sahen gestern alle Bewerbungen durch.",
+    "two": "Wie kann ich die Bewerbungen durchsehen?",
+    "three": "Ich muss mit dem Einstellungsteam die Bewerbungen durchsehen.",
+    "four": "Ich dachte, ich müsste vor der Auswahl eines Bewerbers die Bewerbungen durchsehen.",
+    "five": "Ich konnte mit dem Einstellungsteam die Bewerbungen durchsehen.",
+    "six": "Vielleicht muss ich vor der Auswahl eines Bewerbers die Bewerbungen durchsehen.",
+    "seven": "Ich würde mit dem Einstellungsteam gern die Bewerbungen durchsehen.",
+    "eight": "Muss ich vor der Auswahl eines Bewerbers die Bewerbungen durchsehen?"
+  },
+  "look_through_person": {
+    "one": "Sie sah durch mich hindurch, ohne zu grüßen.",
+    "two": "Könnte ich durch jemanden hindurchsehen?",
+    "three": "Vielleicht könnte ich ohne Wiedererkennen durch jemanden hindurchsehen.",
+    "four": "Ich dachte, ich könnte auf einer vollen Party durch jemanden hindurchsehen.",
+    "five": "Ich dachte nicht, dass ich ohne Wiedererkennen durch jemanden hindurchsehen würde.",
+    "six": "Ich könnte auf einer vollen Party durch jemanden hindurchsehen.",
+    "seven": "Ich würde ohne Wiedererkennen wahrscheinlich durch jemanden hindurchsehen.",
+    "eight": "Könnte ich auf einer vollen Party durch jemanden hindurchsehen?"
+  },
+  "look_to_mentor": {
+    "one": "Ich hole mir bei meinem Mentor Rat zu meiner Karriere.",
+    "two": "Wie kann ich mir bei einem Mentor Rat holen?",
+    "three": "Ich muss mir für einen Berufswechsel bei einem Mentor Rat holen.",
+    "four": "Ich dachte, ich müsste mir vor einer Entscheidung bei einem Mentor Rat holen.",
+    "five": "Ich konnte mir für einen Berufswechsel bei einem Mentor Rat holen.",
+    "six": "Vielleicht muss ich mir vor einer Entscheidung bei einem Mentor Rat holen.",
+    "seven": "Ich würde mir für einen Berufswechsel gern bei einem Mentor Rat holen.",
+    "eight": "Muss ich mir vor einer Entscheidung bei einem Mentor Rat holen?"
+  },
+  "look_to_expand": {
+    "one": "Sie wollen das Unternehmen nächstes Jahr erweitern.",
+    "two": "Könnte ich eine Unternehmenserweiterung anstreben?",
+    "three": "Vielleicht könnte ich mit einem neuen Partner eine Unternehmenserweiterung anstreben.",
+    "four": "Ich dachte, ich könnte in ein anderes Land eine Unternehmenserweiterung anstreben.",
+    "five": "Ich dachte nicht, dass ich mit einem neuen Partner eine Unternehmenserweiterung anstreben würde.",
+    "six": "Ich könnte in ein anderes Land eine Unternehmenserweiterung anstreben.",
+    "seven": "Ich würde mit einem neuen Partner wahrscheinlich eine Unternehmenserweiterung anstreben.",
+    "eight": "Könnte ich in ein anderes Land eine Unternehmenserweiterung anstreben?"
+  },
+  "look_up_word": {
+    "one": "Schlag alle Wörter nach, die du nicht verstehst.",
+    "two": "Wie kann ich ein Wort nachschlagen?",
+    "three": "Ich muss beim Lesen eines Buches ein Wort nachschlagen.",
+    "four": "Ich dachte, ich müsste auf meinem Handy ein Wort nachschlagen.",
+    "five": "Ich konnte beim Lesen eines Buches ein Wort nachschlagen.",
+    "six": "Vielleicht muss ich auf meinem Handy ein Wort nachschlagen.",
+    "seven": "Ich würde beim Lesen eines Buches gern ein Wort nachschlagen.",
+    "eight": "Muss ich auf meinem Handy ein Wort nachschlagen?"
+  },
+  "look_up_to_brother": {
+    "one": "Er hat seinen älteren Bruder immer bewundert.",
+    "two": "Könnte ich einen älteren Bruder bewundern?",
+    "three": "Vielleicht könnte ich wegen seiner Freundlichkeit einen älteren Bruder bewundern.",
+    "four": "Ich dachte, ich könnte als Vorbild einen älteren Bruder bewundern.",
+    "five": "Ich dachte nicht, dass ich wegen seiner Freundlichkeit einen älteren Bruder bewundern würde.",
+    "six": "Ich könnte als Vorbild einen älteren Bruder bewundern.",
+    "seven": "Ich würde wegen seiner Freundlichkeit wahrscheinlich einen älteren Bruder bewundern.",
+    "eight": "Könnte ich als Vorbild einen älteren Bruder bewundern?"
+  },
+  "look_up_friend": {
+    "one": "Besuch mich, wenn du mal in der Stadt bist.",
+    "two": "Wie kann ich einen alten Freund besuchen?",
+    "three": "Ich muss nach vielen Jahren einen alten Freund besuchen.",
+    "four": "Ich dachte, ich müsste während einer Geschäftsreise einen alten Freund besuchen.",
+    "five": "Ich konnte nach vielen Jahren einen alten Freund besuchen.",
+    "six": "Vielleicht muss ich während einer Geschäftsreise einen alten Freund besuchen.",
+    "seven": "Ich würde nach vielen Jahren gern einen alten Freund besuchen.",
+    "eight": "Muss ich während einer Geschäftsreise einen alten Freund besuchen?"
+  },
+  "look_up_stars": {
+    "one": "Vom Campingplatz aus schauten wir zu den Sternen hinauf.",
+    "two": "Wie kann ich zu den Sternen hinaufschauen?",
+    "three": "Ich muss fern der Stadtlichter zu den Sternen hinaufschauen.",
+    "four": "Ich dachte, ich müsste in einer klaren Nacht zu den Sternen hinaufschauen.",
+    "five": "Ich konnte fern der Stadtlichter zu den Sternen hinaufschauen.",
+    "six": "Vielleicht muss ich in einer klaren Nacht zu den Sternen hinaufschauen.",
+    "seven": "Ich würde fern der Stadtlichter gern zu den Sternen hinaufschauen.",
+    "eight": "Muss ich in einer klaren Nacht zu den Sternen hinaufschauen?"
+  },
+  "look_up_improve": {
+    "one": "Nach einem schwachen Winter bessert sich die Geschäftslage endlich.",
+    "two": "Könnte die Geschäftslage sich während der Sommersaison bessern?",
+    "three": "Die Geschäftslage könnte sich nach der Neueröffnung bessern.",
+    "four": "Ich dachte, die Geschäftslage könnte sich während der Sommersaison bessern.",
+    "five": "Ich hätte nicht gedacht, dass die Geschäftslage sich nach der Neueröffnung bessern könnte.",
+    "six": "Vielleicht könnte die Geschäftslage sich während der Sommersaison bessern.",
+    "seven": "Ich denke, dass die Geschäftslage sich nach der Neueröffnung bessern könnte.",
+    "eight": "Kann die Geschäftslage sich während der Sommersaison bessern?"
+  }
+}

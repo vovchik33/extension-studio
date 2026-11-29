@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "one": "¿Cuál es tu asignatura favorita? — Las matemáticas.",
+    "two": "Los jueves tenemos matemáticas."
+  },
+  "history": {
+    "one": "¿Cuál es tu asignatura favorita? — La historia.",
+    "two": "Los jueves tenemos historia."
+  },
+  "geography": {
+    "one": "¿Cuál es tu asignatura favorita? — La geografía.",
+    "two": "Los jueves tenemos geografía."
+  },
+  "biology": {
+    "one": "¿Cuál es tu asignatura favorita? — La biología.",
+    "two": "Los jueves tenemos biología."
+  },
+  "chemistry": {
+    "one": "¿Cuál es tu asignatura favorita? — La química.",
+    "two": "Los jueves tenemos química."
+  },
+  "physics": {
+    "one": "¿Cuál es tu asignatura favorita? — La física.",
+    "two": "Los jueves tenemos física."
+  },
+  "literature": {
+    "one": "¿Cuál es tu asignatura favorita? — La literatura.",
+    "two": "Los jueves tenemos literatura."
+  },
+  "computing": {
+    "one": "¿Cuál es tu asignatura favorita? — La informática.",
+    "two": "Los jueves tenemos informática."
+  },
+  "art_class": {
+    "one": "¿Cuál es tu asignatura favorita? — La educación plástica.",
+    "two": "Los jueves tenemos educación plástica."
+  },
+  "physical_education": {
+    "one": "¿Cuál es tu asignatura favorita? — La educación física.",
+    "two": "Los jueves tenemos educación física."
+  },
+  "notebook": {
+    "one": "Escribe la fecha arriba, en la hoja del cuaderno.",
+    "two": "Me he dejado el cuaderno en casa."
+  },
+  "textbook": {
+    "one": "En mi mochila hay sitio para el libro de texto.",
+    "two": "¿Qué tienes en el pupitre? — El libro de texto."
+  },
+  "dictionary": {
+    "one": "En mi mochila hay sitio para el diccionario.",
+    "two": "¿Qué tienes en el pupitre? — El diccionario."
+  },
+  "folder": {
+    "one": "En mi mochila hay sitio para la carpeta.",
+    "two": "¿Qué tienes en el pupitre? — La carpeta."
+  },
+  "ruler": {
+    "one": "En mi mochila hay sitio para la regla.",
+    "two": "¿Qué tienes en el pupitre? — La regla."
+  },
+  "eraser": {
+    "one": "En mi mochila hay sitio para la goma de borrar.",
+    "two": "¿Qué tienes en el pupitre? — La goma de borrar."
+  },
+  "highlighter": {
+    "one": "En mi mochila hay sitio para el rotulador fluorescente.",
+    "two": "¿Qué tienes en el pupitre? — El rotulador fluorescente."
+  },
+  "calculator": {
+    "one": "En mi mochila hay sitio para la calculadora.",
+    "two": "¿Qué tienes en el pupitre? — La calculadora."
+  },
+  "glue_stick": {
+    "one": "En mi mochila hay sitio para el pegamento en barra.",
+    "two": "¿Qué tienes en el pupitre? — El pegamento en barra."
+  },
+  "pencil_case": {
+    "one": "En mi mochila hay sitio para el estuche.",
+    "two": "¿Qué tienes en el pupitre? — El estuche."
+  },
+  "homework": {
+    "one": "¿De qué te habló el profesor? — De esto: los deberes.",
+    "two": "Tenemos que hablar de esto antes de clase: los deberes."
+  },
+  "exercise_task": {
+    "one": "¿De qué te habló el profesor? — De esto: el ejercicio.",
+    "two": "Tenemos que hablar de esto antes de clase: el ejercicio."
+  },
+  "project": {
+    "one": "¿De qué te habló el profesor? — De esto: el proyecto.",
+    "two": "Tenemos que hablar de esto antes de clase: el proyecto."
+  },
+  "group_work": {
+    "one": "¿De qué te habló el profesor? — De esto: el trabajo en grupo.",
+    "two": "Tenemos que hablar de esto antes de clase: el trabajo en grupo."
+  },
+  "presentation": {
+    "one": "¿De qué te habló el profesor? — De esto: la presentación.",
+    "two": "Tenemos que hablar de esto antes de clase: la presentación."
+  },
+  "oral_exam": {
+    "one": "¿De qué te habló el profesor? — De esto: el examen oral.",
+    "two": "Tenemos que hablar de esto antes de clase: el examen oral."
+  },
+  "written_exam": {
+    "one": "¿De qué te habló el profesor? — De esto: el examen escrito.",
+    "two": "Tenemos que hablar de esto antes de clase: el examen escrito."
+  },
+  "revision": {
+    "one": "¿De qué te habló el profesor? — De esto: el repaso.",
+    "two": "Tenemos que hablar de esto antes de clase: el repaso."
+  },
+  "grade": {
+    "one": "¿De qué te habló el profesor? — De esto: la nota.",
+    "two": "Tenemos que hablar de esto antes de clase: la nota."
+  },
+  "certificate": {
+    "one": "¿De qué te habló el profesor? — De esto: el certificado.",
+    "two": "Tenemos que hablar de esto antes de clase: el certificado."
+  }
+}

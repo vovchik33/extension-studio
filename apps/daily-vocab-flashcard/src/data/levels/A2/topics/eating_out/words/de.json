@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "text": "Speisekarte",
+    "transcription": "/ʃpˈaɪzeːkˌaɾtə/"
+  },
+  "daily_special": {
+    "text": "Tagesgericht",
+    "transcription": "/tˈɑɡɛsɡˌeːrɪçt/"
+  },
+  "starter": {
+    "text": "Vorspeise",
+    "transcription": "/fˈoːɾʃpˌaɪzə/"
+  },
+  "main_course": {
+    "text": "Hauptgericht",
+    "transcription": "/hˈaʊptɡərˌɪçt/"
+  },
+  "side_dish": {
+    "text": "Beilage",
+    "transcription": "/bˈaɪlɑːɡə/"
+  },
+  "dessert": {
+    "text": "Nachtisch",
+    "transcription": "/nˈaxtɪʃ/"
+  },
+  "kids_menu": {
+    "text": "Kinderkarte",
+    "transcription": "/kˈɪndɜkˌaɾtə/"
+  },
+  "drinks_menu": {
+    "text": "Getränkekarte",
+    "transcription": "/ɡətɾˈɛnkeːkˌaɾtə/"
+  },
+  "vegetarian_option": {
+    "text": "Vegetarische Angebot",
+    "transcription": "/vˌeːɡeːtˈɑrɪʃə ˈanɡəbˌoːt/"
+  },
+  "set_menu": {
+    "text": "Menü mit festen Gängen",
+    "transcription": "/meːnˈyː mɪt fˈɛstən ɡˈɛŋən/"
+  },
+  "omelette": {
+    "text": "Omelett",
+    "transcription": "/ˌoːməlˈɛt/"
+  },
+  "roast_chicken": {
+    "text": "Brathähnchen",
+    "transcription": "/bɾˈatɛːnçən/"
+  },
+  "grilled_fish": {
+    "text": "Gegrillte Fisch",
+    "transcription": "/ɡəɡɾˈɪltə fˈɪʃ/"
+  },
+  "vegetable_stew": {
+    "text": "Gemüseeintopf",
+    "transcription": "/ɡəmˈyːzeːˌɪntɔpf/"
+  },
+  "fried_rice": {
+    "text": "Gebratene Reis",
+    "transcription": "/ɡəbɾˈɑtənə rˈaɪs/"
+  },
+  "mashed_potatoes": {
+    "text": "Kartoffelpüree",
+    "transcription": "/kaɾtˈɔfəlpˌyːreː/"
+  },
+  "fruit_salad": {
+    "text": "Obstsalat",
+    "transcription": "/ˌɔpstzalˈɑːt/"
+  },
+  "apple_pie": {
+    "text": "Apfelkuchen",
+    "transcription": "/ˈapfəlkˌʊxən/"
+  },
+  "ice_cream": {
+    "text": "Eis",
+    "transcription": "/ˈaɪs/"
+  },
+  "cheesecake": {
+    "text": "Käsekuchen",
+    "transcription": "/kˈɛːzeːkˌʊxən/"
+  },
+  "spicy": {
+    "text": "Scharf",
+    "transcription": "/ʃˈaɾf/"
+  },
+  "salty": {
+    "text": "Salzig",
+    "transcription": "/zˈaltsɪç/"
+  },
+  "sweet": {
+    "text": "Süß",
+    "transcription": "/zˈyːs/"
+  },
+  "sour": {
+    "text": "Sauer",
+    "transcription": "/zˈaʊɜ/"
+  },
+  "bitter": {
+    "text": "Bitter",
+    "transcription": "/bˈɪtɜ/"
+  },
+  "crispy": {
+    "text": "Knusprig",
+    "transcription": "/knˈʊʃpɾɪç/"
+  },
+  "greasy": {
+    "text": "Fettig",
+    "transcription": "/fˈɛtɪç/"
+  },
+  "vegetarian": {
+    "text": "Vegetarisch",
+    "transcription": "/vˌeːɡeːtˈɑrɪʃ/"
+  },
+  "gluten_free": {
+    "text": "Glutenfrei",
+    "transcription": "/ɡlˈuːtənfrˌaɪ/"
+  },
+  "homemade": {
+    "text": "Hausgemacht",
+    "transcription": "/hˈaʊsɡəmˌaxt/"
+  }
+}

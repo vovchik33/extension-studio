@@ -1,0 +1,122 @@
+{
+  "basketball": {
+    "text": "Baschet",
+    "transcription": "/baskˈet/"
+  },
+  "volleyball": {
+    "text": "Volei",
+    "transcription": "/vˈoleɪ/"
+  },
+  "badminton": {
+    "text": "Badminton",
+    "transcription": "/bˌadmintˈon/"
+  },
+  "table_tennis": {
+    "text": "Tenis de masă",
+    "transcription": "/tˈenis de mˈasə/"
+  },
+  "handball": {
+    "text": "Handbal",
+    "transcription": "/handbˈal/"
+  },
+  "cycling": {
+    "text": "Ciclism",
+    "transcription": "/tʃiklˈism/"
+  },
+  "skating": {
+    "text": "Patinaj",
+    "transcription": "/pˌatinˈaʒ/"
+  },
+  "climbing": {
+    "text": "Escaladă",
+    "transcription": "/ˌeskalˈadə/"
+  },
+  "rowing": {
+    "text": "Canotaj",
+    "transcription": "/kˌanotˈaʒ/"
+  },
+  "gymnastics": {
+    "text": "Gimnastică",
+    "transcription": "/dʒimnˈastikˌə/"
+  },
+  "helmet": {
+    "text": "Cască",
+    "transcription": "/kˈaskə/"
+  },
+  "racket": {
+    "text": "Rachetă",
+    "transcription": "/rakˈetə/"
+  },
+  "sports_bag": {
+    "text": "Geantă de sport",
+    "transcription": "/dʒˈeantə de spˈort/"
+  },
+  "sports_shoes": {
+    "text": "Pantofi sport",
+    "transcription": "/pantˈofʲʲ spˈort/"
+  },
+  "water_bottle": {
+    "text": "Sticlă de apă",
+    "transcription": "/stˈiklə de ˈapə/"
+  },
+  "jump_rope": {
+    "text": "Coardă de sărit",
+    "transcription": "/kˈɔardə de səɾˈit/"
+  },
+  "exercise_mat": {
+    "text": "Saltea de exerciții",
+    "transcription": "/saltˈea de ˌeɡzertʃˈitsiɪ/"
+  },
+  "knee_pads": {
+    "text": "Genunchiere",
+    "transcription": "/dʒˌenunkjˈeɾe/"
+  },
+  "stopwatch": {
+    "text": "Cronometru",
+    "transcription": "/krˌonomˈetru/"
+  },
+  "swim_goggles": {
+    "text": "Ochelari de înot",
+    "transcription": "/ˌokelˈaɾʲʲ de ɨnˈot/"
+  },
+  "training_session": {
+    "text": "Antrenament",
+    "transcription": "/ˌantrenamˈent/"
+  },
+  "warm_up": {
+    "text": "Încălzire",
+    "transcription": "/ˌɨnkəlzˈiɾe/"
+  },
+  "stretching": {
+    "text": "Exerciții de întindere",
+    "transcription": "/ˌeɡzertʃˈitsiɪ de ˌɨntindˈeɾe/"
+  },
+  "strength_training": {
+    "text": "Antrenament de forță",
+    "transcription": "/ˌantrenamˈent de fˈortsə/"
+  },
+  "match": {
+    "text": "Meci",
+    "transcription": "/mˈetʃʲ/"
+  },
+  "tournament": {
+    "text": "Turneu",
+    "transcription": "/turnˈeʊ/"
+  },
+  "coach": {
+    "text": "Antrenor",
+    "transcription": "/ˌantrenˈor/"
+  },
+  "teammate": {
+    "text": "Coechipier",
+    "transcription": "/kˌoekipjˈer/"
+  },
+  "referee": {
+    "text": "Arbitru",
+    "transcription": "/arbˈitru/"
+  },
+  "score": {
+    "text": "Scor",
+    "transcription": "/skˈor/"
+  }
+}

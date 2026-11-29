@@ -1,0 +1,122 @@
+{
+  "shop": {
+    "text": "Магазин",
+    "transcription": "/mahˈazɪn/"
+  },
+  "supermarket": {
+    "text": "Супермаркет",
+    "transcription": "/supɪrmˈarkɛt̪/"
+  },
+  "market": {
+    "text": "Ринок",
+    "transcription": "/rɪnˈok/"
+  },
+  "price": {
+    "text": "Ціна",
+    "transcription": "/tsˈiːna/"
+  },
+  "money": {
+    "text": "Гроші",
+    "transcription": "/hrˈoʃiː/"
+  },
+  "cash": {
+    "text": "Готівка",
+    "transcription": "/hot̪ˈiːfka/"
+  },
+  "card": {
+    "text": "Картка",
+    "transcription": "/kˈart̪ka/"
+  },
+  "receipt": {
+    "text": "Чек",
+    "transcription": "/tʃˈɛk/"
+  },
+  "bag": {
+    "text": "Сумка",
+    "transcription": "/sˈumka/"
+  },
+  "basket": {
+    "text": "Кошик",
+    "transcription": "/koʃˈɪk/"
+  },
+  "cart": {
+    "text": "Візок для покупок",
+    "transcription": "/βiːzˈoɡ dʎˈa pokupˈok/"
+  },
+  "size": {
+    "text": "Розмір",
+    "transcription": "/rˈozmiːr/"
+  },
+  "clothes": {
+    "text": "Одяг",
+    "transcription": "/ˈodjah/"
+  },
+  "shirt": {
+    "text": "Сорочка",
+    "transcription": "/sorˈotʃka/"
+  },
+  "trousers": {
+    "text": "Штани",
+    "transcription": "/ʃt̪ˈanɪ/"
+  },
+  "shoes": {
+    "text": "Взуття",
+    "transcription": "/βzˈut̪t̪ja/"
+  },
+  "dress": {
+    "text": "Сукня",
+    "transcription": "/sˈukɲa/"
+  },
+  "jacket": {
+    "text": "Куртка",
+    "transcription": "/kˈurt̪ka/"
+  },
+  "discount": {
+    "text": "Знижка",
+    "transcription": "/znˈɪʃka/"
+  },
+  "change": {
+    "text": "Решта",
+    "transcription": "/rˈɛʃt̪a/"
+  },
+  "euro": {
+    "text": "Євро",
+    "transcription": "/jˈɛβro/"
+  },
+  "buy": {
+    "text": "Купувати",
+    "transcription": "/kupˈuβat̪ɪ/"
+  },
+  "sell": {
+    "text": "Продавати",
+    "transcription": "/prodˈaβat̪ɪ/"
+  },
+  "pay": {
+    "text": "Платити",
+    "transcription": "/plat̪ˈɪt̪ɪ/"
+  },
+  "cost": {
+    "text": "Коштувати",
+    "transcription": "/koʃt̪ˈuβat̪ɪ/"
+  },
+  "cheap": {
+    "text": "Дешевий",
+    "transcription": "/dɛʃˈɛβɪj/"
+  },
+  "expensive": {
+    "text": "Дорогий",
+    "transcription": "/dorˈohɪj/"
+  },
+  "small": {
+    "text": "Маленький",
+    "transcription": "/malˈɛɲkɪj/"
+  },
+  "medium": {
+    "text": "Середній",
+    "transcription": "/sɛrˈɛdɲiːj/"
+  },
+  "large": {
+    "text": "Великий",
+    "transcription": "/βɛlˈɪkɪj/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "take_off_coat": {
+    "text": "A-și scoate paltonul",
+    "transcription": "/ˌaʃʲʲ skˈɔate paltˈonul/"
+  },
+  "take_off_plane": {
+    "text": "A decola cu un avion",
+    "transcription": "/a dˌekolˈa ku un avjˈon/"
+  },
+  "take_off_day": {
+    "text": "A-și lua o zi liberă",
+    "transcription": "/ˌaʃʲʲ lwˈa o zˈi lˈibeɾˌə/"
+  },
+  "take_up_hobby": {
+    "text": "A se apuca de pictură",
+    "transcription": "/a se ˌapukˈa de piktˈuɾə/"
+  },
+  "take_up_space": {
+    "text": "A ocupa mai puțin spațiu",
+    "transcription": "/a ˌokupˈa maɪ putsˈin spˈatsju/"
+  },
+  "take_up_offer": {
+    "text": "A accepta o ofertă",
+    "transcription": "/a aktʃˈepta o ofˈertə/"
+  },
+  "take_up_issue": {
+    "text": "A discuta o problemă cu un șef",
+    "transcription": "/a dˌiskutˈa o problˈemə ku un ʃˈef/"
+  },
+  "take_down_notes": {
+    "text": "A lua notițe",
+    "transcription": "/a lwˈa nˈotitsˌe/"
+  },
+  "take_down_tent": {
+    "text": "A demonta un cort",
+    "transcription": "/a demˈonta un kˈort/"
+  },
+  "take_in_information": {
+    "text": "A asimila informații noi",
+    "transcription": "/a ˌasimˈila ˌinformˈatsiɪ nˈoj/"
+  },
+  "take_in_guest": {
+    "text": "A găzdui un oaspete",
+    "transcription": "/a ɡˌəzduˈi un ˈɔaspetˌe/"
+  },
+  "take_in_trousers": {
+    "text": "A strâmta o pereche de pantaloni",
+    "transcription": "/a strˈɨmta o peɾˈeke de pˌantalˈonʲʲ/"
+  },
+  "take_out_rubbish": {
+    "text": "A duce gunoiul",
+    "transcription": "/a dˈutʃe ɡˌunoˈiʊl/"
+  },
+  "take_out_loan": {
+    "text": "A lua un împrumut",
+    "transcription": "/a lwˈa un ˌɨmprumˈut/"
+  },
+  "take_out_friend": {
+    "text": "A invita un prieten la cină",
+    "transcription": "/a ˌinvitˈa un prjˈeten la tʃˈinə/"
+  },
+  "take_back_purchase": {
+    "text": "A returna un produs la magazin",
+    "transcription": "/a retˈurna un pɾodˈus la mˌaɡazˈin/"
+  },
+  "take_back_words": {
+    "text": "A retrage un comentariu nepoliticos",
+    "transcription": "/a retrˈadʒe un kˌomentˈaɾiʊ nˌepolˌitikˈos/"
+  },
+  "take_over_business": {
+    "text": "A prelua o afacere",
+    "transcription": "/a prˈelwa o ˌafatʃˈeɾe/"
+  },
+  "take_over_shift": {
+    "text": "A prelua o tură",
+    "transcription": "/a prˈelwa o tˈuɾə/"
+  },
+  "take_on_responsibility": {
+    "text": "A-și asuma mai multă responsabilitate",
+    "transcription": "/ˌaʃʲʲ asˈuma maɪ mˈultə respˌonsabˌilitˈate/"
+  },
+  "take_on_staff": {
+    "text": "A angaja personal nou",
+    "transcription": "/a ˌaŋɡaʒˈa pˌersonˈal nˈoʊ/"
+  },
+  "take_on_opponent": {
+    "text": "A înfrunta un adversar puternic",
+    "transcription": "/a ɨnfrˈunta un ˌadversˈar putˈernik/"
+  },
+  "take_after_parent": {
+    "text": "A semăna cu unul dintre părinți",
+    "transcription": "/a sˌemənˈa ku unul dˈintre pəɾˈintsʲʲ/"
+  },
+  "take_apart_radio": {
+    "text": "A demonta un radio",
+    "transcription": "/a demˈonta un rˈadjo/"
+  },
+  "take_away_plates": {
+    "text": "A lua farfuriile goale",
+    "transcription": "/a lwˈa fˌarfurˈiɪle ɡˈɔale/"
+  },
+  "take_away_food": {
+    "text": "A lua mâncare la pachet de la restaurant",
+    "transcription": "/a lwˈa mɨnkˈaɾe la pakˈet dˌela restˌauɾˈant/"
+  },
+  "take_away_pain": {
+    "text": "A calma durerea",
+    "transcription": "/a kˈalma duɾˈeɾea/"
+  },
+  "take_aback_surprise": {
+    "text": "A fi surprins de veste",
+    "transcription": "/a fˈi surprˈins de vˈeste/"
+  },
+  "take_to_colleague": {
+    "text": "A simți simpatie pentru un coleg nou",
+    "transcription": "/a sˈimtsʲʲ simpˈatje pˌentru un kolˈeɡ nˈoʊ/"
+  },
+  "take_through_plan": {
+    "text": "A explica cuiva un plan pas cu pas",
+    "transcription": "/a ˌeksplikˈa kwivˈa un plˈan pˈas ku pˈas/"
+  }
+}

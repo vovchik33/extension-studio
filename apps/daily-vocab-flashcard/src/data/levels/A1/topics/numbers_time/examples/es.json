@@ -1,0 +1,122 @@
+{
+  "one": {
+    "one": "Tengo un libro.",
+    "two": "Un billete, por favor."
+  },
+  "two": {
+    "one": "Tengo dos hermanos.",
+    "two": "Dos cafés, por favor."
+  },
+  "three": {
+    "one": "Necesitamos tres sillas.",
+    "two": "Tengo tres manzanas."
+  },
+  "four": {
+    "one": "Aquí hay cuatro personas.",
+    "two": "Trabajo cuatro días a la semana."
+  },
+  "five": {
+    "one": "Necesito cinco minutos.",
+    "two": "Hay cinco habitaciones."
+  },
+  "six": {
+    "one": "Me levanto a las seis.",
+    "two": "Hay seis huevos."
+  },
+  "seven": {
+    "one": "La cena es a las siete.",
+    "two": "Una semana tiene siete días."
+  },
+  "eight": {
+    "one": "La escuela empieza a las ocho.",
+    "two": "Hay ocho sillas."
+  },
+  "nine": {
+    "one": "La tienda abre a las nueve.",
+    "two": "Mi hijo tiene nueve años."
+  },
+  "ten": {
+    "one": "Este libro cuesta diez euros.",
+    "two": "Espera diez minutos, por favor."
+  },
+  "monday": {
+    "one": "Hoy es lunes.",
+    "two": "Nos vemos el lunes."
+  },
+  "tuesday": {
+    "one": "Hoy es martes.",
+    "two": "Nos vemos el martes."
+  },
+  "wednesday": {
+    "one": "Hoy es miércoles.",
+    "two": "Nos vemos el miércoles."
+  },
+  "thursday": {
+    "one": "Hoy es jueves.",
+    "two": "Nos vemos el jueves."
+  },
+  "friday": {
+    "one": "Hoy es viernes.",
+    "two": "Nos vemos el viernes."
+  },
+  "saturday": {
+    "one": "Hoy es sábado.",
+    "two": "Nos vemos el sábado."
+  },
+  "sunday": {
+    "one": "Hoy es domingo.",
+    "two": "Nos vemos el domingo."
+  },
+  "today": {
+    "one": "Hoy estoy en casa.",
+    "two": "¿Qué haces hoy?"
+  },
+  "tomorrow": {
+    "one": "Mañana trabajo.",
+    "two": "Hasta mañana."
+  },
+  "yesterday": {
+    "one": "Ayer estuve en casa.",
+    "two": "Llegamos ayer."
+  },
+  "time": {
+    "one": "Hoy tengo tiempo.",
+    "two": "¿Tienes tiempo para un té?"
+  },
+  "hour": {
+    "one": "El viaje dura una hora.",
+    "two": "Estudio durante una hora."
+  },
+  "minute": {
+    "one": "Espera un minuto, por favor.",
+    "two": "El autobús llega en cinco minutos."
+  },
+  "day": {
+    "one": "¡Que tengas un buen día!",
+    "two": "Camino todos los días."
+  },
+  "week": {
+    "one": "Trabajo cinco días a la semana.",
+    "two": "Hasta la semana que viene."
+  },
+  "month": {
+    "one": "Pago el alquiler cada mes.",
+    "two": "Viajamos el mes que viene."
+  },
+  "year": {
+    "one": "Un año tiene doce meses.",
+    "two": "Me mudé aquí el año pasado."
+  },
+  "morning": {
+    "one": "Bebo té por la mañana.",
+    "two": "Salimos mañana por la mañana."
+  },
+  "evening": {
+    "one": "Leo por la tarde.",
+    "two": "Nos vemos esta tarde."
+  },
+  "night": {
+    "one": "Duermo por la noche.",
+    "two": "La habitación cuesta cincuenta euros por noche."
+  }
+}

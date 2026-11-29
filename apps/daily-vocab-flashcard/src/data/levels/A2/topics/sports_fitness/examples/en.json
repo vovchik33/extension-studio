@@ -1,0 +1,122 @@
+{
+  "basketball": {
+    "one": "What sport do you want to try? — Basketball.",
+    "two": "We watched basketball at the Olympics."
+  },
+  "volleyball": {
+    "one": "What sport do you want to try? — Volleyball.",
+    "two": "We watched volleyball at the Olympics."
+  },
+  "badminton": {
+    "one": "What sport do you want to try? — Badminton.",
+    "two": "We watched badminton at the Olympics."
+  },
+  "table_tennis": {
+    "one": "What sport do you want to try? — Table tennis.",
+    "two": "We watched table tennis at the Olympics."
+  },
+  "handball": {
+    "one": "What sport do you want to try? — Handball.",
+    "two": "We watched handball at the Olympics."
+  },
+  "cycling": {
+    "one": "What sport do you want to try? — Cycling.",
+    "two": "We watched cycling at the Olympics."
+  },
+  "skating": {
+    "one": "What sport do you want to try? — Skating.",
+    "two": "We watched skating at the Olympics."
+  },
+  "climbing": {
+    "one": "What sport do you want to try? — Climbing.",
+    "two": "We watched climbing at the Olympics."
+  },
+  "rowing": {
+    "one": "What sport do you want to try? — Rowing.",
+    "two": "We watched rowing at the Olympics."
+  },
+  "gymnastics": {
+    "one": "What sport do you want to try? — Gymnastics.",
+    "two": "We watched gymnastics at the Olympics."
+  },
+  "helmet": {
+    "one": "Put on your helmet before you get on the bike.",
+    "two": "This helmet is too big for me."
+  },
+  "racket": {
+    "one": "What should I put in my sports bag? — A racket.",
+    "two": "Have you got the racket with you?"
+  },
+  "sports_bag": {
+    "one": "What should I put in my sports bag? — A sports bag.",
+    "two": "Have you got the sports bag with you?"
+  },
+  "sports_shoes": {
+    "one": "What should I put in my sports bag? — Trainers.",
+    "two": "Have you got the trainers with you?"
+  },
+  "water_bottle": {
+    "one": "What should I put in my sports bag? — A water bottle.",
+    "two": "Have you got the water bottle with you?"
+  },
+  "jump_rope": {
+    "one": "What should I put in my sports bag? — A skipping rope.",
+    "two": "Have you got the skipping rope with you?"
+  },
+  "exercise_mat": {
+    "one": "What should I put in my sports bag? — An exercise mat.",
+    "two": "Have you got the exercise mat with you?"
+  },
+  "knee_pads": {
+    "one": "What should I put in my sports bag? — Knee pads.",
+    "two": "Have you got the knee pads with you?"
+  },
+  "stopwatch": {
+    "one": "What should I put in my sports bag? — A stopwatch.",
+    "two": "Have you got the stopwatch with you?"
+  },
+  "swim_goggles": {
+    "one": "What should I put in my sports bag? — Swimming goggles.",
+    "two": "Have you got the swimming goggles with you?"
+  },
+  "training_session": {
+    "one": "What were they discussing after training? — The training session.",
+    "two": "Ask at the club about the training session."
+  },
+  "warm_up": {
+    "one": "What were they discussing after training? — The warm-up.",
+    "two": "Ask at the club about the warm-up."
+  },
+  "stretching": {
+    "one": "What were they discussing after training? — The stretching.",
+    "two": "Ask at the club about the stretching."
+  },
+  "strength_training": {
+    "one": "What were they discussing after training? — The strength training.",
+    "two": "Ask at the club about the strength training."
+  },
+  "match": {
+    "one": "What were they discussing after training? — The match.",
+    "two": "Ask at the club about the match."
+  },
+  "tournament": {
+    "one": "What were they discussing after training? — The tournament.",
+    "two": "Ask at the club about the tournament."
+  },
+  "coach": {
+    "one": "What were they discussing after training? — The coach.",
+    "two": "Ask at the club about the coach."
+  },
+  "teammate": {
+    "one": "What were they discussing after training? — The teammate.",
+    "two": "Ask at the club about the teammate."
+  },
+  "referee": {
+    "one": "What were they discussing after training? — The referee.",
+    "two": "Ask at the club about the referee."
+  },
+  "score": {
+    "one": "What were they discussing after training? — The score.",
+    "two": "Ask at the club about the score."
+  }
+}

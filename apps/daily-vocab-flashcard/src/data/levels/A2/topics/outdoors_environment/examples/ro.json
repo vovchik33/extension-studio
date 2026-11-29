@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "one": "Ce vezi de aici? — Un deal.",
+    "two": "Ce se vede în poza mea? — Un deal."
+  },
+  "valley": {
+    "one": "Ce vezi de aici? — O vale.",
+    "two": "Ce se vede în poza mea? — O vale."
+  },
+  "forest": {
+    "one": "Ce vezi de aici? — O pădure.",
+    "two": "Ce se vede în poza mea? — O pădure."
+  },
+  "meadow": {
+    "one": "Ce vezi de aici? — O pajiște.",
+    "two": "Ce se vede în poza mea? — O pajiște."
+  },
+  "lake": {
+    "one": "Ce vezi de aici? — Un lac.",
+    "two": "Ce se vede în poza mea? — Un lac."
+  },
+  "waterfall": {
+    "one": "Ce vezi de aici? — O cascadă.",
+    "two": "Ce se vede în poza mea? — O cascadă."
+  },
+  "stream": {
+    "one": "Ce vezi de aici? — Un pârâu.",
+    "two": "Ce se vede în poza mea? — Un pârâu."
+  },
+  "cave": {
+    "one": "Ce vezi de aici? — O peșteră.",
+    "two": "Ce se vede în poza mea? — O peșteră."
+  },
+  "cliff": {
+    "one": "Ce vezi de aici? — O stâncă abruptă.",
+    "two": "Ce se vede în poza mea? — O stâncă abruptă."
+  },
+  "beach": {
+    "one": "Ce vezi de aici? — O plajă.",
+    "two": "Ce se vede în poza mea? — O plajă."
+  },
+  "trail": {
+    "one": "Poteca aceasta duce la lac.",
+    "two": "Mergi pe potecă până ajungi la pod."
+  },
+  "trail_marker": {
+    "one": "Ce este marcat pe harta de drumeție? — Un marcaj de traseu.",
+    "two": "Ce ai văzut pe traseu? — Un marcaj de traseu."
+  },
+  "picnic_area": {
+    "one": "Ce este marcat pe harta de drumeție? — Un loc de picnic.",
+    "two": "Ce ai văzut pe traseu? — Un loc de picnic."
+  },
+  "mountain_hut": {
+    "one": "Ce este marcat pe harta de drumeție? — O cabană montană.",
+    "two": "Ce ai văzut pe traseu? — O cabană montană."
+  },
+  "lookout_tower": {
+    "one": "Ce este marcat pe harta de drumeție? — Un turn de observație.",
+    "two": "Ce ai văzut pe traseu? — Un turn de observație."
+  },
+  "footbridge": {
+    "one": "Ce este marcat pe harta de drumeție? — O pasarelă pietonală.",
+    "two": "Ce ai văzut pe traseu? — O pasarelă pietonală."
+  },
+  "stepping_stones": {
+    "one": "Ce este marcat pe harta de drumeție? — Pietre de trecere.",
+    "two": "Ce ai văzut pe traseu? — Pietre de trecere."
+  },
+  "information_sign": {
+    "one": "Ce este marcat pe harta de drumeție? — Un panou informativ.",
+    "two": "Ce ai văzut pe traseu? — Un panou informativ."
+  },
+  "nature_reserve": {
+    "one": "Ce este marcat pe harta de drumeție? — O rezervație naturală.",
+    "two": "Ce ai văzut pe traseu? — O rezervație naturală."
+  },
+  "water_fountain": {
+    "one": "Ce este marcat pe harta de drumeție? — O cișmea cu apă potabilă.",
+    "two": "Ce ai văzut pe traseu? — O cișmea cu apă potabilă."
+  },
+  "recycling": {
+    "one": "Clasa noastră face un proiect cu tema „reciclare”.",
+    "two": "Ai văzut afișul cu tema „reciclare”?"
+  },
+  "food_waste": {
+    "one": "Clasa noastră face un proiect cu tema „deșeuri alimentare”.",
+    "two": "Ai văzut afișul cu tema „deșeuri alimentare”?"
+  },
+  "plastic_waste": {
+    "one": "Clasa noastră face un proiect cu tema „deșeuri de plastic”.",
+    "two": "Ai văzut afișul cu tema „deșeuri de plastic”?"
+  },
+  "packaging": {
+    "one": "Clasa noastră face un proiect cu tema „ambalaje”.",
+    "two": "Ai văzut afișul cu tema „ambalaje”?"
+  },
+  "litter": {
+    "one": "Clasa noastră face un proiect cu tema „gunoaie aruncate pe jos”.",
+    "two": "Ai văzut afișul cu tema „gunoaie aruncate pe jos”?"
+  },
+  "compost": {
+    "one": "Clasa noastră face un proiect cu tema „compost”.",
+    "two": "Ai văzut afișul cu tema „compost”?"
+  },
+  "clean_air": {
+    "one": "Clasa noastră face un proiect cu tema „aer curat”.",
+    "two": "Ai văzut afișul cu tema „aer curat”?"
+  },
+  "water_pollution": {
+    "one": "Clasa noastră face un proiect cu tema „poluarea apei”.",
+    "two": "Ai văzut afișul cu tema „poluarea apei”?"
+  },
+  "solar_energy": {
+    "one": "Clasa noastră face un proiect cu tema „energie solară”.",
+    "two": "Ai văzut afișul cu tema „energie solară”?"
+  },
+  "water_saving": {
+    "one": "Clasa noastră face un proiect cu tema „economisirea apei”.",
+    "two": "Ai văzut afișul cu tema „economisirea apei”?"
+  }
+}

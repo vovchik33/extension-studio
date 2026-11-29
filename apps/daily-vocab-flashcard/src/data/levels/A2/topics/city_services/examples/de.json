@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "one": "Ist das Rathaus am Samstag geöffnet?",
+    "two": "Das Formular bekommst du im Rathaus."
+  },
+  "police_station": {
+    "one": "Ich suche folgende Stelle: Polizeiwache. Ist es weit?",
+    "two": "Was ist neben dem Park? — Die Polizeiwache."
+  },
+  "fire_station": {
+    "one": "Ich suche folgende Stelle: Feuerwache. Ist es weit?",
+    "two": "Was ist neben dem Park? — Die Feuerwache."
+  },
+  "community_centre": {
+    "one": "Ich suche folgende Stelle: Bürgerzentrum. Ist es weit?",
+    "two": "Was ist neben dem Park? — Das Bürgerzentrum."
+  },
+  "tourist_office": {
+    "one": "Ich suche folgende Stelle: Touristeninformation. Ist es weit?",
+    "two": "Was ist neben dem Park? — Die Touristeninformation."
+  },
+  "recycling_centre": {
+    "one": "Ich suche folgende Stelle: Wertstoffhof. Ist es weit?",
+    "two": "Was ist neben dem Park? — Der Wertstoffhof."
+  },
+  "laundrette": {
+    "one": "Ich suche folgende Stelle: Waschsalon. Ist es weit?",
+    "two": "Was ist neben dem Park? — Der Waschsalon."
+  },
+  "parcel_locker": {
+    "one": "Ich suche folgende Stelle: Packstation. Ist es weit?",
+    "two": "Was ist neben dem Park? — Die Packstation."
+  },
+  "service_desk": {
+    "one": "Ich suche folgende Stelle: Serviceschalter. Ist es weit?",
+    "two": "Was ist neben dem Park? — Der Serviceschalter."
+  },
+  "lost_property_office": {
+    "one": "Ich suche folgende Stelle: Fundbüro. Ist es weit?",
+    "two": "Was ist neben dem Park? — Das Fundbüro."
+  },
+  "application_form": {
+    "one": "Was fehlt bei den Unterlagen? — Das Antragsformular.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Antragsformular."
+  },
+  "identity_card": {
+    "one": "Was fehlt bei den Unterlagen? — Der Personalausweis.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Personalausweis."
+  },
+  "address": {
+    "one": "Was fehlt bei den Unterlagen? — Die Adresse.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Adresse."
+  },
+  "postcode": {
+    "one": "Was fehlt bei den Unterlagen? — Die Postleitzahl.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Postleitzahl."
+  },
+  "signature": {
+    "one": "Was fehlt bei den Unterlagen? — Die Unterschrift.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Unterschrift."
+  },
+  "copy": {
+    "one": "Was fehlt bei den Unterlagen? — Die Kopie.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Kopie."
+  },
+  "original": {
+    "one": "Was fehlt bei den Unterlagen? — Das Original.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Original."
+  },
+  "birth_certificate": {
+    "one": "Was fehlt bei den Unterlagen? — Die Geburtsurkunde.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Geburtsurkunde."
+  },
+  "proof_of_address": {
+    "one": "Was fehlt bei den Unterlagen? — Der Adressnachweis.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Adressnachweis."
+  },
+  "photo_id": {
+    "one": "Was fehlt bei den Unterlagen? — Der Lichtbildausweis.",
+    "two": "Prüf noch Folgendes, bevor du die Unterlagen abgibst: Lichtbildausweis."
+  },
+  "envelope": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Umschlag.",
+    "two": "Kannst du Folgendes für mich prüfen: Umschlag?"
+  },
+  "stamp": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Briefmarke.",
+    "two": "Kannst du Folgendes für mich prüfen: Briefmarke?"
+  },
+  "postcard": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Postkarte.",
+    "two": "Kannst du Folgendes für mich prüfen: Postkarte?"
+  },
+  "parcel": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Paket.",
+    "two": "Kannst du Folgendes für mich prüfen: Paket?"
+  },
+  "label": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Etikett.",
+    "two": "Kannst du Folgendes für mich prüfen: Etikett?"
+  },
+  "tracking_number": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Sendungsnummer.",
+    "two": "Kannst du Folgendes für mich prüfen: Sendungsnummer?"
+  },
+  "sender": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Absender.",
+    "two": "Kannst du Folgendes für mich prüfen: Absender?"
+  },
+  "recipient": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Empfänger.",
+    "two": "Kannst du Folgendes für mich prüfen: Empfänger?"
+  },
+  "delivery_fee": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Versandgebühr.",
+    "two": "Kannst du Folgendes für mich prüfen: Versandgebühr?"
+  },
+  "delivery_notice": {
+    "one": "Wonach fragst du bei der Post? — Nach Folgendem: Lieferbenachrichtigung.",
+    "two": "Kannst du Folgendes für mich prüfen: Lieferbenachrichtigung?"
+  }
+}

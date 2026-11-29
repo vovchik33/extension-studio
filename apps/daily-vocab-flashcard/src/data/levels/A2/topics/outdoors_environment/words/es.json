@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "text": "Colina",
+    "transcription": "/kolˈina/"
+  },
+  "valley": {
+    "text": "Valle",
+    "transcription": "/bˈaʎe/"
+  },
+  "forest": {
+    "text": "Bosque",
+    "transcription": "/bˈoske/"
+  },
+  "meadow": {
+    "text": "Prado",
+    "transcription": "/pɾˈaðo/"
+  },
+  "lake": {
+    "text": "Lago",
+    "transcription": "/lˈaɣo/"
+  },
+  "waterfall": {
+    "text": "Cascada",
+    "transcription": "/kaskˈaða/"
+  },
+  "stream": {
+    "text": "Arroyo",
+    "transcription": "/arˈoʝo/"
+  },
+  "cave": {
+    "text": "Cueva",
+    "transcription": "/kwˈeβa/"
+  },
+  "cliff": {
+    "text": "Acantilado",
+    "transcription": "/ˌakantilˈaðo/"
+  },
+  "beach": {
+    "text": "Playa",
+    "transcription": "/plˈaʝa/"
+  },
+  "trail": {
+    "text": "Sendero",
+    "transcription": "/sendˈeɾo/"
+  },
+  "trail_marker": {
+    "text": "Marca del sendero",
+    "transcription": "/mˈaɾka ðel sendˈeɾo/"
+  },
+  "picnic_area": {
+    "text": "Zona de pícnic",
+    "transcription": "/θˈona ðe pˈiknik/"
+  },
+  "mountain_hut": {
+    "text": "Refugio de montaña",
+    "transcription": "/refˈuxjo ðe montˈaɲa/"
+  },
+  "lookout_tower": {
+    "text": "Torre de observación",
+    "transcription": "/tˈore ðe ˌoβseɾβaθjˈon/"
+  },
+  "footbridge": {
+    "text": "Pasarela peatonal",
+    "transcription": "/pˌasaɾˈela pˌeatonˈal/"
+  },
+  "stepping_stones": {
+    "text": "Piedras para cruzar",
+    "transcription": "/pjˈeðɾas pˌaɾa kɾuθˈaɾ/"
+  },
+  "information_sign": {
+    "text": "Cartel informativo",
+    "transcription": "/kaɾtˈel ˌinfoɾmatˈiβo/"
+  },
+  "nature_reserve": {
+    "text": "Reserva natural",
+    "transcription": "/resˈeɾβa nˌatuɾˈal/"
+  },
+  "water_fountain": {
+    "text": "Fuente de agua potable",
+    "transcription": "/fwˈɛnte ðe ˈaɣwa potˈaβle/"
+  },
+  "recycling": {
+    "text": "Reciclaje",
+    "transcription": "/rˌeθiklˈaxe/"
+  },
+  "food_waste": {
+    "text": "Residuos alimentarios",
+    "transcription": "/resˈiðwos ˌalimentˈaɾjos/"
+  },
+  "plastic_waste": {
+    "text": "Residuos plásticos",
+    "transcription": "/resˈiðwos plˈastikos/"
+  },
+  "packaging": {
+    "text": "Envases",
+    "transcription": "/embˈases/"
+  },
+  "litter": {
+    "text": "Basura tirada",
+    "transcription": "/basˈuɾa tiɾˈaða/"
+  },
+  "compost": {
+    "text": "Compost",
+    "transcription": "/kompˈost/"
+  },
+  "clean_air": {
+    "text": "Aire limpio",
+    "transcription": "/ˈaɪɾe lˈimpjo/"
+  },
+  "water_pollution": {
+    "text": "Contaminación del agua",
+    "transcription": "/kˌontamˌinaθjˈon del ˈaɣwa/"
+  },
+  "solar_energy": {
+    "text": "Energía solar",
+    "transcription": "/ˌeneɾxˈia solˈaɾ/"
+  },
+  "water_saving": {
+    "text": "Ahorro de agua",
+    "transcription": "/aˈoro ðe ˈaɣwa/"
+  }
+}

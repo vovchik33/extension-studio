@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "one": "Un bilet dus spre Oxford, vă rog.",
+    "two": "Un bilet dus este mai ieftin decât un abonament de o zi?"
+  },
+  "return_ticket": {
+    "one": "Îmi puteți explica ce înseamnă „bilet dus-întors”?",
+    "two": "Pe site găsesc informații despre următorul lucru: bilet dus-întors?"
+  },
+  "day_pass": {
+    "one": "Îmi puteți explica ce înseamnă „abonament de o zi”?",
+    "two": "Pe site găsesc informații despre următorul lucru: abonament de o zi?"
+  },
+  "monthly_pass": {
+    "one": "Îmi puteți explica ce înseamnă „abonament lunar”?",
+    "two": "Pe site găsesc informații despre următorul lucru: abonament lunar?"
+  },
+  "student_fare": {
+    "one": "Îmi puteți explica ce înseamnă „tarif pentru studenți”?",
+    "two": "Pe site găsesc informații despre următorul lucru: tarif pentru studenți?"
+  },
+  "child_ticket": {
+    "one": "Îmi puteți explica ce înseamnă „bilet pentru copii”?",
+    "two": "Pe site găsesc informații despre următorul lucru: bilet pentru copii?"
+  },
+  "seat_reservation": {
+    "one": "Îmi puteți explica ce înseamnă „rezervare de loc”?",
+    "two": "Pe site găsesc informații despre următorul lucru: rezervare de loc?"
+  },
+  "mobile_ticket": {
+    "one": "Îmi puteți explica ce înseamnă „bilet pe telefon”?",
+    "two": "Pe site găsesc informații despre următorul lucru: bilet pe telefon?"
+  },
+  "zone": {
+    "one": "Îmi puteți explica ce înseamnă „zonă tarifară”?",
+    "two": "Pe site găsesc informații despre următorul lucru: zonă tarifară?"
+  },
+  "fine": {
+    "one": "Îmi puteți explica ce înseamnă „amendă”?",
+    "two": "Pe site găsesc informații despre următorul lucru: amendă?"
+  },
+  "tram": {
+    "one": "Ce cauți pe hartă? — Un tramvai.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: tramvai."
+  },
+  "underground": {
+    "one": "Ce cauți pe hartă? — Metroul.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: metroul."
+  },
+  "ferry": {
+    "one": "Ce cauți pe hartă? — Un feribot.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: feribot."
+  },
+  "night_bus": {
+    "one": "Ce cauți pe hartă? — Un autobuz de noapte.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: autobuz de noapte."
+  },
+  "shuttle": {
+    "one": "Ce cauți pe hartă? — Un autobuz de transfer.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: autobuz de transfer."
+  },
+  "express_train": {
+    "one": "Ce cauți pe hartă? — Un tren expres.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: tren expres."
+  },
+  "regional_train": {
+    "one": "Ce cauți pe hartă? — Un tren regional.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: tren regional."
+  },
+  "connecting_train": {
+    "one": "Ce cauți pe hartă? — Un tren de legătură.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: tren de legătură."
+  },
+  "replacement_bus": {
+    "one": "Ce cauți pe hartă? — Un autobuz de înlocuire.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: autobuz de înlocuire."
+  },
+  "taxi_rank": {
+    "one": "Ce cauți pe hartă? — O stație de taxiuri.",
+    "two": "Să întrebăm la ghișeul de informații despre următorul lucru: stație de taxiuri."
+  },
+  "timetable": {
+    "one": "Am o întrebare despre următorul lucru: orar de circulație. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: orar de circulație?"
+  },
+  "departure_board": {
+    "one": "Am o întrebare despre următorul lucru: panou de plecări. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: panou de plecări?"
+  },
+  "ticket_office": {
+    "one": "Am o întrebare despre următorul lucru: casă de bilete. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: casă de bilete?"
+  },
+  "ticket_machine": {
+    "one": "Am o întrebare despre următorul lucru: automat de bilete. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: automat de bilete?"
+  },
+  "ticket_barrier": {
+    "one": "Am o întrebare despre următorul lucru: turnichet. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: turnichet?"
+  },
+  "announcement": {
+    "one": "Am o întrebare despre următorul lucru: anunț la difuzor. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: anunț la difuzor?"
+  },
+  "delay": {
+    "one": "Am o întrebare despre următorul lucru: întârziere. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: întârziere?"
+  },
+  "platform_change": {
+    "one": "Am o întrebare despre următorul lucru: schimbare de peron. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: schimbare de peron?"
+  },
+  "last_train": {
+    "one": "Am o întrebare despre următorul lucru: ultimul tren. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: ultimul tren?"
+  },
+  "rush_hour": {
+    "one": "Am o întrebare despre următorul lucru: oră de vârf. Mă puteți ajuta?",
+    "two": "Scrie ceva în aplicație despre următorul lucru: oră de vârf?"
+  }
+}
