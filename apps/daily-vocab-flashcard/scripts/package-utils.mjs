@@ -31,6 +31,31 @@ export function assertCleanWorkingTree() {
   }
 }
 
+export function updateChangelog(version, previousVersion) {
+  const path = join(root, "CHANGELOG.md");
+  const current = existsSync(path) ? readFileSync(path, "utf8") : "# Changelog\n";
+  const release = `## [${version}]`;
+  if (current.split(/\r?\n/).some((line) => line.startsWith(`${release} - `) || line === release)) {
+    throw new Error(`CHANGELOG.md already contains v${version}.`);
+  }
+
+  // Find the original release commit even if its tag was removed or moved during a rebuild.
+  const previousRelease = runCapture("git log --first-parent --format=%H%x09%s")
+    .split("\n")
+    .find((line) => line.slice(line.indexOf("\t") + 1) === `Release v${previousVersion}`);
+  const range = previousRelease ? `${previousRelease.split("\t")[0]}..HEAD` : "HEAD";
+  const subjects = runCapture(`git log --no-merges --format=%s ${range}`)
+    .split("\n")
+    .filter((subject) => subject && !/^(?:(?:Add|Rebuild) release|Release) v\d+\.\d+\.\d+$/.test(subject));
+  const notes = subjects.length ? subjects : ["Packaging update."];
+  const date = new Date().toISOString().slice(0, 10);
+  const entry = `${release} - ${date}\n\n${notes.map((note) => `- ${note}`).join("\n")}`;
+  const firstRelease = current.search(/^## \[/m);
+  const intro = firstRelease < 0 ? current : current.slice(0, firstRelease);
+  const releases = firstRelease < 0 ? "" : `\n\n${current.slice(firstRelease).trimEnd()}`;
+  writeFileSync(path, `${intro.trimEnd()}\n\n${entry}${releases}\n`);
+}
+
 export function syncVersionFiles(version) {
   const pkg = readJson("package.json");
   pkg.version = version;

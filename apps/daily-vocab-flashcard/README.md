@@ -157,6 +157,8 @@ All 360 A1 entries in each language include IPA transcription. Missing entries w
 The deployment commands match `tabs-groups-pro`:
 
 - `npm run clean` removes the generated `dist` folder.
+Release commands prepend a dated entry to [CHANGELOG.md](CHANGELOG.md) using commit subjects since the previous release. The release tag includes that entry. Rebuilding an existing release keeps its notes.
+
 - `npm run package:build:patch`, `package:build:minor`, or `package:build:major` bumps the version, synchronizes package/lock/manifest versions, creates a release commit and tag, builds the extension, and commits its ZIP in `releases/`.
 - `npm run package:rebuild` rebuilds the latest tagged version and recreates its tag.
 - `npm run package:versions` lists release tags.
