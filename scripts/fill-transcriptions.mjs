@@ -3,9 +3,9 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 // Authoring tool only: generated IPA stays in the bundled vocabulary JSON.
-const root = fileURLToPath(new URL('../src/data/levels/', import.meta.url));
+const root = fileURLToPath(new URL('../src/data/', import.meta.url));
 const executable = process.env.ESPEAK_NG_BIN || 'espeak-ng';
-const voices = { en: 'en-gb', bg: 'bg', uk: 'uk', es: 'es' };
+const voices = { en: 'en-gb', bg: 'bg', uk: 'uk', es: 'es', de: 'de', pl: 'pl', ro: 'ro' };
 const counts = {};
 async function visit(directory) {
   for (const entry of await readdir(directory, { withFileTypes: true })) {
@@ -23,7 +23,7 @@ async function visit(directory) {
       args.push(word.text);
       const result = spawnSync(executable, args, { encoding: 'utf8' });
       if (result.error || result.status !== 0) throw result.error || Error(result.stderr);
-      const ipa = result.stdout.trim().replace(/\s+/gu, ' ');
+      const ipa = result.stdout.trim().replace(/\([a-z-]+\)/gu, '').replace(/\s+/gu, ' ');
       if (!ipa || /[\u0400-\u04ff]/u.test(ipa)) throw Error(`Invalid IPA for ${language}: ${word.text}`);
       word.transcription = `/${ipa}/`;
       counts[language] = (counts[language] || 0) + 1;

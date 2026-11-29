@@ -1,0 +1,122 @@
+{
+  "look_after_child": {
+    "text": "Opiekować się dzieckiem",
+    "transcription": "/ˌɔpʲɛkˈɔvatɕ ɕɛ dʑˈɛtskʲɛm/"
+  },
+  "look_ahead_week": {
+    "text": "Planować przyszły tydzień",
+    "transcription": "/planˈɔvatɕ pʃˈɨʃwɨ tˈɨdʑɛɲ/"
+  },
+  "look_around_flat": {
+    "text": "Obejrzeć mieszkanie",
+    "transcription": "/ɔbˈɛjʒɛtɕ mʲɛʃkˈaɲʲɛ/"
+  },
+  "look_around_shop": {
+    "text": "Rozejrzeć się po sklepie",
+    "transcription": "/rɔzˈɛjʒɛtɕ ɕɛ pɔ sklˈɛpʲɛ/"
+  },
+  "look_at_problem": {
+    "text": "Przyjrzeć się problemowi",
+    "transcription": "/pʃˈɨjʒɛtɕ ɕɛ prˌɔblɛmˈɔvi/"
+  },
+  "look_at_bill": {
+    "text": "Liczyć się z wysokim rachunkiem",
+    "transcription": "/lˈitʃɨtɕ ɕɛ z vɨsˈɔkim raxˈuŋkʲɛm/"
+  },
+  "look_back_holiday": {
+    "text": "Wspominać wakacje",
+    "transcription": "/fspɔmˈinadʑ vakˈatsjɛ/"
+  },
+  "look_down_ground": {
+    "text": "Spojrzeć w dół na ziemię",
+    "transcription": "/spˈɔjʒɛdʑ w dˈuw na ʑˈɛmʲɛ/"
+  },
+  "look_down_on_person": {
+    "text": "Patrzeć na kogoś z góry",
+    "transcription": "/pˈatʃɛtɕ na kˈɔɡɔʑ z ɡˈurɨ/"
+  },
+  "look_for_keys": {
+    "text": "Szukać swoich kluczy",
+    "transcription": "/ʃˈukatɕ sfˈɔix klˈutʃɨ/"
+  },
+  "look_forward_friends": {
+    "text": "Cieszyć się na spotkanie z przyjaciółmi",
+    "transcription": "/tɕˈɛʃɨtɕ ɕɛ na spɔtkˈaɲʲɛ s pʃˌɨjatɕˈuwmi/"
+  },
+  "look_in_on_neighbour": {
+    "text": "Zajrzeć do sąsiada",
+    "transcription": "/zˈajʒɛdʑ dɔ sɔ̃ɕˈada/"
+  },
+  "look_into_problem": {
+    "text": "Zbadać problem",
+    "transcription": "/zbˈadatɕ prˈɔblɛm/"
+  },
+  "look_on_watching": {
+    "text": "Przyglądać się bez pomocy",
+    "transcription": "/pʃɨɡlˈɔndatɕ ɕɛ bˈɛs pɔmˈɔtsɨ/"
+  },
+  "look_on_as_friend": {
+    "text": "Uważać kogoś za przyjaciela",
+    "transcription": "/uvˈaʒatɕ kˈɔɡɔʑ za pʃˌɨjatɕˈɛla/"
+  },
+  "look_onto_garden": {
+    "text": "Mieszkanie wychodzi na ogród",
+    "transcription": "/mʲɛʃkˈaɲʲɛ vɨxˈɔdʑi na ˈɔɡrut/"
+  },
+  "look_out_window": {
+    "text": "Wyjrzeć przez okno",
+    "transcription": "/vˈɨjʒɛtɕ pʃˈɛs ˈɔknɔ/"
+  },
+  "look_out_for_traffic": {
+    "text": "Uważać na ruch uliczny",
+    "transcription": "/uvˈaʒatɕ na rˈux ulˈitʃnɨ/"
+  },
+  "look_out_for_friend": {
+    "text": "Troszczyć się o przyjaciela",
+    "transcription": "/trˈɔʃtʃɨtɕ ɕɛ ɔ pʃˌɨjatɕˈɛla/"
+  },
+  "look_over_report": {
+    "text": "Przejrzeć raport pobieżnie",
+    "transcription": "/pʃˈɛjʒɛtɕ rˈapɔrt pɔbjˈɛʒɲʲɛ/"
+  },
+  "look_over_wall": {
+    "text": "Zajrzeć ponad murem",
+    "transcription": "/zˈajʒɛtɕ pˈɔnat mˈurɛm/"
+  },
+  "look_through_applications": {
+    "text": "Przejrzeć zgłoszenia",
+    "transcription": "/pʃˈɛjʒɛdʑ zɡwɔʃˈɛɲʲa/"
+  },
+  "look_through_person": {
+    "text": "Patrzeć przez kogoś jak przez powietrze",
+    "transcription": "/pˈatʃɛtɕ pʃˈɛs kˈɔɡɔɕ jˈak pʃˈɛs pɔvʲˈɛtʃɛ/"
+  },
+  "look_to_mentor": {
+    "text": "Zwrócić się do mentora po radę",
+    "transcription": "/zvrˈutɕitɕ ɕɛ dɔ mɛntˈɔra pɔ rˈadɛ/"
+  },
+  "look_to_expand": {
+    "text": "Dążyć do rozwoju firmy",
+    "transcription": "/dˈɔ̃ʒɨdʑ dɔ rɔzvˈɔju fˈirmɨ/"
+  },
+  "look_up_word": {
+    "text": "Sprawdzić słowo w słowniku",
+    "transcription": "/sprˈavdʑitɕ swˈɔvɔ f swɔvɲˈiku/"
+  },
+  "look_up_to_brother": {
+    "text": "Podziwiać starszego brata",
+    "transcription": "/pɔdʑˈivʲatɕ starʃˈɛɡɔ brˈata/"
+  },
+  "look_up_friend": {
+    "text": "Odszukać starego przyjaciela, żeby go odwiedzić",
+    "transcription": "/ɔtʃˈukatɕ starˈɛɡɔ pʃˌɨjatɕˈɛla ʒˈɛbɨ ɡˈɔː ɔdvʲˈɛdʑitɕ/"
+  },
+  "look_up_stars": {
+    "text": "Spojrzeć w górę na gwiazdy",
+    "transcription": "/spˈɔjʒɛdʑ w ɡˈurɛ na ɡvʲˈazdɨ/"
+  },
+  "look_up_improve": {
+    "text": "Sytuacja firmy się poprawia",
+    "transcription": "/sˌɨtuˈatsja fˈirmɨ ɕɛ pɔprˈavja/"
+  }
+}

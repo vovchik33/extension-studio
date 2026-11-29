@@ -5,6 +5,8 @@ import {
   normalizeUiLanguage,
 } from "../config";
 import type { Preferences, VoicePreferences } from "../types";
+import { catalog } from "../data/catalog";
+import { normalizeLearningSelection } from "../data/groups";
 import { getStorageData, setStorageData } from "../utils/storage";
 import { useStorageSync } from "./useStorageSync";
 export function usePreferences() {
@@ -19,11 +21,16 @@ export function usePreferences() {
       getStorageData("voicePreferences", defaultVoices, "local"),
     ])
       .then(([p, v]) => {
-        setPreferences({
-          ...defaultPreferences,
-          ...p,
-          uiLanguage: normalizeUiLanguage(p.uiLanguage),
-        });
+        setPreferences(
+          normalizeLearningSelection(
+            {
+              ...defaultPreferences,
+              ...p,
+              uiLanguage: normalizeUiLanguage(p.uiLanguage),
+            },
+            catalog,
+          ),
+        );
         setVoices({ ...defaultVoices, ...v });
         setReady(true);
       })
@@ -43,8 +50,15 @@ export function usePreferences() {
       .catch(() => {})
       .then(async () => {
         const current = await getStorageData("preferences", defaultPreferences);
-        const updated = { ...defaultPreferences, ...current, ...p };
-        updated.uiLanguage = normalizeUiLanguage(updated.uiLanguage);
+        const updated = normalizeLearningSelection(
+          {
+            ...defaultPreferences,
+            ...current,
+            ...p,
+            uiLanguage: normalizeUiLanguage(p.uiLanguage ?? current.uiLanguage),
+          },
+          catalog,
+        );
         await setStorageData("preferences", updated);
         setPreferences(updated);
       });

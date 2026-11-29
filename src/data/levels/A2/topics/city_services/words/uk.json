@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "text": "Мерія",
+    "transcription": "/mɛrˈiːja/"
+  },
+  "police_station": {
+    "text": "Відділок поліції",
+    "transcription": "/βiːddiːlˈok poʎiːtsˈiːjiː/"
+  },
+  "fire_station": {
+    "text": "Пожежна частина",
+    "transcription": "/poʒˈɛʒna tʃast̪ˈɪna/"
+  },
+  "community_centre": {
+    "text": "Громадський центр",
+    "transcription": "/hromˈatskɪj tsˈɛnt̪r/"
+  },
+  "tourist_office": {
+    "text": "Туристичний інформаційний центр",
+    "transcription": "/t̪urɪst̪ˈɪtʃnɪj iːnformˈatsiːjnɪj tsˈɛnt̪r/"
+  },
+  "recycling_centre": {
+    "text": "Пункт приймання вторсировини",
+    "transcription": "/pˈunkt̪ prɪjmˈanɲa ft̪orsɪrˈoβɪnɪ/"
+  },
+  "laundrette": {
+    "text": "Пральня самообслуговування",
+    "transcription": "/prˈaʎɲa samoopsluhˈoβuβanɲa/"
+  },
+  "parcel_locker": {
+    "text": "Поштомат",
+    "transcription": "/poʃt̪omˈat̪/"
+  },
+  "service_desk": {
+    "text": "Стійка обслуговування",
+    "transcription": "/st̪ˈiːjka opsluhˈoβuβanɲa/"
+  },
+  "lost_property_office": {
+    "text": "Бюро знахідок",
+    "transcription": "/bjˈuro znaxiːdˈok/"
+  },
+  "application_form": {
+    "text": "Бланк заяви",
+    "transcription": "/blˈanɡ zajˈaβɪ/"
+  },
+  "identity_card": {
+    "text": "Посвідчення особи",
+    "transcription": "/pozβˈiːttʃɛnɲa osˈobɪ/"
+  },
+  "address": {
+    "text": "Адреса",
+    "transcription": "/adrˈɛsa/"
+  },
+  "postcode": {
+    "text": "Поштовий індекс",
+    "transcription": "/poʃt̪ˈoβɪj ˈiːndɛks/"
+  },
+  "signature": {
+    "text": "Підпис",
+    "transcription": "/pˈiːtpɪs/"
+  },
+  "copy": {
+    "text": "Копія",
+    "transcription": "/kopˈiːja/"
+  },
+  "original": {
+    "text": "Оригінал",
+    "transcription": "/orɪhˈiːnal/"
+  },
+  "birth_certificate": {
+    "text": "Свідоцтво про народження",
+    "transcription": "/zβiːdˈodzd̪βo prˈo narˈodʒɛnɲa/"
+  },
+  "proof_of_address": {
+    "text": "Підтвердження місця проживання",
+    "transcription": "/piːdd̪βˈɛrdʒɛnɲa mˈiːstsja proʒˈɪβanɲa/"
+  },
+  "photo_id": {
+    "text": "Документ із фотографією",
+    "transcription": "/dokumˈɛnt̪ ˈiːs fot̪ohrˈafiːjɛju/"
+  },
+  "envelope": {
+    "text": "Конверт",
+    "transcription": "/konβˈɛrt̪/"
+  },
+  "stamp": {
+    "text": "Поштова марка",
+    "transcription": "/poʃt̪ˈoβa mˈarka/"
+  },
+  "postcard": {
+    "text": "Листівка",
+    "transcription": "/lɪst̪ˈiːfka/"
+  },
+  "parcel": {
+    "text": "Посилка",
+    "transcription": "/posˈɪlka/"
+  },
+  "label": {
+    "text": "Наліпка",
+    "transcription": "/naʎˈiːpka/"
+  },
+  "tracking_number": {
+    "text": "Номер для відстеження",
+    "transcription": "/nˈomɛr dʎˈa βiːtst̪ˈɛʒɛnɲa/"
+  },
+  "sender": {
+    "text": "Відправник",
+    "transcription": "/βiːtpraβnˈɪk/"
+  },
+  "recipient": {
+    "text": "Одержувач",
+    "transcription": "/odɪrʒˈuβatʃ/"
+  },
+  "delivery_fee": {
+    "text": "Плата за доставку",
+    "transcription": "/plˈat̪a zˈa dost̪ˈafku/"
+  },
+  "delivery_notice": {
+    "text": "Сповіщення про доставку",
+    "transcription": "/spoβˈiːʃtʃɛnɲa prˈo dost̪ˈafku/"
+  }
+}

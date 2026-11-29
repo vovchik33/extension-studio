@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "one": "Was siehst du von hier aus? — Der Hügel.",
+    "two": "Ich habe dieses Motiv fotografiert: Hügel."
+  },
+  "valley": {
+    "one": "Was siehst du von hier aus? — Das Tal.",
+    "two": "Ich habe dieses Motiv fotografiert: Tal."
+  },
+  "forest": {
+    "one": "Was siehst du von hier aus? — Der Wald.",
+    "two": "Ich habe dieses Motiv fotografiert: Wald."
+  },
+  "meadow": {
+    "one": "Was siehst du von hier aus? — Die Wiese.",
+    "two": "Ich habe dieses Motiv fotografiert: Wiese."
+  },
+  "lake": {
+    "one": "Was siehst du von hier aus? — Der See.",
+    "two": "Ich habe dieses Motiv fotografiert: See."
+  },
+  "waterfall": {
+    "one": "Was siehst du von hier aus? — Der Wasserfall.",
+    "two": "Ich habe dieses Motiv fotografiert: Wasserfall."
+  },
+  "stream": {
+    "one": "Was siehst du von hier aus? — Der Bach.",
+    "two": "Ich habe dieses Motiv fotografiert: Bach."
+  },
+  "cave": {
+    "one": "Was siehst du von hier aus? — Die Höhle.",
+    "two": "Ich habe dieses Motiv fotografiert: Höhle."
+  },
+  "cliff": {
+    "one": "Was siehst du von hier aus? — Die Steilklippe.",
+    "two": "Ich habe dieses Motiv fotografiert: Steilklippe."
+  },
+  "beach": {
+    "one": "Was siehst du von hier aus? — Der Strand.",
+    "two": "Ich habe dieses Motiv fotografiert: Strand."
+  },
+  "trail": {
+    "one": "Dieser Wanderweg führt zum See.",
+    "two": "Bleib auf dem Wanderweg, bis du zur Brücke kommst."
+  },
+  "trail_marker": {
+    "one": "Was ist auf der Wanderkarte eingetragen? — Die Wegmarkierung.",
+    "two": "Was hast du unterwegs gesehen? — Die Wegmarkierung."
+  },
+  "picnic_area": {
+    "one": "Was ist auf der Wanderkarte eingetragen? — Der Picknickplatz.",
+    "two": "Was hast du unterwegs gesehen? — Der Picknickplatz."
+  },
+  "mountain_hut": {
+    "one": "Was ist auf der Wanderkarte eingetragen? — Die Berghütte.",
+    "two": "Was hast du unterwegs gesehen? — Die Berghütte."
+  },
+  "lookout_tower": {
+    "one": "Was ist auf der Wanderkarte eingetragen? — Der Aussichtsturm.",
+    "two": "Was hast du unterwegs gesehen? — Der Aussichtsturm."
+  },
+  "footbridge": {
+    "one": "Was ist auf der Wanderkarte eingetragen? — Die Fußgängerbrücke.",
+    "two": "Was hast du unterwegs gesehen? — Die Fußgängerbrücke."
+  },
+  "stepping_stones": {
+    "one": "Was ist auf der Wanderkarte eingetragen? — Die Trittsteine.",
+    "two": "Was hast du unterwegs gesehen? — Die Trittsteine."
+  },
+  "information_sign": {
+    "one": "Was ist auf der Wanderkarte eingetragen? — Die Infotafel.",
+    "two": "Was hast du unterwegs gesehen? — Die Infotafel."
+  },
+  "nature_reserve": {
+    "one": "Was ist auf der Wanderkarte eingetragen? — Das Naturschutzgebiet.",
+    "two": "Was hast du unterwegs gesehen? — Das Naturschutzgebiet."
+  },
+  "water_fountain": {
+    "one": "Was ist auf der Wanderkarte eingetragen? — Der Trinkbrunnen.",
+    "two": "Was hast du unterwegs gesehen? — Der Trinkbrunnen."
+  },
+  "recycling": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „Recycling“.",
+    "two": "Hast du das Plakat zum Thema „Recycling“ gesehen?"
+  },
+  "food_waste": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „Lebensmittelabfälle“.",
+    "two": "Hast du das Plakat zum Thema „Lebensmittelabfälle“ gesehen?"
+  },
+  "plastic_waste": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „Plastikmüll“.",
+    "two": "Hast du das Plakat zum Thema „Plastikmüll“ gesehen?"
+  },
+  "packaging": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „Verpackungen“.",
+    "two": "Hast du das Plakat zum Thema „Verpackungen“ gesehen?"
+  },
+  "litter": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „achtlos weggeworfene Müll“.",
+    "two": "Hast du das Plakat zum Thema „achtlos weggeworfene Müll“ gesehen?"
+  },
+  "compost": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „Kompost“.",
+    "two": "Hast du das Plakat zum Thema „Kompost“ gesehen?"
+  },
+  "clean_air": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „saubere Luft“.",
+    "two": "Hast du das Plakat zum Thema „saubere Luft“ gesehen?"
+  },
+  "water_pollution": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „Wasserverschmutzung“.",
+    "two": "Hast du das Plakat zum Thema „Wasserverschmutzung“ gesehen?"
+  },
+  "solar_energy": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „Solarenergie“.",
+    "two": "Hast du das Plakat zum Thema „Solarenergie“ gesehen?"
+  },
+  "water_saving": {
+    "one": "Unsere Klasse macht ein Projekt zum Thema „Wassersparen“.",
+    "two": "Hast du das Plakat zum Thema „Wassersparen“ gesehen?"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "get_up_early": {
+    "text": "Ставам рано",
+    "transcription": "/stˈavɐm rˈano/"
+  },
+  "get_on_bus": {
+    "text": "Качвам се в автобуса",
+    "transcription": "/kˈatʃvɐm se vˌɐftobˈusɐ/"
+  },
+  "get_off_bus": {
+    "text": "Слизам от автобуса",
+    "transcription": "/slˈizɐm ˈot ˌɐftobˈusɐ/"
+  },
+  "get_in_car": {
+    "text": "Качвам се в колата",
+    "transcription": "/kˈatʃvɐm se fkoɫˈatɐ/"
+  },
+  "get_out_car": {
+    "text": "Слизам от колата",
+    "transcription": "/slˈizɐm ˈot koɫˈatɐ/"
+  },
+  "get_back_home": {
+    "text": "Прибирам се вкъщи",
+    "transcription": "/pribˈirɐm se fkˈəʃtiː/"
+  },
+  "get_away_holiday": {
+    "text": "Заминавам за уикенда",
+    "transcription": "/zˌɐminˈavɐm zˌɐuikˈendɐ/"
+  },
+  "get_away_noise": {
+    "text": "Отдалечавам се от шума",
+    "transcription": "/ˌoddɐletʃˈavɐm se ˈot ʃˈumɐ/"
+  },
+  "get_away_with_cheating": {
+    "text": "Избягвам наказание за преписване",
+    "transcription": "/izbʲˈaɡvɐm nˌɐkazˈaniˌe zˌɐprepisvˈane/"
+  },
+  "get_along_with_neighbour": {
+    "text": "Разбирам се със съсед",
+    "transcription": "/razbˈirɐm se səssˈəset/"
+  },
+  "get_over_cold": {
+    "text": "Възстановявам се от настинка",
+    "transcription": "/vˌəsstɐnovʲˈavɐm se ˈot nastˈinkɐ/"
+  },
+  "get_through_exam": {
+    "text": "Справям се с изпит",
+    "transcription": "/sprˈavʲɐm se sispˈit/"
+  },
+  "get_through_operator": {
+    "text": "Свързвам се с оператор",
+    "transcription": "/svˈərzvɐm se sˌoperˈator/"
+  },
+  "get_down_ladder": {
+    "text": "Слизам от стълба",
+    "transcription": "/slˈizɐm ˈot stˈəɫbɐ/"
+  },
+  "get_down_to_work": {
+    "text": "Залавям се за работа",
+    "transcription": "/zaɫˈavʲɐm se zˌɐrabˈotɐ/"
+  },
+  "get_into_habit": {
+    "text": "Изграждам навик да чета",
+    "transcription": "/izɡrˈaʒdɐm nˈavik dɐ tʃˌetɐ/"
+  },
+  "get_out_of_chores": {
+    "text": "Измъквам се от миенето на чинии",
+    "transcription": "/izmˈəkvɐm se ˈot mˌienˈeto nˌɐtʃinˈiiː/"
+  },
+  "get_round_to_email": {
+    "text": "Намирам време да отговоря на имейл",
+    "transcription": "/namˈirɐm vrˈeme dɐ ˈodɡovˌorʲɐ naˈimejɫ/"
+  },
+  "get_across_message": {
+    "text": "Предавам послание ясно",
+    "transcription": "/predˈavɐm posɫˈaniˌe jˈasno/"
+  },
+  "get_ahead_work": {
+    "text": "Напредвам в работата",
+    "transcription": "/naprˈedvɐm vrˌɐbotˈatɐ/"
+  },
+  "get_behind_studies": {
+    "text": "Изоставам с курсовите задачи",
+    "transcription": "/ˌizostˈavɐm skˌursovˈite zadˈatʃiː/"
+  },
+  "get_by_money": {
+    "text": "Преживявам с малко пари",
+    "transcription": "/prˌeʒivʲˈavɐm smˈaɫko pˈariː/"
+  },
+  "get_together_friends": {
+    "text": "Събирам се с приятели",
+    "transcription": "/səbˈirɐm se sprˌijatˈeliː/"
+  },
+  "get_rid_of_clutter": {
+    "text": "Освобождавам се от стари дрехи",
+    "transcription": "/ˌosvoboʒdˈavɐm se ˈot stˈariː drˈeçiː/"
+  },
+  "get_back_at_bully": {
+    "text": "Отмъщавам на насилник",
+    "transcription": "/ˌotməʃtˈavɐm nˌɐnasˈiɫnik/"
+  },
+  "get_back_to_client": {
+    "text": "Отговарям по-късно на клиент",
+    "transcription": "/ˌodɡovˈarʲɐm pokˈəsno nˌɐkliˈent/"
+  },
+  "get_on_with_work": {
+    "text": "Продължавам със задача",
+    "transcription": "/prˌodəɫʒˈavɐm sˌəzzadˈatʃɐ/"
+  },
+  "get_off_lightly": {
+    "text": "Отървавам се с леко наказание",
+    "transcription": "/ˌotərvˈavɐm se slˈeko nˌɐkazˈaniˌe/"
+  },
+  "get_around_city": {
+    "text": "Придвижвам се из града",
+    "transcription": "/pridvˈiʒvɐm se izɡrˈadɐ/"
+  },
+  "get_at_food": {
+    "text": "Достигам храната на висок рафт",
+    "transcription": "/dostˈiɡɐm xranˈatɐ nˌɐvisˈok rˈaft/"
+  }
+}

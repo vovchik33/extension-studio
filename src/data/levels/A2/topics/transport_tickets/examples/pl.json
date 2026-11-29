@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "one": "Poproszę bilet w jedną stronę do Oksfordu.",
+    "two": "Czy bilet w jedną stronę jest tańszy niż bilet jednodniowy?"
+  },
+  "return_ticket": {
+    "one": "Czy może mi pan wyjaśnić, co znaczy „bilet w obie strony”?",
+    "two": "Czy na stronie są informacje na ten temat: bilet w obie strony?"
+  },
+  "day_pass": {
+    "one": "Czy może mi pan wyjaśnić, co znaczy „bilet jednodniowy”?",
+    "two": "Czy na stronie są informacje na ten temat: bilet jednodniowy?"
+  },
+  "monthly_pass": {
+    "one": "Czy może mi pan wyjaśnić, co znaczy „bilet miesięczny”?",
+    "two": "Czy na stronie są informacje na ten temat: bilet miesięczny?"
+  },
+  "student_fare": {
+    "one": "Czy może mi pan wyjaśnić, co znaczy „taryfa studencka”?",
+    "two": "Czy na stronie są informacje na ten temat: taryfa studencka?"
+  },
+  "child_ticket": {
+    "one": "Czy może mi pan wyjaśnić, co znaczy „bilet dziecięcy”?",
+    "two": "Czy na stronie są informacje na ten temat: bilet dziecięcy?"
+  },
+  "seat_reservation": {
+    "one": "Czy może mi pan wyjaśnić, co znaczy „rezerwacja miejsca”?",
+    "two": "Czy na stronie są informacje na ten temat: rezerwacja miejsca?"
+  },
+  "mobile_ticket": {
+    "one": "Czy może mi pan wyjaśnić, co znaczy „bilet mobilny”?",
+    "two": "Czy na stronie są informacje na ten temat: bilet mobilny?"
+  },
+  "zone": {
+    "one": "Czy może mi pan wyjaśnić, co znaczy „strefa taryfowa”?",
+    "two": "Czy na stronie są informacje na ten temat: strefa taryfowa?"
+  },
+  "fine": {
+    "one": "Czy może mi pan wyjaśnić, co znaczy „mandat”?",
+    "two": "Czy na stronie są informacje na ten temat: mandat?"
+  },
+  "tram": {
+    "one": "Czego szukasz na mapie? — Tego: tramwaj.",
+    "two": "Zapytajmy w informacji o tę rzecz: tramwaj."
+  },
+  "underground": {
+    "one": "Czego szukasz na mapie? — Tego: metro.",
+    "two": "Zapytajmy w informacji o tę rzecz: metro."
+  },
+  "ferry": {
+    "one": "Czego szukasz na mapie? — Tego: prom.",
+    "two": "Zapytajmy w informacji o tę rzecz: prom."
+  },
+  "night_bus": {
+    "one": "Czego szukasz na mapie? — Tego: autobus nocny.",
+    "two": "Zapytajmy w informacji o tę rzecz: autobus nocny."
+  },
+  "shuttle": {
+    "one": "Czego szukasz na mapie? — Tego: autobus wahadłowy.",
+    "two": "Zapytajmy w informacji o tę rzecz: autobus wahadłowy."
+  },
+  "express_train": {
+    "one": "Czego szukasz na mapie? — Tego: pociąg ekspresowy.",
+    "two": "Zapytajmy w informacji o tę rzecz: pociąg ekspresowy."
+  },
+  "regional_train": {
+    "one": "Czego szukasz na mapie? — Tego: pociąg regionalny.",
+    "two": "Zapytajmy w informacji o tę rzecz: pociąg regionalny."
+  },
+  "connecting_train": {
+    "one": "Czego szukasz na mapie? — Tego: pociąg przesiadkowy.",
+    "two": "Zapytajmy w informacji o tę rzecz: pociąg przesiadkowy."
+  },
+  "replacement_bus": {
+    "one": "Czego szukasz na mapie? — Tego: autobus zastępczy.",
+    "two": "Zapytajmy w informacji o tę rzecz: autobus zastępczy."
+  },
+  "taxi_rank": {
+    "one": "Czego szukasz na mapie? — Tego: postój taksówek.",
+    "two": "Zapytajmy w informacji o tę rzecz: postój taksówek."
+  },
+  "timetable": {
+    "one": "Mam pytanie w tej sprawie: rozkład jazdy. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: rozkład jazdy?"
+  },
+  "departure_board": {
+    "one": "Mam pytanie w tej sprawie: tablica odjazdów. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: tablica odjazdów?"
+  },
+  "ticket_office": {
+    "one": "Mam pytanie w tej sprawie: kasa biletowa. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: kasa biletowa?"
+  },
+  "ticket_machine": {
+    "one": "Mam pytanie w tej sprawie: biletomat. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: biletomat?"
+  },
+  "ticket_barrier": {
+    "one": "Mam pytanie w tej sprawie: bramka biletowa. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: bramka biletowa?"
+  },
+  "announcement": {
+    "one": "Mam pytanie w tej sprawie: komunikat przez głośnik. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: komunikat przez głośnik?"
+  },
+  "delay": {
+    "one": "Mam pytanie w tej sprawie: opóźnienie. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: opóźnienie?"
+  },
+  "platform_change": {
+    "one": "Mam pytanie w tej sprawie: zmiana peronu. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: zmiana peronu?"
+  },
+  "last_train": {
+    "one": "Mam pytanie w tej sprawie: ostatni pociąg. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: ostatni pociąg?"
+  },
+  "rush_hour": {
+    "one": "Mam pytanie w tej sprawie: godziny szczytu. Czy może mi pan pomóc?",
+    "two": "Czy w aplikacji jest coś na ten temat: godziny szczytu?"
+  }
+}

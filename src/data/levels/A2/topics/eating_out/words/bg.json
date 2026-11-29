@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "text": "Меню",
+    "transcription": "/mˈeɲu/"
+  },
+  "daily_special": {
+    "text": "Ястие на деня",
+    "transcription": "/jastˈie nadˈeɲɐ/"
+  },
+  "starter": {
+    "text": "Предястие",
+    "transcription": "/prˌedʲastˈie/"
+  },
+  "main_course": {
+    "text": "Основно ястие",
+    "transcription": "/osnˈovno jastˈie/"
+  },
+  "side_dish": {
+    "text": "Гарнитура",
+    "transcription": "/ɡˌɐrnitˈurɐ/"
+  },
+  "dessert": {
+    "text": "Десерт",
+    "transcription": "/desˈert/"
+  },
+  "kids_menu": {
+    "text": "Детско меню",
+    "transcription": "/dˈetsko mˈeɲu/"
+  },
+  "drinks_menu": {
+    "text": "Меню с напитки",
+    "transcription": "/mˈeɲu snapˈitkiː/"
+  },
+  "vegetarian_option": {
+    "text": "Вегетариански избор",
+    "transcription": "/vˌeɡetˌɐriˈanski ˈizbor/"
+  },
+  "set_menu": {
+    "text": "Комплектно меню",
+    "transcription": "/komplˈektno mˈeɲu/"
+  },
+  "omelette": {
+    "text": "Омлет",
+    "transcription": "/omlˈet/"
+  },
+  "roast_chicken": {
+    "text": "Печено пиле",
+    "transcription": "/petʃˈeno pˈile/"
+  },
+  "grilled_fish": {
+    "text": "Риба на скара",
+    "transcription": "/rˈibɐ naskˈarɐ/"
+  },
+  "vegetable_stew": {
+    "text": "Зеленчукова яхния",
+    "transcription": "/zˌelentʃukˈovɐ jaxnˈijɐ/"
+  },
+  "fried_rice": {
+    "text": "Пържен ориз",
+    "transcription": "/pˈərʒen orˈis/"
+  },
+  "mashed_potatoes": {
+    "text": "Картофено пюре",
+    "transcription": "/kˌɐrtofˈeno pʲˈure/"
+  },
+  "fruit_salad": {
+    "text": "Плодова салата",
+    "transcription": "/pɫodˈovɐ saɫˈatɐ/"
+  },
+  "apple_pie": {
+    "text": "Ябълков пай",
+    "transcription": "/jabˈəɫkof pˈaj/"
+  },
+  "ice_cream": {
+    "text": "Сладолед",
+    "transcription": "/sɫˌɐdolˈet/"
+  },
+  "cheesecake": {
+    "text": "Чийзкейк",
+    "transcription": "/tʃˈijskejk/"
+  },
+  "spicy": {
+    "text": "Лют",
+    "transcription": "/lˈut/"
+  },
+  "salty": {
+    "text": "Солен",
+    "transcription": "/sˈolen/"
+  },
+  "sweet": {
+    "text": "Сладък",
+    "transcription": "/sɫˈadək/"
+  },
+  "sour": {
+    "text": "Кисел",
+    "transcription": "/kˈiseɫ/"
+  },
+  "bitter": {
+    "text": "Горчив",
+    "transcription": "/ɡortʃˈif/"
+  },
+  "crispy": {
+    "text": "Хрупкав",
+    "transcription": "/xrˈupkɐf/"
+  },
+  "greasy": {
+    "text": "Мазен",
+    "transcription": "/mˈazen/"
+  },
+  "vegetarian": {
+    "text": "Вегетариански",
+    "transcription": "/vˌeɡetˌɐriˈanski/"
+  },
+  "gluten_free": {
+    "text": "Без глутен",
+    "transcription": "/bezɡɫˈuten/"
+  },
+  "homemade": {
+    "text": "Домашно приготвен",
+    "transcription": "/domˈaʃno priɡˈotven/"
+  }
+}

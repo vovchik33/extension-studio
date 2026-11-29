@@ -1,0 +1,302 @@
+{
+  "look_after_child": {
+    "one": "Poți avea grijă de copii în această după-amiază?",
+    "two": "Cum pot să am grijă de un copil?",
+    "three": "Trebuie să am grijă de un copil pentru câteva ore.",
+    "four": "Credeam că va trebui să am grijă de un copil cât timp părinții sunt plecați.",
+    "five": "Am reușit să am grijă de un copil pentru câteva ore.",
+    "six": "S-ar putea să trebuiască să am grijă de un copil cât timp părinții sunt plecați.",
+    "seven": "Mi-ar plăcea să am grijă de un copil pentru câteva ore.",
+    "eight": "Va trebui să am grijă de un copil cât timp părinții sunt plecați?"
+  },
+  "look_ahead_week": {
+    "one": "Să facem planuri pentru săptămâna viitoare și să ne organizăm munca.",
+    "two": "Cum pot să fac planuri pentru săptămâna viitoare?",
+    "three": "Trebuie să fac planuri pentru săptămâna viitoare cu echipa mea.",
+    "four": "Credeam că va trebui să fac planuri pentru săptămâna viitoare înainte de weekend.",
+    "five": "Am reușit să fac planuri pentru săptămâna viitoare cu echipa mea.",
+    "six": "S-ar putea să trebuiască să fac planuri pentru săptămâna viitoare înainte de weekend.",
+    "seven": "Mi-ar plăcea să fac planuri pentru săptămâna viitoare cu echipa mea.",
+    "eight": "Va trebui să fac planuri pentru săptămâna viitoare înainte de weekend?"
+  },
+  "look_around_flat": {
+    "one": "Am vizionat apartamentul înainte să semnăm contractul de închiriere.",
+    "two": "Cum pot să vizionez un apartament?",
+    "three": "Trebuie să vizionez un apartament la lumina zilei.",
+    "four": "Credeam că va trebui să vizionez un apartament cu proprietarul.",
+    "five": "Am reușit să vizionez un apartament la lumina zilei.",
+    "six": "S-ar putea să trebuiască să vizionez un apartament cu proprietarul.",
+    "seven": "Mi-ar plăcea să vizionez un apartament la lumina zilei.",
+    "eight": "Va trebui să vizionez un apartament cu proprietarul?"
+  },
+  "look_around_shop": {
+    "one": "Doar mă uit prin magazin, mulțumesc.",
+    "two": "Cum pot să mă uit printr-un magazin?",
+    "three": "Trebuie să mă uit printr-un magazin în timp ce aștept un prieten.",
+    "four": "Credeam că va trebui să mă uit printr-un magazin fără să cumpăr nimic.",
+    "five": "Am reușit să mă uit printr-un magazin în timp ce aștept un prieten.",
+    "six": "S-ar putea să trebuiască să mă uit printr-un magazin fără să cumpăr nimic.",
+    "seven": "Mi-ar plăcea să mă uit printr-un magazin în timp ce aștept un prieten.",
+    "eight": "Va trebui să mă uit printr-un magazin fără să cumpăr nimic?"
+  },
+  "look_at_problem": {
+    "one": "Trebuie să analizăm această problemă din alt unghi.",
+    "two": "Cum pot să analizez o problemă?",
+    "three": "Trebuie să analizez o problemă cu un specialist.",
+    "four": "Credeam că va trebui să analizez o problemă mai atent.",
+    "five": "Am reușit să analizez o problemă cu un specialist.",
+    "six": "S-ar putea să trebuiască să analizez o problemă mai atent.",
+    "seven": "Mi-ar plăcea să analizez o problemă cu un specialist.",
+    "eight": "Va trebui să analizez o problemă mai atent?"
+  },
+  "look_at_bill": {
+    "one": "Dacă motorul este defect, ne confruntăm cu o factură mare.",
+    "two": "Aș putea să mă confrunt cu o factură mare?",
+    "three": "Poate aș putea să mă confrunt cu o factură mare fără asigurare.",
+    "four": "Credeam că pot să mă confrunt cu o factură mare după reparații.",
+    "five": "Nu credeam că voi ajunge să mă confrunt cu o factură mare fără asigurare.",
+    "six": "Aș putea să mă confrunt cu o factură mare după reparații.",
+    "seven": "Probabil aș putea să mă confrunt cu o factură mare fără asigurare.",
+    "eight": "Aș putea să mă confrunt cu o factură mare după reparații?"
+  },
+  "look_back_holiday": {
+    "one": "Ne amintim cu mare plăcere de vacanța aceea.",
+    "two": "Cum pot să îmi amintesc de o vacanță?",
+    "three": "Trebuie să îmi amintesc de o vacanță mulți ani mai târziu.",
+    "four": "Credeam că va trebui să îmi amintesc de o vacanță cu un zâmbet.",
+    "five": "Am reușit să îmi amintesc de o vacanță mulți ani mai târziu.",
+    "six": "S-ar putea să trebuiască să îmi amintesc de o vacanță cu un zâmbet.",
+    "seven": "Mi-ar plăcea să îmi amintesc de o vacanță mulți ani mai târziu.",
+    "eight": "Va trebui să îmi amintesc de o vacanță cu un zâmbet?"
+  },
+  "look_down_ground": {
+    "one": "A privit în jos spre pământ și nu a spus nimic.",
+    "two": "Cum pot să privesc în jos spre pământ?",
+    "three": "Trebuie să privesc în jos spre pământ ca să văd unde calc.",
+    "four": "Credeam că va trebui să privesc în jos spre pământ de pe balcon.",
+    "five": "Am reușit să privesc în jos spre pământ ca să văd unde calc.",
+    "six": "S-ar putea să trebuiască să privesc în jos spre pământ de pe balcon.",
+    "seven": "Mi-ar plăcea să privesc în jos spre pământ ca să văd unde calc.",
+    "eight": "Va trebui să privesc în jos spre pământ de pe balcon?"
+  },
+  "look_down_on_person": {
+    "one": "Nu îi privește niciodată de sus pe cei care câștigă mai puțin.",
+    "two": "Aș putea să privesc pe cineva de sus?",
+    "three": "Poate aș putea să privesc pe cineva de sus din cauza originii sale.",
+    "four": "Credeam că pot să privesc pe cineva de sus fără să îmi dau seama.",
+    "five": "Nu credeam că voi ajunge să privesc pe cineva de sus din cauza originii sale.",
+    "six": "Aș putea să privesc pe cineva de sus fără să îmi dau seama.",
+    "seven": "Probabil aș putea să privesc pe cineva de sus din cauza originii sale.",
+    "eight": "Aș putea să privesc pe cineva de sus fără să îmi dau seama?"
+  },
+  "look_for_keys": {
+    "one": "Îmi caut cheile de toată dimineața.",
+    "two": "Cum pot să îmi caut cheile?",
+    "three": "Trebuie să îmi caut cheile înainte să plec.",
+    "four": "Credeam că va trebui să îmi caut cheile în buzunarele paltonului.",
+    "five": "Am reușit să îmi caut cheile înainte să plec.",
+    "six": "S-ar putea să trebuiască să îmi caut cheile în buzunarele paltonului.",
+    "seven": "Mi-ar plăcea să îmi caut cheile înainte să plec.",
+    "eight": "Va trebui să îmi caut cheile în buzunarele paltonului?"
+  },
+  "look_forward_friends": {
+    "one": "Aștept cu nerăbdare să îmi văd prietenii sâmbătă.",
+    "two": "Aș putea să aștept cu nerăbdare să îmi văd prietenii?",
+    "three": "Poate aș putea să aștept cu nerăbdare să îmi văd prietenii în timpul sărbătorilor.",
+    "four": "Credeam că pot să aștept cu nerăbdare să îmi văd prietenii după o călătorie lungă.",
+    "five": "Nu credeam că voi ajunge să aștept cu nerăbdare să îmi văd prietenii în timpul sărbătorilor.",
+    "six": "Aș putea să aștept cu nerăbdare să îmi văd prietenii după o călătorie lungă.",
+    "seven": "Probabil aș putea să aștept cu nerăbdare să îmi văd prietenii în timpul sărbătorilor.",
+    "eight": "Aș putea să aștept cu nerăbdare să îmi văd prietenii după o călătorie lungă?"
+  },
+  "look_in_on_neighbour": {
+    "one": "Poți trece pe la vecinul nostru în vârstă?",
+    "two": "Cum pot să trec pe la un vecin?",
+    "three": "Trebuie să trec pe la un vecin ca să mă asigur că totul este bine.",
+    "four": "Credeam că va trebui să trec pe la un vecin în drum spre casă.",
+    "five": "Am reușit să trec pe la un vecin ca să mă asigur că totul este bine.",
+    "six": "S-ar putea să trebuiască să trec pe la un vecin în drum spre casă.",
+    "seven": "Mi-ar plăcea să trec pe la un vecin ca să mă asigur că totul este bine.",
+    "eight": "Va trebui să trec pe la un vecin în drum spre casă?"
+  },
+  "look_into_problem": {
+    "one": "Șeful a promis să cerceteze problema.",
+    "two": "Cum pot să cercetez o problemă?",
+    "three": "Trebuie să cercetez o problemă cu echipa tehnică.",
+    "four": "Credeam că va trebui să cercetez o problemă înainte să răspund.",
+    "five": "Am reușit să cercetez o problemă cu echipa tehnică.",
+    "six": "S-ar putea să trebuiască să cercetez o problemă înainte să răspund.",
+    "seven": "Mi-ar plăcea să cercetez o problemă cu echipa tehnică.",
+    "eight": "Va trebui să cercetez o problemă înainte să răspund?"
+  },
+  "look_on_watching": {
+    "one": "Mai multe persoane au privit fără să ajute.",
+    "two": "Aș putea să privesc fără să ajut?",
+    "three": "Poate aș putea să privesc fără să ajut în timpul unei certe.",
+    "four": "Credeam că pot să privesc fără să ajut de la distanță.",
+    "five": "Nu credeam că voi ajunge să privesc fără să ajut în timpul unei certe.",
+    "six": "Aș putea să privesc fără să ajut de la distanță.",
+    "seven": "Probabil aș putea să privesc fără să ajut în timpul unei certe.",
+    "eight": "Aș putea să privesc fără să ajut de la distanță?"
+  },
+  "look_on_as_friend": {
+    "one": "Am considerat-o mereu o prietenă.",
+    "two": "Cum pot să consider pe cineva un prieten?",
+    "three": "Trebuie să consider pe cineva un prieten în ciuda diferențelor noastre.",
+    "four": "Credeam că va trebui să consider pe cineva un prieten după ce lucrăm împreună.",
+    "five": "Am reușit să consider pe cineva un prieten în ciuda diferențelor noastre.",
+    "six": "S-ar putea să trebuiască să consider pe cineva un prieten după ce lucrăm împreună.",
+    "seven": "Mi-ar plăcea să consider pe cineva un prieten în ciuda diferențelor noastre.",
+    "eight": "Va trebui să consider pe cineva un prieten după ce lucrăm împreună?"
+  },
+  "look_onto_garden": {
+    "one": "Apartamentul dă spre o grădină frumoasă.",
+    "two": "Ar putea apartamentul să dea spre o grădină în spatele casei?",
+    "three": "Apartamentul ar putea să dea spre o grădină în loc de drumul principal.",
+    "four": "Credeam că apartamentul ar putea să dea spre o grădină în spatele casei.",
+    "five": "Nu credeam că apartamentul ar putea să dea spre o grădină în loc de drumul principal.",
+    "six": "Poate apartamentul ar putea să dea spre o grădină în spatele casei.",
+    "seven": "Cred că apartamentul ar putea să dea spre o grădină în loc de drumul principal.",
+    "eight": "Poate apartamentul să dea spre o grădină în spatele casei?"
+  },
+  "look_out_window": {
+    "one": "S-a uitat pe fereastră să vadă cum este vremea.",
+    "two": "Cum pot să mă uit pe fereastră?",
+    "three": "Trebuie să mă uit pe fereastră când aud un zgomot.",
+    "four": "Credeam că va trebui să mă uit pe fereastră înainte să mă îmbrac.",
+    "five": "Am reușit să mă uit pe fereastră când aud un zgomot.",
+    "six": "S-ar putea să trebuiască să mă uit pe fereastră înainte să mă îmbrac.",
+    "seven": "Mi-ar plăcea să mă uit pe fereastră când aud un zgomot.",
+    "eight": "Va trebui să mă uit pe fereastră înainte să mă îmbrac?"
+  },
+  "look_out_for_traffic": {
+    "one": "Fii atent la trafic când traversezi acest drum.",
+    "two": "Cum pot să fiu atent la trafic?",
+    "three": "Trebuie să fiu atent la trafic în timp ce merg cu bicicleta.",
+    "four": "Credeam că va trebui să fiu atent la trafic la intersecția aglomerată.",
+    "five": "Am reușit să fiu atent la trafic în timp ce merg cu bicicleta.",
+    "six": "S-ar putea să trebuiască să fiu atent la trafic la intersecția aglomerată.",
+    "seven": "Mi-ar plăcea să fiu atent la trafic în timp ce merg cu bicicleta.",
+    "eight": "Va trebui să fiu atent la trafic la intersecția aglomerată?"
+  },
+  "look_out_for_friend": {
+    "one": "Avem mereu grijă unii de alții.",
+    "two": "Cum pot să am grijă de interesele unui prieten?",
+    "three": "Trebuie să am grijă de interesele unui prieten într-o perioadă dificilă.",
+    "four": "Credeam că va trebui să am grijă de interesele unui prieten într-un oraș nou.",
+    "five": "Am reușit să am grijă de interesele unui prieten într-o perioadă dificilă.",
+    "six": "S-ar putea să trebuiască să am grijă de interesele unui prieten într-un oraș nou.",
+    "seven": "Mi-ar plăcea să am grijă de interesele unui prieten într-o perioadă dificilă.",
+    "eight": "Va trebui să am grijă de interesele unui prieten într-un oraș nou?"
+  },
+  "look_over_report": {
+    "one": "Poți arunca o privire peste raportul meu înainte să îl trimit?",
+    "two": "Cum pot să arunc o privire peste un raport?",
+    "three": "Trebuie să arunc o privire peste un raport înainte de ședință.",
+    "four": "Credeam că va trebui să arunc o privire peste un raport pentru greșeli evidente.",
+    "five": "Am reușit să arunc o privire peste un raport înainte de ședință.",
+    "six": "S-ar putea să trebuiască să arunc o privire peste un raport pentru greșeli evidente.",
+    "seven": "Mi-ar plăcea să arunc o privire peste un raport înainte de ședință.",
+    "eight": "Va trebui să arunc o privire peste un raport pentru greșeli evidente?"
+  },
+  "look_over_wall": {
+    "one": "S-a urcat pe o cutie ca să privească peste zid.",
+    "two": "Cum pot să privesc peste un zid?",
+    "three": "Trebuie să privesc peste un zid fără scară.",
+    "four": "Credeam că va trebui să privesc peste un zid de pe potecă.",
+    "five": "Am reușit să privesc peste un zid fără scară.",
+    "six": "S-ar putea să trebuiască să privesc peste un zid de pe potecă.",
+    "seven": "Mi-ar plăcea să privesc peste un zid fără scară.",
+    "eight": "Va trebui să privesc peste un zid de pe potecă?"
+  },
+  "look_through_applications": {
+    "one": "Ieri am parcurs toate cererile.",
+    "two": "Cum pot să parcurg cererile?",
+    "three": "Trebuie să parcurg cererile cu echipa de recrutare.",
+    "four": "Credeam că va trebui să parcurg cererile înainte să aleg un candidat.",
+    "five": "Am reușit să parcurg cererile cu echipa de recrutare.",
+    "six": "S-ar putea să trebuiască să parcurg cererile înainte să aleg un candidat.",
+    "seven": "Mi-ar plăcea să parcurg cererile cu echipa de recrutare.",
+    "eight": "Va trebui să parcurg cererile înainte să aleg un candidat?"
+  },
+  "look_through_person": {
+    "one": "M-a ignorat ca și cum nu aș fi existat, fără să mă salute.",
+    "two": "Aș putea să ignor pe cineva ca și cum nu ar exista?",
+    "three": "Poate aș putea să ignor pe cineva ca și cum nu ar exista fără să îl recunosc.",
+    "four": "Credeam că pot să ignor pe cineva ca și cum nu ar exista la o petrecere aglomerată.",
+    "five": "Nu credeam că voi ajunge să ignor pe cineva ca și cum nu ar exista fără să îl recunosc.",
+    "six": "Aș putea să ignor pe cineva ca și cum nu ar exista la o petrecere aglomerată.",
+    "seven": "Probabil aș putea să ignor pe cineva ca și cum nu ar exista fără să îl recunosc.",
+    "eight": "Aș putea să ignor pe cineva ca și cum nu ar exista la o petrecere aglomerată?"
+  },
+  "look_to_mentor": {
+    "one": "Apelez la mentorul meu pentru sfaturi despre carieră.",
+    "two": "Cum pot să apelez la un mentor pentru sfaturi?",
+    "three": "Trebuie să apelez la un mentor pentru sfaturi în timpul unei schimbări de carieră.",
+    "four": "Credeam că va trebui să apelez la un mentor pentru sfaturi înainte să iau o decizie.",
+    "five": "Am reușit să apelez la un mentor pentru sfaturi în timpul unei schimbări de carieră.",
+    "six": "S-ar putea să trebuiască să apelez la un mentor pentru sfaturi înainte să iau o decizie.",
+    "seven": "Mi-ar plăcea să apelez la un mentor pentru sfaturi în timpul unei schimbări de carieră.",
+    "eight": "Va trebui să apelez la un mentor pentru sfaturi înainte să iau o decizie?"
+  },
+  "look_to_expand": {
+    "one": "Urmăresc extinderea afacerii anul viitor.",
+    "two": "Aș putea să urmăresc extinderea unei afaceri?",
+    "three": "Poate aș putea să urmăresc extinderea unei afaceri cu un partener nou.",
+    "four": "Credeam că pot să urmăresc extinderea unei afaceri într-o altă țară.",
+    "five": "Nu credeam că voi ajunge să urmăresc extinderea unei afaceri cu un partener nou.",
+    "six": "Aș putea să urmăresc extinderea unei afaceri într-o altă țară.",
+    "seven": "Probabil aș putea să urmăresc extinderea unei afaceri cu un partener nou.",
+    "eight": "Aș putea să urmăresc extinderea unei afaceri într-o altă țară?"
+  },
+  "look_up_word": {
+    "one": "Caută în dicționar toate cuvintele pe care nu le înțelegi.",
+    "two": "Cum pot să caut un cuvânt în dicționar?",
+    "three": "Trebuie să caut un cuvânt în dicționar în timp ce citesc o carte.",
+    "four": "Credeam că va trebui să caut un cuvânt în dicționar pe telefon.",
+    "five": "Am reușit să caut un cuvânt în dicționar în timp ce citesc o carte.",
+    "six": "S-ar putea să trebuiască să caut un cuvânt în dicționar pe telefon.",
+    "seven": "Mi-ar plăcea să caut un cuvânt în dicționar în timp ce citesc o carte.",
+    "eight": "Va trebui să caut un cuvânt în dicționar pe telefon?"
+  },
+  "look_up_to_brother": {
+    "one": "Și-a admirat mereu fratele mai mare.",
+    "two": "Aș putea să admir un frate mai mare?",
+    "three": "Poate aș putea să admir un frate mai mare pentru bunătatea lui.",
+    "four": "Credeam că pot să admir un frate mai mare ca model de urmat.",
+    "five": "Nu credeam că voi ajunge să admir un frate mai mare pentru bunătatea lui.",
+    "six": "Aș putea să admir un frate mai mare ca model de urmat.",
+    "seven": "Probabil aș putea să admir un frate mai mare pentru bunătatea lui.",
+    "eight": "Aș putea să admir un frate mai mare ca model de urmat?"
+  },
+  "look_up_friend": {
+    "one": "Caută-mă dacă ajungi vreodată în oraș.",
+    "two": "Cum pot să caut un vechi prieten pentru a-l vizita?",
+    "three": "Trebuie să caut un vechi prieten pentru a-l vizita după mulți ani.",
+    "four": "Credeam că va trebui să caut un vechi prieten pentru a-l vizita în timpul unei călătorii de serviciu.",
+    "five": "Am reușit să caut un vechi prieten pentru a-l vizita după mulți ani.",
+    "six": "S-ar putea să trebuiască să caut un vechi prieten pentru a-l vizita în timpul unei călătorii de serviciu.",
+    "seven": "Mi-ar plăcea să caut un vechi prieten pentru a-l vizita după mulți ani.",
+    "eight": "Va trebui să caut un vechi prieten pentru a-l vizita în timpul unei călătorii de serviciu?"
+  },
+  "look_up_stars": {
+    "one": "Din camping am privit în sus la stele.",
+    "two": "Cum pot să privesc în sus la stele?",
+    "three": "Trebuie să privesc în sus la stele departe de luminile orașului.",
+    "four": "Credeam că va trebui să privesc în sus la stele într-o noapte senină.",
+    "five": "Am reușit să privesc în sus la stele departe de luminile orașului.",
+    "six": "S-ar putea să trebuiască să privesc în sus la stele într-o noapte senină.",
+    "seven": "Mi-ar plăcea să privesc în sus la stele departe de luminile orașului.",
+    "eight": "Va trebui să privesc în sus la stele într-o noapte senină?"
+  },
+  "look_up_improve": {
+    "one": "Afacerea merge în sfârșit mai bine după o iarnă slabă.",
+    "two": "Ar putea afacerea să meargă mai bine în timpul sezonului de vară?",
+    "three": "Afacerea ar putea să meargă mai bine după noua deschidere.",
+    "four": "Credeam că afacerea ar putea să meargă mai bine în timpul sezonului de vară.",
+    "five": "Nu credeam că afacerea ar putea să meargă mai bine după noua deschidere.",
+    "six": "Poate afacerea ar putea să meargă mai bine în timpul sezonului de vară.",
+    "seven": "Cred că afacerea ar putea să meargă mai bine după noua deschidere.",
+    "eight": "Poate afacerea să meargă mai bine în timpul sezonului de vară?"
+  }
+}

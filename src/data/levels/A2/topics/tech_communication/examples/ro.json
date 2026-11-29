@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "one": "Ai văzut încărcătorul telefonului meu?",
+    "two": "Îmi trebuie un încărcător nou pentru laptopul acesta."
+  },
+  "battery": {
+    "one": "Ce îți trebuie pentru calculator? — O baterie.",
+    "two": "Ai o baterie în geantă?"
+  },
+  "screen": {
+    "one": "Ce îți trebuie pentru calculator? — Un ecran.",
+    "two": "Ai un ecran în geantă?"
+  },
+  "headphones": {
+    "one": "Ce îți trebuie pentru calculator? — Căști.",
+    "two": "Ai căști în geantă?"
+  },
+  "microphone": {
+    "one": "Ce îți trebuie pentru calculator? — Un microfon.",
+    "two": "Ai un microfon în geantă?"
+  },
+  "keyboard": {
+    "one": "Ce îți trebuie pentru calculator? — O tastatură.",
+    "two": "Ai o tastatură în geantă?"
+  },
+  "webcam": {
+    "one": "Ce îți trebuie pentru calculator? — O cameră web.",
+    "two": "Ai o cameră web în geantă?"
+  },
+  "printer": {
+    "one": "Ce îți trebuie pentru calculator? — O imprimantă.",
+    "two": "Ai o imprimantă în geantă?"
+  },
+  "usb_cable": {
+    "one": "Ce îți trebuie pentru calculator? — Un cablu USB.",
+    "two": "Ai un cablu USB în geantă?"
+  },
+  "memory_card": {
+    "one": "Ce îți trebuie pentru calculator? — Un card de memorie.",
+    "two": "Ai un card de memorie în geantă?"
+  },
+  "message": {
+    "one": "Ce a menționat online? — Un mesaj.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: mesaj."
+  },
+  "email": {
+    "one": "Ce a menționat online? — Un e-mail.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: e-mail."
+  },
+  "attachment": {
+    "one": "Ce a menționat online? — Un atașament.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: atașament."
+  },
+  "link": {
+    "one": "Ce a menționat online? — Un link.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: link."
+  },
+  "voice_message": {
+    "one": "Ce a menționat online? — Un mesaj vocal.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: mesaj vocal."
+  },
+  "video_call": {
+    "one": "Ce a menționat online? — Un apel video.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: apel video."
+  },
+  "group_chat": {
+    "one": "Ce a menționat online? — Un chat de grup.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: chat de grup."
+  },
+  "screenshot": {
+    "one": "Ce a menționat online? — O captură de ecran.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: captură de ecran."
+  },
+  "username": {
+    "one": "Ce a menționat online? — Un nume de utilizator.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: nume de utilizator."
+  },
+  "notification": {
+    "one": "Ce a menționat online? — O notificare.",
+    "two": "Mâine întreabă-l pe Alex despre următorul lucru: notificare."
+  },
+  "log_in": {
+    "one": "Pot mă autentifica de pe telefon?",
+    "two": "Ieri am uitat să mă autentific."
+  },
+  "log_out": {
+    "one": "Pot mă deconecta de pe telefon?",
+    "two": "Ieri am uitat să mă deconectez."
+  },
+  "download": {
+    "one": "Pot descărca un fișier de pe telefon?",
+    "two": "Ieri am uitat să descarc un fișier."
+  },
+  "upload": {
+    "one": "Pot încărca un fișier de pe telefon?",
+    "two": "Ieri am uitat să încarc un fișier."
+  },
+  "delete": {
+    "one": "Pot șterge un fișier de pe telefon?",
+    "two": "Ieri am uitat să șterg un fișier."
+  },
+  "save": {
+    "one": "Pot salva un document de pe telefon?",
+    "two": "Ieri am uitat să salvez un document."
+  },
+  "forward": {
+    "one": "Pot redirecționa un mesaj de pe telefon?",
+    "two": "Ieri am uitat să redirecționez un mesaj."
+  },
+  "share_link": {
+    "one": "Pot distribui un link de pe telefon?",
+    "two": "Ieri am uitat să distribui un link."
+  },
+  "mute": {
+    "one": "Pot opri microfonul de pe telefon?",
+    "two": "Ieri am uitat să opresc microfonul."
+  },
+  "reset_password": {
+    "one": "Pot reseta o parolă de pe telefon?",
+    "two": "Ieri am uitat să resetez o parolă."
+  }
+}

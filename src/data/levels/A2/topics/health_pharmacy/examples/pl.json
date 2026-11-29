@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "one": "Od rana boli mnie głowa.",
+    "two": "Po obiedzie ból głowy minął."
+  },
+  "sore_throat": {
+    "one": "Od wczoraj mam taki objaw: ból gardła.",
+    "two": "Który objaw najbardziej pana niepokoi? — Ból gardła."
+  },
+  "runny_nose": {
+    "one": "Od wczoraj mam taki objaw: katar.",
+    "two": "Który objaw najbardziej pana niepokoi? — Katar."
+  },
+  "cough": {
+    "one": "Od wczoraj mam taki objaw: kaszel.",
+    "two": "Który objaw najbardziej pana niepokoi? — Kaszel."
+  },
+  "fever": {
+    "one": "Od wczoraj mam taki objaw: gorączka.",
+    "two": "Który objaw najbardziej pana niepokoi? — Gorączka."
+  },
+  "earache": {
+    "one": "Od wczoraj mam taki objaw: ból ucha.",
+    "two": "Który objaw najbardziej pana niepokoi? — Ból ucha."
+  },
+  "stomachache": {
+    "one": "Od wczoraj mam taki objaw: ból brzucha.",
+    "two": "Który objaw najbardziej pana niepokoi? — Ból brzucha."
+  },
+  "nausea": {
+    "one": "Od wczoraj mam taki objaw: nudności.",
+    "two": "Który objaw najbardziej pana niepokoi? — Nudności."
+  },
+  "rash": {
+    "one": "Od wczoraj mam taki objaw: wysypka.",
+    "two": "Który objaw najbardziej pana niepokoi? — Wysypka."
+  },
+  "dizziness": {
+    "one": "Od wczoraj mam taki objaw: zawroty głowy.",
+    "two": "Który objaw najbardziej pana niepokoi? — Zawroty głowy."
+  },
+  "thermometer": {
+    "one": "Szukam tego produktu: termometr. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Termometr."
+  },
+  "bandage": {
+    "one": "Szukam tego produktu: bandaż. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Bandaż."
+  },
+  "plaster": {
+    "one": "Szukam tego produktu: plaster. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Plaster."
+  },
+  "cough_syrup": {
+    "one": "Szukam tego produktu: syrop na kaszel. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Syrop na kaszel."
+  },
+  "throat_lozenges": {
+    "one": "Szukam tego produktu: pastylki do ssania. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Pastylki do ssania."
+  },
+  "eye_drops": {
+    "one": "Szukam tego produktu: krople do oczu. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Krople do oczu."
+  },
+  "nasal_spray": {
+    "one": "Szukam tego produktu: spray do nosa. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Spray do nosa."
+  },
+  "ointment": {
+    "one": "Szukam tego produktu: maść. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Maść."
+  },
+  "painkiller": {
+    "one": "Szukam tego produktu: środek przeciwbólowy. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Środek przeciwbólowy."
+  },
+  "first_aid_kit": {
+    "one": "Szukam tego produktu: apteczka. Czy jest dostępny?",
+    "two": "Co kupiłaś w aptece? — Apteczka."
+  },
+  "appointment": {
+    "one": "Mam pytanie w tej sprawie: wizyta u lekarza.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: wizyta u lekarza."
+  },
+  "health_card": {
+    "one": "Mam pytanie w tej sprawie: karta ubezpieczenia zdrowotnego.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: karta ubezpieczenia zdrowotnego."
+  },
+  "waiting_room": {
+    "one": "Mam pytanie w tej sprawie: poczekalnia.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: poczekalnia."
+  },
+  "medical_form": {
+    "one": "Mam pytanie w tej sprawie: formularz medyczny.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: formularz medyczny."
+  },
+  "checkup": {
+    "one": "Mam pytanie w tej sprawie: badanie kontrolne.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: badanie kontrolne."
+  },
+  "blood_test": {
+    "one": "Mam pytanie w tej sprawie: badanie krwi.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: badanie krwi."
+  },
+  "blood_pressure": {
+    "one": "Mam pytanie w tej sprawie: ciśnienie krwi.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: ciśnienie krwi."
+  },
+  "allergy": {
+    "one": "Mam pytanie w tej sprawie: alergia.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: alergia."
+  },
+  "prescription": {
+    "one": "Mam pytanie w tej sprawie: recepta.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: recepta."
+  },
+  "sick_note": {
+    "one": "Mam pytanie w tej sprawie: zwolnienie lekarskie.",
+    "two": "O czym rozmawialiście w przychodni? — O tym: zwolnienie lekarskie."
+  }
+}

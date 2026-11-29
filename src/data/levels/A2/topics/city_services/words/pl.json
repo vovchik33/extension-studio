@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "text": "Ratusz",
+    "transcription": "/rˈatuʃ/"
+  },
+  "police_station": {
+    "text": "Komisariat",
+    "transcription": "/kˌɔmisˈarjat/"
+  },
+  "fire_station": {
+    "text": "Remiza strażacka",
+    "transcription": "/rɛmˈiza straʒˈatska/"
+  },
+  "community_centre": {
+    "text": "Centrum społeczności lokalnej",
+    "transcription": "/tsˈɛntrum spˌɔwɛtʃnˈɔɕtɕi lɔkˈalnɛj/"
+  },
+  "tourist_office": {
+    "text": "Punkt informacji turystycznej",
+    "transcription": "/pˈuŋkt ˌinfɔrmˈatsji tˌurɨstˈɨtʃnɛj/"
+  },
+  "recycling_centre": {
+    "text": "Punkt zbiórki odpadów",
+    "transcription": "/pˈuŋɡd zbjˈurki ɔtpˈaduf/"
+  },
+  "laundrette": {
+    "text": "Pralnia samoobsługowa",
+    "transcription": "/prˈalɲʲa sˌamɔˌɔpswuɡˈɔva/"
+  },
+  "parcel_locker": {
+    "text": "Automat paczkowy",
+    "transcription": "/awtˈɔmat patʃkˈɔvɨ/"
+  },
+  "service_desk": {
+    "text": "Punkt obsługi",
+    "transcription": "/pˈuŋkt ɔpswˈuɡʲi/"
+  },
+  "lost_property_office": {
+    "text": "Biuro rzeczy znalezionych",
+    "transcription": "/bjˈurɔ ʒˈɛtʃɨ znˌalɛʑˈɔnɨx/"
+  },
+  "application_form": {
+    "text": "Formularz wniosku",
+    "transcription": "/fɔrmˈulaʒ vɲʲˈɔsku/"
+  },
+  "identity_card": {
+    "text": "Dowód osobisty",
+    "transcription": "/dˈɔvut ˌɔsɔbʲˈistɨ/"
+  },
+  "address": {
+    "text": "Adres",
+    "transcription": "/ˈadrɛs/"
+  },
+  "postcode": {
+    "text": "Kod pocztowy",
+    "transcription": "/kˈɔt pɔtʃtˈɔvɨ/"
+  },
+  "signature": {
+    "text": "Podpis",
+    "transcription": "/pˈɔtpis/"
+  },
+  "copy": {
+    "text": "Kopia",
+    "transcription": "/kˈɔpja/"
+  },
+  "original": {
+    "text": "Oryginał",
+    "transcription": "/ˌɔrɨɡʲˈinaw/"
+  },
+  "birth_certificate": {
+    "text": "Akt urodzenia",
+    "transcription": "/ˈakt ˌurɔdʑˈɛɲʲa/"
+  },
+  "proof_of_address": {
+    "text": "Potwierdzenie adresu",
+    "transcription": "/pˌɔtfʲɛrdʑˈɛɲʲɛ adrˈɛsu/"
+  },
+  "photo_id": {
+    "text": "Dokument ze zdjęciem",
+    "transcription": "/dɔkˈumɛnd zˈɛ zdjˈɛɲtɕɛm/"
+  },
+  "envelope": {
+    "text": "Koperta",
+    "transcription": "/kɔpˈɛrta/"
+  },
+  "stamp": {
+    "text": "Znaczek pocztowy",
+    "transcription": "/znˈatʃɛk pɔtʃtˈɔvɨ/"
+  },
+  "postcard": {
+    "text": "Pocztówka",
+    "transcription": "/pɔtʃtˈufka/"
+  },
+  "parcel": {
+    "text": "Paczka",
+    "transcription": "/pˈatʃka/"
+  },
+  "label": {
+    "text": "Etykieta",
+    "transcription": "/ˌɛtɨkʲˈɛta/"
+  },
+  "tracking_number": {
+    "text": "Numer przesyłki",
+    "transcription": "/nˈumɛr pʃɛsˈɨwki/"
+  },
+  "sender": {
+    "text": "Nadawca",
+    "transcription": "/nadˈaftsa/"
+  },
+  "recipient": {
+    "text": "Odbiorca",
+    "transcription": "/ɔdbjˈɔrtsa/"
+  },
+  "delivery_fee": {
+    "text": "Opłata za dostawę",
+    "transcription": "/ɔpwˈata za dɔstˈavɛ/"
+  },
+  "delivery_notice": {
+    "text": "Powiadomienie o dostawie",
+    "transcription": "/pˌɔvʲadɔmjˈɛɲʲɛ ɔ dɔstˈavʲɛ/"
+  }
+}

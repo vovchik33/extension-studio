@@ -1,0 +1,302 @@
+{
+  "get_up_early": {
+    "one": "I get up early on Mondays.",
+    "two": "How can I get up early?",
+    "three": "I need to get up early for my new job.",
+    "four": "I thought I would have to get up early during the week.",
+    "five": "I was able to get up early to catch the first train.",
+    "six": "I might have to get up early when I travel.",
+    "seven": "I would like to get up early for my new job.",
+    "eight": "Will I have to get up early during the week?"
+  },
+  "get_on_bus": {
+    "one": "We got on the bus outside the station.",
+    "two": "How can I get on the bus?",
+    "three": "I need to get on the bus at the main station.",
+    "four": "I thought I would have to get on the bus with all my luggage.",
+    "five": "I was able to get on the bus before the doors closed.",
+    "six": "I might have to get on the bus near the airport.",
+    "seven": "I would like to get on the bus at the main station.",
+    "eight": "Will I have to get on the bus with all my luggage?"
+  },
+  "get_off_bus": {
+    "one": "Get off the bus at the next stop.",
+    "two": "How can I get off the bus?",
+    "three": "I need to get off the bus outside the hospital.",
+    "four": "I thought I would have to get off the bus one stop earlier.",
+    "five": "I was able to get off the bus with my little sister.",
+    "six": "I might have to get off the bus at the shopping centre.",
+    "seven": "I would like to get off the bus outside the hospital.",
+    "eight": "Will I have to get off the bus one stop earlier?"
+  },
+  "get_in_car": {
+    "one": "Get in the car. It’s starting to rain.",
+    "two": "How can I get in the car?",
+    "three": "I need to get in the car before the storm.",
+    "four": "I thought I would have to get in the car with my muddy boots on.",
+    "five": "I was able to get in the car without waking the baby.",
+    "six": "I might have to get in the car through the passenger door.",
+    "seven": "I would like to get in the car before the storm.",
+    "eight": "Will I have to get in the car with my muddy boots on?"
+  },
+  "get_out_car": {
+    "one": "She got out of the car and opened the gate.",
+    "two": "How can I get out of the car?",
+    "three": "I need to get out of the car to open the gate.",
+    "four": "I thought I would have to get out of the car on a busy road.",
+    "five": "I was able to get out of the car without help.",
+    "six": "I might have to get out of the car in the pouring rain.",
+    "seven": "I would like to get out of the car to open the gate.",
+    "eight": "Will I have to get out of the car on a busy road?"
+  },
+  "get_back_home": {
+    "one": "What time did you get back home?",
+    "two": "How can I get back home?",
+    "three": "I need to get back home before midnight.",
+    "four": "I thought I would have to get back home by taxi.",
+    "five": "I was able to get back home in time for dinner.",
+    "six": "I might have to get back home after the concert.",
+    "seven": "I would like to get back home before midnight.",
+    "eight": "Will I have to get back home by taxi?"
+  },
+  "get_away_holiday": {
+    "one": "We’d like to get away for the weekend.",
+    "two": "How can I get away for the weekend?",
+    "three": "I need to get away for the weekend after a busy month.",
+    "four": "I thought I would have to get away for the weekend with my partner.",
+    "five": "I was able to get away for the weekend without spending much.",
+    "six": "I might have to get away for the weekend before the summer rush.",
+    "seven": "I would like to get away for the weekend after a busy month.",
+    "eight": "Will I have to get away for the weekend with my partner?"
+  },
+  "get_away_noise": {
+    "one": "Let’s get away from the noise for a minute.",
+    "two": "How can I get away from the noise?",
+    "three": "I need to get away from the noise to make a phone call.",
+    "four": "I thought I would have to get away from the noise during the party.",
+    "five": "I was able to get away from the noise by going into the garden.",
+    "six": "I might have to get away from the noise for a few minutes.",
+    "seven": "I would like to get away from the noise to make a phone call.",
+    "eight": "Will I have to get away from the noise during the party?"
+  },
+  "get_away_with_cheating": {
+    "one": "He thought he could get away with cheating.",
+    "two": "How can I get away with cheating?",
+    "three": "I could get away with cheating during the exam.",
+    "four": "I thought I could get away with cheating without anyone noticing.",
+    "five": "I wondered if I could get away with cheating because the room was crowded.",
+    "six": "I might get away with cheating in an online game.",
+    "seven": "I was worried I might get away with cheating during the exam.",
+    "eight": "Could I get away with cheating without anyone noticing?"
+  },
+  "get_along_with_neighbour": {
+    "one": "I get along with my new neighbour.",
+    "two": "How can I get along with a neighbour?",
+    "three": "I need to get along with a neighbour in a shared house.",
+    "four": "I thought I would have to get along with a neighbour despite our different routines.",
+    "five": "I was able to get along with a neighbour by being patient.",
+    "six": "I might have to get along with a neighbour during the renovation.",
+    "seven": "I would like to get along with a neighbour in a shared house.",
+    "eight": "Will I have to get along with a neighbour despite our different routines?"
+  },
+  "get_over_cold": {
+    "one": "It took me a week to get over the cold.",
+    "two": "How can I get over a cold?",
+    "three": "I need to get over a cold before my holiday.",
+    "four": "I thought I would have to get over a cold in just a few days.",
+    "five": "I was able to get over a cold in time for the wedding.",
+    "six": "I might have to get over a cold before going back to work.",
+    "seven": "I would like to get over a cold before my holiday.",
+    "eight": "Will I have to get over a cold in just a few days?"
+  },
+  "get_through_exam": {
+    "one": "She got through the exam without any problems.",
+    "two": "How can I get through an exam?",
+    "three": "I need to get through an exam without extra help.",
+    "four": "I thought I would have to get through an exam on my second attempt.",
+    "five": "I was able to get through an exam despite being nervous.",
+    "six": "I might have to get through an exam with a better result.",
+    "seven": "I would like to get through an exam without extra help.",
+    "eight": "Will I have to get through an exam on my second attempt?"
+  },
+  "get_through_operator": {
+    "one": "I finally got through to an operator.",
+    "two": "How can I get through to an operator?",
+    "three": "I need to get through to an operator before the office closes.",
+    "four": "I thought I would have to get through to an operator after a long wait.",
+    "five": "I was able to get through to an operator on the emergency line.",
+    "six": "I might have to get through to an operator from abroad.",
+    "seven": "I would like to get through to an operator before the office closes.",
+    "eight": "Will I have to get through to an operator after a long wait?"
+  },
+  "get_down_ladder": {
+    "one": "Get down from the ladder carefully.",
+    "two": "How can I get down from a ladder?",
+    "three": "I need to get down from a ladder without dropping the tools.",
+    "four": "I thought I would have to get down from a ladder before it gets dark.",
+    "five": "I was able to get down from a ladder with someone's help.",
+    "six": "I might have to get down from a ladder because of the strong wind.",
+    "seven": "I would like to get down from a ladder without dropping the tools.",
+    "eight": "Will I have to get down from a ladder before it gets dark?"
+  },
+  "get_down_to_work": {
+    "one": "We need to get down to work now.",
+    "two": "How can I get down to work?",
+    "three": "I need to get down to work after the coffee break.",
+    "four": "I thought I would have to get down to work as soon as I arrive.",
+    "five": "I was able to get down to work in a quiet room.",
+    "six": "I might have to get down to work before everyone else.",
+    "seven": "I would like to get down to work after the coffee break.",
+    "eight": "Will I have to get down to work as soon as I arrive?"
+  },
+  "get_into_habit": {
+    "one": "I want to get into the habit of reading every night.",
+    "two": "How can I get into the habit of reading?",
+    "three": "I need to get into the habit of reading before bed.",
+    "four": "I thought I would have to get into the habit of reading on the train to work.",
+    "five": "I was able to get into the habit of reading by choosing short books.",
+    "six": "I might have to get into the habit of reading during the summer.",
+    "seven": "I would like to get into the habit of reading before bed.",
+    "eight": "Will I have to get into the habit of reading on the train to work?"
+  },
+  "get_out_of_chores": {
+    "one": "He always tries to get out of doing the washing-up.",
+    "two": "How can I get out of doing the washing-up?",
+    "three": "I need to get out of doing the washing-up after the family meal.",
+    "four": "I thought I would have to get out of doing the washing-up by offering to cook instead.",
+    "five": "I was able to get out of doing the washing-up on my birthday.",
+    "six": "I might have to get out of doing the washing-up without upsetting anyone.",
+    "seven": "I would like to get out of doing the washing-up after the family meal.",
+    "eight": "Will I have to get out of doing the washing-up by offering to cook instead?"
+  },
+  "get_round_to_email": {
+    "one": "I finally got round to answering your email.",
+    "two": "How can I get round to answering an email?",
+    "three": "I need to get round to answering an email after lunch.",
+    "four": "I thought I would have to get round to answering an email before the end of the week.",
+    "five": "I was able to get round to answering an email during a quiet afternoon.",
+    "six": "I might have to get round to answering an email after a few reminders.",
+    "seven": "I would like to get round to answering an email after lunch.",
+    "eight": "Will I have to get round to answering an email before the end of the week?"
+  },
+  "get_across_message": {
+    "one": "The picture helped us get the message across.",
+    "two": "How can I get a message across?",
+    "three": "I need to get a message across to a large audience.",
+    "four": "I thought I would have to get a message across without using difficult words.",
+    "five": "I was able to get a message across with a simple drawing.",
+    "six": "I might have to get a message across in a short video.",
+    "seven": "I would like to get a message across to a large audience.",
+    "eight": "Will I have to get a message across without using difficult words?"
+  },
+  "get_ahead_work": {
+    "one": "Learning new skills helped her get ahead at work.",
+    "two": "How can I get ahead at work?",
+    "three": "I need to get ahead at work by learning another language.",
+    "four": "I thought I would have to get ahead at work without working every weekend.",
+    "five": "I was able to get ahead at work by taking a training course.",
+    "six": "I might have to get ahead at work in a new company.",
+    "seven": "I would like to get ahead at work by learning another language.",
+    "eight": "Will I have to get ahead at work without working every weekend?"
+  },
+  "get_behind_studies": {
+    "one": "I got behind with my coursework when I was ill.",
+    "two": "How can I get behind with coursework?",
+    "three": "I could get behind with coursework after missing several classes.",
+    "four": "I thought I could get behind with coursework while working full-time.",
+    "five": "I wondered if I could get behind with coursework during a busy term.",
+    "six": "I might get behind with coursework if I stop planning my week.",
+    "seven": "I was worried I might get behind with coursework after missing several classes.",
+    "eight": "Could I get behind with coursework while working full-time?"
+  },
+  "get_by_money": {
+    "one": "They manage to get by on very little money.",
+    "two": "How can I get by on little money?",
+    "three": "I need to get by on little money until my next payday.",
+    "four": "I thought I would have to get by on little money while I look for a job.",
+    "five": "I was able to get by on little money by cooking at home.",
+    "six": "I might have to get by on little money during my studies.",
+    "seven": "I would like to get by on little money until my next payday.",
+    "eight": "Will I have to get by on little money while I look for a job?"
+  },
+  "get_together_friends": {
+    "one": "We get together with friends every Friday.",
+    "two": "How can I get together with friends?",
+    "three": "I need to get together with friends after work.",
+    "four": "I thought I would have to get together with friends at the end of the month.",
+    "five": "I was able to get together with friends for a birthday meal.",
+    "six": "I might have to get together with friends during the holidays.",
+    "seven": "I would like to get together with friends after work.",
+    "eight": "Will I have to get together with friends at the end of the month?"
+  },
+  "get_rid_of_clutter": {
+    "one": "I need to get rid of these old clothes.",
+    "two": "How can I get rid of old clothes?",
+    "three": "I need to get rid of old clothes before I move house.",
+    "four": "I thought I would have to get rid of old clothes by donating them.",
+    "five": "I was able to get rid of old clothes to make room in my wardrobe.",
+    "six": "I might have to get rid of old clothes this weekend.",
+    "seven": "I would like to get rid of old clothes before I move house.",
+    "eight": "Will I have to get rid of old clothes by donating them?"
+  },
+  "get_back_at_bully": {
+    "one": "She wanted to get back at the bully.",
+    "two": "How can I get back at a bully?",
+    "three": "I could get back at a bully without thinking about the consequences.",
+    "four": "I thought I could get back at a bully after years of silence.",
+    "five": "I wondered if I could get back at a bully by playing a trick.",
+    "six": "I might get back at a bully during an argument.",
+    "seven": "I was worried I might get back at a bully without thinking about the consequences.",
+    "eight": "Could I get back at a bully after years of silence?"
+  },
+  "get_back_to_client": {
+    "one": "I’ll get back to the client this afternoon.",
+    "two": "How can I get back to a client?",
+    "three": "I need to get back to a client before the office closes.",
+    "four": "I thought I would have to get back to a client with the correct information.",
+    "five": "I was able to get back to a client within an hour.",
+    "six": "I might have to get back to a client after checking the price.",
+    "seven": "I would like to get back to a client before the office closes.",
+    "eight": "Will I have to get back to a client with the correct information?"
+  },
+  "get_on_with_work": {
+    "one": "Please stop talking and get on with the task.",
+    "two": "How can I get on with a task?",
+    "three": "I need to get on with a task without any more interruptions.",
+    "four": "I thought I would have to get on with a task while the others are away.",
+    "five": "I was able to get on with a task after the meeting.",
+    "six": "I might have to get on with a task on my own.",
+    "seven": "I would like to get on with a task without any more interruptions.",
+    "eight": "Will I have to get on with a task while the others are away?"
+  },
+  "get_off_lightly": {
+    "one": "He got off lightly with just a warning.",
+    "two": "How can I get off lightly?",
+    "three": "I could get off lightly with just a warning.",
+    "four": "I thought I could get off lightly because it was my first offence.",
+    "five": "I wondered if I could get off lightly after explaining the mistake.",
+    "six": "I might get off lightly despite causing a lot of trouble.",
+    "seven": "I was worried I might get off lightly with just a warning.",
+    "eight": "Could I get off lightly because it was my first offence?"
+  },
+  "get_around_city": {
+    "one": "It’s easy to get around the city by bike.",
+    "two": "How can I get around the city?",
+    "three": "I need to get around the city without a car.",
+    "four": "I thought I would have to get around the city using public transport.",
+    "five": "I was able to get around the city with the help of a map.",
+    "six": "I might have to get around the city during rush hour.",
+    "seven": "I would like to get around the city without a car.",
+    "eight": "Will I have to get around the city using public transport?"
+  },
+  "get_at_food": {
+    "one": "The children can’t get at the food on that shelf.",
+    "two": "How can I get at the food on a high shelf?",
+    "three": "I need to get at the food on a high shelf without a stepladder.",
+    "four": "I thought I would have to get at the food on a high shelf by moving the boxes.",
+    "five": "I was able to get at the food on a high shelf with someone's help.",
+    "six": "I might have to get at the food on a high shelf while keeping my balance.",
+    "seven": "I would like to get at the food on a high shelf without a stepladder.",
+    "eight": "Will I have to get at the food on a high shelf by moving the boxes?"
+  }
+}

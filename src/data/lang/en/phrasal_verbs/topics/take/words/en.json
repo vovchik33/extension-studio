@@ -1,0 +1,122 @@
+{
+  "take_off_coat": {
+    "text": "Take off a coat",
+    "transcription": "/tˈeɪk ˈɒf ɐ kˈəʊt/"
+  },
+  "take_off_plane": {
+    "text": "Take off in a plane",
+    "transcription": "/tˈeɪk ˈɒf ɪn ɐ plˈeɪn/"
+  },
+  "take_off_day": {
+    "text": "Take a day off",
+    "transcription": "/tˈeɪk ɐ dˈeɪ ˈɒf/"
+  },
+  "take_up_hobby": {
+    "text": "Take up painting",
+    "transcription": "/tˈeɪk ˌʌp pˈeɪntɪŋ/"
+  },
+  "take_up_space": {
+    "text": "Take up less space",
+    "transcription": "/tˈeɪk ˌʌp lˈɛs spˈeɪs/"
+  },
+  "take_up_offer": {
+    "text": "Take up an offer",
+    "transcription": "/tˈeɪk ˌʌp ɐn ˈɒfə/"
+  },
+  "take_up_issue": {
+    "text": "Take an issue up with a manager",
+    "transcription": "/tˈeɪk ɐn ˈɪʃuː ˌʌp wɪð ɐ mˈanɪdʒə/"
+  },
+  "take_down_notes": {
+    "text": "Take down notes",
+    "transcription": "/tˈeɪk dˌaʊn nˈəʊts/"
+  },
+  "take_down_tent": {
+    "text": "Take down a tent",
+    "transcription": "/tˈeɪk dˌaʊn ɐ tˈɛnt/"
+  },
+  "take_in_information": {
+    "text": "Take in new information",
+    "transcription": "/tˈeɪk ɪn njˈuː ˌɪnfəmˈeɪʃən/"
+  },
+  "take_in_guest": {
+    "text": "Take in a guest",
+    "transcription": "/tˈeɪk ɪn ɐ ɡˈɛst/"
+  },
+  "take_in_trousers": {
+    "text": "Take in a pair of trousers",
+    "transcription": "/tˈeɪk ɪn ɐ pˈeəɹ ɒv tɹˈaʊsəz/"
+  },
+  "take_out_rubbish": {
+    "text": "Take out the rubbish",
+    "transcription": "/tˈeɪk ˈaʊt ðə ɹˈʌbɪʃ/"
+  },
+  "take_out_loan": {
+    "text": "Take out a loan",
+    "transcription": "/tˈeɪk ˈaʊt ɐ lˈəʊn/"
+  },
+  "take_out_friend": {
+    "text": "Take a friend out for dinner",
+    "transcription": "/tˈeɪk ɐ fɹˈɛnd ˈaʊt fɔː dˈɪnə/"
+  },
+  "take_back_purchase": {
+    "text": "Take a purchase back to the shop",
+    "transcription": "/tˈeɪk ɐ pˈɜːtʃɪs bˈak tə ðə ʃˈɒp/"
+  },
+  "take_back_words": {
+    "text": "Take back a rude comment",
+    "transcription": "/tˈeɪk bˈak ɐ ɹˈuːd kˈɒmɛnt/"
+  },
+  "take_over_business": {
+    "text": "Take over a business",
+    "transcription": "/tˈeɪk ˌəʊvəɹ ɐ bˈɪznəs/"
+  },
+  "take_over_shift": {
+    "text": "Take over a shift",
+    "transcription": "/tˈeɪk ˌəʊvəɹ ɐ ʃˈɪft/"
+  },
+  "take_on_responsibility": {
+    "text": "Take on more responsibility",
+    "transcription": "/tˈeɪk ˌɒn mˈɔː ɹɪspˌɒnsəbˈɪlɪti/"
+  },
+  "take_on_staff": {
+    "text": "Take on new staff",
+    "transcription": "/tˈeɪk ˌɒn njˈuː stˈaf/"
+  },
+  "take_on_opponent": {
+    "text": "Take on a strong opponent",
+    "transcription": "/tˈeɪk ˌɒn ɐ stɹˈɒŋ əpˈəʊnənt/"
+  },
+  "take_after_parent": {
+    "text": "Take after a parent",
+    "transcription": "/tˈeɪk ˈaftəɹ ɐ pˈeəɹənt/"
+  },
+  "take_apart_radio": {
+    "text": "Take apart a radio",
+    "transcription": "/tˈeɪk ɐpˈɑːt ɐ ɹˈeɪdɪˌəʊ/"
+  },
+  "take_away_plates": {
+    "text": "Take away the empty plates",
+    "transcription": "/tˈeɪk ɐwˈeɪ ðɪ ˈɛmpti plˈeɪts/"
+  },
+  "take_away_food": {
+    "text": "Take food away from a restaurant",
+    "transcription": "/tˈeɪk fˈuːd ɐwˈeɪ fɹɒm ɐ ɹˈɛstɹɒnt/"
+  },
+  "take_away_pain": {
+    "text": "Take away the pain",
+    "transcription": "/tˈeɪk ɐwˈeɪ ðə pˈeɪn/"
+  },
+  "take_aback_surprise": {
+    "text": "Be taken aback by the news",
+    "transcription": "/biː tˈeɪkən ɐbˈak baɪ ðə njˈuːz/"
+  },
+  "take_to_colleague": {
+    "text": "Take to a new colleague",
+    "transcription": "/tˈeɪk tʊ ɐ njˈuː kˈɒliːɡ/"
+  },
+  "take_through_plan": {
+    "text": "Take someone through a plan",
+    "transcription": "/tˈeɪk sˈʌmwɒn θɹuː ɐ plˈan/"
+  }
+}

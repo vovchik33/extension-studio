@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "one": "I’d like to open a bank account.",
+    "two": "The money is already in my bank account."
+  },
+  "savings_account": {
+    "one": "At the bank I asked about the savings account.",
+    "two": "Does the app have information about the savings account?"
+  },
+  "account_number": {
+    "one": "At the bank I asked about the account number.",
+    "two": "Does the app have information about the account number?"
+  },
+  "balance": {
+    "one": "At the bank I asked about the account balance.",
+    "two": "Does the app have information about the account balance?"
+  },
+  "bank_statement": {
+    "one": "At the bank I asked about the bank statement.",
+    "two": "Does the app have information about the bank statement?"
+  },
+  "cash_machine": {
+    "one": "At the bank I asked about the cash machine.",
+    "two": "Does the app have information about the cash machine?"
+  },
+  "withdrawal": {
+    "one": "At the bank I asked about the cash withdrawal.",
+    "two": "Does the app have information about the cash withdrawal?"
+  },
+  "cash_deposit": {
+    "one": "At the bank I asked about the cash deposit.",
+    "two": "Does the app have information about the cash deposit?"
+  },
+  "bank_transfer": {
+    "one": "At the bank I asked about the bank transfer.",
+    "two": "Does the app have information about the bank transfer?"
+  },
+  "bank_fee": {
+    "one": "At the bank I asked about the bank fee.",
+    "two": "Does the app have information about the bank fee?"
+  },
+  "debit_card": {
+    "one": "What did the cashier ask about? — The debit card.",
+    "two": "Let’s check the debit card before we pay."
+  },
+  "credit_card": {
+    "one": "What did the cashier ask about? — The credit card.",
+    "two": "Let’s check the credit card before we pay."
+  },
+  "pin": {
+    "one": "What did the cashier ask about? — The PIN.",
+    "two": "Let’s check the PIN before we pay."
+  },
+  "contactless_payment": {
+    "one": "What did the cashier ask about? — The contactless payment.",
+    "two": "Let’s check the contactless payment before we pay."
+  },
+  "card_terminal": {
+    "one": "What did the cashier ask about? — The card terminal.",
+    "two": "Let’s check the card terminal before we pay."
+  },
+  "online_payment": {
+    "one": "What did the cashier ask about? — The online payment.",
+    "two": "Let’s check the online payment before we pay."
+  },
+  "payment_link": {
+    "one": "What did the cashier ask about? — The payment link.",
+    "two": "Let’s check the payment link before we pay."
+  },
+  "payment_confirmation": {
+    "one": "What did the cashier ask about? — The payment confirmation.",
+    "two": "Let’s check the payment confirmation before we pay."
+  },
+  "invoice": {
+    "one": "What did the cashier ask about? — The invoice.",
+    "two": "Let’s check the invoice before we pay."
+  },
+  "due_date": {
+    "one": "What did the cashier ask about? — The due date.",
+    "two": "Let’s check the due date before we pay."
+  },
+  "budget": {
+    "one": "We wrote a note about the budget.",
+    "two": "Look at the line marked “budget”."
+  },
+  "income": {
+    "one": "We wrote a note about the income.",
+    "two": "Look at the line marked “income”."
+  },
+  "expenses": {
+    "one": "We wrote a note about the expenses.",
+    "two": "Look at the line marked “expenses”."
+  },
+  "savings": {
+    "one": "We wrote a note about the savings.",
+    "two": "Look at the line marked “savings”."
+  },
+  "budget_limit": {
+    "one": "We wrote a note about the spending limit.",
+    "two": "Look at the line marked “spending limit”."
+  },
+  "pocket_money": {
+    "one": "We wrote a note about the pocket money.",
+    "two": "Look at the line marked “pocket money”."
+  },
+  "subscription": {
+    "one": "We wrote a note about the subscription.",
+    "two": "Look at the line marked “subscription”."
+  },
+  "instalment": {
+    "one": "We wrote a note about the instalment.",
+    "two": "Look at the line marked “instalment”."
+  },
+  "currency": {
+    "one": "We wrote a note about the currency.",
+    "two": "Look at the line marked “currency”."
+  },
+  "exchange_rate": {
+    "one": "We wrote a note about the exchange rate.",
+    "two": "Look at the line marked “exchange rate”."
+  }
+}

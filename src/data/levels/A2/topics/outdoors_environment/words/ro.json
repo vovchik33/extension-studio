@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "text": "Deal",
+    "transcription": "/dˈeal/"
+  },
+  "valley": {
+    "text": "Vale",
+    "transcription": "/vˈale/"
+  },
+  "forest": {
+    "text": "Pădure",
+    "transcription": "/pədˈuɾe/"
+  },
+  "meadow": {
+    "text": "Pajiște",
+    "transcription": "/pˈaʒiʃtˌe/"
+  },
+  "lake": {
+    "text": "Lac",
+    "transcription": "/lˈak/"
+  },
+  "waterfall": {
+    "text": "Cascadă",
+    "transcription": "/kaskˈadə/"
+  },
+  "stream": {
+    "text": "Pârâu",
+    "transcription": "/pˈɨɾyʊ/"
+  },
+  "cave": {
+    "text": "Peșteră",
+    "transcription": "/pˈeʃteɾˌə/"
+  },
+  "cliff": {
+    "text": "Stâncă abruptă",
+    "transcription": "/stˈɨnkə abrˈuptə/"
+  },
+  "beach": {
+    "text": "Plajă",
+    "transcription": "/plˈaʒə/"
+  },
+  "trail": {
+    "text": "Potecă",
+    "transcription": "/potˈekə/"
+  },
+  "trail_marker": {
+    "text": "Marcaj de traseu",
+    "transcription": "/markˈaʒ de trasˈeʊ/"
+  },
+  "picnic_area": {
+    "text": "Loc de picnic",
+    "transcription": "/lˈok de pˈiknik/"
+  },
+  "mountain_hut": {
+    "text": "Cabană montană",
+    "transcription": "/kabˈanə montˈanə/"
+  },
+  "lookout_tower": {
+    "text": "Turn de observație",
+    "transcription": "/tˈurn de ˌobservˈatsje/"
+  },
+  "footbridge": {
+    "text": "Pasarelă pietonală",
+    "transcription": "/pˌasaɾˈelə pjˌetonˈalə/"
+  },
+  "stepping_stones": {
+    "text": "Pietre de trecere",
+    "transcription": "/pjˈetre de tretʃˈeɾe/"
+  },
+  "information_sign": {
+    "text": "Panou informativ",
+    "transcription": "/panˈoʊ ˌinformatˈiv/"
+  },
+  "nature_reserve": {
+    "text": "Rezervație naturală",
+    "transcription": "/rezervˈatsje nˌatuɾˈalə/"
+  },
+  "water_fountain": {
+    "text": "Cișmea cu apă potabilă",
+    "transcription": "/tʃˈiʃmea ku ˈapə pˌotabˈilə/"
+  },
+  "recycling": {
+    "text": "Reciclare",
+    "transcription": "/retʃiklˈaɾe/"
+  },
+  "food_waste": {
+    "text": "Deșeuri alimentare",
+    "transcription": "/dˌeʃeˈurʲ ˌalimentˈaɾe/"
+  },
+  "plastic_waste": {
+    "text": "Deșeuri de plastic",
+    "transcription": "/dˌeʃeˈurʲ de plˈastik/"
+  },
+  "packaging": {
+    "text": "Ambalaje",
+    "transcription": "/ˌambalˈaʒe/"
+  },
+  "litter": {
+    "text": "Gunoaie aruncate pe jos",
+    "transcription": "/ɡunˈɔaje ˌaɾunkˈate pe ʒˈos/"
+  },
+  "compost": {
+    "text": "Compost",
+    "transcription": "/kompˈost/"
+  },
+  "clean_air": {
+    "text": "Aer curat",
+    "transcription": "/ˈaɪer kuɾˈat/"
+  },
+  "water_pollution": {
+    "text": "Poluarea apei",
+    "transcription": "/polwˈaɾea ˈapeɪ/"
+  },
+  "solar_energy": {
+    "text": "Energie solară",
+    "transcription": "/ˌenerdʒˈie solˈaɾə/"
+  },
+  "water_saving": {
+    "text": "Economisirea apei",
+    "transcription": "/ˌekonˌomisˈiɾea ˈapeɪ/"
+  }
+}

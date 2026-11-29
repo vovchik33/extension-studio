@@ -1,0 +1,122 @@
+{
+  "put_on_coat": {
+    "text": "Założyć płaszcz",
+    "transcription": "/zawˈɔʒɨtɕ pwˈaʃtʃ/"
+  },
+  "put_on_play": {
+    "text": "Wystawić sztukę teatralną",
+    "transcription": "/vɨstˈavitɕ ʃtˈukɛ tˌɛatrˈalnɔ̃/"
+  },
+  "put_on_weight": {
+    "text": "Przytyć",
+    "transcription": "/pʃˈɨtɨtɕ/"
+  },
+  "put_on_music": {
+    "text": "Włączyć muzykę",
+    "transcription": "/vwˈɔntʃɨtɕ muzˈɨkɛ/"
+  },
+  "put_on_accent": {
+    "text": "Naśladować akcent",
+    "transcription": "/nˌaɕladˈɔvatɕ ˈaktsɛnt/"
+  },
+  "put_off_meeting": {
+    "text": "Przełożyć spotkanie",
+    "transcription": "/pʃɛwˈɔʒɨtɕ spɔtkˈaɲʲɛ/"
+  },
+  "put_off_visitor": {
+    "text": "Zniechęcić kogoś do odwiedzin",
+    "transcription": "/zɲʲɛxˈɛɲtɕitɕ kˈɔɡɔʑ dɔː ɔdvʲˈɛdʑin/"
+  },
+  "put_off_food": {
+    "text": "Odebrać komuś apetyt",
+    "transcription": "/ɔdˈɛbratɕ kˈɔmuɕ apˈɛtɨt/"
+  },
+  "put_out_fire": {
+    "text": "Ugasić pożar",
+    "transcription": "/uɡˈaɕitɕ pˈɔʒar/"
+  },
+  "put_out_rubbish": {
+    "text": "Wystawić kosze do odbioru śmieci",
+    "transcription": "/vɨstˈavitɕ kˈɔʃɛ dɔː ɔdbjˈɔru ɕmʲˈɛtɕi/"
+  },
+  "put_out_statement": {
+    "text": "Wydać oświadczenie",
+    "transcription": "/vˈɨdatɕ ˌɔɕfʲattʃˈɛɲʲɛ/"
+  },
+  "put_away_toys": {
+    "text": "Schować zabawki",
+    "transcription": "/sxˈɔvadʑ zabˈafki/"
+  },
+  "put_away_money": {
+    "text": "Odkładać pieniądze na wakacje",
+    "transcription": "/ɔtkwˈadatɕ pʲɛɲʲˈɔndʑɛ na vakˈatsjɛ/"
+  },
+  "put_back_book": {
+    "text": "Odłożyć książkę na półkę",
+    "transcription": "/ɔdwˈɔʒɨtɕ kɕˈɔ̃ʃkɛ na pˈuwkɛ/"
+  },
+  "put_back_clock": {
+    "text": "Cofnąć zegarki o godzinę",
+    "transcription": "/tsˈɔfnɔɲdʑ zɛɡˈarki ɔ ɡɔdʑˈinɛ/"
+  },
+  "put_down_bag": {
+    "text": "Odstawić ciężką torbę",
+    "transcription": "/ɔtstˈavitɕ tɕˈɛ̃ʃkɔ̃ tˈɔrbɛ/"
+  },
+  "put_down_words": {
+    "text": "Zapisać pomysł na papierze",
+    "transcription": "/zapˈisatɕ pˈɔmɨsw na papʲˈɛʒɛ/"
+  },
+  "put_down_person": {
+    "text": "Poniżyć kogoś niegrzeczną uwagą",
+    "transcription": "/pɔɲˈiʒɨtɕ kˈɔɡɔɕ ɲʲɛɡʒˈɛtʃnɔ̃ uvˈaɡɔ̃/"
+  },
+  "put_down_deposit": {
+    "text": "Wpłacić zadatek",
+    "transcription": "/fpwˈatɕidʑ zadˈatɛk/"
+  },
+  "put_up_tent": {
+    "text": "Rozbić namiot",
+    "transcription": "/rˈɔzbʲitɕ nˈamjɔt/"
+  },
+  "put_up_guest": {
+    "text": "Przenocować gościa",
+    "transcription": "/pʃˌɛnɔtsˈɔvadʑ ɡˈɔɕtɕa/"
+  },
+  "put_up_prices": {
+    "text": "Podnieść ceny",
+    "transcription": "/pˈɔdɲʲɛɕtɕ tsˈɛnɨ/"
+  },
+  "put_up_hand": {
+    "text": "Podnieść rękę, żeby zadać pytanie",
+    "transcription": "/pˈɔdɲʲɛɕtɕ rˈɛŋkɛ ʒˈɛbɨ zˈadatɕ pɨtˈaɲʲɛ/"
+  },
+  "put_up_with_noise": {
+    "text": "Znosić hałas",
+    "transcription": "/znˈɔɕitɕ xˈawas/"
+  },
+  "put_forward_idea": {
+    "text": "Przedstawić pomysł",
+    "transcription": "/pʃɛtstˈavitɕ pˈɔmɨsw/"
+  },
+  "put_aside_feelings": {
+    "text": "Odłożyć na bok osobiste uczucia",
+    "transcription": "/ɔdwˈɔʒɨtɕ na bˈɔk ˌɔsɔbʲˈistɛ utʃˈutɕa/"
+  },
+  "put_across_point": {
+    "text": "Jasno przedstawić swoje zdanie",
+    "transcription": "/jˈasnɔ pʃɛtstˈavitɕ sfˈɔjɛ zdˈaɲʲɛ/"
+  },
+  "put_together_furniture": {
+    "text": "Złożyć regał na książki",
+    "transcription": "/zwˈɔʒɨtɕ rˈɛɡaw na kɕˈɔ̃ʃki/"
+  },
+  "put_through_call": {
+    "text": "Przełączyć rozmowę do recepcji",
+    "transcription": "/pʃɛwˈɔntʃɨtɕ rɔzmˈɔvɛ dɔ rɛtsˈɛptsji/"
+  },
+  "put_in_application": {
+    "text": "Złożyć podanie o pracę",
+    "transcription": "/zwˈɔʒɨtɕ pɔdˈaɲʲɛ ɔ prˈatsɛ/"
+  }
+}

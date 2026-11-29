@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "text": "Einfache Fahrkarte",
+    "transcription": "/ˈaɪnfˌaxə fˈɑːɾkaɾtə/"
+  },
+  "return_ticket": {
+    "text": "Hin- und Rückfahrkarte",
+    "transcription": "/hˈɪn ʊnt rˈʏkfɑːɾkˌaɾtə/"
+  },
+  "day_pass": {
+    "text": "Tageskarte",
+    "transcription": "/tˈɑɡɛskˌaɾtə/"
+  },
+  "monthly_pass": {
+    "text": "Monatskarte",
+    "transcription": "/mˈoːnatskˌaɾtə/"
+  },
+  "student_fare": {
+    "text": "Studierendentarif",
+    "transcription": "/ʃtˈuːdiːrˌɛndəntˌɑriːf/"
+  },
+  "child_ticket": {
+    "text": "Kinderfahrkarte",
+    "transcription": "/kˈɪndɜfˌɑːɾkaɾtə/"
+  },
+  "seat_reservation": {
+    "text": "Sitzplatzreservierung",
+    "transcription": "/zˌɪtsplatsrˌeːzɛɾvˈiːrʊŋ/"
+  },
+  "mobile_ticket": {
+    "text": "Handyticket",
+    "transcription": "/hˈandyːtˌɪkət/"
+  },
+  "zone": {
+    "text": "Tarifzone",
+    "transcription": "/tˌɑrɪftsˈoːnə/"
+  },
+  "fine": {
+    "text": "Bußgeld",
+    "transcription": "/bˈʊsɡɛlt/"
+  },
+  "tram": {
+    "text": "Straßenbahn",
+    "transcription": "/ʃtɾˈɑsənbˌɑːn/"
+  },
+  "underground": {
+    "text": "U-Bahn",
+    "transcription": "/ˈuːbˈɑːn/"
+  },
+  "ferry": {
+    "text": "Fähre",
+    "transcription": "/fˈɛːrə/"
+  },
+  "night_bus": {
+    "text": "Nachtbus",
+    "transcription": "/nˈaxtbʊs/"
+  },
+  "shuttle": {
+    "text": "Shuttlebus",
+    "transcription": "/ʃˈʊtleːbˌʊs/"
+  },
+  "express_train": {
+    "text": "Schnellzug",
+    "transcription": "/ʃnˈɛltsuːk/"
+  },
+  "regional_train": {
+    "text": "Regionalzug",
+    "transcription": "/rˈeːɡɪˌoːnaltsˌuːk/"
+  },
+  "connecting_train": {
+    "text": "Anschlusszug",
+    "transcription": "/ˈanʃlˌʊstsuːk/"
+  },
+  "replacement_bus": {
+    "text": "Ersatzbus",
+    "transcription": "/ɛɾzˈatsbʊs/"
+  },
+  "taxi_rank": {
+    "text": "Taxistand",
+    "transcription": "/tˈaksɪstˌɑːnt/"
+  },
+  "timetable": {
+    "text": "Fahrplan",
+    "transcription": "/fɑːɾplˈɑːn/"
+  },
+  "departure_board": {
+    "text": "Abfahrtstafel",
+    "transcription": "/ˈapfˌɑːɾtstafəl/"
+  },
+  "ticket_office": {
+    "text": "Fahrkartenschalter",
+    "transcription": "/fˈɑːɾkaɾtˌɛnʃaltɜ/"
+  },
+  "ticket_machine": {
+    "text": "Fahrkartenautomat",
+    "transcription": "/fˌɑːɾkaɾtˌɛnaʊtoːmˈɑːt/"
+  },
+  "ticket_barrier": {
+    "text": "Bahnsteigsperre",
+    "transcription": "/bˈɑːnstaɪkʃpˌɛrə/"
+  },
+  "announcement": {
+    "text": "Durchsage",
+    "transcription": "/dˈʊɐçzˌɑːɡə/"
+  },
+  "delay": {
+    "text": "Verspätung",
+    "transcription": "/fɛɾʃpˈɛːtʊŋ/"
+  },
+  "platform_change": {
+    "text": "Gleiswechsel",
+    "transcription": "/ɡlˈaɪsvɛksəl/"
+  },
+  "last_train": {
+    "text": "Letzte Zug",
+    "transcription": "/lˈɛtstə tsˈuːk/"
+  },
+  "rush_hour": {
+    "text": "Hauptverkehrszeit",
+    "transcription": "/hˈaʊptfɛɾkˌeːɾstsaɪt/"
+  }
+}

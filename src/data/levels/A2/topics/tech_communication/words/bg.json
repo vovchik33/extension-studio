@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "text": "Зарядно устройство",
+    "transcription": "/zarʲˈadno ustrˈojstvo/"
+  },
+  "battery": {
+    "text": "Батерия",
+    "transcription": "/bˌɐterˈijɐ/"
+  },
+  "screen": {
+    "text": "Екран",
+    "transcription": "/ekrˈan/"
+  },
+  "headphones": {
+    "text": "Слушалки",
+    "transcription": "/sɫuʃˈaɫkiː/"
+  },
+  "microphone": {
+    "text": "Микрофон",
+    "transcription": "/mˌikrofˈon/"
+  },
+  "keyboard": {
+    "text": "Клавиатура",
+    "transcription": "/kɫˌɐviatˈurɐ/"
+  },
+  "webcam": {
+    "text": "Уебкамера",
+    "transcription": "/ˌuepkamˈerɐ/"
+  },
+  "printer": {
+    "text": "Принтер",
+    "transcription": "/prˈinter/"
+  },
+  "usb_cable": {
+    "text": "USB кабел",
+    "transcription": "/ju ɛs bi ˈkabɛɫ/"
+  },
+  "memory_card": {
+    "text": "Карта памет",
+    "transcription": "/kˈartɐ pˈamet/"
+  },
+  "message": {
+    "text": "Съобщение",
+    "transcription": "/sˌəopʃtˈeniˌe/"
+  },
+  "email": {
+    "text": "Имейл",
+    "transcription": "/ˈimejɫ/"
+  },
+  "attachment": {
+    "text": "Прикачен файл",
+    "transcription": "/prikˈatʃen fˈajɫ/"
+  },
+  "link": {
+    "text": "Връзка",
+    "transcription": "/vrˈəskɐ/"
+  },
+  "voice_message": {
+    "text": "Гласово съобщение",
+    "transcription": "/ɡɫasˈovo sˌəopʃtˈeniˌe/"
+  },
+  "video_call": {
+    "text": "Видеоразговор",
+    "transcription": "/vˌideˌorazɡˈovor/"
+  },
+  "group_chat": {
+    "text": "Групов чат",
+    "transcription": "/ɡrˈupof tʃˈat/"
+  },
+  "screenshot": {
+    "text": "Екранна снимка",
+    "transcription": "/ekrˈannɐ snˈimkɐ/"
+  },
+  "username": {
+    "text": "Потребителско име",
+    "transcription": "/pˌotrebitˈeɫsko ˈime/"
+  },
+  "notification": {
+    "text": "Известие",
+    "transcription": "/ˌizvestˈie/"
+  },
+  "log_in": {
+    "text": "Да вляза в профила си",
+    "transcription": "/dɐ vlˈazɐ fprofˈiɫɐ siː/"
+  },
+  "log_out": {
+    "text": "Да изляза от профила си",
+    "transcription": "/dɐ izlˈazɐ ˈot profˈiɫɐ siː/"
+  },
+  "download": {
+    "text": "Да изтегля файл",
+    "transcription": "/dɐ istˈeɡlɐ fˈajɫ/"
+  },
+  "upload": {
+    "text": "Да кача файл",
+    "transcription": "/dɐ kˈatʃɐ fˈajɫ/"
+  },
+  "delete": {
+    "text": "Да изтрия файл",
+    "transcription": "/dɐ istrˈijɐ fˈajɫ/"
+  },
+  "save": {
+    "text": "Да запазя документ",
+    "transcription": "/dɐ zapˈaʑɐ dˌokumˈent/"
+  },
+  "forward": {
+    "text": "Да препратя съобщение",
+    "transcription": "/dɐ preprˈatʲɐ sˌəopʃtˈeniˌe/"
+  },
+  "share_link": {
+    "text": "Да споделя връзка",
+    "transcription": "/dɐ spodˈelɐ vrˈəskɐ/"
+  },
+  "mute": {
+    "text": "Да изключа микрофона",
+    "transcription": "/dɐ isklˈutʃɐ mˌikrofˈonɐ/"
+  },
+  "reset_password": {
+    "text": "Да сменя забравена парола",
+    "transcription": "/dɐ smˈeɲɐ zˌɐbravˈenɐ parˈoɫɐ/"
+  }
+}

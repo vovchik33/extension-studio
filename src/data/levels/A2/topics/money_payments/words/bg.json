@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "text": "Банкова сметка",
+    "transcription": "/bankˈovɐ smˈetkɐ/"
+  },
+  "savings_account": {
+    "text": "Спестовна сметка",
+    "transcription": "/spestˈovnɐ smˈetkɐ/"
+  },
+  "account_number": {
+    "text": "Номер на сметка",
+    "transcription": "/nˈomer nasmˈetkɐ/"
+  },
+  "balance": {
+    "text": "Салдо по сметка",
+    "transcription": "/sˈaɫdo posmˈetkɐ/"
+  },
+  "bank_statement": {
+    "text": "Банково извлечение",
+    "transcription": "/bankˈovo ˌizvletʃˈeniˌe/"
+  },
+  "cash_machine": {
+    "text": "Банкомат",
+    "transcription": "/bankˈomɐt/"
+  },
+  "withdrawal": {
+    "text": "Теглене на пари в брой",
+    "transcription": "/teɡlˈene napˈariː vbrˈoj/"
+  },
+  "cash_deposit": {
+    "text": "Внасяне на пари в брой",
+    "transcription": "/vnaʂˈane napˈariː vbrˈoj/"
+  },
+  "bank_transfer": {
+    "text": "Банков превод",
+    "transcription": "/bˈankof prˈevot/"
+  },
+  "bank_fee": {
+    "text": "Банкова такса",
+    "transcription": "/bankˈovɐ tˈaksɐ/"
+  },
+  "debit_card": {
+    "text": "Дебитна карта",
+    "transcription": "/debˈitnɐ kˈartɐ/"
+  },
+  "credit_card": {
+    "text": "Кредитна карта",
+    "transcription": "/kredˈitnɐ kˈartɐ/"
+  },
+  "pin": {
+    "text": "ПИН код",
+    "transcription": "/pˈin kˈot/"
+  },
+  "contactless_payment": {
+    "text": "Безконтактно плащане",
+    "transcription": "/bˌeskontˈaktno pɫaʃtˈane/"
+  },
+  "card_terminal": {
+    "text": "ПОС терминал",
+    "transcription": "/pˌəˌosˈə tˌerminˈaɫ/"
+  },
+  "online_payment": {
+    "text": "Онлайн плащане",
+    "transcription": "/ˈonɫɐjn pɫaʃtˈane/"
+  },
+  "payment_link": {
+    "text": "Връзка за плащане",
+    "transcription": "/vrˈəskɐ zˌɐpɫaʃtˈane/"
+  },
+  "payment_confirmation": {
+    "text": "Потвърждение на плащането",
+    "transcription": "/pˌotvərʒdˈeniˌe nˌɐpɫɐʃtanˈeto/"
+  },
+  "invoice": {
+    "text": "Фактура",
+    "transcription": "/faktˈurɐ/"
+  },
+  "due_date": {
+    "text": "Падеж",
+    "transcription": "/padˈeʃ/"
+  },
+  "budget": {
+    "text": "Бюджет",
+    "transcription": "/bʲudʒˈet/"
+  },
+  "income": {
+    "text": "Доход",
+    "transcription": "/dˈoxot/"
+  },
+  "expenses": {
+    "text": "Разходи",
+    "transcription": "/rasxˈodiː/"
+  },
+  "savings": {
+    "text": "Спестявания",
+    "transcription": "/spˌestʲɐvanˈijɐ/"
+  },
+  "budget_limit": {
+    "text": "Лимит на разходите",
+    "transcription": "/limˈit nˌɐrɐsxodˈite/"
+  },
+  "pocket_money": {
+    "text": "Джобни пари",
+    "transcription": "/dʒˈobniː pˈariː/"
+  },
+  "subscription": {
+    "text": "Абонамент",
+    "transcription": "/ˌɐbonamˈent/"
+  },
+  "instalment": {
+    "text": "Вноска",
+    "transcription": "/vnˈoskɐ/"
+  },
+  "currency": {
+    "text": "Валута",
+    "transcription": "/vaɫˈutɐ/"
+  },
+  "exchange_rate": {
+    "text": "Обменен курс",
+    "transcription": "/obmˈenen kˈurs/"
+  }
+}

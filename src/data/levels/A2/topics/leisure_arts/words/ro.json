@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "text": "Joc de societate",
+    "transcription": "/ʒˈok de sˌotʃjetˈate/"
+  },
+  "jigsaw": {
+    "text": "Puzzle",
+    "transcription": "/pˈuzle/"
+  },
+  "crossword": {
+    "text": "Careu de cuvinte încrucișate",
+    "transcription": "/kaɾˈeʊ de kuvˈinte ˌɨnkrutʃiʃˈate/"
+  },
+  "photography": {
+    "text": "Fotografie",
+    "transcription": "/fˌotoɡrafˈie/"
+  },
+  "drawing": {
+    "text": "Desen",
+    "transcription": "/desˈen/"
+  },
+  "painting_hobby": {
+    "text": "Pictură",
+    "transcription": "/piktˈuɾə/"
+  },
+  "knitting": {
+    "text": "Tricotat",
+    "transcription": "/trˌikotˈat/"
+  },
+  "gardening": {
+    "text": "Grădinărit",
+    "transcription": "/ɡrˌədinəɾˈit/"
+  },
+  "dance_class": {
+    "text": "Curs de dans",
+    "transcription": "/kˈurs de dˈans/"
+  },
+  "choir": {
+    "text": "Cor",
+    "transcription": "/kˈor/"
+  },
+  "concert": {
+    "text": "Concert",
+    "transcription": "/kontʃˈert/"
+  },
+  "exhibition": {
+    "text": "Expoziție",
+    "transcription": "/ˌekspozˈitsje/"
+  },
+  "festival": {
+    "text": "Festival",
+    "transcription": "/fˌestivˈal/"
+  },
+  "play": {
+    "text": "Piesă de teatru",
+    "transcription": "/pjˈesə de tˈeatru/"
+  },
+  "film_screening": {
+    "text": "Proiecție de film",
+    "transcription": "/projˈektsiˌe de fˈilm/"
+  },
+  "standup_show": {
+    "text": "Spectacol de stand-up",
+    "transcription": "/spektˈakol de stˈandˈup/"
+  },
+  "book_fair": {
+    "text": "Târg de carte",
+    "transcription": "/tˈɨrɡ de kˈarte/"
+  },
+  "workshop": {
+    "text": "Atelier",
+    "transcription": "/ˌateljˈer/"
+  },
+  "reading_event": {
+    "text": "Lectură publică",
+    "transcription": "/lektˈuɾə publˈikə/"
+  },
+  "street_performance": {
+    "text": "Spectacol stradal",
+    "transcription": "/spektˈakol stradˈal/"
+  },
+  "scene": {
+    "text": "Scenă",
+    "transcription": "/stʃˈenə/"
+  },
+  "character": {
+    "text": "Personaj",
+    "transcription": "/pˌersonˈaʒ/"
+  },
+  "ending": {
+    "text": "Final",
+    "transcription": "/finˈal/"
+  },
+  "review": {
+    "text": "Recenzie",
+    "transcription": "/retʃˈenzje/"
+  },
+  "subtitles": {
+    "text": "Subtitrări",
+    "transcription": "/sˌubtitrˈəɾʲʲ/"
+  },
+  "soundtrack": {
+    "text": "Coloană sonoră",
+    "transcription": "/kolˈɔanə sonˈoɾə/"
+  },
+  "audience": {
+    "text": "Public",
+    "transcription": "/pˈublik/"
+  },
+  "stage": {
+    "text": "Scenă de teatru",
+    "transcription": "/stʃˈenə de tˈeatru/"
+  },
+  "interval": {
+    "text": "Pauză",
+    "transcription": "/paˈuzə/"
+  },
+  "opening_night": {
+    "text": "Premieră",
+    "transcription": "/premjˈeɾə/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "text": "Town hall",
+    "transcription": "/tˈaʊn hˈɔːl/"
+  },
+  "police_station": {
+    "text": "Police station",
+    "transcription": "/pəlˈiːs stˈeɪʃən/"
+  },
+  "fire_station": {
+    "text": "Fire station",
+    "transcription": "/fˈaɪə stˈeɪʃən/"
+  },
+  "community_centre": {
+    "text": "Community centre",
+    "transcription": "/kəmjˈuːnɪti sˈɛntə/"
+  },
+  "tourist_office": {
+    "text": "Tourist information office",
+    "transcription": "/tˈʊəɹɪst ˌɪnfəmˈeɪʃən ˈɒfɪs/"
+  },
+  "recycling_centre": {
+    "text": "Recycling centre",
+    "transcription": "/ɹɪsˈaɪklɪŋ sˈɛntə/"
+  },
+  "laundrette": {
+    "text": "Laundrette",
+    "transcription": "/lɔːndɹˈɛt/"
+  },
+  "parcel_locker": {
+    "text": "Parcel locker",
+    "transcription": "/pˈɑːsəl lˈɒkə/"
+  },
+  "service_desk": {
+    "text": "Service desk",
+    "transcription": "/sˈɜːvɪs dˈɛsk/"
+  },
+  "lost_property_office": {
+    "text": "Lost property office",
+    "transcription": "/lˈɒst pɹˈɒpəti ˈɒfɪs/"
+  },
+  "application_form": {
+    "text": "Application form",
+    "transcription": "/ˌaplɪkˈeɪʃən fˈɔːm/"
+  },
+  "identity_card": {
+    "text": "Identity card",
+    "transcription": "/aɪdˈɛntɪti kˈɑːd/"
+  },
+  "address": {
+    "text": "Address",
+    "transcription": "/ɐdɹˈɛs/"
+  },
+  "postcode": {
+    "text": "Postcode",
+    "transcription": "/pˈəʊstkəʊd/"
+  },
+  "signature": {
+    "text": "Signature",
+    "transcription": "/sˈɪɡnɪtʃə/"
+  },
+  "copy": {
+    "text": "Copy",
+    "transcription": "/kˈɒpɪ/"
+  },
+  "original": {
+    "text": "Original",
+    "transcription": "/əɹˈɪdʒɪnəl/"
+  },
+  "birth_certificate": {
+    "text": "Birth certificate",
+    "transcription": "/bˈɜːθ sətˈɪfɪkət/"
+  },
+  "proof_of_address": {
+    "text": "Proof of address",
+    "transcription": "/pɹˈuːf ɒv ɐdɹˈɛs/"
+  },
+  "photo_id": {
+    "text": "Photo ID",
+    "transcription": "/fˈəʊtəʊ aɪdˈiː/"
+  },
+  "envelope": {
+    "text": "Envelope",
+    "transcription": "/ˈɛnvəlˌəʊp/"
+  },
+  "stamp": {
+    "text": "Stamp",
+    "transcription": "/stˈamp/"
+  },
+  "postcard": {
+    "text": "Postcard",
+    "transcription": "/pˈəʊstkɑːd/"
+  },
+  "parcel": {
+    "text": "Parcel",
+    "transcription": "/pˈɑːsəl/"
+  },
+  "label": {
+    "text": "Label",
+    "transcription": "/lˈeɪbəl/"
+  },
+  "tracking_number": {
+    "text": "Tracking number",
+    "transcription": "/tɹˈakɪŋ nˈʌmbə/"
+  },
+  "sender": {
+    "text": "Sender",
+    "transcription": "/sˈɛndə/"
+  },
+  "recipient": {
+    "text": "Recipient",
+    "transcription": "/ɹɪsˈɪpiənt/"
+  },
+  "delivery_fee": {
+    "text": "Delivery fee",
+    "transcription": "/dɪlˈɪvəɹi fˈiː/"
+  },
+  "delivery_notice": {
+    "text": "Delivery notice",
+    "transcription": "/dɪlˈɪvəɹi nˈəʊtɪs/"
+  }
+}

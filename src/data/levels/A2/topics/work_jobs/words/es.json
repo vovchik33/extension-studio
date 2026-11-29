@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "text": "Contable",
+    "transcription": "/kontˈaβle/"
+  },
+  "electrician": {
+    "text": "Electricista",
+    "transcription": "/ˌelektɾiθˈista/"
+  },
+  "plumber": {
+    "text": "Fontanero",
+    "transcription": "/fˌontanˈeɾo/"
+  },
+  "hairdresser": {
+    "text": "Peluquero",
+    "transcription": "/pˌelukˈeɾo/"
+  },
+  "mechanic": {
+    "text": "Mecánico",
+    "transcription": "/mekˈaniko/"
+  },
+  "cook_job": {
+    "text": "Cocinero",
+    "transcription": "/kˌoθinˈeɾo/"
+  },
+  "cashier": {
+    "text": "Cajero",
+    "transcription": "/kaxˈeɾo/"
+  },
+  "delivery_driver": {
+    "text": "Repartidor",
+    "transcription": "/rˌepaɾtiðˈoɾ/"
+  },
+  "office_assistant": {
+    "text": "Auxiliar administrativo",
+    "transcription": "/ˌaʊksiljˈaɾ ˌadminˌistɾatˈiβo/"
+  },
+  "sales_assistant": {
+    "text": "Dependiente",
+    "transcription": "/dˌependjˈɛnte/"
+  },
+  "job_ad": {
+    "text": "Oferta de empleo",
+    "transcription": "/ofˈeɾta ðe emplˈeo/"
+  },
+  "cv": {
+    "text": "Currículum",
+    "transcription": "/kurˈikulum/"
+  },
+  "cover_letter": {
+    "text": "Carta de presentación",
+    "transcription": "/kˈaɾta ðe pɾˌesentaθjˈon/"
+  },
+  "interview": {
+    "text": "Entrevista de trabajo",
+    "transcription": "/ˌentɾeβˈista ðe tɾaβˈaxo/"
+  },
+  "work_experience": {
+    "text": "Experiencia laboral",
+    "transcription": "/ˌekspeɾjˈɛnθja lˌaβoɾˈal/"
+  },
+  "training": {
+    "text": "Formación laboral",
+    "transcription": "/fˌoɾmaθjˈon lˌaβoɾˈal/"
+  },
+  "employment_contract": {
+    "text": "Contrato de trabajo",
+    "transcription": "/kontɾˈato ðe tɾaβˈaxo/"
+  },
+  "salary": {
+    "text": "Sueldo",
+    "transcription": "/swˈelðo/"
+  },
+  "start_date": {
+    "text": "Fecha de incorporación",
+    "transcription": "/fˈetʃa ðe ˌinkoɾpˌoɾaθjˈon/"
+  },
+  "working_hours": {
+    "text": "Horario laboral",
+    "transcription": "/oɾˈaɾjo lˌaβoɾˈal/"
+  },
+  "team": {
+    "text": "Equipo",
+    "transcription": "/ekˈipo/"
+  },
+  "colleague": {
+    "text": "Compañero de trabajo",
+    "transcription": "/kˌompaɲˈeɾo ðe tɾaβˈaxo/"
+  },
+  "manager": {
+    "text": "Encargado",
+    "transcription": "/ˌenkaɾɣˈaðo/"
+  },
+  "client": {
+    "text": "Cliente",
+    "transcription": "/kliˈɛnte/"
+  },
+  "meeting": {
+    "text": "Reunión",
+    "transcription": "/reʊnjˈon/"
+  },
+  "task": {
+    "text": "Tarea",
+    "transcription": "/taɾˈea/"
+  },
+  "deadline": {
+    "text": "Plazo",
+    "transcription": "/plˈaθo/"
+  },
+  "report": {
+    "text": "Informe",
+    "transcription": "/infˈoɾme/"
+  },
+  "schedule": {
+    "text": "Calendario",
+    "transcription": "/kˌalendˈaɾjo/"
+  },
+  "shift": {
+    "text": "Turno de trabajo",
+    "transcription": "/tˈuɾno ðe tɾaβˈaxo/"
+  }
+}

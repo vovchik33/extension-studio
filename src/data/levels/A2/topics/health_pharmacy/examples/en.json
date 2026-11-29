@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "one": "I’ve had a headache since this morning.",
+    "two": "My headache went away after lunch."
+  },
+  "sore_throat": {
+    "one": "I’ve had a sore throat since yesterday.",
+    "two": "What symptom worries you most? — The sore throat."
+  },
+  "runny_nose": {
+    "one": "I’ve had a runny nose since yesterday.",
+    "two": "What symptom worries you most? — The runny nose."
+  },
+  "cough": {
+    "one": "I’ve had a cough since yesterday.",
+    "two": "What symptom worries you most? — The cough."
+  },
+  "fever": {
+    "one": "I’ve had a fever since yesterday.",
+    "two": "What symptom worries you most? — The fever."
+  },
+  "earache": {
+    "one": "I’ve had an earache since yesterday.",
+    "two": "What symptom worries you most? — The earache."
+  },
+  "stomachache": {
+    "one": "I’ve had a stomachache since yesterday.",
+    "two": "What symptom worries you most? — The stomachache."
+  },
+  "nausea": {
+    "one": "I’ve had nausea since yesterday.",
+    "two": "What symptom worries you most? — The nausea."
+  },
+  "rash": {
+    "one": "I’ve had a rash since yesterday.",
+    "two": "What symptom worries you most? — The rash."
+  },
+  "dizziness": {
+    "one": "I’ve had dizziness since yesterday.",
+    "two": "What symptom worries you most? — The dizziness."
+  },
+  "thermometer": {
+    "one": "I need a thermometer. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — A thermometer."
+  },
+  "bandage": {
+    "one": "I need a bandage. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — A bandage."
+  },
+  "plaster": {
+    "one": "I need a plaster. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — A plaster."
+  },
+  "cough_syrup": {
+    "one": "I need cough syrup. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — Cough syrup."
+  },
+  "throat_lozenges": {
+    "one": "I need throat lozenges. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — Throat lozenges."
+  },
+  "eye_drops": {
+    "one": "I need eye drops. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — Eye drops."
+  },
+  "nasal_spray": {
+    "one": "I need a nasal spray. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — A nasal spray."
+  },
+  "ointment": {
+    "one": "I need an ointment. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — An ointment."
+  },
+  "painkiller": {
+    "one": "I need a painkiller. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — A painkiller."
+  },
+  "first_aid_kit": {
+    "one": "I need a first-aid kit. Do you have any in stock?",
+    "two": "What did you buy at the pharmacy? — A first-aid kit."
+  },
+  "appointment": {
+    "one": "I have a question about the appointment.",
+    "two": "What did you talk about at the clinic? — The appointment."
+  },
+  "health_card": {
+    "one": "I have a question about the health insurance card.",
+    "two": "What did you talk about at the clinic? — The health insurance card."
+  },
+  "waiting_room": {
+    "one": "I have a question about the waiting room.",
+    "two": "What did you talk about at the clinic? — The waiting room."
+  },
+  "medical_form": {
+    "one": "I have a question about the medical form.",
+    "two": "What did you talk about at the clinic? — The medical form."
+  },
+  "checkup": {
+    "one": "I have a question about the checkup.",
+    "two": "What did you talk about at the clinic? — The checkup."
+  },
+  "blood_test": {
+    "one": "I have a question about the blood test.",
+    "two": "What did you talk about at the clinic? — The blood test."
+  },
+  "blood_pressure": {
+    "one": "I have a question about the blood pressure.",
+    "two": "What did you talk about at the clinic? — The blood pressure."
+  },
+  "allergy": {
+    "one": "I have a question about the allergy.",
+    "two": "What did you talk about at the clinic? — The allergy."
+  },
+  "prescription": {
+    "one": "I have a question about the prescription.",
+    "two": "What did you talk about at the clinic? — The prescription."
+  },
+  "sick_note": {
+    "one": "I have a question about the sick note.",
+    "two": "What did you talk about at the clinic? — The sick note."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "one": "Danke für die Einladung. Ich komme gerne.",
+    "two": "Hast du meine Einladung zur Party bekommen?"
+  },
+  "get_together": {
+    "one": "Worüber haben sie vor der Party gesprochen? — Über Folgendes: Treffen.",
+    "two": "Sam hat mir dazu eine Nachricht geschrieben: Treffen."
+  },
+  "birthday_party": {
+    "one": "Worüber haben sie vor der Party gesprochen? — Über Folgendes: Geburtstagsfeier.",
+    "two": "Sam hat mir dazu eine Nachricht geschrieben: Geburtstagsfeier."
+  },
+  "host": {
+    "one": "Worüber haben sie vor der Party gesprochen? — Über Folgendes: Gastgeber.",
+    "two": "Sam hat mir dazu eine Nachricht geschrieben: Gastgeber."
+  },
+  "guest_list": {
+    "one": "Worüber haben sie vor der Party gesprochen? — Über Folgendes: Gästeliste.",
+    "two": "Sam hat mir dazu eine Nachricht geschrieben: Gästeliste."
+  },
+  "meeting_point": {
+    "one": "Worüber haben sie vor der Party gesprochen? — Über Folgendes: Treffpunkt.",
+    "two": "Sam hat mir dazu eine Nachricht geschrieben: Treffpunkt."
+  },
+  "celebration": {
+    "one": "Worüber haben sie vor der Party gesprochen? — Über Folgendes: Feier.",
+    "two": "Sam hat mir dazu eine Nachricht geschrieben: Feier."
+  },
+  "gift": {
+    "one": "Worüber haben sie vor der Party gesprochen? — Über Folgendes: Geschenk.",
+    "two": "Sam hat mir dazu eine Nachricht geschrieben: Geschenk."
+  },
+  "surprise": {
+    "one": "Worüber haben sie vor der Party gesprochen? — Über Folgendes: Überraschung.",
+    "two": "Sam hat mir dazu eine Nachricht geschrieben: Überraschung."
+  },
+  "congratulations": {
+    "one": "Worüber haben sie vor der Party gesprochen? — Über Folgendes: Glückwünsche.",
+    "two": "Sam hat mir dazu eine Nachricht geschrieben: Glückwünsche."
+  },
+  "invite": {
+    "one": "Ich würde gerne jemanden einladen.",
+    "two": "Soll ich jemanden einladen oder machst du das?"
+  },
+  "accept": {
+    "one": "Ich würde gerne eine Einladung annehmen.",
+    "two": "Soll ich eine Einladung annehmen oder machst du das?"
+  },
+  "decline": {
+    "one": "Ich würde gerne eine Einladung ablehnen.",
+    "two": "Soll ich eine Einladung ablehnen oder machst du das?"
+  },
+  "suggest": {
+    "one": "Ich würde gerne eine Idee vorschlagen.",
+    "two": "Soll ich eine Idee vorschlagen oder machst du das?"
+  },
+  "confirm": {
+    "one": "Ich würde gerne Pläne bestätigen.",
+    "two": "Soll ich Pläne bestätigen oder machst du das?"
+  },
+  "reschedule": {
+    "one": "Ich würde gerne ein Treffen verschieben.",
+    "two": "Soll ich ein Treffen verschieben oder machst du das?"
+  },
+  "cancel": {
+    "one": "Ich würde gerne ein Treffen absagen.",
+    "two": "Soll ich ein Treffen absagen oder machst du das?"
+  },
+  "bring_a_friend": {
+    "one": "Ich würde gerne einen Freund mitbringen.",
+    "two": "Soll ich einen Freund mitbringen oder machst du das?"
+  },
+  "arrive_on_time": {
+    "one": "Ich würde gerne pünktlich ankommen.",
+    "two": "Soll ich pünktlich ankommen oder machst du das?"
+  },
+  "pick_someone_up": {
+    "one": "Ich würde gerne jemanden abholen.",
+    "two": "Soll ich jemanden abholen oder machst du das?"
+  },
+  "this_weekend": {
+    "one": "Können wir dieses Wochenende reden?",
+    "two": "Ich kann dich dieses Wochenende anrufen."
+  },
+  "next_weekend": {
+    "one": "Können wir nächstes Wochenende reden?",
+    "two": "Ich kann dich nächstes Wochenende anrufen."
+  },
+  "after_work": {
+    "one": "Können wir nach der Arbeit reden?",
+    "two": "Ich kann dich nach der Arbeit anrufen."
+  },
+  "before_lunch": {
+    "one": "Können wir vor dem Mittagessen reden?",
+    "two": "Ich kann dich vor dem Mittagessen anrufen."
+  },
+  "around_noon": {
+    "one": "Können wir gegen Mittag reden?",
+    "two": "Ich kann dich gegen Mittag anrufen."
+  },
+  "early_in_the_morning": {
+    "one": "Können wir früh am Morgen reden?",
+    "two": "Ich kann dich früh am Morgen anrufen."
+  },
+  "late_in_the_evening": {
+    "one": "Können wir spät am Abend reden?",
+    "two": "Ich kann dich spät am Abend anrufen."
+  },
+  "in_half_an_hour": {
+    "one": "Können wir in einer halben Stunde reden?",
+    "two": "Ich kann dich in einer halben Stunde anrufen."
+  },
+  "in_a_few_days": {
+    "one": "Können wir in ein paar Tagen reden?",
+    "two": "Ich kann dich in ein paar Tagen anrufen."
+  },
+  "as_soon_as_possible": {
+    "one": "Können wir so bald wie möglich reden?",
+    "two": "Ich kann dich so bald wie möglich anrufen."
+  }
+}

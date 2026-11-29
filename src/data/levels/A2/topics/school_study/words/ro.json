@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "text": "Matematică",
+    "transcription": "/mˌatematˈikə/"
+  },
+  "history": {
+    "text": "Istorie",
+    "transcription": "/istˈoɾje/"
+  },
+  "geography": {
+    "text": "Geografie",
+    "transcription": "/dʒˌeoɡrafˈie/"
+  },
+  "biology": {
+    "text": "Biologie",
+    "transcription": "/bjˌolodʒˈie/"
+  },
+  "chemistry": {
+    "text": "Chimie",
+    "transcription": "/kimˈie/"
+  },
+  "physics": {
+    "text": "Fizică",
+    "transcription": "/fˈizikˌə/"
+  },
+  "literature": {
+    "text": "Literatură",
+    "transcription": "/lˌiteɾatˈuɾə/"
+  },
+  "computing": {
+    "text": "Informatică",
+    "transcription": "/ˌinformatˈikə/"
+  },
+  "art_class": {
+    "text": "Educație plastică",
+    "transcription": "/ˌedukˈatsje plastˈikə/"
+  },
+  "physical_education": {
+    "text": "Educație fizică",
+    "transcription": "/ˌedukˈatsje fˈizikˌə/"
+  },
+  "notebook": {
+    "text": "Caiet",
+    "transcription": "/kaɪˈet/"
+  },
+  "textbook": {
+    "text": "Manual",
+    "transcription": "/manwˈal/"
+  },
+  "dictionary": {
+    "text": "Dicționar",
+    "transcription": "/dˌiktsjonˈar/"
+  },
+  "folder": {
+    "text": "Dosar",
+    "transcription": "/dosˈar/"
+  },
+  "ruler": {
+    "text": "Riglă",
+    "transcription": "/rˈiɡlə/"
+  },
+  "eraser": {
+    "text": "Radieră",
+    "transcription": "/radjˈeɾə/"
+  },
+  "highlighter": {
+    "text": "Marker fluorescent",
+    "transcription": "/mˈarkər flwˌoɾestʃˈent/"
+  },
+  "calculator": {
+    "text": "Calculator de buzunar",
+    "transcription": "/kˌalkulatˈor de bˌuzunˈar/"
+  },
+  "glue_stick": {
+    "text": "Lipici solid",
+    "transcription": "/lipˈitʃʲ solˈid/"
+  },
+  "pencil_case": {
+    "text": "Penar",
+    "transcription": "/penˈar/"
+  },
+  "homework": {
+    "text": "Temă pentru acasă",
+    "transcription": "/tˈemə pˌentru akˈasə/"
+  },
+  "exercise_task": {
+    "text": "Exercițiu",
+    "transcription": "/ˌeɡzertʃˈitsju/"
+  },
+  "project": {
+    "text": "Proiect",
+    "transcription": "/projˈekt/"
+  },
+  "group_work": {
+    "text": "Lucru în echipă",
+    "transcription": "/lˈukru ɨn ekˈipə/"
+  },
+  "presentation": {
+    "text": "Prezentare",
+    "transcription": "/prˌezentˈaɾe/"
+  },
+  "oral_exam": {
+    "text": "Examen oral",
+    "transcription": "/eɡzˈamen oɾˈal/"
+  },
+  "written_exam": {
+    "text": "Examen scris",
+    "transcription": "/eɡzˈamen skrˈis/"
+  },
+  "revision": {
+    "text": "Recapitulare",
+    "transcription": "/rekˌapitulˈaɾe/"
+  },
+  "grade": {
+    "text": "Notă",
+    "transcription": "/nˈotə/"
+  },
+  "certificate": {
+    "text": "Certificat",
+    "transcription": "/tʃˌertifikˈat/"
+  }
+}

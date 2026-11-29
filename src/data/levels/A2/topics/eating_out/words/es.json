@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "text": "Carta",
+    "transcription": "/kˈaɾta/"
+  },
+  "daily_special": {
+    "text": "Plato del día",
+    "transcription": "/plˈato ðel ðˈia/"
+  },
+  "starter": {
+    "text": "Entrante",
+    "transcription": "/entɾˈante/"
+  },
+  "main_course": {
+    "text": "Plato principal",
+    "transcription": "/plˈato pɾˌinθipˈal/"
+  },
+  "side_dish": {
+    "text": "Guarnición",
+    "transcription": "/ɡwˌaɾniθjˈon/"
+  },
+  "dessert": {
+    "text": "Postre",
+    "transcription": "/pˈostɾe/"
+  },
+  "kids_menu": {
+    "text": "Menú infantil",
+    "transcription": "/menˈu ˌinfantˈil/"
+  },
+  "drinks_menu": {
+    "text": "Carta de bebidas",
+    "transcription": "/kˈaɾta ðe βeβˈiðas/"
+  },
+  "vegetarian_option": {
+    "text": "Opción vegetariana",
+    "transcription": "/opθjˈom bˌexetaɾjˈana/"
+  },
+  "set_menu": {
+    "text": "Menú del día",
+    "transcription": "/menˈu ðel ðˈia/"
+  },
+  "omelette": {
+    "text": "Tortilla francesa",
+    "transcription": "/toɾtˈiʎa fɾanθˈesa/"
+  },
+  "roast_chicken": {
+    "text": "Pollo asado",
+    "transcription": "/pˈoʎo asˈaðo/"
+  },
+  "grilled_fish": {
+    "text": "Pescado a la plancha",
+    "transcription": "/peskˈaðo a la plˈantʃa/"
+  },
+  "vegetable_stew": {
+    "text": "Guiso de verduras",
+    "transcription": "/ɡˈiso ðe βeɾðˈuɾas/"
+  },
+  "fried_rice": {
+    "text": "Arroz frito",
+    "transcription": "/arˈoθ fɾˈito/"
+  },
+  "mashed_potatoes": {
+    "text": "Puré de patatas",
+    "transcription": "/puɾˈe ðe patˈatas/"
+  },
+  "fruit_salad": {
+    "text": "Macedonia de frutas",
+    "transcription": "/mˌaθeðˈonja ðe fɾˈutas/"
+  },
+  "apple_pie": {
+    "text": "Tarta de manzana",
+    "transcription": "/tˈaɾta ðe manθˈana/"
+  },
+  "ice_cream": {
+    "text": "Helado",
+    "transcription": "/elˈaðo/"
+  },
+  "cheesecake": {
+    "text": "Tarta de queso",
+    "transcription": "/tˈaɾta ðe kˈeso/"
+  },
+  "spicy": {
+    "text": "Picante",
+    "transcription": "/pikˈante/"
+  },
+  "salty": {
+    "text": "Salada",
+    "transcription": "/salˈaða/"
+  },
+  "sweet": {
+    "text": "Dulce",
+    "transcription": "/dˈulθe/"
+  },
+  "sour": {
+    "text": "Ácida",
+    "transcription": "/ˈaθiða/"
+  },
+  "bitter": {
+    "text": "Amarga",
+    "transcription": "/amˈaɾɣa/"
+  },
+  "crispy": {
+    "text": "Crujiente",
+    "transcription": "/kɾuxjˈɛnte/"
+  },
+  "greasy": {
+    "text": "Grasienta",
+    "transcription": "/ɡɾasjˈɛnta/"
+  },
+  "vegetarian": {
+    "text": "Vegetariana",
+    "transcription": "/bˌexetaɾjˈana/"
+  },
+  "gluten_free": {
+    "text": "Sin gluten",
+    "transcription": "/siŋ ɡlˈuten/"
+  },
+  "homemade": {
+    "text": "Casera",
+    "transcription": "/kasˈeɾa/"
+  }
+}

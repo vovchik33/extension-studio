@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "text": "Покана",
+    "transcription": "/pokˈanɐ/"
+  },
+  "get_together": {
+    "text": "Събиране",
+    "transcription": "/sˌəbirˈane/"
+  },
+  "birthday_party": {
+    "text": "Парти за рожден ден",
+    "transcription": "/pˈartiː zarˈoʒden dˈen/"
+  },
+  "host": {
+    "text": "Домакин",
+    "transcription": "/dˌomakˈin/"
+  },
+  "guest_list": {
+    "text": "Списък с гости",
+    "transcription": "/spˈisək zɡˈostiː/"
+  },
+  "meeting_point": {
+    "text": "Място за среща",
+    "transcription": "/mʲˈasto zasrˈeʃtɐ/"
+  },
+  "celebration": {
+    "text": "Празненство",
+    "transcription": "/praznˈenstvo/"
+  },
+  "gift": {
+    "text": "Подарък",
+    "transcription": "/podˈarək/"
+  },
+  "surprise": {
+    "text": "Изненада",
+    "transcription": "/ˌiznenˈadɐ/"
+  },
+  "congratulations": {
+    "text": "Поздравления",
+    "transcription": "/pˌozdrɐvlenˈijɐ/"
+  },
+  "invite": {
+    "text": "Да поканя някого",
+    "transcription": "/dɐ pokˈaɲɐ ɲakˈoɡo/"
+  },
+  "accept": {
+    "text": "Да приема покана",
+    "transcription": "/dɐ priˈemɐ pokˈanɐ/"
+  },
+  "decline": {
+    "text": "Да откажа покана",
+    "transcription": "/dɐ otkˈaʒɐ pokˈanɐ/"
+  },
+  "suggest": {
+    "text": "Да предложа идея",
+    "transcription": "/dɐ predɫˈoʒɐ idˈejɐ/"
+  },
+  "confirm": {
+    "text": "Да потвърдя уговорката",
+    "transcription": "/dɐ potvˈərdʲɐ ˌuɡovorkˈatɐ/"
+  },
+  "reschedule": {
+    "text": "Да преместя среща за друго време",
+    "transcription": "/dɐ premˈestʲɐ srˈeʃtɐ zadrˈuɡo vrˈeme/"
+  },
+  "cancel": {
+    "text": "Да отменя среща",
+    "transcription": "/dɐ otmˈeɲɐ srˈeʃtɐ/"
+  },
+  "bring_a_friend": {
+    "text": "Да доведа приятел",
+    "transcription": "/dɐ dovˈedɐ prijˈateɫ/"
+  },
+  "arrive_on_time": {
+    "text": "Да пристигна навреме",
+    "transcription": "/dɐ pristˈiɡnɐ navrˈeme/"
+  },
+  "pick_someone_up": {
+    "text": "Да взема някого",
+    "transcription": "/dɐ vzˈemɐ ɲakˈoɡo/"
+  },
+  "this_weekend": {
+    "text": "Този уикенд",
+    "transcription": "/tˈoziː uˈikent/"
+  },
+  "next_weekend": {
+    "text": "Следващия уикенд",
+    "transcription": "/slˌedvaʃtˈijɐ uˈikent/"
+  },
+  "after_work": {
+    "text": "След работа",
+    "transcription": "/slˌedrabˈotɐ/"
+  },
+  "before_lunch": {
+    "text": "Преди обяд",
+    "transcription": "/prˌediˈobʲɐt/"
+  },
+  "around_noon": {
+    "text": "Около обяд",
+    "transcription": "/ˌokoɫoˈobʲɐt/"
+  },
+  "early_in_the_morning": {
+    "text": "Рано сутринта",
+    "transcription": "/rˈano sutrˈintɐ/"
+  },
+  "late_in_the_evening": {
+    "text": "Късно вечерта",
+    "transcription": "/kˈəsno vetʃˈertɐ/"
+  },
+  "in_half_an_hour": {
+    "text": "След половин час",
+    "transcription": "/slˌetpoɫˈovin tʃˈas/"
+  },
+  "in_a_few_days": {
+    "text": "След няколко дни",
+    "transcription": "/slˌedɲakˈoɫko dnˈiː/"
+  },
+  "as_soon_as_possible": {
+    "text": "Възможно най-скоро",
+    "transcription": "/vəzmˈoʒno nˈajskˈoro/"
+  }
+}

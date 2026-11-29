@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "one": "Dziękuję za zaproszenie. Chętnie przyjdę.",
+    "two": "Dostałaś moje zaproszenie na imprezę?"
+  },
+  "get_together": {
+    "one": "O czym rozmawiali przed imprezą? — O tym: spotkanie towarzyskie.",
+    "two": "Sam wysłał mi wiadomość w tej sprawie: spotkanie towarzyskie."
+  },
+  "birthday_party": {
+    "one": "O czym rozmawiali przed imprezą? — O tym: przyjęcie urodzinowe.",
+    "two": "Sam wysłał mi wiadomość w tej sprawie: przyjęcie urodzinowe."
+  },
+  "host": {
+    "one": "O czym rozmawiali przed imprezą? — O tym: gospodarz.",
+    "two": "Sam wysłał mi wiadomość w tej sprawie: gospodarz."
+  },
+  "guest_list": {
+    "one": "O czym rozmawiali przed imprezą? — O tym: lista gości.",
+    "two": "Sam wysłał mi wiadomość w tej sprawie: lista gości."
+  },
+  "meeting_point": {
+    "one": "O czym rozmawiali przed imprezą? — O tym: miejsce spotkania.",
+    "two": "Sam wysłał mi wiadomość w tej sprawie: miejsce spotkania."
+  },
+  "celebration": {
+    "one": "O czym rozmawiali przed imprezą? — O tym: uroczystość.",
+    "two": "Sam wysłał mi wiadomość w tej sprawie: uroczystość."
+  },
+  "gift": {
+    "one": "O czym rozmawiali przed imprezą? — O tym: prezent.",
+    "two": "Sam wysłał mi wiadomość w tej sprawie: prezent."
+  },
+  "surprise": {
+    "one": "O czym rozmawiali przed imprezą? — O tym: niespodzianka.",
+    "two": "Sam wysłał mi wiadomość w tej sprawie: niespodzianka."
+  },
+  "congratulations": {
+    "one": "O czym rozmawiali przed imprezą? — O tym: gratulacje.",
+    "two": "Sam wysłał mi wiadomość w tej sprawie: gratulacje."
+  },
+  "invite": {
+    "one": "Chciałbym zaprosić kogoś.",
+    "two": "Mam zaprosić kogoś czy ty to zrobisz?"
+  },
+  "accept": {
+    "one": "Chciałbym przyjąć zaproszenie.",
+    "two": "Mam przyjąć zaproszenie czy ty to zrobisz?"
+  },
+  "decline": {
+    "one": "Chciałbym odmówić przyjęcia zaproszenia.",
+    "two": "Mam odmówić przyjęcia zaproszenia czy ty to zrobisz?"
+  },
+  "suggest": {
+    "one": "Chciałbym zaproponować pomysł.",
+    "two": "Mam zaproponować pomysł czy ty to zrobisz?"
+  },
+  "confirm": {
+    "one": "Chciałbym potwierdzić plany.",
+    "two": "Mam potwierdzić plany czy ty to zrobisz?"
+  },
+  "reschedule": {
+    "one": "Chciałbym przełożyć spotkanie.",
+    "two": "Mam przełożyć spotkanie czy ty to zrobisz?"
+  },
+  "cancel": {
+    "one": "Chciałbym odwołać spotkanie.",
+    "two": "Mam odwołać spotkanie czy ty to zrobisz?"
+  },
+  "bring_a_friend": {
+    "one": "Chciałbym przyprowadzić znajomego.",
+    "two": "Mam przyprowadzić znajomego czy ty to zrobisz?"
+  },
+  "arrive_on_time": {
+    "one": "Chciałbym przyjść na czas.",
+    "two": "Mam przyjść na czas czy ty to zrobisz?"
+  },
+  "pick_someone_up": {
+    "one": "Chciałbym odebrać kogoś.",
+    "two": "Mam odebrać kogoś czy ty to zrobisz?"
+  },
+  "this_weekend": {
+    "one": "Możemy porozmawiać w ten weekend?",
+    "two": "Mogę do ciebie zadzwonić w ten weekend."
+  },
+  "next_weekend": {
+    "one": "Możemy porozmawiać w przyszły weekend?",
+    "two": "Mogę do ciebie zadzwonić w przyszły weekend."
+  },
+  "after_work": {
+    "one": "Możemy porozmawiać po pracy?",
+    "two": "Mogę do ciebie zadzwonić po pracy."
+  },
+  "before_lunch": {
+    "one": "Możemy porozmawiać przed obiadem?",
+    "two": "Mogę do ciebie zadzwonić przed obiadem."
+  },
+  "around_noon": {
+    "one": "Możemy porozmawiać około południa?",
+    "two": "Mogę do ciebie zadzwonić około południa."
+  },
+  "early_in_the_morning": {
+    "one": "Możemy porozmawiać wcześnie rano?",
+    "two": "Mogę do ciebie zadzwonić wcześnie rano."
+  },
+  "late_in_the_evening": {
+    "one": "Możemy porozmawiać późnym wieczorem?",
+    "two": "Mogę do ciebie zadzwonić późnym wieczorem."
+  },
+  "in_half_an_hour": {
+    "one": "Możemy porozmawiać za pół godziny?",
+    "two": "Mogę do ciebie zadzwonić za pół godziny."
+  },
+  "in_a_few_days": {
+    "one": "Możemy porozmawiać za kilka dni?",
+    "two": "Mogę do ciebie zadzwonić za kilka dni."
+  },
+  "as_soon_as_possible": {
+    "one": "Możemy porozmawiać jak najszybciej?",
+    "two": "Mogę do ciebie zadzwonić jak najszybciej."
+  }
+}

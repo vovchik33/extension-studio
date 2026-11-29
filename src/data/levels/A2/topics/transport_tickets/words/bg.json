@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "text": "Еднопосочен билет",
+    "transcription": "/ˌednoposˈotʃen bilˈet/"
+  },
+  "return_ticket": {
+    "text": "Двупосочен билет",
+    "transcription": "/dvˌuposˈotʃen bilˈet/"
+  },
+  "day_pass": {
+    "text": "Еднодневна карта",
+    "transcription": "/ˌednodnˈevnɐ kˈartɐ/"
+  },
+  "monthly_pass": {
+    "text": "Месечна карта",
+    "transcription": "/mesˈetʃnɐ kˈartɐ/"
+  },
+  "student_fare": {
+    "text": "Студентска тарифа",
+    "transcription": "/studˈentskɐ tarˈifɐ/"
+  },
+  "child_ticket": {
+    "text": "Детски билет",
+    "transcription": "/dˈetskiː bilˈet/"
+  },
+  "seat_reservation": {
+    "text": "Резервация на място",
+    "transcription": "/rˌezervˈatsiˌɐ namʲˈasto/"
+  },
+  "mobile_ticket": {
+    "text": "Мобилен билет",
+    "transcription": "/mobˈilen bilˈet/"
+  },
+  "zone": {
+    "text": "Тарифна зона",
+    "transcription": "/tarˈifnɐ zˈonɐ/"
+  },
+  "fine": {
+    "text": "Глоба",
+    "transcription": "/ɡɫˈobɐ/"
+  },
+  "tram": {
+    "text": "Трамвай",
+    "transcription": "/tramvˈaj/"
+  },
+  "underground": {
+    "text": "Метро",
+    "transcription": "/mˈetro/"
+  },
+  "ferry": {
+    "text": "Ферибот",
+    "transcription": "/fˈeribˌot/"
+  },
+  "night_bus": {
+    "text": "Нощен автобус",
+    "transcription": "/nˈoʃten ˌɐftobˈus/"
+  },
+  "shuttle": {
+    "text": "Автобус за трансфер",
+    "transcription": "/ˌɐftobˈus zatrˈansfer/"
+  },
+  "express_train": {
+    "text": "Експресен влак",
+    "transcription": "/eksprˈesen vɫˈak/"
+  },
+  "regional_train": {
+    "text": "Регионален влак",
+    "transcription": "/rˌeɡionˈalen vɫˈak/"
+  },
+  "connecting_train": {
+    "text": "Влак за прекачване",
+    "transcription": "/vɫˈak zˌɐprekatʃvˈane/"
+  },
+  "replacement_bus": {
+    "text": "Заместващ автобус",
+    "transcription": "/zamˈestvɐʃt ˌɐftobˈus/"
+  },
+  "taxi_rank": {
+    "text": "Стоянка за таксита",
+    "transcription": "/stojˈankɐ zˌɐtaksˈitɐ/"
+  },
+  "timetable": {
+    "text": "Разписание",
+    "transcription": "/rˌɐspisˈaniˌe/"
+  },
+  "departure_board": {
+    "text": "Табло за заминаващи",
+    "transcription": "/tˈabɫo zˌɐzɐmˌinavˈaʃtiː/"
+  },
+  "ticket_office": {
+    "text": "Билетна каса",
+    "transcription": "/bilˈetnɐ kˈasɐ/"
+  },
+  "ticket_machine": {
+    "text": "Автомат за билети",
+    "transcription": "/ˌɐftomˈat zˌɐbilˈetiː/"
+  },
+  "ticket_barrier": {
+    "text": "Турникет",
+    "transcription": "/turnˈiket/"
+  },
+  "announcement": {
+    "text": "Съобщение по уредбата",
+    "transcription": "/sˌəopʃtˈeniˌe pˌouredbˈatɐ/"
+  },
+  "delay": {
+    "text": "Закъснение",
+    "transcription": "/zˌɐkəsnˈeniˌe/"
+  },
+  "platform_change": {
+    "text": "Смяна на перона",
+    "transcription": "/smʲˈanɐ nˌɐperˈonɐ/"
+  },
+  "last_train": {
+    "text": "Последен влак",
+    "transcription": "/poslˈeden vɫˈak/"
+  },
+  "rush_hour": {
+    "text": "Час пик",
+    "transcription": "/tʃˈas pˈik/"
+  }
+}

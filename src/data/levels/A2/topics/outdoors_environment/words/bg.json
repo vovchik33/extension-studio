@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "text": "Хълм",
+    "transcription": "/xˈəɫm/"
+  },
+  "valley": {
+    "text": "Долина",
+    "transcription": "/dolˈinɐ/"
+  },
+  "forest": {
+    "text": "Гора",
+    "transcription": "/ɡˈorɐ/"
+  },
+  "meadow": {
+    "text": "Ливада",
+    "transcription": "/livˈadɐ/"
+  },
+  "lake": {
+    "text": "Езеро",
+    "transcription": "/ezˈero/"
+  },
+  "waterfall": {
+    "text": "Водопад",
+    "transcription": "/vˌodopˈat/"
+  },
+  "stream": {
+    "text": "Поток",
+    "transcription": "/potˈok/"
+  },
+  "cave": {
+    "text": "Пещера",
+    "transcription": "/peʃtˈerɐ/"
+  },
+  "cliff": {
+    "text": "Отвесна скала",
+    "transcription": "/otvˈesnɐ skˈaɫɐ/"
+  },
+  "beach": {
+    "text": "Плаж",
+    "transcription": "/pɫˈaʃ/"
+  },
+  "trail": {
+    "text": "Туристическа пътека",
+    "transcription": "/tˌuristitʃˈeskɐ pətˈekɐ/"
+  },
+  "trail_marker": {
+    "text": "Маркировка по пътека",
+    "transcription": "/mˌɐrkirˈofkɐ pˌopətˈekɐ/"
+  },
+  "picnic_area": {
+    "text": "Място за пикник",
+    "transcription": "/mʲˈasto zapˈiknik/"
+  },
+  "mountain_hut": {
+    "text": "Планинска хижа",
+    "transcription": "/pɫanˈinskɐ çˈiʒɐ/"
+  },
+  "lookout_tower": {
+    "text": "Наблюдателна кула",
+    "transcription": "/nˌɐbludatˈeɫnɐ kˈuɫɐ/"
+  },
+  "footbridge": {
+    "text": "Пешеходно мостче",
+    "transcription": "/pˌeʃexˈodno mˈosttʃe/"
+  },
+  "stepping_stones": {
+    "text": "Камъни за прекосяване",
+    "transcription": "/kamˈəniː zˌɐprekˌoʂavˈane/"
+  },
+  "information_sign": {
+    "text": "Информационна табела",
+    "transcription": "/ˌinformˌɐtsiˈonnɐ tabˈeɫɐ/"
+  },
+  "nature_reserve": {
+    "text": "Природен резерват",
+    "transcription": "/prirˈoden rˌezervˈat/"
+  },
+  "water_fountain": {
+    "text": "Чешма за питейна вода",
+    "transcription": "/tʃˈeʃmɐ zˌɐpitˈejnɐ vˈodɐ/"
+  },
+  "recycling": {
+    "text": "Рециклиране",
+    "transcription": "/rˌetsiklirˈane/"
+  },
+  "food_waste": {
+    "text": "Хранителни отпадъци",
+    "transcription": "/xrˌɐnitˈeɫniː ˌotpadˈətsiː/"
+  },
+  "plastic_waste": {
+    "text": "Пластмасови отпадъци",
+    "transcription": "/pɫˌɐstmasˈoviː ˌotpadˈətsiː/"
+  },
+  "packaging": {
+    "text": "Опаковки",
+    "transcription": "/ˌopakˈofkiː/"
+  },
+  "litter": {
+    "text": "Боклук на обществени места",
+    "transcription": "/bokɫˈuk nˌɐopʃtestvˈeniː mˈestɐ/"
+  },
+  "compost": {
+    "text": "Компост",
+    "transcription": "/kompˈost/"
+  },
+  "clean_air": {
+    "text": "Чист въздух",
+    "transcription": "/tʃˈist vˈəzdux/"
+  },
+  "water_pollution": {
+    "text": "Замърсяване на водата",
+    "transcription": "/zˌɐmərʂavˈane nˌɐvodˈatɐ/"
+  },
+  "solar_energy": {
+    "text": "Слънчева енергия",
+    "transcription": "/sɫəntʃˈevɐ ˌenerɡˈijɐ/"
+  },
+  "water_saving": {
+    "text": "Пестене на вода",
+    "transcription": "/pestˈene navˈodɐ/"
+  }
+}

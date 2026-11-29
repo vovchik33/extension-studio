@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "one": "Chcę otworzyć konto bankowe.",
+    "two": "Pieniądze są już na moim koncie bankowym."
+  },
+  "savings_account": {
+    "one": "W banku zapytałem o tę sprawę: konto oszczędnościowe.",
+    "two": "Czy w aplikacji są informacje na ten temat: konto oszczędnościowe?"
+  },
+  "account_number": {
+    "one": "W banku zapytałem o tę sprawę: numer konta.",
+    "two": "Czy w aplikacji są informacje na ten temat: numer konta?"
+  },
+  "balance": {
+    "one": "W banku zapytałem o tę sprawę: saldo konta.",
+    "two": "Czy w aplikacji są informacje na ten temat: saldo konta?"
+  },
+  "bank_statement": {
+    "one": "W banku zapytałem o tę sprawę: wyciąg bankowy.",
+    "two": "Czy w aplikacji są informacje na ten temat: wyciąg bankowy?"
+  },
+  "cash_machine": {
+    "one": "W banku zapytałem o tę sprawę: bankomat.",
+    "two": "Czy w aplikacji są informacje na ten temat: bankomat?"
+  },
+  "withdrawal": {
+    "one": "W banku zapytałem o tę sprawę: wypłata gotówki.",
+    "two": "Czy w aplikacji są informacje na ten temat: wypłata gotówki?"
+  },
+  "cash_deposit": {
+    "one": "W banku zapytałem o tę sprawę: wpłata gotówki.",
+    "two": "Czy w aplikacji są informacje na ten temat: wpłata gotówki?"
+  },
+  "bank_transfer": {
+    "one": "W banku zapytałem o tę sprawę: przelew bankowy.",
+    "two": "Czy w aplikacji są informacje na ten temat: przelew bankowy?"
+  },
+  "bank_fee": {
+    "one": "W banku zapytałem o tę sprawę: opłata bankowa.",
+    "two": "Czy w aplikacji są informacje na ten temat: opłata bankowa?"
+  },
+  "debit_card": {
+    "one": "O co zapytał kasjer? — O to: karta debetowa.",
+    "two": "Przed zapłatą sprawdźmy to: karta debetowa."
+  },
+  "credit_card": {
+    "one": "O co zapytał kasjer? — O to: karta kredytowa.",
+    "two": "Przed zapłatą sprawdźmy to: karta kredytowa."
+  },
+  "pin": {
+    "one": "O co zapytał kasjer? — O to: kod PIN.",
+    "two": "Przed zapłatą sprawdźmy to: kod PIN."
+  },
+  "contactless_payment": {
+    "one": "O co zapytał kasjer? — O to: płatność zbliżeniowa.",
+    "two": "Przed zapłatą sprawdźmy to: płatność zbliżeniowa."
+  },
+  "card_terminal": {
+    "one": "O co zapytał kasjer? — O to: terminal płatniczy.",
+    "two": "Przed zapłatą sprawdźmy to: terminal płatniczy."
+  },
+  "online_payment": {
+    "one": "O co zapytał kasjer? — O to: płatność online.",
+    "two": "Przed zapłatą sprawdźmy to: płatność online."
+  },
+  "payment_link": {
+    "one": "O co zapytał kasjer? — O to: link do płatności.",
+    "two": "Przed zapłatą sprawdźmy to: link do płatności."
+  },
+  "payment_confirmation": {
+    "one": "O co zapytał kasjer? — O to: potwierdzenie płatności.",
+    "two": "Przed zapłatą sprawdźmy to: potwierdzenie płatności."
+  },
+  "invoice": {
+    "one": "O co zapytał kasjer? — O to: faktura.",
+    "two": "Przed zapłatą sprawdźmy to: faktura."
+  },
+  "due_date": {
+    "one": "O co zapytał kasjer? — O to: termin płatności.",
+    "two": "Przed zapłatą sprawdźmy to: termin płatności."
+  },
+  "budget": {
+    "one": "Zrobiliśmy notatkę na ten temat: budżet.",
+    "two": "Spójrz na wiersz z napisem „budżet”."
+  },
+  "income": {
+    "one": "Zrobiliśmy notatkę na ten temat: dochód.",
+    "two": "Spójrz na wiersz z napisem „dochód”."
+  },
+  "expenses": {
+    "one": "Zrobiliśmy notatkę na ten temat: wydatki.",
+    "two": "Spójrz na wiersz z napisem „wydatki”."
+  },
+  "savings": {
+    "one": "Zrobiliśmy notatkę na ten temat: oszczędności.",
+    "two": "Spójrz na wiersz z napisem „oszczędności”."
+  },
+  "budget_limit": {
+    "one": "Zrobiliśmy notatkę na ten temat: limit wydatków.",
+    "two": "Spójrz na wiersz z napisem „limit wydatków”."
+  },
+  "pocket_money": {
+    "one": "Zrobiliśmy notatkę na ten temat: kieszonkowe.",
+    "two": "Spójrz na wiersz z napisem „kieszonkowe”."
+  },
+  "subscription": {
+    "one": "Zrobiliśmy notatkę na ten temat: subskrypcja.",
+    "two": "Spójrz na wiersz z napisem „subskrypcja”."
+  },
+  "instalment": {
+    "one": "Zrobiliśmy notatkę na ten temat: rata.",
+    "two": "Spójrz na wiersz z napisem „rata”."
+  },
+  "currency": {
+    "one": "Zrobiliśmy notatkę na ten temat: waluta.",
+    "two": "Spójrz na wiersz z napisem „waluta”."
+  },
+  "exchange_rate": {
+    "one": "Zrobiliśmy notatkę na ten temat: kurs wymiany.",
+    "two": "Spójrz na wiersz z napisem „kurs wymiany”."
+  }
+}

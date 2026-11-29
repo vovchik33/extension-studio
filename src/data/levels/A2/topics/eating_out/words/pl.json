@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "text": "Karta dań",
+    "transcription": "/kˈarta dˈaɲ/"
+  },
+  "daily_special": {
+    "text": "Danie dnia",
+    "transcription": "/dˈaɲʲɛ dɲʲˈa/"
+  },
+  "starter": {
+    "text": "Przystawka",
+    "transcription": "/pʃɨstˈafka/"
+  },
+  "main_course": {
+    "text": "Danie główne",
+    "transcription": "/dˈaɲʲɛ ɡwˈuvnɛ/"
+  },
+  "side_dish": {
+    "text": "Dodatek do dania",
+    "transcription": "/dɔdˈatɛɡ dɔ dˈaɲʲa/"
+  },
+  "dessert": {
+    "text": "Deser",
+    "transcription": "/dˈɛsɛr/"
+  },
+  "kids_menu": {
+    "text": "Menu dla dzieci",
+    "transcription": "/mˈɛnu dla dʑˈɛtɕi/"
+  },
+  "drinks_menu": {
+    "text": "Karta napojów",
+    "transcription": "/kˈarta napˈɔjuf/"
+  },
+  "vegetarian_option": {
+    "text": "Opcja wegetariańska",
+    "transcription": "/ˈɔptsja vˌɛɡɛtarjˈaɲska/"
+  },
+  "set_menu": {
+    "text": "Zestaw dań",
+    "transcription": "/zˈɛstav dˈaɲ/"
+  },
+  "omelette": {
+    "text": "Omlet",
+    "transcription": "/ˈɔmlɛt/"
+  },
+  "roast_chicken": {
+    "text": "Pieczony kurczak",
+    "transcription": "/pʲɛtʃˈɔnɨ kˈurtʃak/"
+  },
+  "grilled_fish": {
+    "text": "Ryba z grilla",
+    "transcription": "/rˈɨba z ɡrˈilla/"
+  },
+  "vegetable_stew": {
+    "text": "Gulasz warzywny",
+    "transcription": "/ɡˈulaʒ vaʒˈɨvnɨ/"
+  },
+  "fried_rice": {
+    "text": "Smażony ryż",
+    "transcription": "/smaʒˈɔnɨ rˈɨʃ/"
+  },
+  "mashed_potatoes": {
+    "text": "Purée ziemniaczane",
+    "transcription": "/purˈɛɛ ʑˌɛmɲʲatʃˈanɛ/"
+  },
+  "fruit_salad": {
+    "text": "Sałatka owocowa",
+    "transcription": "/sawˈatka ˌɔvɔtsˈɔva/"
+  },
+  "apple_pie": {
+    "text": "Szarlotka",
+    "transcription": "/ʃarlˈɔtka/"
+  },
+  "ice_cream": {
+    "text": "Lody",
+    "transcription": "/lˈɔdɨ/"
+  },
+  "cheesecake": {
+    "text": "Sernik",
+    "transcription": "/sˈɛrɲik/"
+  },
+  "spicy": {
+    "text": "Ostra",
+    "transcription": "/ˈɔstra/"
+  },
+  "salty": {
+    "text": "Słona",
+    "transcription": "/swˈɔna/"
+  },
+  "sweet": {
+    "text": "Słodka",
+    "transcription": "/swˈɔtka/"
+  },
+  "sour": {
+    "text": "Kwaśna",
+    "transcription": "/kfˈaɕna/"
+  },
+  "bitter": {
+    "text": "Gorzka",
+    "transcription": "/ɡˈɔʃka/"
+  },
+  "crispy": {
+    "text": "Chrupiąca",
+    "transcription": "/xrupʲˈɔntsa/"
+  },
+  "greasy": {
+    "text": "Tłusta",
+    "transcription": "/twˈusta/"
+  },
+  "vegetarian": {
+    "text": "Wegetariańska",
+    "transcription": "/vˌɛɡɛtarjˈaɲska/"
+  },
+  "gluten_free": {
+    "text": "Bezglutenowa",
+    "transcription": "/bˌɛzɡlutɛnˈɔva/"
+  },
+  "homemade": {
+    "text": "Domowa",
+    "transcription": "/dɔmˈɔva/"
+  }
+}

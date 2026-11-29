@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "text": "Cuenta bancaria",
+    "transcription": "/kwˈɛnta βankˈaɾja/"
+  },
+  "savings_account": {
+    "text": "Cuenta de ahorros",
+    "transcription": "/kwˈɛnta ðe aˈoros/"
+  },
+  "account_number": {
+    "text": "Número de cuenta",
+    "transcription": "/nˈumeɾo ðe kwˈɛnta/"
+  },
+  "balance": {
+    "text": "Saldo de la cuenta",
+    "transcription": "/sˈalðo ðe la kwˈɛnta/"
+  },
+  "bank_statement": {
+    "text": "Extracto bancario",
+    "transcription": "/ekstɾˈakto βankˈaɾjo/"
+  },
+  "cash_machine": {
+    "text": "Cajero automático",
+    "transcription": "/kaxˈeɾo ˌaʊtomˈatiko/"
+  },
+  "withdrawal": {
+    "text": "Retirada de efectivo",
+    "transcription": "/rˌetiɾˈaða ðe ˌefektˈiβo/"
+  },
+  "cash_deposit": {
+    "text": "Ingreso en efectivo",
+    "transcription": "/iŋɡɾˈeso en ˌefektˈiβo/"
+  },
+  "bank_transfer": {
+    "text": "Transferencia bancaria",
+    "transcription": "/tɾˌansfeɾˈɛnθja βankˈaɾja/"
+  },
+  "bank_fee": {
+    "text": "Comisión bancaria",
+    "transcription": "/kˌomisjˈom bankˈaɾja/"
+  },
+  "debit_card": {
+    "text": "Tarjeta de débito",
+    "transcription": "/taɾxˈeta ðe ðˈeβito/"
+  },
+  "credit_card": {
+    "text": "Tarjeta de crédito",
+    "transcription": "/taɾxˈeta ðe kɾˈeðito/"
+  },
+  "pin": {
+    "text": "Código PIN",
+    "transcription": "/kˈoðiɣo pˌeˌiˈɛne/"
+  },
+  "contactless_payment": {
+    "text": "Pago sin contacto",
+    "transcription": "/pˈaɣo sin kontˈakto/"
+  },
+  "card_terminal": {
+    "text": "Datáfono",
+    "transcription": "/datˈafono/"
+  },
+  "online_payment": {
+    "text": "Pago por internet",
+    "transcription": "/pˈaɣo poɾ ˌinteɾnˈet/"
+  },
+  "payment_link": {
+    "text": "Enlace de pago",
+    "transcription": "/enlˈaθe ðe pˈaɣo/"
+  },
+  "payment_confirmation": {
+    "text": "Confirmación de pago",
+    "transcription": "/kˌonfiɾmaθjˈon de pˈaɣo/"
+  },
+  "invoice": {
+    "text": "Factura",
+    "transcription": "/faktˈuɾa/"
+  },
+  "due_date": {
+    "text": "Fecha de vencimiento",
+    "transcription": "/fˈetʃa ðe βˌenθimjˈɛnto/"
+  },
+  "budget": {
+    "text": "Presupuesto",
+    "transcription": "/pɾˌesupwˈesto/"
+  },
+  "income": {
+    "text": "Ingresos",
+    "transcription": "/iŋɡɾˈesos/"
+  },
+  "expenses": {
+    "text": "Gastos",
+    "transcription": "/ɡˈastos/"
+  },
+  "savings": {
+    "text": "Ahorros",
+    "transcription": "/aˈoros/"
+  },
+  "budget_limit": {
+    "text": "Límite de gasto",
+    "transcription": "/lˈimite ðe ɣˈasto/"
+  },
+  "pocket_money": {
+    "text": "Paga",
+    "transcription": "/pˈaɣa/"
+  },
+  "subscription": {
+    "text": "Suscripción",
+    "transcription": "/sˌuskɾipθjˈon/"
+  },
+  "instalment": {
+    "text": "Cuota",
+    "transcription": "/kwˈota/"
+  },
+  "currency": {
+    "text": "Moneda",
+    "transcription": "/monˈeða/"
+  },
+  "exchange_rate": {
+    "text": "Tipo de cambio",
+    "transcription": "/tˈipo ðe kˈambjo/"
+  }
+}

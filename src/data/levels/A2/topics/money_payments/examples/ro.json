@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "one": "Aș vrea să deschid un cont bancar.",
+    "two": "Banii sunt deja în contul meu bancar."
+  },
+  "savings_account": {
+    "one": "La bancă am întrebat despre următorul lucru: cont de economii.",
+    "two": "În aplicație sunt informații despre următorul lucru: cont de economii?"
+  },
+  "account_number": {
+    "one": "La bancă am întrebat despre următorul lucru: număr de cont.",
+    "two": "În aplicație sunt informații despre următorul lucru: număr de cont?"
+  },
+  "balance": {
+    "one": "La bancă am întrebat despre următorul lucru: sold al contului.",
+    "two": "În aplicație sunt informații despre următorul lucru: sold al contului?"
+  },
+  "bank_statement": {
+    "one": "La bancă am întrebat despre următorul lucru: extras de cont.",
+    "two": "În aplicație sunt informații despre următorul lucru: extras de cont?"
+  },
+  "cash_machine": {
+    "one": "La bancă am întrebat despre următorul lucru: bancomat.",
+    "two": "În aplicație sunt informații despre următorul lucru: bancomat?"
+  },
+  "withdrawal": {
+    "one": "La bancă am întrebat despre următorul lucru: retragere de numerar.",
+    "two": "În aplicație sunt informații despre următorul lucru: retragere de numerar?"
+  },
+  "cash_deposit": {
+    "one": "La bancă am întrebat despre următorul lucru: depunere de numerar.",
+    "two": "În aplicație sunt informații despre următorul lucru: depunere de numerar?"
+  },
+  "bank_transfer": {
+    "one": "La bancă am întrebat despre următorul lucru: transfer bancar.",
+    "two": "În aplicație sunt informații despre următorul lucru: transfer bancar?"
+  },
+  "bank_fee": {
+    "one": "La bancă am întrebat despre următorul lucru: comision bancar.",
+    "two": "În aplicație sunt informații despre următorul lucru: comision bancar?"
+  },
+  "debit_card": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: card de debit.",
+    "two": "Înainte să plătim, verificăm următorul lucru: card de debit."
+  },
+  "credit_card": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: card de credit.",
+    "two": "Înainte să plătim, verificăm următorul lucru: card de credit."
+  },
+  "pin": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: cod PIN.",
+    "two": "Înainte să plătim, verificăm următorul lucru: cod PIN."
+  },
+  "contactless_payment": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: plată fără contact.",
+    "two": "Înainte să plătim, verificăm următorul lucru: plată fără contact."
+  },
+  "card_terminal": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: terminal de plată.",
+    "two": "Înainte să plătim, verificăm următorul lucru: terminal de plată."
+  },
+  "online_payment": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: plată online.",
+    "two": "Înainte să plătim, verificăm următorul lucru: plată online."
+  },
+  "payment_link": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: link de plată.",
+    "two": "Înainte să plătim, verificăm următorul lucru: link de plată."
+  },
+  "payment_confirmation": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: confirmare a plății.",
+    "two": "Înainte să plătim, verificăm următorul lucru: confirmare a plății."
+  },
+  "invoice": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: factură.",
+    "two": "Înainte să plătim, verificăm următorul lucru: factură."
+  },
+  "due_date": {
+    "one": "Despre ce a întrebat casierul? — Despre asta: dată scadentă.",
+    "two": "Înainte să plătim, verificăm următorul lucru: dată scadentă."
+  },
+  "budget": {
+    "one": "Am scris o notă despre următorul lucru: buget.",
+    "two": "Uită-te la rândul pe care scrie „buget”."
+  },
+  "income": {
+    "one": "Am scris o notă despre următorul lucru: venit.",
+    "two": "Uită-te la rândul pe care scrie „venit”."
+  },
+  "expenses": {
+    "one": "Am scris o notă despre următorul lucru: cheltuieli.",
+    "two": "Uită-te la rândul pe care scrie „cheltuieli”."
+  },
+  "savings": {
+    "one": "Am scris o notă despre următorul lucru: economii.",
+    "two": "Uită-te la rândul pe care scrie „economii”."
+  },
+  "budget_limit": {
+    "one": "Am scris o notă despre următorul lucru: limită de cheltuieli.",
+    "two": "Uită-te la rândul pe care scrie „limită de cheltuieli”."
+  },
+  "pocket_money": {
+    "one": "Am scris o notă despre următorul lucru: bani de buzunar.",
+    "two": "Uită-te la rândul pe care scrie „bani de buzunar”."
+  },
+  "subscription": {
+    "one": "Am scris o notă despre următorul lucru: abonament.",
+    "two": "Uită-te la rândul pe care scrie „abonament”."
+  },
+  "instalment": {
+    "one": "Am scris o notă despre următorul lucru: rată.",
+    "two": "Uită-te la rândul pe care scrie „rată”."
+  },
+  "currency": {
+    "one": "Am scris o notă despre următorul lucru: monedă.",
+    "two": "Uită-te la rândul pe care scrie „monedă”."
+  },
+  "exchange_rate": {
+    "one": "Am scris o notă despre următorul lucru: curs de schimb.",
+    "two": "Uită-te la rândul pe care scrie „curs de schimb”."
+  }
+}

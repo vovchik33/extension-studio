@@ -1,0 +1,122 @@
+{
+  "basketball": {
+    "text": "Баскетбол",
+    "transcription": "/bˈaskedbˌoɫ/"
+  },
+  "volleyball": {
+    "text": "Волейбол",
+    "transcription": "/vˈolejbˌoɫ/"
+  },
+  "badminton": {
+    "text": "Бадминтон",
+    "transcription": "/badmˈinton/"
+  },
+  "table_tennis": {
+    "text": "Тенис на маса",
+    "transcription": "/tˈenis namˈasɐ/"
+  },
+  "handball": {
+    "text": "Хандбал",
+    "transcription": "/xˈandbɐɫ/"
+  },
+  "cycling": {
+    "text": "Колоездене",
+    "transcription": "/kˌoɫoezdˈene/"
+  },
+  "skating": {
+    "text": "Каране на кънки",
+    "transcription": "/karˈane nakˈənkiː/"
+  },
+  "climbing": {
+    "text": "Катерене",
+    "transcription": "/kˌɐterˈene/"
+  },
+  "rowing": {
+    "text": "Гребане",
+    "transcription": "/ɡrebˈane/"
+  },
+  "gymnastics": {
+    "text": "Гимнастика",
+    "transcription": "/ɡˌimnastˈikɐ/"
+  },
+  "helmet": {
+    "text": "Каска",
+    "transcription": "/kˈaskɐ/"
+  },
+  "racket": {
+    "text": "Ракета",
+    "transcription": "/rakˈetɐ/"
+  },
+  "sports_bag": {
+    "text": "Спортен сак",
+    "transcription": "/spˈorten sˈak/"
+  },
+  "sports_shoes": {
+    "text": "Спортни обувки",
+    "transcription": "/spˈortniː obˈufkiː/"
+  },
+  "water_bottle": {
+    "text": "Бутилка за вода",
+    "transcription": "/butˈiɫkɐ zavˈodɐ/"
+  },
+  "jump_rope": {
+    "text": "Въже за скачане",
+    "transcription": "/vˈəʒe zˌɐskatʃˈane/"
+  },
+  "exercise_mat": {
+    "text": "Постелка за упражнения",
+    "transcription": "/postˈeɫkɐ zˌɐuprˌɐʒnenˈijɐ/"
+  },
+  "knee_pads": {
+    "text": "Наколенки",
+    "transcription": "/nˌɐkolˈenkiː/"
+  },
+  "stopwatch": {
+    "text": "Хронометър",
+    "transcription": "/xrˌonomˈetər/"
+  },
+  "swim_goggles": {
+    "text": "Очила за плуване",
+    "transcription": "/otʃˈiɫɐ zˌɐpɫuvˈane/"
+  },
+  "training_session": {
+    "text": "Тренировка",
+    "transcription": "/trˌenirˈofkɐ/"
+  },
+  "warm_up": {
+    "text": "Загрявка",
+    "transcription": "/zaɡrʲˈafkɐ/"
+  },
+  "stretching": {
+    "text": "Разтягане",
+    "transcription": "/rˌɐstʲaɡˈane/"
+  },
+  "strength_training": {
+    "text": "Силова тренировка",
+    "transcription": "/siɫˈovɐ trˌenirˈofkɐ/"
+  },
+  "match": {
+    "text": "Мач",
+    "transcription": "/mˈatʃ/"
+  },
+  "tournament": {
+    "text": "Турнир",
+    "transcription": "/turnˈir/"
+  },
+  "coach": {
+    "text": "Треньор",
+    "transcription": "/treɲˈor/"
+  },
+  "teammate": {
+    "text": "Съотборник",
+    "transcription": "/sˌəodbˈornik/"
+  },
+  "referee": {
+    "text": "Спортен съдия",
+    "transcription": "/spˈorten sədˈijɐ/"
+  },
+  "score": {
+    "text": "Резултат",
+    "transcription": "/rˌezuɫtˈat/"
+  }
+}

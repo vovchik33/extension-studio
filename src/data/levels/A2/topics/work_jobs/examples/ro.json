@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "one": "Sora mea vrea să devină contabilă.",
+    "two": "Contabilul verifică facturile firmei în fiecare lună."
+  },
+  "electrician": {
+    "one": "Fratele meu lucrează ca electrician.",
+    "two": "Ce meserie ai vrea să ai? — Aș vrea să fiu electrician."
+  },
+  "plumber": {
+    "one": "Fratele meu lucrează ca instalator.",
+    "two": "Ce meserie ai vrea să ai? — Aș vrea să fiu instalator."
+  },
+  "hairdresser": {
+    "one": "Fratele meu lucrează ca coafor.",
+    "two": "Ce meserie ai vrea să ai? — Aș vrea să fiu coafor."
+  },
+  "mechanic": {
+    "one": "Fratele meu lucrează ca mecanic auto.",
+    "two": "Ce meserie ai vrea să ai? — Aș vrea să fiu mecanic auto."
+  },
+  "cook_job": {
+    "one": "Fratele meu lucrează ca bucătar.",
+    "two": "Ce meserie ai vrea să ai? — Aș vrea să fiu bucătar."
+  },
+  "cashier": {
+    "one": "Fratele meu lucrează ca casier.",
+    "two": "Ce meserie ai vrea să ai? — Aș vrea să fiu casier."
+  },
+  "delivery_driver": {
+    "one": "Fratele meu lucrează ca curier.",
+    "two": "Ce meserie ai vrea să ai? — Aș vrea să fiu curier."
+  },
+  "office_assistant": {
+    "one": "Fratele meu lucrează ca asistent de birou.",
+    "two": "Ce meserie ai vrea să ai? — Aș vrea să fiu asistent de birou."
+  },
+  "sales_assistant": {
+    "one": "Fratele meu lucrează ca vânzător.",
+    "two": "Ce meserie ai vrea să ai? — Aș vrea să fiu vânzător."
+  },
+  "job_ad": {
+    "one": "Ce discuți cu angajatorul? — Anunț de angajare.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: anunț de angajare."
+  },
+  "cv": {
+    "one": "Ce discuți cu angajatorul? — CV.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: CV."
+  },
+  "cover_letter": {
+    "one": "Ce discuți cu angajatorul? — Scrisoare de intenție.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: scrisoare de intenție."
+  },
+  "interview": {
+    "one": "Ce discuți cu angajatorul? — Interviu de angajare.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: interviu de angajare."
+  },
+  "work_experience": {
+    "one": "Ce discuți cu angajatorul? — Experiență profesională.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: experiență profesională."
+  },
+  "training": {
+    "one": "Ce discuți cu angajatorul? — Formare profesională.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: formare profesională."
+  },
+  "employment_contract": {
+    "one": "Ce discuți cu angajatorul? — Contract de muncă.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: contract de muncă."
+  },
+  "salary": {
+    "one": "Ce discuți cu angajatorul? — Salariu.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: salariu."
+  },
+  "start_date": {
+    "one": "Ce discuți cu angajatorul? — Dată de începere.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: dată de începere."
+  },
+  "working_hours": {
+    "one": "Ce discuți cu angajatorul? — Program de lucru.",
+    "two": "Mâine discutăm la telefon despre următorul lucru: program de lucru."
+  },
+  "team": {
+    "one": "Ce discutăm azi la serviciu? — Echipă.",
+    "two": "Să punem pe lista de luni următorul punct: echipă."
+  },
+  "colleague": {
+    "one": "Ce discutăm azi la serviciu? — Coleg.",
+    "two": "Să punem pe lista de luni următorul punct: coleg."
+  },
+  "manager": {
+    "one": "Ce discutăm azi la serviciu? — Șef.",
+    "two": "Să punem pe lista de luni următorul punct: șef."
+  },
+  "client": {
+    "one": "Ce discutăm azi la serviciu? — Client.",
+    "two": "Să punem pe lista de luni următorul punct: client."
+  },
+  "meeting": {
+    "one": "Ce discutăm azi la serviciu? — Ședință.",
+    "two": "Să punem pe lista de luni următorul punct: ședință."
+  },
+  "task": {
+    "one": "Ce discutăm azi la serviciu? — Sarcină.",
+    "two": "Să punem pe lista de luni următorul punct: sarcină."
+  },
+  "deadline": {
+    "one": "Ce discutăm azi la serviciu? — Termen-limită.",
+    "two": "Să punem pe lista de luni următorul punct: termen-limită."
+  },
+  "report": {
+    "one": "Ce discutăm azi la serviciu? — Raport.",
+    "two": "Să punem pe lista de luni următorul punct: raport."
+  },
+  "schedule": {
+    "one": "Ce discutăm azi la serviciu? — Orar.",
+    "two": "Să punem pe lista de luni următorul punct: orar."
+  },
+  "shift": {
+    "one": "Ce discutăm azi la serviciu? — Tură de lucru.",
+    "two": "Să punem pe lista de luni următorul punct: tură de lucru."
+  }
+}

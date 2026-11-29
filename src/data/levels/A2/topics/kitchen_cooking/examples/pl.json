@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "one": "Wlej trochę oleju na patelnię.",
+    "two": "Ta patelnia jest za mała na cztery jajka."
+  },
+  "saucepan": {
+    "one": "Co jest na blacie? — Rondelek.",
+    "two": "Co przygotować przed gotowaniem? — Rondelek."
+  },
+  "lid": {
+    "one": "Co jest na blacie? — Pokrywka.",
+    "two": "Co przygotować przed gotowaniem? — Pokrywka."
+  },
+  "cutting_board": {
+    "one": "Co jest na blacie? — Deska do krojenia.",
+    "two": "Co przygotować przed gotowaniem? — Deska do krojenia."
+  },
+  "wooden_spoon": {
+    "one": "Co jest na blacie? — Drewniana łyżka.",
+    "two": "Co przygotować przed gotowaniem? — Drewniana łyżka."
+  },
+  "whisk": {
+    "one": "Co jest na blacie? — Trzepaczka.",
+    "two": "Co przygotować przed gotowaniem? — Trzepaczka."
+  },
+  "grater": {
+    "one": "Co jest na blacie? — Tarka.",
+    "two": "Co przygotować przed gotowaniem? — Tarka."
+  },
+  "colander": {
+    "one": "Co jest na blacie? — Durszlak.",
+    "two": "Co przygotować przed gotowaniem? — Durszlak."
+  },
+  "measuring_cup": {
+    "one": "Co jest na blacie? — Miarka kuchenna.",
+    "two": "Co przygotować przed gotowaniem? — Miarka kuchenna."
+  },
+  "apron": {
+    "one": "Co jest na blacie? — Fartuch.",
+    "two": "Co przygotować przed gotowaniem? — Fartuch."
+  },
+  "flour": {
+    "one": "Co jest potrzebne do tego przepisu? — Mąka.",
+    "two": "Co jeszcze dodać? — Mąka."
+  },
+  "yeast": {
+    "one": "Co jest potrzebne do tego przepisu? — Drożdże.",
+    "two": "Co jeszcze dodać? — Drożdże."
+  },
+  "olive_oil": {
+    "one": "Co jest potrzebne do tego przepisu? — Oliwa z oliwek.",
+    "two": "Co jeszcze dodać? — Oliwa z oliwek."
+  },
+  "vinegar": {
+    "one": "Co jest potrzebne do tego przepisu? — Ocet.",
+    "two": "Co jeszcze dodać? — Ocet."
+  },
+  "garlic": {
+    "one": "Co jest potrzebne do tego przepisu? — Czosnek.",
+    "two": "Co jeszcze dodać? — Czosnek."
+  },
+  "cinnamon": {
+    "one": "Co jest potrzebne do tego przepisu? — Cynamon.",
+    "two": "Co jeszcze dodać? — Cynamon."
+  },
+  "mustard": {
+    "one": "Co jest potrzebne do tego przepisu? — Musztarda.",
+    "two": "Co jeszcze dodać? — Musztarda."
+  },
+  "cocoa": {
+    "one": "Co jest potrzebne do tego przepisu? — Kakao w proszku.",
+    "two": "Co jeszcze dodać? — Kakao w proszku."
+  },
+  "lentils": {
+    "one": "Co jest potrzebne do tego przepisu? — Soczewica.",
+    "two": "Co jeszcze dodać? — Soczewica."
+  },
+  "chickpeas": {
+    "one": "Co jest potrzebne do tego przepisu? — Ciecierzyca.",
+    "two": "Co jeszcze dodać? — Ciecierzyca."
+  },
+  "slice": {
+    "one": "Pokażesz mi, jak to pokroić w plasterki?",
+    "two": "Mam to teraz pokroić w plasterki czy jeszcze chwilę poczekać?"
+  },
+  "peel": {
+    "one": "Pokażesz mi, jak to obrać?",
+    "two": "Mam to teraz obrać czy jeszcze chwilę poczekać?"
+  },
+  "chop": {
+    "one": "Pokażesz mi, jak to posiekać?",
+    "two": "Mam to teraz posiekać czy jeszcze chwilę poczekać?"
+  },
+  "mix": {
+    "one": "Pokażesz mi, jak to wymieszać?",
+    "two": "Mam to teraz wymieszać czy jeszcze chwilę poczekać?"
+  },
+  "whisk_verb": {
+    "one": "Pokażesz mi, jak to ubić trzepaczką?",
+    "two": "Mam to teraz ubić trzepaczką czy jeszcze chwilę poczekać?"
+  },
+  "grate": {
+    "one": "Pokażesz mi, jak to zetrzeć na tarce?",
+    "two": "Mam to teraz zetrzeć na tarce czy jeszcze chwilę poczekać?"
+  },
+  "fry": {
+    "one": "Pokażesz mi, jak to usmażyć?",
+    "two": "Mam to teraz usmażyć czy jeszcze chwilę poczekać?"
+  },
+  "bake": {
+    "one": "Pokażesz mi, jak to upiec?",
+    "two": "Mam to teraz upiec czy jeszcze chwilę poczekać?"
+  },
+  "steam": {
+    "one": "Pokażesz mi, jak to ugotować na parze?",
+    "two": "Mam to teraz ugotować na parze czy jeszcze chwilę poczekać?"
+  },
+  "strain": {
+    "one": "Pokażesz mi, jak to odcedzić?",
+    "two": "Mam to teraz odcedzić czy jeszcze chwilę poczekać?"
+  }
+}

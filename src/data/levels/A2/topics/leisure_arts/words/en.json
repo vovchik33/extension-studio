@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "text": "Board game",
+    "transcription": "/bˈɔːd ɡˈeɪm/"
+  },
+  "jigsaw": {
+    "text": "Jigsaw puzzle",
+    "transcription": "/dʒˈɪɡsɔː pˈʌzəl/"
+  },
+  "crossword": {
+    "text": "Crossword",
+    "transcription": "/kɹˈɒswɜːd/"
+  },
+  "photography": {
+    "text": "Photography",
+    "transcription": "/fətˈɒɡɹəfi/"
+  },
+  "drawing": {
+    "text": "Drawing",
+    "transcription": "/dɹˈɔːɪŋ/"
+  },
+  "painting_hobby": {
+    "text": "Painting",
+    "transcription": "/pˈeɪntɪŋ/"
+  },
+  "knitting": {
+    "text": "Knitting",
+    "transcription": "/nˈɪtɪŋ/"
+  },
+  "gardening": {
+    "text": "Gardening",
+    "transcription": "/ɡˈɑːdənɪŋ/"
+  },
+  "dance_class": {
+    "text": "Dance class",
+    "transcription": "/dˈans klˈas/"
+  },
+  "choir": {
+    "text": "Choir",
+    "transcription": "/kwˈaɪə/"
+  },
+  "concert": {
+    "text": "Concert",
+    "transcription": "/kˈɒnsət/"
+  },
+  "exhibition": {
+    "text": "Exhibition",
+    "transcription": "/ɛksɪbˈɪʃən/"
+  },
+  "festival": {
+    "text": "Festival",
+    "transcription": "/fˈɛstɪvəl/"
+  },
+  "play": {
+    "text": "Play",
+    "transcription": "/plˈeɪ/"
+  },
+  "film_screening": {
+    "text": "Film screening",
+    "transcription": "/fˈɪlm skɹˈiːnɪŋ/"
+  },
+  "standup_show": {
+    "text": "Stand-up comedy show",
+    "transcription": "/stˈandˌʌp kˈɒmədi ʃˈəʊ/"
+  },
+  "book_fair": {
+    "text": "Book fair",
+    "transcription": "/bˈʊk fˈeə/"
+  },
+  "workshop": {
+    "text": "Workshop",
+    "transcription": "/wˈɜːkʃɒp/"
+  },
+  "reading_event": {
+    "text": "Public reading",
+    "transcription": "/pˈʌblɪk ɹˈiːdɪŋ/"
+  },
+  "street_performance": {
+    "text": "Street performance",
+    "transcription": "/stɹˈiːt pəfˈɔːməns/"
+  },
+  "scene": {
+    "text": "Scene",
+    "transcription": "/sˈiːn/"
+  },
+  "character": {
+    "text": "Character",
+    "transcription": "/kˈaɹɪktə/"
+  },
+  "ending": {
+    "text": "Ending",
+    "transcription": "/ˈɛndɪŋ/"
+  },
+  "review": {
+    "text": "Review",
+    "transcription": "/ɹɪvjˈuː/"
+  },
+  "subtitles": {
+    "text": "Subtitles",
+    "transcription": "/sˈʌbtaɪtəlz/"
+  },
+  "soundtrack": {
+    "text": "Soundtrack",
+    "transcription": "/sˈaʊndtɹak/"
+  },
+  "audience": {
+    "text": "Audience",
+    "transcription": "/ˈɔːdiəns/"
+  },
+  "stage": {
+    "text": "Stage",
+    "transcription": "/stˈeɪdʒ/"
+  },
+  "interval": {
+    "text": "Interval",
+    "transcription": "/ˈɪntəvəl/"
+  },
+  "opening_night": {
+    "text": "Opening night",
+    "transcription": "/ˈəʊpənɪŋ nˈaɪt/"
+  }
+}

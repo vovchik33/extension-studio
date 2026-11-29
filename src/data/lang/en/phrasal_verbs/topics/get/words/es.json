@@ -1,0 +1,122 @@
+{
+  "get_up_early": {
+    "text": "Levantarse temprano",
+    "transcription": "/lˌeβantˈaɾse tempɾˈano/"
+  },
+  "get_on_bus": {
+    "text": "Subir al autobús",
+    "transcription": "/suβˈiɾ al ˌaʊtoβˈus/"
+  },
+  "get_off_bus": {
+    "text": "Bajar del autobús",
+    "transcription": "/baxˈaɾ ðel ˌaʊtoβˈus/"
+  },
+  "get_in_car": {
+    "text": "Entrar en el coche",
+    "transcription": "/entɾˈaɾ en el kˈotʃe/"
+  },
+  "get_out_car": {
+    "text": "Salir del coche",
+    "transcription": "/salˈiɾ ðel kˈotʃe/"
+  },
+  "get_back_home": {
+    "text": "Volver a casa",
+    "transcription": "/bolβˈeɾ a kˈasa/"
+  },
+  "get_away_holiday": {
+    "text": "Irse de fin de semana",
+    "transcription": "/ˈiɾse ðe fˈin de semˈana/"
+  },
+  "get_away_noise": {
+    "text": "Alejarse del ruido",
+    "transcription": "/ˌalexˈaɾse ðel ruˈiðo/"
+  },
+  "get_away_with_cheating": {
+    "text": "Librarse del castigo por copiar",
+    "transcription": "/liβɾˈaɾse ðel kastˈiɣo poɾ kopjˈaɾ/"
+  },
+  "get_along_with_neighbour": {
+    "text": "Llevarse bien con un vecino",
+    "transcription": "/ʎeβˈaɾse βjˈen kon ˈum beθˈino/"
+  },
+  "get_over_cold": {
+    "text": "Recuperarse de un resfriado",
+    "transcription": "/rˌekupeɾˈaɾse ðe ˈun rˌesfɾiˈaðo/"
+  },
+  "get_through_exam": {
+    "text": "Superar un examen",
+    "transcription": "/sˌupeɾˈaɾ ˈun eksˈamen/"
+  },
+  "get_through_operator": {
+    "text": "Conseguir hablar con un operador",
+    "transcription": "/kˌonseɣˈiɾ aβlˈaɾ kon ˈun ˌopeɾaðˈoɾ/"
+  },
+  "get_down_ladder": {
+    "text": "Bajar de una escalera",
+    "transcription": "/baxˈaɾ ðe ˈuna ˌeskalˈeɾa/"
+  },
+  "get_down_to_work": {
+    "text": "Ponerse a trabajar",
+    "transcription": "/ponˈeɾse a tɾˌaβaxˈaɾ/"
+  },
+  "get_into_habit": {
+    "text": "Adquirir el hábito de leer",
+    "transcription": "/ˌadkiɾˈiɾ el ˈaβito ðe leˈeɾ/"
+  },
+  "get_out_of_chores": {
+    "text": "Librarse de fregar los platos",
+    "transcription": "/liβɾˈaɾse ðe fɾeɣˈaɾ los plˈatos/"
+  },
+  "get_round_to_email": {
+    "text": "Encontrar tiempo para responder a un correo",
+    "transcription": "/ˌenkontɾˈaɾ tjˈempo pˌaɾa rˌespondˈeɾ a ˈun korˈeo/"
+  },
+  "get_across_message": {
+    "text": "Transmitir un mensaje con claridad",
+    "transcription": "/tɾˌansmitˈiɾ ˈun mensˈaxe kon klˌaɾiðˈad/"
+  },
+  "get_ahead_work": {
+    "text": "Progresar en el trabajo",
+    "transcription": "/pɾˌoɣɾesˈaɾ en el tɾaβˈaxo/"
+  },
+  "get_behind_studies": {
+    "text": "Retrasarse con los trabajos del curso",
+    "transcription": "/rˌetɾasˈaɾse kon los tɾaβˈaxos ðel kˈuɾso/"
+  },
+  "get_by_money": {
+    "text": "Arreglarse con poco dinero",
+    "transcription": "/ˌareɣlˈaɾse kom pˈoko ðinˈeɾo/"
+  },
+  "get_together_friends": {
+    "text": "Reunirse con amigos",
+    "transcription": "/reʊnˈiɾse kon amˈiɣos/"
+  },
+  "get_rid_of_clutter": {
+    "text": "Deshacerse de ropa vieja",
+    "transcription": "/dˌesaθˈeɾse ðe rˈopa βjˈexa/"
+  },
+  "get_back_at_bully": {
+    "text": "Vengarse de un acosador",
+    "transcription": "/beŋɡˈaɾse ðe ˈun ˌakosaðˈoɾ/"
+  },
+  "get_back_to_client": {
+    "text": "Volver a contactar con un cliente",
+    "transcription": "/bolβˈeɾ a kˌontaktˈaɾ kon ˈun kliˈɛnte/"
+  },
+  "get_on_with_work": {
+    "text": "Seguir con una tarea",
+    "transcription": "/seɣˈiɾ kon ˈuna taɾˈea/"
+  },
+  "get_off_lightly": {
+    "text": "Salir con un castigo leve",
+    "transcription": "/salˈiɾ kon ˈun kastˈiɣo lˈeβe/"
+  },
+  "get_around_city": {
+    "text": "Moverse por la ciudad",
+    "transcription": "/moβˈeɾse poɾ la θjuðˈad/"
+  },
+  "get_at_food": {
+    "text": "Alcanzar la comida en un estante alto",
+    "transcription": "/ˌalkanθˈaɾ la komˈiða en ˈun estˈante ˈalto/"
+  }
+}

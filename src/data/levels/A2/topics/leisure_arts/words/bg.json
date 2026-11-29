@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "text": "Настолна игра",
+    "transcription": "/nastˈoɫnɐ ˈiɡrɐ/"
+  },
+  "jigsaw": {
+    "text": "Пъзел",
+    "transcription": "/pˈəzeɫ/"
+  },
+  "crossword": {
+    "text": "Кръстословица",
+    "transcription": "/krˌəstosɫovˈitsɐ/"
+  },
+  "photography": {
+    "text": "Фотография",
+    "transcription": "/fˌotoɡrafˈijɐ/"
+  },
+  "drawing": {
+    "text": "Рисуване с молив",
+    "transcription": "/rˌisuvˈane smolˈif/"
+  },
+  "painting_hobby": {
+    "text": "Живопис",
+    "transcription": "/ʒivˈopis/"
+  },
+  "knitting": {
+    "text": "Плетене",
+    "transcription": "/pletˈene/"
+  },
+  "gardening": {
+    "text": "Градинарство",
+    "transcription": "/ɡrˌɐdinˈarstvo/"
+  },
+  "dance_class": {
+    "text": "Урок по танци",
+    "transcription": "/urˈok potˈantsiː/"
+  },
+  "choir": {
+    "text": "Хор",
+    "transcription": "/xˈor/"
+  },
+  "concert": {
+    "text": "Концерт",
+    "transcription": "/kontsˈert/"
+  },
+  "exhibition": {
+    "text": "Изложба",
+    "transcription": "/izɫˈoʒbɐ/"
+  },
+  "festival": {
+    "text": "Фестивал",
+    "transcription": "/fˌestivˈaɫ/"
+  },
+  "play": {
+    "text": "Театрална пиеса",
+    "transcription": "/tˌeatrˈaɫnɐ piˈesɐ/"
+  },
+  "film_screening": {
+    "text": "Кинопрожекция",
+    "transcription": "/kˌinoprˌoʒektsˈijɐ/"
+  },
+  "standup_show": {
+    "text": "Стендъп комедия",
+    "transcription": "/stˈendəp kˌomedˈijɐ/"
+  },
+  "book_fair": {
+    "text": "Панаир на книгата",
+    "transcription": "/pˌɐnaˈir nˌɐkniɡˈatɐ/"
+  },
+  "workshop": {
+    "text": "Работилница",
+    "transcription": "/rˌɐbotiɫnˈitsɐ/"
+  },
+  "reading_event": {
+    "text": "Литературно четене",
+    "transcription": "/lˌiteratˈurno tʃetˈene/"
+  },
+  "street_performance": {
+    "text": "Улично представление",
+    "transcription": "/ulˈitʃno prˌetstavlˈeniˌe/"
+  },
+  "scene": {
+    "text": "Сцена от филм",
+    "transcription": "/stsˈenɐ ˈot fˈiɫm/"
+  },
+  "character": {
+    "text": "Герой",
+    "transcription": "/ɡerˈoj/"
+  },
+  "ending": {
+    "text": "Финал",
+    "transcription": "/finˈaɫ/"
+  },
+  "review": {
+    "text": "Рецензия",
+    "transcription": "/rˌetsenzˈijɐ/"
+  },
+  "subtitles": {
+    "text": "Субтитри",
+    "transcription": "/suptˈitriː/"
+  },
+  "soundtrack": {
+    "text": "Саундтрак",
+    "transcription": "/sˌɐunttrˈak/"
+  },
+  "audience": {
+    "text": "Публика",
+    "transcription": "/publˈikɐ/"
+  },
+  "stage": {
+    "text": "Театрална сцена",
+    "transcription": "/tˌeatrˈaɫnɐ stsˈenɐ/"
+  },
+  "interval": {
+    "text": "Антракт",
+    "transcription": "/antrˈakt/"
+  },
+  "opening_night": {
+    "text": "Премиера",
+    "transcription": "/prˌemiˈerɐ/"
+  }
+}

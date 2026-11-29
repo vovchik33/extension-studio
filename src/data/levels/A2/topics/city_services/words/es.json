@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "text": "Ayuntamiento",
+    "transcription": "/ˌaʝuntamjˈɛnto/"
+  },
+  "police_station": {
+    "text": "Comisaría",
+    "transcription": "/kˌomisaɾˈia/"
+  },
+  "fire_station": {
+    "text": "Parque de bomberos",
+    "transcription": "/pˈaɾke ðe βombˈeɾos/"
+  },
+  "community_centre": {
+    "text": "Centro cívico",
+    "transcription": "/θˈɛntɾo θˈiβiko/"
+  },
+  "tourist_office": {
+    "text": "Oficina de turismo",
+    "transcription": "/ˌofiθˈina ðe tuɾˈismo/"
+  },
+  "recycling_centre": {
+    "text": "Punto limpio",
+    "transcription": "/pˈunto lˈimpjo/"
+  },
+  "laundrette": {
+    "text": "Lavandería de autoservicio",
+    "transcription": "/lˌaβandeɾˈia ðe ˌaʊtoseɾβˈiθjo/"
+  },
+  "parcel_locker": {
+    "text": "Taquilla de paquetería",
+    "transcription": "/takˈiʎa ðe pˌaketeɾˈia/"
+  },
+  "service_desk": {
+    "text": "Mostrador de atención",
+    "transcription": "/mˌostɾaðˈoɾ ðe ˌatenθjˈon/"
+  },
+  "lost_property_office": {
+    "text": "Oficina de objetos perdidos",
+    "transcription": "/ˌofiθˈina ðe oβxˈetos peɾðˈiðos/"
+  },
+  "application_form": {
+    "text": "Formulario de solicitud",
+    "transcription": "/fˌoɾmulˈaɾjo ðe sˌoliθitˈud/"
+  },
+  "identity_card": {
+    "text": "Documento de identidad",
+    "transcription": "/dˌokumˈɛnto ðe ˌiðentiðˈad/"
+  },
+  "address": {
+    "text": "Dirección",
+    "transcription": "/dˌiɾekθjˈon/"
+  },
+  "postcode": {
+    "text": "Código postal",
+    "transcription": "/kˈoðiɣo postˈal/"
+  },
+  "signature": {
+    "text": "Firma",
+    "transcription": "/fˈiɾma/"
+  },
+  "copy": {
+    "text": "Copia",
+    "transcription": "/kˈopja/"
+  },
+  "original": {
+    "text": "Original",
+    "transcription": "/ˌoɾixinˈal/"
+  },
+  "birth_certificate": {
+    "text": "Certificado de nacimiento",
+    "transcription": "/θˌeɾtifikˈaðo ðe nˌaθimjˈɛnto/"
+  },
+  "proof_of_address": {
+    "text": "Justificante de domicilio",
+    "transcription": "/xˌustifikˈante ðe ðˌomiθˈiljo/"
+  },
+  "photo_id": {
+    "text": "Documento con foto",
+    "transcription": "/dˌokumˈɛnto kon fˈoto/"
+  },
+  "envelope": {
+    "text": "Sobre",
+    "transcription": "/sˈoβɾe/"
+  },
+  "stamp": {
+    "text": "Sello",
+    "transcription": "/sˈeʎo/"
+  },
+  "postcard": {
+    "text": "Postal",
+    "transcription": "/postˈal/"
+  },
+  "parcel": {
+    "text": "Paquete",
+    "transcription": "/pakˈete/"
+  },
+  "label": {
+    "text": "Etiqueta",
+    "transcription": "/ˌetikˈeta/"
+  },
+  "tracking_number": {
+    "text": "Número de seguimiento",
+    "transcription": "/nˈumeɾo ðe sˌeɣimjˈɛnto/"
+  },
+  "sender": {
+    "text": "Remitente",
+    "transcription": "/rˌemitˈɛnte/"
+  },
+  "recipient": {
+    "text": "Destinatario",
+    "transcription": "/dˌestinatˈaɾjo/"
+  },
+  "delivery_fee": {
+    "text": "Coste de envío",
+    "transcription": "/kˈoste ðe embˈio/"
+  },
+  "delivery_notice": {
+    "text": "Aviso de entrega",
+    "transcription": "/aβˈiso ðe entɾˈeɣa/"
+  }
+}

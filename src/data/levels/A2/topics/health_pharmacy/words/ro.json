@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "text": "Durere de cap",
+    "transcription": "/duɾˈeɾe de kˈap/"
+  },
+  "sore_throat": {
+    "text": "Durere în gât",
+    "transcription": "/duɾˈeɾe ɨn ɡˈɨt/"
+  },
+  "runny_nose": {
+    "text": "Nas care curge",
+    "transcription": "/nˈas kˌaɾe kˈurdʒe/"
+  },
+  "cough": {
+    "text": "Tuse",
+    "transcription": "/tˈuse/"
+  },
+  "fever": {
+    "text": "Febră",
+    "transcription": "/fˈebrə/"
+  },
+  "earache": {
+    "text": "Durere de ureche",
+    "transcription": "/duɾˈeɾe de uɾˈeke/"
+  },
+  "stomachache": {
+    "text": "Durere de burtă",
+    "transcription": "/duɾˈeɾe de bˈurtə/"
+  },
+  "nausea": {
+    "text": "Greață",
+    "transcription": "/ɡrˈeatsə/"
+  },
+  "rash": {
+    "text": "Erupție pe piele",
+    "transcription": "/eɾˈuptsje pe pjˈele/"
+  },
+  "dizziness": {
+    "text": "Amețeală",
+    "transcription": "/ˌametsˈealə/"
+  },
+  "thermometer": {
+    "text": "Termometru",
+    "transcription": "/tˌermomˈetru/"
+  },
+  "bandage": {
+    "text": "Bandaj",
+    "transcription": "/bandˈaʒ/"
+  },
+  "plaster": {
+    "text": "Plasture",
+    "transcription": "/plastˈuɾe/"
+  },
+  "cough_syrup": {
+    "text": "Sirop de tuse",
+    "transcription": "/siɾˈop de tˈuse/"
+  },
+  "throat_lozenges": {
+    "text": "Pastile de supt",
+    "transcription": "/pastʲˈile de sˈupt/"
+  },
+  "eye_drops": {
+    "text": "Picături pentru ochi",
+    "transcription": "/pˌikətˈurʲ pˌentru ˈokʲ/"
+  },
+  "nasal_spray": {
+    "text": "Spray nazal",
+    "transcription": "/sprˈai nazˈal/"
+  },
+  "ointment": {
+    "text": "Unguent",
+    "transcription": "/uŋɡwˈent/"
+  },
+  "painkiller": {
+    "text": "Calmant",
+    "transcription": "/kalmˈant/"
+  },
+  "first_aid_kit": {
+    "text": "Trusă de prim ajutor",
+    "transcription": "/trˈusə de prˈim ˌaʒutˈor/"
+  },
+  "appointment": {
+    "text": "Programare la medic",
+    "transcription": "/prˌoɡramˈaɾe la mˈedik/"
+  },
+  "health_card": {
+    "text": "Card de sănătate",
+    "transcription": "/kˈard de sˌənətˈate/"
+  },
+  "waiting_room": {
+    "text": "Sală de așteptare",
+    "transcription": "/sˈalə de ˌaʃteptˈaɾe/"
+  },
+  "medical_form": {
+    "text": "Formular medical",
+    "transcription": "/fˌormulˈar mˌedikˈal/"
+  },
+  "checkup": {
+    "text": "Control medical",
+    "transcription": "/kontrˈol mˌedikˈal/"
+  },
+  "blood_test": {
+    "text": "Analiză de sânge",
+    "transcription": "/ˌanalˈizə de sˈɨŋdʒe/"
+  },
+  "blood_pressure": {
+    "text": "Tensiune arterială",
+    "transcription": "/tensjˈune ˌarteɾjˈalə/"
+  },
+  "allergy": {
+    "text": "Alergie",
+    "transcription": "/ˌalerdʒˈie/"
+  },
+  "prescription": {
+    "text": "Rețetă medicală",
+    "transcription": "/retsˈetə mˌedikˈalə/"
+  },
+  "sick_note": {
+    "text": "Certificat medical",
+    "transcription": "/tʃˌertifikˈat mˌedikˈal/"
+  }
+}

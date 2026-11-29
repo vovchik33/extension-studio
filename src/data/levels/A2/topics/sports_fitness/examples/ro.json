@@ -1,0 +1,122 @@
+{
+  "basketball": {
+    "one": "Ce sport vrei să încerci? — Baschet.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Baschet."
+  },
+  "volleyball": {
+    "one": "Ce sport vrei să încerci? — Volei.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Volei."
+  },
+  "badminton": {
+    "one": "Ce sport vrei să încerci? — Badminton.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Badminton."
+  },
+  "table_tennis": {
+    "one": "Ce sport vrei să încerci? — Tenis de masă.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Tenis de masă."
+  },
+  "handball": {
+    "one": "Ce sport vrei să încerci? — Handbal.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Handbal."
+  },
+  "cycling": {
+    "one": "Ce sport vrei să încerci? — Ciclism.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Ciclism."
+  },
+  "skating": {
+    "one": "Ce sport vrei să încerci? — Patinaj.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Patinaj."
+  },
+  "climbing": {
+    "one": "Ce sport vrei să încerci? — Escaladă.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Escaladă."
+  },
+  "rowing": {
+    "one": "Ce sport vrei să încerci? — Canotaj.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Canotaj."
+  },
+  "gymnastics": {
+    "one": "Ce sport vrei să încerci? — Gimnastică.",
+    "two": "Ce am urmărit la Jocurile Olimpice? — Gimnastică."
+  },
+  "helmet": {
+    "one": "Pune-ți casca înainte să te urci pe bicicletă.",
+    "two": "Casca asta este prea mare pentru mine."
+  },
+  "racket": {
+    "one": "Ce să pun în geanta de sport? — O rachetă.",
+    "two": "Ai la tine o rachetă?"
+  },
+  "sports_bag": {
+    "one": "Ce să pun în geanta de sport? — O geantă de sport.",
+    "two": "Ai la tine o geantă de sport?"
+  },
+  "sports_shoes": {
+    "one": "Ce să pun în geanta de sport? — Pantofi sport.",
+    "two": "Ai la tine pantofi sport?"
+  },
+  "water_bottle": {
+    "one": "Ce să pun în geanta de sport? — O sticlă de apă.",
+    "two": "Ai la tine o sticlă de apă?"
+  },
+  "jump_rope": {
+    "one": "Ce să pun în geanta de sport? — O coardă de sărit.",
+    "two": "Ai la tine o coardă de sărit?"
+  },
+  "exercise_mat": {
+    "one": "Ce să pun în geanta de sport? — O saltea de exerciții.",
+    "two": "Ai la tine o saltea de exerciții?"
+  },
+  "knee_pads": {
+    "one": "Ce să pun în geanta de sport? — Genunchiere.",
+    "two": "Ai la tine genunchiere?"
+  },
+  "stopwatch": {
+    "one": "Ce să pun în geanta de sport? — Un cronometru.",
+    "two": "Ai la tine un cronometru?"
+  },
+  "swim_goggles": {
+    "one": "Ce să pun în geanta de sport? — Ochelari de înot.",
+    "two": "Ai la tine ochelari de înot?"
+  },
+  "training_session": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: antrenament.",
+    "two": "Întreabă la club despre următorul lucru: antrenament."
+  },
+  "warm_up": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: încălzire.",
+    "two": "Întreabă la club despre următorul lucru: încălzire."
+  },
+  "stretching": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: exerciții de întindere.",
+    "two": "Întreabă la club despre următorul lucru: exerciții de întindere."
+  },
+  "strength_training": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: antrenament de forță.",
+    "two": "Întreabă la club despre următorul lucru: antrenament de forță."
+  },
+  "match": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: meci.",
+    "two": "Întreabă la club despre următorul lucru: meci."
+  },
+  "tournament": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: turneu.",
+    "two": "Întreabă la club despre următorul lucru: turneu."
+  },
+  "coach": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: antrenor.",
+    "two": "Întreabă la club despre următorul lucru: antrenor."
+  },
+  "teammate": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: coechipier.",
+    "two": "Întreabă la club despre următorul lucru: coechipier."
+  },
+  "referee": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: arbitru.",
+    "two": "Întreabă la club despre următorul lucru: arbitru."
+  },
+  "score": {
+    "one": "Despre ce vorbeau după antrenament? — Despre asta: scor.",
+    "two": "Întreabă la club despre următorul lucru: scor."
+  }
+}

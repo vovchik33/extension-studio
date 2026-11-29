@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "one": "¿Qué se ve desde aquí? — La colina.",
+    "two": "Le hice una foto a la colina."
+  },
+  "valley": {
+    "one": "¿Qué se ve desde aquí? — El valle.",
+    "two": "Le hice una foto al valle."
+  },
+  "forest": {
+    "one": "¿Qué se ve desde aquí? — El bosque.",
+    "two": "Le hice una foto al bosque."
+  },
+  "meadow": {
+    "one": "¿Qué se ve desde aquí? — El prado.",
+    "two": "Le hice una foto al prado."
+  },
+  "lake": {
+    "one": "¿Qué se ve desde aquí? — El lago.",
+    "two": "Le hice una foto al lago."
+  },
+  "waterfall": {
+    "one": "¿Qué se ve desde aquí? — La cascada.",
+    "two": "Le hice una foto a la cascada."
+  },
+  "stream": {
+    "one": "¿Qué se ve desde aquí? — El arroyo.",
+    "two": "Le hice una foto al arroyo."
+  },
+  "cave": {
+    "one": "¿Qué se ve desde aquí? — La cueva.",
+    "two": "Le hice una foto a la cueva."
+  },
+  "cliff": {
+    "one": "¿Qué se ve desde aquí? — El acantilado.",
+    "two": "Le hice una foto al acantilado."
+  },
+  "beach": {
+    "one": "¿Qué se ve desde aquí? — La playa.",
+    "two": "Le hice una foto a la playa."
+  },
+  "trail": {
+    "one": "Este sendero lleva al lago.",
+    "two": "Sigue por el sendero hasta llegar al puente."
+  },
+  "trail_marker": {
+    "one": "¿Qué está señalado en el mapa de rutas? — La marca del sendero.",
+    "two": "¿Qué viste por el camino? — La marca del sendero."
+  },
+  "picnic_area": {
+    "one": "¿Qué está señalado en el mapa de rutas? — La zona de pícnic.",
+    "two": "¿Qué viste por el camino? — La zona de pícnic."
+  },
+  "mountain_hut": {
+    "one": "¿Qué está señalado en el mapa de rutas? — El refugio de montaña.",
+    "two": "¿Qué viste por el camino? — El refugio de montaña."
+  },
+  "lookout_tower": {
+    "one": "¿Qué está señalado en el mapa de rutas? — La torre de observación.",
+    "two": "¿Qué viste por el camino? — La torre de observación."
+  },
+  "footbridge": {
+    "one": "¿Qué está señalado en el mapa de rutas? — La pasarela peatonal.",
+    "two": "¿Qué viste por el camino? — La pasarela peatonal."
+  },
+  "stepping_stones": {
+    "one": "¿Qué está señalado en el mapa de rutas? — Las piedras para cruzar.",
+    "two": "¿Qué viste por el camino? — Las piedras para cruzar."
+  },
+  "information_sign": {
+    "one": "¿Qué está señalado en el mapa de rutas? — El cartel informativo.",
+    "two": "¿Qué viste por el camino? — El cartel informativo."
+  },
+  "nature_reserve": {
+    "one": "¿Qué está señalado en el mapa de rutas? — La reserva natural.",
+    "two": "¿Qué viste por el camino? — La reserva natural."
+  },
+  "water_fountain": {
+    "one": "¿Qué está señalado en el mapa de rutas? — La fuente de agua potable.",
+    "two": "¿Qué viste por el camino? — La fuente de agua potable."
+  },
+  "recycling": {
+    "one": "Nuestra clase prepara un proyecto sobre el reciclaje.",
+    "two": "¿Has visto el cartel sobre el reciclaje?"
+  },
+  "food_waste": {
+    "one": "Nuestra clase prepara un proyecto sobre los residuos alimentarios.",
+    "two": "¿Has visto el cartel sobre los residuos alimentarios?"
+  },
+  "plastic_waste": {
+    "one": "Nuestra clase prepara un proyecto sobre los residuos plásticos.",
+    "two": "¿Has visto el cartel sobre los residuos plásticos?"
+  },
+  "packaging": {
+    "one": "Nuestra clase prepara un proyecto sobre los envases.",
+    "two": "¿Has visto el cartel sobre los envases?"
+  },
+  "litter": {
+    "one": "Nuestra clase prepara un proyecto sobre la basura tirada.",
+    "two": "¿Has visto el cartel sobre la basura tirada?"
+  },
+  "compost": {
+    "one": "Nuestra clase prepara un proyecto sobre el compost.",
+    "two": "¿Has visto el cartel sobre el compost?"
+  },
+  "clean_air": {
+    "one": "Nuestra clase prepara un proyecto sobre el aire limpio.",
+    "two": "¿Has visto el cartel sobre el aire limpio?"
+  },
+  "water_pollution": {
+    "one": "Nuestra clase prepara un proyecto sobre la contaminación del agua.",
+    "two": "¿Has visto el cartel sobre la contaminación del agua?"
+  },
+  "solar_energy": {
+    "one": "Nuestra clase prepara un proyecto sobre la energía solar.",
+    "two": "¿Has visto el cartel sobre la energía solar?"
+  },
+  "water_saving": {
+    "one": "Nuestra clase prepara un proyecto sobre el ahorro de agua.",
+    "two": "¿Has visto el cartel sobre el ahorro de agua?"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "text": "Bluse",
+    "transcription": "/blˈʊsə/"
+  },
+  "sweatshirt": {
+    "text": "Sweatshirt",
+    "transcription": "/ˈsvɛtʃœʁt/"
+  },
+  "cardigan": {
+    "text": "Strickjacke",
+    "transcription": "/ʃtɾˈɪkjakə/"
+  },
+  "raincoat": {
+    "text": "Regenmantel",
+    "transcription": "/rˈeːɡənmˌantəl/"
+  },
+  "tracksuit": {
+    "text": "Trainingsanzug",
+    "transcription": "/tɾˈɛnɪŋzˌantsuːk/"
+  },
+  "shorts": {
+    "text": "Kurze Hose",
+    "transcription": "/kˈʊɐtsə hˈoːzə/"
+  },
+  "swimsuit": {
+    "text": "Badeanzug",
+    "transcription": "/bˈɑdeːˌantsuːk/"
+  },
+  "scarf": {
+    "text": "Schal",
+    "transcription": "/ʃˈɑːl/"
+  },
+  "belt": {
+    "text": "Gürtel",
+    "transcription": "/ɡˈʏɾtəl/"
+  },
+  "ankle_boots": {
+    "text": "Stiefeletten",
+    "transcription": "/ʃtˌiːfəlˈɛtən/"
+  },
+  "button": {
+    "text": "Knopf",
+    "transcription": "/knˈɔpf/"
+  },
+  "zip": {
+    "text": "Reißverschluss",
+    "transcription": "/rˈaɪsfɜʃlˌʊs/"
+  },
+  "pocket": {
+    "text": "Tasche",
+    "transcription": "/tˈaʃə/"
+  },
+  "sleeve": {
+    "text": "Ärmel",
+    "transcription": "/ˈɛɾməl/"
+  },
+  "collar": {
+    "text": "Kragen",
+    "transcription": "/kɾˈɑːɡən/"
+  },
+  "hood": {
+    "text": "Kapuze",
+    "transcription": "/kˈɑpuːtsə/"
+  },
+  "lining": {
+    "text": "Futter",
+    "transcription": "/fˈʊtɜ/"
+  },
+  "seam": {
+    "text": "Naht",
+    "transcription": "/nˈɑːt/"
+  },
+  "care_label": {
+    "text": "Pflegeetikett",
+    "transcription": "/pflˌeːɡeːtiːkˈɛt/"
+  },
+  "price_tag": {
+    "text": "Preisschild",
+    "transcription": "/pɾˈaɪsçɪlt/"
+  },
+  "fitting_room": {
+    "text": "Umkleidekabine",
+    "transcription": "/ˈʊmklˌaɪdeːkabˌiːnə/"
+  },
+  "size_chart": {
+    "text": "Größentabelle",
+    "transcription": "/ɡɾˌøːsəntabˈɛlə/"
+  },
+  "stock": {
+    "text": "Lagerbestand",
+    "transcription": "/lˈɑɡɜbˌɛstant/"
+  },
+  "clearance": {
+    "text": "Ausverkauf",
+    "transcription": "/ˈaʊsfɛɾkˌaʊf/"
+  },
+  "defect": {
+    "text": "Mangel",
+    "transcription": "/mˈaŋəl/"
+  },
+  "return_item": {
+    "text": "Rückgabe",
+    "transcription": "/rˈʏkɡɑːbə/"
+  },
+  "exchange": {
+    "text": "Umtausch",
+    "transcription": "/ˈʊmtˌaʊʃ/"
+  },
+  "refund": {
+    "text": "Rückerstattung",
+    "transcription": "/rˈʏkɜstˌatʊŋ/"
+  },
+  "store_credit": {
+    "text": "Ladenguthaben",
+    "transcription": "/lˈɑdənɡˌʊtɑːbən/"
+  },
+  "return_period": {
+    "text": "Rückgabefrist",
+    "transcription": "/rˌʏkɡɑːbəfrˈɪst/"
+  }
+}

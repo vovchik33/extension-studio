@@ -1,0 +1,302 @@
+{
+  "come_across_photo": {
+    "one": "Me encontré una foto antigua mientras ordenaba mi escritorio.",
+    "two": "¿Cómo puedo encontrarme una foto antigua?",
+    "three": "Necesito encontrarme una foto antigua mientras busco otra cosa.",
+    "four": "Pensé que tendría que encontrarme una foto antigua en una tienda de segunda mano.",
+    "five": "Pude encontrarme una foto antigua mientras busco otra cosa.",
+    "six": "Puede que tenga que encontrarme una foto antigua en una tienda de segunda mano.",
+    "seven": "Me gustaría encontrarme una foto antigua mientras busco otra cosa.",
+    "eight": "¿Tendré que encontrarme una foto antigua en una tienda de segunda mano?"
+  },
+  "come_across_as_confident": {
+    "one": "En la entrevista dio una impresión de confianza.",
+    "two": "¿Podría dar una impresión de confianza?",
+    "three": "Puede que llegue a dar una impresión de confianza durante una presentación.",
+    "four": "Pensé que podía dar una impresión de confianza sin parecer arrogante.",
+    "five": "No pensaba que iba a dar una impresión de confianza durante una presentación.",
+    "six": "Podría dar una impresión de confianza sin parecer arrogante.",
+    "seven": "Probablemente llegaría a dar una impresión de confianza durante una presentación.",
+    "eight": "¿Podría dar una impresión de confianza sin parecer arrogante?"
+  },
+  "come_along_trip": {
+    "one": "¿Te gustaría acompañarnos en la excursión?",
+    "two": "¿Cómo puedo acompañar a otros en una excursión?",
+    "three": "Necesito acompañar a otros en una excursión en el último momento.",
+    "four": "Pensé que tendría que acompañar a otros en una excursión con mi hermana.",
+    "five": "Pude acompañar a otros en una excursión en el último momento.",
+    "six": "Puede que tenga que acompañar a otros en una excursión con mi hermana.",
+    "seven": "Me gustaría acompañar a otros en una excursión en el último momento.",
+    "eight": "¿Tendré que acompañar a otros en una excursión con mi hermana?"
+  },
+  "come_along_progress": {
+    "one": "Nuestro proyecto avanza bien.",
+    "two": "¿Podría el proyecto avanzar bien con comentarios frecuentes?",
+    "three": "El proyecto podría avanzar bien a pesar del presupuesto reducido.",
+    "four": "Pensé que el proyecto podía avanzar bien con comentarios frecuentes.",
+    "five": "No pensaba que el proyecto pudiera avanzar bien a pesar del presupuesto reducido.",
+    "six": "Puede que el proyecto llegue a avanzar bien con comentarios frecuentes.",
+    "seven": "Creo que el proyecto podría avanzar bien a pesar del presupuesto reducido.",
+    "eight": "¿Puede el proyecto avanzar bien con comentarios frecuentes?"
+  },
+  "come_apart_seams": {
+    "one": "Mi bolsa se descosió durante el viaje.",
+    "two": "¿Podría la bolsa descoserse por el peso excesivo?",
+    "three": "La bolsa podría descoserse tras años de uso.",
+    "four": "Pensé que la bolsa podía descoserse por el peso excesivo.",
+    "five": "No pensaba que la bolsa pudiera descoserse tras años de uso.",
+    "six": "Puede que la bolsa llegue a descoserse por el peso excesivo.",
+    "seven": "Creo que la bolsa podría descoserse tras años de uso.",
+    "eight": "¿Puede la bolsa descoserse por el peso excesivo?"
+  },
+  "come_round_visit": {
+    "one": "Pásate de visita cuando tengas tiempo.",
+    "two": "¿Cómo puedo pasarme de visita?",
+    "three": "Necesito pasarme de visita el domingo.",
+    "four": "Pensé que tendría que pasarme de visita después de cenar.",
+    "five": "Pude pasarme de visita el domingo.",
+    "six": "Puede que tenga que pasarme de visita después de cenar.",
+    "seven": "Me gustaría pasarme de visita el domingo.",
+    "eight": "¿Tendré que pasarme de visita después de cenar?"
+  },
+  "come_round_opinion": {
+    "one": "Al final acabó aceptando nuestra idea.",
+    "two": "¿Cómo puedo acabar aceptando una idea?",
+    "three": "Necesito acabar aceptando una idea cuando vea las ventajas.",
+    "four": "Pensé que tendría que acabar aceptando una idea después de una larga discusión.",
+    "five": "Pude acabar aceptando una idea cuando vea las ventajas.",
+    "six": "Puede que tenga que acabar aceptando una idea después de una larga discusión.",
+    "seven": "Me gustaría acabar aceptando una idea cuando vea las ventajas.",
+    "eight": "¿Tendré que acabar aceptando una idea después de una larga discusión?"
+  },
+  "come_round_consciousness": {
+    "one": "Recobró el conocimiento al cabo de unos minutos.",
+    "two": "¿Podría recobrar el conocimiento después de desmayarme?",
+    "three": "Puede que llegue a recobrar el conocimiento después de desmayarme con alguien a mi lado.",
+    "four": "Pensé que podía recobrar el conocimiento después de desmayarme en una habitación tranquila.",
+    "five": "No pensaba que iba a recobrar el conocimiento después de desmayarme con alguien a mi lado.",
+    "six": "Podría recobrar el conocimiento después de desmayarme en una habitación tranquila.",
+    "seven": "Probablemente llegaría a recobrar el conocimiento después de desmayarme con alguien a mi lado.",
+    "eight": "¿Podría recobrar el conocimiento después de desmayarme en una habitación tranquila?"
+  },
+  "come_back_holiday": {
+    "one": "Volvieron de vacaciones ayer.",
+    "two": "¿Cómo puedo volver de vacaciones?",
+    "three": "Necesito volver de vacaciones en ferri.",
+    "four": "Pensé que tendría que volver de vacaciones un día antes.",
+    "five": "Pude volver de vacaciones en ferri.",
+    "six": "Puede que tenga que volver de vacaciones un día antes.",
+    "seven": "Me gustaría volver de vacaciones en ferri.",
+    "eight": "¿Tendré que volver de vacaciones un día antes?"
+  },
+  "come_back_fashion": {
+    "one": "Ese estilo ha vuelto a ponerse de moda.",
+    "two": "¿Podría el estilo volver a ponerse de moda después de muchos años?",
+    "three": "El estilo podría volver a ponerse de moda entre los jóvenes.",
+    "four": "Pensé que el estilo podía volver a ponerse de moda después de muchos años.",
+    "five": "No pensaba que el estilo pudiera volver a ponerse de moda entre los jóvenes.",
+    "six": "Puede que el estilo llegue a volver a ponerse de moda después de muchos años.",
+    "seven": "Creo que el estilo podría volver a ponerse de moda entre los jóvenes.",
+    "eight": "¿Puede el estilo volver a ponerse de moda después de muchos años?"
+  },
+  "come_up_to_person": {
+    "one": "Un desconocido se acercó a mí para preguntar cómo llegar.",
+    "two": "¿Cómo puedo acercarme a alguien?",
+    "three": "Necesito acercarme a alguien para hacer una pregunta.",
+    "four": "Pensé que tendría que acercarme a alguien en la estación.",
+    "five": "Pude acercarme a alguien para hacer una pregunta.",
+    "six": "Puede que tenga que acercarme a alguien en la estación.",
+    "seven": "Me gustaría acercarme a alguien para hacer una pregunta.",
+    "eight": "¿Tendré que acercarme a alguien en la estación?"
+  },
+  "come_between_friends": {
+    "one": "No quiero interponerme entre tú y tu amigo.",
+    "two": "¿Podría interponerme entre dos amigos?",
+    "three": "Puede que llegue a interponerme entre dos amigos durante una discusión.",
+    "four": "Pensé que podía interponerme entre dos amigos sin querer.",
+    "five": "No pensaba que iba a interponerme entre dos amigos durante una discusión.",
+    "six": "Podría interponerme entre dos amigos sin querer.",
+    "seven": "Probablemente llegaría a interponerme entre dos amigos durante una discusión.",
+    "eight": "¿Podría interponerme entre dos amigos sin querer?"
+  },
+  "come_by_house": {
+    "one": "¿Puedes pasar por casa esta tarde?",
+    "two": "¿Cómo puedo pasar por casa?",
+    "three": "Necesito pasar por casa de camino al trabajo.",
+    "four": "Pensé que tendría que pasar por casa para recoger un paquete.",
+    "five": "Pude pasar por casa de camino al trabajo.",
+    "six": "Puede que tenga que pasar por casa para recoger un paquete.",
+    "seven": "Me gustaría pasar por casa de camino al trabajo.",
+    "eight": "¿Tendré que pasar por casa para recoger un paquete?"
+  },
+  "come_by_ticket": {
+    "one": "¿Cómo conseguiste esa entrada sobrante?",
+    "two": "¿Cómo puedo conseguir una entrada sobrante?",
+    "three": "Necesito conseguir una entrada sobrante en el último momento.",
+    "four": "Pensé que tendría que conseguir una entrada sobrante por un amigo.",
+    "five": "Pude conseguir una entrada sobrante en el último momento.",
+    "six": "Puede que tenga que conseguir una entrada sobrante por un amigo.",
+    "seven": "Me gustaría conseguir una entrada sobrante en el último momento.",
+    "eight": "¿Tendré que conseguir una entrada sobrante por un amigo?"
+  },
+  "come_down_stairs": {
+    "one": "Baja por las escaleras. El desayuno está listo.",
+    "two": "¿Cómo puedo bajar por las escaleras?",
+    "three": "Necesito bajar por las escaleras sin despertar a nadie.",
+    "four": "Pensé que tendría que bajar por las escaleras con una caja pesada.",
+    "five": "Pude bajar por las escaleras sin despertar a nadie.",
+    "six": "Puede que tenga que bajar por las escaleras con una caja pesada.",
+    "seven": "Me gustaría bajar por las escaleras sin despertar a nadie.",
+    "eight": "¿Tendré que bajar por las escaleras con una caja pesada?"
+  },
+  "come_down_with_cold": {
+    "one": "Creo que me estoy resfriando.",
+    "two": "¿Podría resfriarme?",
+    "three": "Puede que llegue a resfriarme después de una semana ajetreada.",
+    "four": "Pensé que podía resfriarme justo antes de mis vacaciones.",
+    "five": "No pensaba que iba a resfriarme después de una semana ajetreada.",
+    "six": "Podría resfriarme justo antes de mis vacaciones.",
+    "seven": "Probablemente llegaría a resfriarme después de una semana ajetreada.",
+    "eight": "¿Podría resfriarme justo antes de mis vacaciones?"
+  },
+  "come_forward_witness": {
+    "one": "Dos personas se presentaron como testigos.",
+    "two": "¿Cómo puedo presentarme como testigo?",
+    "three": "Necesito presentarme como testigo sin miedo.",
+    "four": "Pensé que tendría que presentarme como testigo después de ver el llamamiento.",
+    "five": "Pude presentarme como testigo sin miedo.",
+    "six": "Puede que tenga que presentarme como testigo después de ver el llamamiento.",
+    "seven": "Me gustaría presentarme como testigo sin miedo.",
+    "eight": "¿Tendré que presentarme como testigo después de ver el llamamiento?"
+  },
+  "come_from_village": {
+    "one": "Es de un pueblo pequeño cerca de la costa.",
+    "two": "¿Podría ser de un pueblo pequeño?",
+    "three": "Puede que llegue a ser de un pueblo pequeño cerca de la frontera.",
+    "four": "Pensé que podía ser de un pueblo pequeño en las montañas.",
+    "five": "No pensaba que iba a ser de un pueblo pequeño cerca de la frontera.",
+    "six": "Podría ser de un pueblo pequeño en las montañas.",
+    "seven": "Probablemente llegaría a ser de un pueblo pequeño cerca de la frontera.",
+    "eight": "¿Podría ser de un pueblo pequeño en las montañas?"
+  },
+  "come_in_room": {
+    "one": "Entra en la habitación y cierra la puerta.",
+    "two": "¿Cómo puedo entrar en la habitación?",
+    "three": "Necesito entrar en la habitación después del descanso.",
+    "four": "Pensé que tendría que entrar en la habitación sin llamar.",
+    "five": "Pude entrar en la habitación después del descanso.",
+    "six": "Puede que tenga que entrar en la habitación sin llamar.",
+    "seven": "Me gustaría entrar en la habitación después del descanso.",
+    "eight": "¿Tendré que entrar en la habitación sin llamar?"
+  },
+  "come_in_handy": {
+    "one": "Esta pequeña herramienta resultará útil.",
+    "two": "¿Podría la herramienta resultar útil durante la mudanza?",
+    "three": "La herramienta podría resultar útil en una emergencia.",
+    "four": "Pensé que la herramienta podía resultar útil durante la mudanza.",
+    "five": "No pensaba que la herramienta pudiera resultar útil en una emergencia.",
+    "six": "Puede que la herramienta llegue a resultar útil durante la mudanza.",
+    "seven": "Creo que la herramienta podría resultar útil en una emergencia.",
+    "eight": "¿Puede la herramienta resultar útil durante la mudanza?"
+  },
+  "come_into_money": {
+    "one": "Heredó algo de dinero de su tía.",
+    "two": "¿Podría heredar algo de dinero?",
+    "three": "Puede que llegue a heredar algo de dinero de un pariente lejano.",
+    "four": "Pensé que podía heredar algo de dinero inesperadamente.",
+    "five": "No pensaba que iba a heredar algo de dinero de un pariente lejano.",
+    "six": "Podría heredar algo de dinero inesperadamente.",
+    "seven": "Probablemente llegaría a heredar algo de dinero de un pariente lejano.",
+    "eight": "¿Podría heredar algo de dinero inesperadamente?"
+  },
+  "come_off_button": {
+    "one": "Se desprendió un botón de mi abrigo.",
+    "two": "¿Podría el botón desprenderse en el lavado?",
+    "three": "El botón podría desprenderse durante el viaje.",
+    "four": "Pensé que el botón podía desprenderse en el lavado.",
+    "five": "No pensaba que el botón pudiera desprenderse durante el viaje.",
+    "six": "Puede que el botón llegue a desprenderse en el lavado.",
+    "seven": "Creo que el botón podría desprenderse durante el viaje.",
+    "eight": "¿Puede el botón desprenderse en el lavado?"
+  },
+  "come_off_plan": {
+    "one": "Nuestro plan salió mejor de lo que esperábamos.",
+    "two": "¿Podría el plan salir bien con una preparación cuidadosa?",
+    "three": "El plan podría salir bien en el segundo intento.",
+    "four": "Pensé que el plan podía salir bien con una preparación cuidadosa.",
+    "five": "No pensaba que el plan pudiera salir bien en el segundo intento.",
+    "six": "Puede que el plan llegue a salir bien con una preparación cuidadosa.",
+    "seven": "Creo que el plan podría salir bien en el segundo intento.",
+    "eight": "¿Puede el plan salir bien con una preparación cuidadosa?"
+  },
+  "come_on_heater": {
+    "one": "La estufa se enciende automáticamente a las siete.",
+    "two": "¿Podría la estufa encenderse antes de que nos despertemos?",
+    "three": "La estufa podría encenderse a destiempo.",
+    "four": "Pensé que la estufa podía encenderse antes de que nos despertemos.",
+    "five": "No pensaba que la estufa pudiera encenderse a destiempo.",
+    "six": "Puede que la estufa llegue a encenderse antes de que nos despertemos.",
+    "seven": "Creo que la estufa podría encenderse a destiempo.",
+    "eight": "¿Puede la estufa encenderse antes de que nos despertemos?"
+  },
+  "come_out_building": {
+    "one": "Salió del edificio llevando una caja.",
+    "two": "¿Cómo puedo salir de un edificio?",
+    "three": "Necesito salir de un edificio después del concierto.",
+    "four": "Pensé que tendría que salir de un edificio por la puerta de atrás.",
+    "five": "Pude salir de un edificio después del concierto.",
+    "six": "Puede que tenga que salir de un edificio por la puerta de atrás.",
+    "seven": "Me gustaría salir de un edificio después del concierto.",
+    "eight": "¿Tendré que salir de un edificio por la puerta de atrás?"
+  },
+  "come_out_truth": {
+    "one": "La verdad salió a la luz unos días después.",
+    "two": "¿Podría la verdad salir a la luz durante la investigación?",
+    "three": "La verdad podría salir a la luz tarde o temprano.",
+    "four": "Pensé que la verdad podía salir a la luz durante la investigación.",
+    "five": "No pensaba que la verdad pudiera salir a la luz tarde o temprano.",
+    "six": "Puede que la verdad llegue a salir a la luz durante la investigación.",
+    "seven": "Creo que la verdad podría salir a la luz tarde o temprano.",
+    "eight": "¿Puede la verdad salir a la luz durante la investigación?"
+  },
+  "come_out_book": {
+    "one": "Su nuevo libro sale en mayo.",
+    "two": "¿Podría el libro publicarse en varios países?",
+    "three": "El libro podría publicarse antes de Navidad.",
+    "four": "Pensé que el libro podía publicarse en varios países.",
+    "five": "No pensaba que el libro pudiera publicarse antes de Navidad.",
+    "six": "Puede que el libro llegue a publicarse en varios países.",
+    "seven": "Creo que el libro podría publicarse antes de Navidad.",
+    "eight": "¿Puede el libro publicarse en varios países?"
+  },
+  "come_through_difficulty": {
+    "one": "Superamos juntos una época difícil.",
+    "two": "¿Cómo puedo superar una época difícil?",
+    "three": "Necesito superar una época difícil sin perder la esperanza.",
+    "four": "Pensé que tendría que superar una época difícil con el apoyo de amigos.",
+    "five": "Pude superar una época difícil sin perder la esperanza.",
+    "six": "Puede que tenga que superar una época difícil con el apoyo de amigos.",
+    "seven": "Me gustaría superar una época difícil sin perder la esperanza.",
+    "eight": "¿Tendré que superar una época difícil con el apoyo de amigos?"
+  },
+  "come_up_question": {
+    "one": "Surgió una pregunta importante en la reunión.",
+    "two": "¿Podría una pregunta surgir durante la entrevista?",
+    "three": "Una pregunta podría surgir sin avisar.",
+    "four": "Pensé que una pregunta podía surgir durante la entrevista.",
+    "five": "No pensaba que una pregunta pudiera surgir sin avisar.",
+    "six": "Puede que una pregunta llegue a surgir durante la entrevista.",
+    "seven": "Creo que una pregunta podría surgir sin avisar.",
+    "eight": "¿Puede una pregunta surgir durante la entrevista?"
+  },
+  "come_up_with_idea": {
+    "one": "Ideó algo que nos ahorró tiempo.",
+    "two": "¿Cómo puedo idear algo?",
+    "three": "Necesito idear algo hablando con el equipo.",
+    "four": "Pensé que tendría que idear algo antes de la próxima reunión.",
+    "five": "Pude idear algo hablando con el equipo.",
+    "six": "Puede que tenga que idear algo antes de la próxima reunión.",
+    "seven": "Me gustaría idear algo hablando con el equipo.",
+    "eight": "¿Tendré que idear algo antes de la próxima reunión?"
+  }
+}

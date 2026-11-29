@@ -6,7 +6,11 @@ import { validateTopic } from "../scripts/validate-data.mjs";
 const languages = ["en", "bg", "es", "uk"];
 const root = new URL("../src/data/levels/A1/topics/", import.meta.url);
 const topics = [];
-for (const id of (await readdir(root)).sort()) {
+const topicDirectories = (await readdir(root, { withFileTypes: true }))
+  .filter((entry) => entry.isDirectory())
+  .map((entry) => entry.name)
+  .sort();
+for (const id of topicDirectories) {
   const topic = { id, label: id, level: "A1", words: {}, examples: {} };
   for (const kind of ["words", "examples"])
     for (const language of languages)

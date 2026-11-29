@@ -1,0 +1,122 @@
+{
+  "get_up_early": {
+    "text": "Вставати рано",
+    "transcription": "/fst̪aβˈat̪ɪ rˈano/"
+  },
+  "get_on_bus": {
+    "text": "Сідати в автобус",
+    "transcription": "/siːdˈat̪ɪ β aft̪ˈobus/"
+  },
+  "get_off_bus": {
+    "text": "Виходити з автобуса",
+    "transcription": "/βɪxˈodɪt̪ɪ z aft̪ˈobusa/"
+  },
+  "get_in_car": {
+    "text": "Сідати в автомобіль",
+    "transcription": "/siːdˈat̪ɪ β aft̪omˈobiːʎ/"
+  },
+  "get_out_car": {
+    "text": "Виходити з автомобіля",
+    "transcription": "/βɪxˈodɪt̪ɪ z aft̪omˈobiːʎa/"
+  },
+  "get_back_home": {
+    "text": "Повертатися додому",
+    "transcription": "/poβɪrt̪ˈat̪ɪsja dodˈomu/"
+  },
+  "get_away_holiday": {
+    "text": "Поїхати кудись на вихідні",
+    "transcription": "/pojˈiːxat̪ɪ kˈudɪs nˈa βɪxˈiːdɲiː/"
+  },
+  "get_away_noise": {
+    "text": "Відійти подалі від шуму",
+    "transcription": "/βiːdˈiːjt̪ɪ podˈaʎiː βˈiːt ʃˈumu/"
+  },
+  "get_away_with_cheating": {
+    "text": "Уникнути покарання за списування",
+    "transcription": "/unˈɪknut̪ɪ pokˈaranɲa zˈa spɪsˈuβanɲa/"
+  },
+  "get_along_with_neighbour": {
+    "text": "Ладнати із сусідом",
+    "transcription": "/ladnˈat̪ɪ ˈiːs susˈiːdom/"
+  },
+  "get_over_cold": {
+    "text": "Одужати після застуди",
+    "transcription": "/odˈuʒat̪ɪ pˈiːsʎa zast̪ˈudɪ/"
+  },
+  "get_through_exam": {
+    "text": "Успішно скласти іспит",
+    "transcription": "/uspˈiːʃno sklˈast̪ɪ iːspˈɪt̪/"
+  },
+  "get_through_operator": {
+    "text": "Додзвонитися до оператора",
+    "transcription": "/dodzβonˈɪt̪ɪsja dˈo opɪrˈat̪ora/"
+  },
+  "get_down_ladder": {
+    "text": "Злізти з драбини",
+    "transcription": "/zʎˈiːst̪ɪ z drabˈɪnɪ/"
+  },
+  "get_down_to_work": {
+    "text": "Взятися до роботи",
+    "transcription": "/βzjat̪ˈɪsja dˈo robˈot̪ɪ/"
+  },
+  "get_into_habit": {
+    "text": "Виробити звичку читати",
+    "transcription": "/βɪrˈobɪt̪ɪ zβˈɪtʃku tʃɪt̪ˈat̪ɪ/"
+  },
+  "get_out_of_chores": {
+    "text": "Ухилитися від миття посуду",
+    "transcription": "/uxɪlˈɪt̪ɪsja βˈiːd mˈɪt̪t̪ja posˈudu/"
+  },
+  "get_round_to_email": {
+    "text": "Нарешті знайти час відповісти на лист",
+    "transcription": "/narˈɛʃt̪iː znˈajt̪ɪ tʃˈaz βiːtpˈoβiːst̪ɪ nˈa lˈɪst̪/"
+  },
+  "get_across_message": {
+    "text": "Чітко донести думку",
+    "transcription": "/tʃˈiːt̪ko donˈɛst̪ɪ dˈumku/"
+  },
+  "get_ahead_work": {
+    "text": "Досягти успіху на роботі",
+    "transcription": "/dosjˈaht̪ɪ uspˈiːxu nˈa robˈot̪iː/"
+  },
+  "get_behind_studies": {
+    "text": "Відстати з навчальними завданнями",
+    "transcription": "/βiːtst̪ˈat̪ɪ z naftʃˈaʎnɪmɪ zaβdˈanɲamɪ/"
+  },
+  "get_by_money": {
+    "text": "Обходитися невеликою сумою грошей",
+    "transcription": "/opxodˈɪt̪ɪsja nɛβɪlˈɪkoju sumˈoju hrˈoʃɛj/"
+  },
+  "get_together_friends": {
+    "text": "Зібратися з друзями",
+    "transcription": "/ziːbrˈat̪ɪsja z druzjˈamɪ/"
+  },
+  "get_rid_of_clutter": {
+    "text": "Позбутися старого одягу",
+    "transcription": "/pozbˈut̪ɪsja st̪arˈoho odjˈahu/"
+  },
+  "get_back_at_bully": {
+    "text": "Помститися кривднику",
+    "transcription": "/pomst̪ˈɪt̪ɪsja krɪβdnˈɪku/"
+  },
+  "get_back_to_client": {
+    "text": "Відповісти клієнту пізніше",
+    "transcription": "/βiːtpˈoβiːst̪ɪ kʎiːjˈɛnt̪u piːzɲˈiːʃɛ/"
+  },
+  "get_on_with_work": {
+    "text": "Продовжити виконувати завдання",
+    "transcription": "/prodˈoβʒɪt̪ɪ βɪkonˈuβat̪ɪ zaβdˈanɲa/"
+  },
+  "get_off_lightly": {
+    "text": "Відбутися легким покаранням",
+    "transcription": "/βiːdbˈut̪ɪsja lˈɛhkɪm pokarˈanɲam/"
+  },
+  "get_around_city": {
+    "text": "Пересуватися містом",
+    "transcription": "/pɛrɪsˈuβat̪ɪsja mˈiːst̪om/"
+  },
+  "get_at_food": {
+    "text": "Дістати їжу з високої полиці",
+    "transcription": "/diːst̪ˈat̪ɪ jˈiːʒu z βɪsokˈojiː polˈɪtsiː/"
+  }
+}

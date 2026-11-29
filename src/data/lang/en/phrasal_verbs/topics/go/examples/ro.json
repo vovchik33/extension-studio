@@ -1,0 +1,302 @@
+{
+  "go_ahead_plan": {
+    "one": "Am decis să continuăm planul.",
+    "two": "Cum pot să continui un plan?",
+    "three": "Trebuie să continui un plan în ciuda întârzierii.",
+    "four": "Credeam că va trebui să continui un plan după ședință.",
+    "five": "Am reușit să continui un plan în ciuda întârzierii.",
+    "six": "S-ar putea să trebuiască să continui un plan după ședință.",
+    "seven": "Mi-ar plăcea să continui un plan în ciuda întârzierii.",
+    "eight": "Va trebui să continui un plan după ședință?"
+  },
+  "go_along_with_idea": {
+    "one": "De data aceasta voi fi de acord cu ideea ta.",
+    "two": "Cum pot să fiu de acord cu o idee?",
+    "three": "Trebuie să fiu de acord cu o idee după ce ascult motivele.",
+    "four": "Credeam că va trebui să fiu de acord cu o idee pentru binele echipei.",
+    "five": "Am reușit să fiu de acord cu o idee după ce ascult motivele.",
+    "six": "S-ar putea să trebuiască să fiu de acord cu o idee pentru binele echipei.",
+    "seven": "Mi-ar plăcea să fiu de acord cu o idee după ce ascult motivele.",
+    "eight": "Va trebui să fiu de acord cu o idee pentru binele echipei?"
+  },
+  "go_around_city": {
+    "one": "Am făcut un tur al orașului cu un ghid local.",
+    "two": "Cum pot să fac un tur al orașului?",
+    "three": "Trebuie să fac un tur al orașului înainte de prânz.",
+    "four": "Credeam că va trebui să fac un tur al orașului pe jos.",
+    "five": "Am reușit să fac un tur al orașului înainte de prânz.",
+    "six": "S-ar putea să trebuiască să fac un tur al orașului pe jos.",
+    "seven": "Mi-ar plăcea să fac un tur al orașului înainte de prânz.",
+    "eight": "Va trebui să fac un tur al orașului pe jos?"
+  },
+  "go_around_rumour": {
+    "one": "Circulă un zvon despre noul șef.",
+    "two": "Ar putea zvonul să circule prin birou?",
+    "three": "Zvonul ar putea să circule foarte repede.",
+    "four": "Credeam că zvonul ar putea să circule prin birou.",
+    "five": "Nu credeam că zvonul ar putea să circule foarte repede.",
+    "six": "Poate zvonul ar putea să circule prin birou.",
+    "seven": "Cred că zvonul ar putea să circule foarte repede.",
+    "eight": "Poate zvonul să circule prin birou?"
+  },
+  "go_away_holiday": {
+    "one": "Pleacă în vacanță în fiecare august.",
+    "two": "Cum pot să plec în vacanță?",
+    "three": "Trebuie să plec în vacanță pentru o săptămână.",
+    "four": "Credeam că va trebui să plec în vacanță cu familia mea.",
+    "five": "Am reușit să plec în vacanță pentru o săptămână.",
+    "six": "S-ar putea să trebuiască să plec în vacanță cu familia mea.",
+    "seven": "Mi-ar plăcea să plec în vacanță pentru o săptămână.",
+    "eight": "Va trebui să plec în vacanță cu familia mea?"
+  },
+  "go_back_home": {
+    "one": "M-am întors acasă să iau cheile.",
+    "two": "Cum pot să mă întorc acasă?",
+    "three": "Trebuie să mă întorc acasă cu trenul.",
+    "four": "Credeam că va trebui să mă întorc acasă înainte să se întunece.",
+    "five": "Am reușit să mă întorc acasă cu trenul.",
+    "six": "S-ar putea să trebuiască să mă întorc acasă înainte să se întunece.",
+    "seven": "Mi-ar plăcea să mă întorc acasă cu trenul.",
+    "eight": "Va trebui să mă întorc acasă înainte să se întunece?"
+  },
+  "go_back_on_promise": {
+    "one": "Ea nu încalcă niciodată o promisiune.",
+    "two": "Aș putea să încalc o promisiune?",
+    "three": "Poate aș putea să încalc o promisiune fără să îmi dau seama.",
+    "four": "Credeam că pot să încalc o promisiune sub presiune.",
+    "five": "Nu credeam că voi ajunge să încalc o promisiune fără să îmi dau seama.",
+    "six": "Aș putea să încalc o promisiune sub presiune.",
+    "seven": "Probabil aș putea să încalc o promisiune fără să îmi dau seama.",
+    "eight": "Aș putea să încalc o promisiune sub presiune?"
+  },
+  "go_by_time": {
+    "one": "Timpul trece repede când te distrezi.",
+    "two": "Ar putea timpul să treacă fără să observe nimeni?",
+    "three": "Timpul ar putea să treacă foarte încet.",
+    "four": "Credeam că timpul ar putea să treacă fără să observe nimeni.",
+    "five": "Nu credeam că timpul ar putea să treacă foarte încet.",
+    "six": "Poate timpul ar putea să treacă fără să observe nimeni.",
+    "seven": "Cred că timpul ar putea să treacă foarte încet.",
+    "eight": "Poate timpul să treacă fără să observe nimeni?"
+  },
+  "go_by_rules": {
+    "one": "La acest concurs trebuie să respectăm regulile.",
+    "two": "Cum pot să respect regulile?",
+    "three": "Trebuie să respect regulile în orice situație.",
+    "four": "Credeam că va trebui să respect regulile chiar și când este greu.",
+    "five": "Am reușit să respect regulile în orice situație.",
+    "six": "S-ar putea să trebuiască să respect regulile chiar și când este greu.",
+    "seven": "Mi-ar plăcea să respect regulile în orice situație.",
+    "eight": "Va trebui să respect regulile chiar și când este greu?"
+  },
+  "go_down_stairs": {
+    "one": "Coboară scările și fă la stânga.",
+    "two": "Cum pot să cobor scările?",
+    "three": "Trebuie să cobor scările fără să fac zgomot.",
+    "four": "Credeam că va trebui să cobor scările cu o valiză.",
+    "five": "Am reușit să cobor scările fără să fac zgomot.",
+    "six": "S-ar putea să trebuiască să cobor scările cu o valiză.",
+    "seven": "Mi-ar plăcea să cobor scările fără să fac zgomot.",
+    "eight": "Va trebui să cobor scările cu o valiză?"
+  },
+  "go_down_price": {
+    "one": "Prețul acestui laptop a scăzut.",
+    "two": "Ar putea prețul să scadă după sărbători?",
+    "three": "Prețul ar putea să scadă cu zece la sută.",
+    "four": "Credeam că prețul ar putea să scadă după sărbători.",
+    "five": "Nu credeam că prețul ar putea să scadă cu zece la sută.",
+    "six": "Poate prețul ar putea să scadă după sărbători.",
+    "seven": "Cred că prețul ar putea să scadă cu zece la sută.",
+    "eight": "Poate prețul să scadă după sărbători?"
+  },
+  "go_down_well": {
+    "one": "Vestea zilei libere în plus a fost primită bine.",
+    "two": "Ar putea vestea să fie primită bine de către personal?",
+    "three": "Vestea ar putea să fie primită bine la ședință.",
+    "four": "Credeam că vestea ar putea să fie primită bine de către personal.",
+    "five": "Nu credeam că vestea ar putea să fie primită bine la ședință.",
+    "six": "Poate vestea ar putea să fie primită bine de către personal.",
+    "seven": "Cred că vestea ar putea să fie primită bine la ședință.",
+    "eight": "Poate vestea să fie primită bine de către personal?"
+  },
+  "go_for_walk": {
+    "one": "Hai să ieșim la plimbare după prânz.",
+    "two": "Cum pot să ies la plimbare?",
+    "three": "Trebuie să ies la plimbare înainte de micul dejun.",
+    "four": "Credeam că va trebui să ies la plimbare de-a lungul râului.",
+    "five": "Am reușit să ies la plimbare înainte de micul dejun.",
+    "six": "S-ar putea să trebuiască să ies la plimbare de-a lungul râului.",
+    "seven": "Mi-ar plăcea să ies la plimbare înainte de micul dejun.",
+    "eight": "Va trebui să ies la plimbare de-a lungul râului?"
+  },
+  "go_for_job": {
+    "one": "Ar trebui să candidezi pentru postul acela de la muzeu.",
+    "two": "Cum pot să candidez pentru un post?",
+    "three": "Trebuie să candidez pentru un post cu mai multă responsabilitate.",
+    "four": "Credeam că va trebui să candidez pentru un post în alt oraș.",
+    "five": "Am reușit să candidez pentru un post cu mai multă responsabilitate.",
+    "six": "S-ar putea să trebuiască să candidez pentru un post în alt oraș.",
+    "seven": "Mi-ar plăcea să candidez pentru un post cu mai multă responsabilitate.",
+    "eight": "Va trebui să candidez pentru un post în alt oraș?"
+  },
+  "go_in_room": {
+    "one": "Te rog să bați înainte să intri în cameră.",
+    "two": "Cum pot să intru într-o cameră?",
+    "three": "Trebuie să intru într-o cameră pe ușa laterală.",
+    "four": "Credeam că va trebui să intru într-o cameră fără să deranjez pe nimeni.",
+    "five": "Am reușit să intru într-o cameră pe ușa laterală.",
+    "six": "S-ar putea să trebuiască să intru într-o cameră fără să deranjez pe nimeni.",
+    "seven": "Mi-ar plăcea să intru într-o cameră pe ușa laterală.",
+    "eight": "Va trebui să intru într-o cameră fără să deranjez pe nimeni?"
+  },
+  "go_into_details": {
+    "one": "Acum nu avem timp să intrăm în toate detaliile.",
+    "two": "Cum pot să intru în detalii?",
+    "three": "Trebuie să intru în detalii în scris.",
+    "four": "Credeam că va trebui să intru în detalii în timpul interviului.",
+    "five": "Am reușit să intru în detalii în scris.",
+    "six": "S-ar putea să trebuiască să intru în detalii în timpul interviului.",
+    "seven": "Mi-ar plăcea să intru în detalii în scris.",
+    "eight": "Va trebui să intru în detalii în timpul interviului?"
+  },
+  "go_off_alarm": {
+    "one": "Alarma mea a sunat la șase în această dimineață.",
+    "two": "Ar putea alarma să sune în mijlocul nopții?",
+    "three": "Alarma ar putea să sune fără avertisment.",
+    "four": "Credeam că alarma ar putea să sune în mijlocul nopții.",
+    "five": "Nu credeam că alarma ar putea să sune fără avertisment.",
+    "six": "Poate alarma ar putea să sune în mijlocul nopții.",
+    "seven": "Cred că alarma ar putea să sune fără avertisment.",
+    "eight": "Poate alarma să sune în mijlocul nopții?"
+  },
+  "go_off_food": {
+    "one": "Laptele s-a stricat pentru că l-am lăsat afară.",
+    "two": "Ar putea laptele să se strice pe vreme caldă?",
+    "three": "Laptele ar putea să se strice înainte de data de pe sticlă.",
+    "four": "Credeam că laptele ar putea să se strice pe vreme caldă.",
+    "five": "Nu credeam că laptele ar putea să se strice înainte de data de pe sticlă.",
+    "six": "Poate laptele ar putea să se strice pe vreme caldă.",
+    "seven": "Cred că laptele ar putea să se strice înainte de data de pe sticlă.",
+    "eight": "Poate laptele să se strice pe vreme caldă?"
+  },
+  "go_off_person": {
+    "one": "Nu l-am mai plăcut după ce m-a mințit.",
+    "two": "Aș putea să nu mai simpatizez pe cineva?",
+    "three": "Poate aș putea să nu mai simpatizez pe cineva cu timpul.",
+    "four": "Credeam că pot să nu mai simpatizez pe cineva după un comentariu nepoliticos.",
+    "five": "Nu credeam că voi ajunge să nu mai simpatizez pe cineva cu timpul.",
+    "six": "Aș putea să nu mai simpatizez pe cineva după un comentariu nepoliticos.",
+    "seven": "Probabil aș putea să nu mai simpatizez pe cineva cu timpul.",
+    "eight": "Aș putea să nu mai simpatizez pe cineva după un comentariu nepoliticos?"
+  },
+  "go_on_work": {
+    "one": "A continuat să lucreze după ce au plecat toți ceilalți.",
+    "two": "Cum pot să continui să lucrez?",
+    "three": "Trebuie să continui să lucrez fără pauză.",
+    "four": "Credeam că va trebui să continui să lucrez până la miezul nopții.",
+    "five": "Am reușit să continui să lucrez fără pauză.",
+    "six": "S-ar putea să trebuiască să continui să lucrez până la miezul nopții.",
+    "seven": "Mi-ar plăcea să continui să lucrez fără pauză.",
+    "eight": "Va trebui să continui să lucrez până la miezul nopții?"
+  },
+  "go_on_happen": {
+    "one": "Ce se întâmplă în fața gării?",
+    "two": "Ar putea ceva să se întâmple în culise?",
+    "three": "Ceva ar putea să se întâmple fără știrea noastră.",
+    "four": "Credeam că ceva ar putea să se întâmple în culise.",
+    "five": "Nu credeam că ceva ar putea să se întâmple fără știrea noastră.",
+    "six": "Poate ceva ar putea să se întâmple în culise.",
+    "seven": "Cred că ceva ar putea să se întâmple fără știrea noastră.",
+    "eight": "Poate ceva să se întâmple în culise?"
+  },
+  "go_out_friends": {
+    "one": "Vinerea ieșim adesea cu prietenii.",
+    "two": "Cum pot să ies cu prietenii?",
+    "three": "Trebuie să ies cu prietenii la cină.",
+    "four": "Credeam că va trebui să ies cu prietenii după serviciu.",
+    "five": "Am reușit să ies cu prietenii la cină.",
+    "six": "S-ar putea să trebuiască să ies cu prietenii după serviciu.",
+    "seven": "Mi-ar plăcea să ies cu prietenii la cină.",
+    "eight": "Va trebui să ies cu prietenii după serviciu?"
+  },
+  "go_out_light": {
+    "one": "Lumina s-a stins în timpul furtunii.",
+    "two": "Ar putea lumina să se stingă fără avertisment?",
+    "three": "Lumina ar putea să se stingă în timpul spectacolului.",
+    "four": "Credeam că lumina ar putea să se stingă fără avertisment.",
+    "five": "Nu credeam că lumina ar putea să se stingă în timpul spectacolului.",
+    "six": "Poate lumina ar putea să se stingă fără avertisment.",
+    "seven": "Cred că lumina ar putea să se stingă în timpul spectacolului.",
+    "eight": "Poate lumina să se stingă fără avertisment?"
+  },
+  "go_out_with_partner": {
+    "one": "Au avut o relație timp de doi ani.",
+    "two": "Aș putea să am o relație cu cineva?",
+    "three": "Poate aș putea să am o relație cu cineva în timp ce studiez în străinătate.",
+    "four": "Credeam că pot să am o relație cu cineva din alt oraș.",
+    "five": "Nu credeam că voi ajunge să am o relație cu cineva în timp ce studiez în străinătate.",
+    "six": "Aș putea să am o relație cu cineva din alt oraș.",
+    "seven": "Probabil aș putea să am o relație cu cineva în timp ce studiez în străinătate.",
+    "eight": "Aș putea să am o relație cu cineva din alt oraș?"
+  },
+  "go_over_notes": {
+    "one": "Mi-am recitit notițele înainte de examen.",
+    "two": "Cum pot să îmi recitesc notițele?",
+    "three": "Trebuie să îmi recitesc notițele încă o dată.",
+    "four": "Credeam că va trebui să îmi recitesc notițele cu un coleg de clasă.",
+    "five": "Am reușit să îmi recitesc notițele încă o dată.",
+    "six": "S-ar putea să trebuiască să îmi recitesc notițele cu un coleg de clasă.",
+    "seven": "Mi-ar plăcea să îmi recitesc notițele încă o dată.",
+    "eight": "Va trebui să îmi recitesc notițele cu un coleg de clasă?"
+  },
+  "go_through_documents": {
+    "one": "Te rog să verifici documentele cu atenție.",
+    "two": "Cum pot să verific documentele?",
+    "three": "Trebuie să verific documentele cu avocatul meu.",
+    "four": "Credeam că va trebui să verific documentele înainte să semnez.",
+    "five": "Am reușit să verific documentele cu avocatul meu.",
+    "six": "S-ar putea să trebuiască să verific documentele înainte să semnez.",
+    "seven": "Mi-ar plăcea să verific documentele cu avocatul meu.",
+    "eight": "Va trebui să verific documentele înainte să semnez?"
+  },
+  "go_through_difficult_time": {
+    "one": "A trecut printr-o perioadă dificilă după ce și-a pierdut locul de muncă.",
+    "two": "Aș putea să trec printr-o perioadă dificilă?",
+    "three": "Poate aș putea să trec printr-o perioadă dificilă în timpul studiilor.",
+    "four": "Credeam că pot să trec printr-o perioadă dificilă fără sprijin.",
+    "five": "Nu credeam că voi ajunge să trec printr-o perioadă dificilă în timpul studiilor.",
+    "six": "Aș putea să trec printr-o perioadă dificilă fără sprijin.",
+    "seven": "Probabil aș putea să trec printr-o perioadă dificilă în timpul studiilor.",
+    "eight": "Aș putea să trec printr-o perioadă dificilă fără sprijin?"
+  },
+  "go_through_with_plan": {
+    "one": "Avea emoții, dar a dus planul până la capăt.",
+    "two": "Cum pot să duc un plan până la capăt?",
+    "three": "Trebuie să duc un plan până la capăt fără să schimb nimic.",
+    "four": "Credeam că va trebui să duc un plan până la capăt în ciuda îndoielilor mele.",
+    "five": "Am reușit să duc un plan până la capăt fără să schimb nimic.",
+    "six": "S-ar putea să trebuiască să duc un plan până la capăt în ciuda îndoielilor mele.",
+    "seven": "Mi-ar plăcea să duc un plan până la capăt fără să schimb nimic.",
+    "eight": "Va trebui să duc un plan până la capăt în ciuda îndoielilor mele?"
+  },
+  "go_up_price": {
+    "one": "Prețul cafelei a crescut din nou.",
+    "two": "Ar putea prețul să crească luna viitoare?",
+    "three": "Prețul ar putea să crească aproape fără avertisment.",
+    "four": "Credeam că prețul ar putea să crească luna viitoare.",
+    "five": "Nu credeam că prețul ar putea să crească aproape fără avertisment.",
+    "six": "Poate prețul ar putea să crească luna viitoare.",
+    "seven": "Cred că prețul ar putea să crească aproape fără avertisment.",
+    "eight": "Poate prețul să crească luna viitoare?"
+  },
+  "go_without_lunch": {
+    "one": "A trebuit să rămân fără prânz pentru că ședința s-a prelungit.",
+    "two": "Cum pot să rămân fără prânz?",
+    "three": "Trebuie să rămân fără prânz până după-amiază târziu.",
+    "four": "Credeam că va trebui să rămân fără prânz într-o călătorie lungă.",
+    "five": "Am reușit să rămân fără prânz până după-amiază târziu.",
+    "six": "S-ar putea să trebuiască să rămân fără prânz într-o călătorie lungă.",
+    "seven": "Mi-ar plăcea să rămân fără prânz până după-amiază târziu.",
+    "eight": "Va trebui să rămân fără prânz într-o călătorie lungă?"
+  }
+}

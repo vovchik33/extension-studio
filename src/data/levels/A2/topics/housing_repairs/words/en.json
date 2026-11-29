@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "text": "Rent",
+    "transcription": "/ɹˈɛnt/"
+  },
+  "deposit": {
+    "text": "Security deposit",
+    "transcription": "/sɪkjˈʊəɹɪti dɪpˈɒzɪt/"
+  },
+  "lease": {
+    "text": "Rental agreement",
+    "transcription": "/ɹˈɛntəl ɐɡɹˈiːmənt/"
+  },
+  "monthly_costs": {
+    "text": "Monthly costs",
+    "transcription": "/mˈʌnθli kˈɒsts/"
+  },
+  "move_in_date": {
+    "text": "Move-in date",
+    "transcription": "/mˈuːvɪn dˈeɪt/"
+  },
+  "parking_space": {
+    "text": "Parking space",
+    "transcription": "/pˈɑːkɪŋ spˈeɪs/"
+  },
+  "storage_room": {
+    "text": "Storage room",
+    "transcription": "/stˈɔːɹɪdʒ ɹˈuːm/"
+  },
+  "shared_garden": {
+    "text": "Shared garden",
+    "transcription": "/ʃˈeəd ɡˈɑːdən/"
+  },
+  "heating": {
+    "text": "Heating",
+    "transcription": "/hˈiːtɪŋ/"
+  },
+  "internet_connection": {
+    "text": "Internet connection",
+    "transcription": "/ˈɪntənˌɛt kənˈɛkʃən/"
+  },
+  "leak": {
+    "text": "Leak",
+    "transcription": "/lˈiːk/"
+  },
+  "crack": {
+    "text": "Crack",
+    "transcription": "/kɹˈak/"
+  },
+  "broken_lock": {
+    "text": "Broken lock",
+    "transcription": "/bɹˈəʊkən lˈɒk/"
+  },
+  "blocked_drain": {
+    "text": "Blocked drain",
+    "transcription": "/blˈɒkt dɹˈeɪn/"
+  },
+  "dripping_tap": {
+    "text": "Dripping tap",
+    "transcription": "/dɹˈɪpɪŋ tˈap/"
+  },
+  "loose_handle": {
+    "text": "Loose handle",
+    "transcription": "/lˈuːs hˈandəl/"
+  },
+  "broken_tile": {
+    "text": "Broken tile",
+    "transcription": "/bɹˈəʊkən tˈaɪl/"
+  },
+  "power_cut": {
+    "text": "Power cut",
+    "transcription": "/pˈaʊə kˈʌt/"
+  },
+  "dampness": {
+    "text": "Dampness",
+    "transcription": "/dˈampnəs/"
+  },
+  "mould": {
+    "text": "Mould",
+    "transcription": "/mˈəʊld/"
+  },
+  "hammer": {
+    "text": "Hammer",
+    "transcription": "/hˈamə/"
+  },
+  "screwdriver": {
+    "text": "Screwdriver",
+    "transcription": "/skɹˈuːdɹaɪvə/"
+  },
+  "wrench": {
+    "text": "Spanner",
+    "transcription": "/spˈanə/"
+  },
+  "pliers": {
+    "text": "Pliers",
+    "transcription": "/plˈaɪəz/"
+  },
+  "drill": {
+    "text": "Drill",
+    "transcription": "/dɹˈɪl/"
+  },
+  "measuring_tape": {
+    "text": "Tape measure",
+    "transcription": "/tˈeɪp mˈɛʒə/"
+  },
+  "screw": {
+    "text": "Screw",
+    "transcription": "/skɹˈuː/"
+  },
+  "nail": {
+    "text": "Nail",
+    "transcription": "/nˈeɪl/"
+  },
+  "duct_tape": {
+    "text": "Duct tape",
+    "transcription": "/dˈʌkt tˈeɪp/"
+  },
+  "protective_gloves": {
+    "text": "Protective gloves",
+    "transcription": "/pɹətˈɛktɪv ɡlˈʌvz/"
+  }
+}

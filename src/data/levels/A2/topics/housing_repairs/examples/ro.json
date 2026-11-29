@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: chirie.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Chirie."
+  },
+  "deposit": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: garanție.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Garanție."
+  },
+  "lease": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: contract de închiriere.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Contract de închiriere."
+  },
+  "monthly_costs": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: cheltuieli lunare.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Cheltuieli lunare."
+  },
+  "move_in_date": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: dată de mutare.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Dată de mutare."
+  },
+  "parking_space": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: loc de parcare.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Loc de parcare."
+  },
+  "storage_room": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: boxă de depozitare.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Boxă de depozitare."
+  },
+  "shared_garden": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: grădină comună.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Grădină comună."
+  },
+  "heating": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: încălzire.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Încălzire."
+  },
+  "internet_connection": {
+    "one": "Să întrebăm la vizionare despre următorul lucru: conexiune la internet.",
+    "two": "Ce să verificăm înainte să ne mutăm? — Conexiune la internet."
+  },
+  "leak": {
+    "one": "Este o scurgere de apă sub chiuvetă.",
+    "two": "L-am sunat pe proprietar din cauza scurgerii."
+  },
+  "crack": {
+    "one": "Ce ai observat în apartament? — O fisură.",
+    "two": "Spune-i proprietarului despre problema asta: fisură."
+  },
+  "broken_lock": {
+    "one": "Ce ai observat în apartament? — O încuietoare stricată.",
+    "two": "Spune-i proprietarului despre problema asta: încuietoare stricată."
+  },
+  "blocked_drain": {
+    "one": "Ce ai observat în apartament? — O scurgere înfundată.",
+    "two": "Spune-i proprietarului despre problema asta: scurgere înfundată."
+  },
+  "dripping_tap": {
+    "one": "Ce ai observat în apartament? — Un robinet care picură.",
+    "two": "Spune-i proprietarului despre problema asta: robinet care picură."
+  },
+  "loose_handle": {
+    "one": "Ce ai observat în apartament? — Un mâner slăbit.",
+    "two": "Spune-i proprietarului despre problema asta: mâner slăbit."
+  },
+  "broken_tile": {
+    "one": "Ce ai observat în apartament? — O placă de gresie spartă.",
+    "two": "Spune-i proprietarului despre problema asta: placă de gresie spartă."
+  },
+  "power_cut": {
+    "one": "Ce ai observat în apartament? — O pană de curent.",
+    "two": "Spune-i proprietarului despre problema asta: pană de curent."
+  },
+  "dampness": {
+    "one": "Ce ai observat în apartament? — Umezeală.",
+    "two": "Spune-i proprietarului despre problema asta: umezeală."
+  },
+  "mould": {
+    "one": "Ce ai observat în apartament? — Mucegai.",
+    "two": "Spune-i proprietarului despre problema asta: mucegai."
+  },
+  "hammer": {
+    "one": "Ce este în cutia de scule? — Un ciocan.",
+    "two": "Înainte să începi reparația, adu un ciocan."
+  },
+  "screwdriver": {
+    "one": "Ce este în cutia de scule? — O șurubelniță.",
+    "two": "Înainte să începi reparația, adu o șurubelniță."
+  },
+  "wrench": {
+    "one": "Ce este în cutia de scule? — O cheie reglabilă.",
+    "two": "Înainte să începi reparația, adu o cheie reglabilă."
+  },
+  "pliers": {
+    "one": "Ce este în cutia de scule? — Un clește.",
+    "two": "Înainte să începi reparația, adu un clește."
+  },
+  "drill": {
+    "one": "Ce este în cutia de scule? — O mașină de găurit.",
+    "two": "Înainte să începi reparația, adu o mașină de găurit."
+  },
+  "measuring_tape": {
+    "one": "Ce este în cutia de scule? — O ruletă.",
+    "two": "Înainte să începi reparația, adu o ruletă."
+  },
+  "screw": {
+    "one": "Ce este în cutia de scule? — Un șurub.",
+    "two": "Înainte să începi reparația, adu un șurub."
+  },
+  "nail": {
+    "one": "Ce este în cutia de scule? — Un cui.",
+    "two": "Înainte să începi reparația, adu un cui."
+  },
+  "duct_tape": {
+    "one": "Ce este în cutia de scule? — Bandă adezivă armată.",
+    "two": "Înainte să începi reparația, adu bandă adezivă armată."
+  },
+  "protective_gloves": {
+    "one": "Ce este în cutia de scule? — Mănuși de protecție.",
+    "two": "Înainte să începi reparația, adu mănuși de protecție."
+  }
+}

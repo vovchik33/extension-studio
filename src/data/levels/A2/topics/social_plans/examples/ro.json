@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "one": "Mulțumesc pentru invitație. Vin cu plăcere.",
+    "two": "Ai primit invitația mea la petrecere?"
+  },
+  "get_together": {
+    "one": "Despre ce vorbeau înainte de petrecere? — Despre asta: întâlnire cu prietenii.",
+    "two": "Sam mi-a trimis un mesaj despre următorul lucru: întâlnire cu prietenii."
+  },
+  "birthday_party": {
+    "one": "Despre ce vorbeau înainte de petrecere? — Despre asta: petrecere de ziua de naștere.",
+    "two": "Sam mi-a trimis un mesaj despre următorul lucru: petrecere de ziua de naștere."
+  },
+  "host": {
+    "one": "Despre ce vorbeau înainte de petrecere? — Despre asta: gazdă.",
+    "two": "Sam mi-a trimis un mesaj despre următorul lucru: gazdă."
+  },
+  "guest_list": {
+    "one": "Despre ce vorbeau înainte de petrecere? — Despre asta: listă de invitați.",
+    "two": "Sam mi-a trimis un mesaj despre următorul lucru: listă de invitați."
+  },
+  "meeting_point": {
+    "one": "Despre ce vorbeau înainte de petrecere? — Despre asta: punct de întâlnire.",
+    "two": "Sam mi-a trimis un mesaj despre următorul lucru: punct de întâlnire."
+  },
+  "celebration": {
+    "one": "Despre ce vorbeau înainte de petrecere? — Despre asta: sărbătoare.",
+    "two": "Sam mi-a trimis un mesaj despre următorul lucru: sărbătoare."
+  },
+  "gift": {
+    "one": "Despre ce vorbeau înainte de petrecere? — Despre asta: cadou.",
+    "two": "Sam mi-a trimis un mesaj despre următorul lucru: cadou."
+  },
+  "surprise": {
+    "one": "Despre ce vorbeau înainte de petrecere? — Despre asta: surpriză.",
+    "two": "Sam mi-a trimis un mesaj despre următorul lucru: surpriză."
+  },
+  "congratulations": {
+    "one": "Despre ce vorbeau înainte de petrecere? — Despre asta: felicitări.",
+    "two": "Sam mi-a trimis un mesaj despre următorul lucru: felicitări."
+  },
+  "invite": {
+    "one": "Aș vrea să invit pe cineva.",
+    "two": "E nevoie să invit pe cineva eu sau te ocupi tu?"
+  },
+  "accept": {
+    "one": "Aș vrea să accept o invitație.",
+    "two": "E nevoie să accept o invitație eu sau te ocupi tu?"
+  },
+  "decline": {
+    "one": "Aș vrea să refuz o invitație.",
+    "two": "E nevoie să refuz o invitație eu sau te ocupi tu?"
+  },
+  "suggest": {
+    "one": "Aș vrea să propun o idee.",
+    "two": "E nevoie să propun o idee eu sau te ocupi tu?"
+  },
+  "confirm": {
+    "one": "Aș vrea să confirm planurile.",
+    "two": "E nevoie să confirm planurile eu sau te ocupi tu?"
+  },
+  "reschedule": {
+    "one": "Aș vrea să reprogramez o întâlnire.",
+    "two": "E nevoie să reprogramez o întâlnire eu sau te ocupi tu?"
+  },
+  "cancel": {
+    "one": "Aș vrea să anulez o întâlnire.",
+    "two": "E nevoie să anulez o întâlnire eu sau te ocupi tu?"
+  },
+  "bring_a_friend": {
+    "one": "Aș vrea să aduc un prieten.",
+    "two": "E nevoie să aduc un prieten eu sau te ocupi tu?"
+  },
+  "arrive_on_time": {
+    "one": "Aș vrea să ajung la timp.",
+    "two": "E nevoie să ajung la timp eu sau te ocupi tu?"
+  },
+  "pick_someone_up": {
+    "one": "Aș vrea să iau pe cineva.",
+    "two": "E nevoie să iau pe cineva eu sau te ocupi tu?"
+  },
+  "this_weekend": {
+    "one": "Putem vorbi în weekendul acesta?",
+    "two": "Pot să te sun în weekendul acesta."
+  },
+  "next_weekend": {
+    "one": "Putem vorbi în weekendul viitor?",
+    "two": "Pot să te sun în weekendul viitor."
+  },
+  "after_work": {
+    "one": "Putem vorbi după muncă?",
+    "two": "Pot să te sun după muncă."
+  },
+  "before_lunch": {
+    "one": "Putem vorbi înainte de prânz?",
+    "two": "Pot să te sun înainte de prânz."
+  },
+  "around_noon": {
+    "one": "Putem vorbi pe la prânz?",
+    "two": "Pot să te sun pe la prânz."
+  },
+  "early_in_the_morning": {
+    "one": "Putem vorbi dimineața devreme?",
+    "two": "Pot să te sun dimineața devreme."
+  },
+  "late_in_the_evening": {
+    "one": "Putem vorbi seara târziu?",
+    "two": "Pot să te sun seara târziu."
+  },
+  "in_half_an_hour": {
+    "one": "Putem vorbi peste o jumătate de oră?",
+    "two": "Pot să te sun peste o jumătate de oră."
+  },
+  "in_a_few_days": {
+    "one": "Putem vorbi peste câteva zile?",
+    "two": "Pot să te sun peste câteva zile."
+  },
+  "as_soon_as_possible": {
+    "one": "Putem vorbi cât mai curând posibil?",
+    "two": "Pot să te sun cât mai curând posibil."
+  }
+}

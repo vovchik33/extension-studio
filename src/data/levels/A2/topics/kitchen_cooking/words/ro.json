@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "text": "Tigaie",
+    "transcription": "/tiɡˈaɪe/"
+  },
+  "saucepan": {
+    "text": "Crăticioară",
+    "transcription": "/krˌətitʃˈɔaɾə/"
+  },
+  "lid": {
+    "text": "Capac",
+    "transcription": "/kapˈak/"
+  },
+  "cutting_board": {
+    "text": "Tocător",
+    "transcription": "/tˌokətˈor/"
+  },
+  "wooden_spoon": {
+    "text": "Lingură de lemn",
+    "transcription": "/lˈiŋɡuɾˌə de lˈemn/"
+  },
+  "whisk": {
+    "text": "Tel",
+    "transcription": "/tˈel/"
+  },
+  "grater": {
+    "text": "Răzătoare",
+    "transcription": "/rˌəzətˈɔaɾe/"
+  },
+  "colander": {
+    "text": "Strecurătoare",
+    "transcription": "/strˌekuɾətˈɔaɾe/"
+  },
+  "measuring_cup": {
+    "text": "Cană gradată",
+    "transcription": "/kˈanə ɡradˈatə/"
+  },
+  "apron": {
+    "text": "Șorț",
+    "transcription": "/ʃˈorts/"
+  },
+  "flour": {
+    "text": "Făină",
+    "transcription": "/fəˈinə/"
+  },
+  "yeast": {
+    "text": "Drojdie",
+    "transcription": "/drˈoʒdje/"
+  },
+  "olive_oil": {
+    "text": "Ulei de măsline",
+    "transcription": "/ulˈeɪ de məslˈine/"
+  },
+  "vinegar": {
+    "text": "Oțet",
+    "transcription": "/otsˈet/"
+  },
+  "garlic": {
+    "text": "Usturoi",
+    "transcription": "/ˌustuɾˈoj/"
+  },
+  "cinnamon": {
+    "text": "Scorțișoară",
+    "transcription": "/skˌortsiʃˈɔaɾə/"
+  },
+  "mustard": {
+    "text": "Muștar",
+    "transcription": "/muʃtˈar/"
+  },
+  "cocoa": {
+    "text": "Pudră de cacao",
+    "transcription": "/pˈudrə de kakˈao/"
+  },
+  "lentils": {
+    "text": "Linte",
+    "transcription": "/lˈinte/"
+  },
+  "chickpeas": {
+    "text": "Năut",
+    "transcription": "/nˈəʊt/"
+  },
+  "slice": {
+    "text": "A tăia felii",
+    "transcription": "/a təjˈa fˈeliɪ/"
+  },
+  "peel": {
+    "text": "A curăța de coajă",
+    "transcription": "/a kuɾˈətsa de kˈɔaʒə/"
+  },
+  "chop": {
+    "text": "A toca",
+    "transcription": "/a tˈoka/"
+  },
+  "mix": {
+    "text": "A amesteca",
+    "transcription": "/a amˈestekˌa/"
+  },
+  "whisk_verb": {
+    "text": "A bate cu telul",
+    "transcription": "/a bˈate ku tˈelul/"
+  },
+  "grate": {
+    "text": "A rade",
+    "transcription": "/a rˈade/"
+  },
+  "fry": {
+    "text": "A prăji",
+    "transcription": "/a prəʒʲˈi/"
+  },
+  "bake": {
+    "text": "A coace",
+    "transcription": "/a kˈɔatʃe/"
+  },
+  "steam": {
+    "text": "A găti la abur",
+    "transcription": "/a ɡˈətʲʲ la abˈur/"
+  },
+  "strain": {
+    "text": "A strecura",
+    "transcription": "/a strˌekuɾˈa/"
+  }
+}

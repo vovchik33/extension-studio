@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "text": "Contabil",
+    "transcription": "/kontˈabil/"
+  },
+  "electrician": {
+    "text": "Electrician",
+    "transcription": "/ˌelektritʃjˈan/"
+  },
+  "plumber": {
+    "text": "Instalator",
+    "transcription": "/ˌinstalatˈor/"
+  },
+  "hairdresser": {
+    "text": "Coafor",
+    "transcription": "/kɔafˈor/"
+  },
+  "mechanic": {
+    "text": "Mecanic auto",
+    "transcription": "/mekˈanik ˈaʊto/"
+  },
+  "cook_job": {
+    "text": "Bucătar",
+    "transcription": "/bˌukətˈar/"
+  },
+  "cashier": {
+    "text": "Casier",
+    "transcription": "/kasjˈer/"
+  },
+  "delivery_driver": {
+    "text": "Curier",
+    "transcription": "/kuɾjˈer/"
+  },
+  "office_assistant": {
+    "text": "Asistent de birou",
+    "transcription": "/ˌasistˈent de biɾˈoʊ/"
+  },
+  "sales_assistant": {
+    "text": "Vânzător",
+    "transcription": "/vˌɨnzətˈor/"
+  },
+  "job_ad": {
+    "text": "Anunț de angajare",
+    "transcription": "/anˈunts de ˌaŋɡaʒˈaɾe/"
+  },
+  "cv": {
+    "text": "CV",
+    "transcription": "/tʃˌevˈe/"
+  },
+  "cover_letter": {
+    "text": "Scrisoare de intenție",
+    "transcription": "/skrisˈɔaɾe de intˈentsje/"
+  },
+  "interview": {
+    "text": "Interviu de angajare",
+    "transcription": "/intˈerviʊ de ˌaŋɡaʒˈaɾe/"
+  },
+  "work_experience": {
+    "text": "Experiență profesională",
+    "transcription": "/ˌekspeɾjˈentsə prˌofesjonˈalə/"
+  },
+  "training": {
+    "text": "Formare profesională",
+    "transcription": "/formˈaɾe prˌofesjonˈalə/"
+  },
+  "employment_contract": {
+    "text": "Contract de muncă",
+    "transcription": "/kontrˈakt de mˈunkə/"
+  },
+  "salary": {
+    "text": "Salariu",
+    "transcription": "/salˈaɾiʊ/"
+  },
+  "start_date": {
+    "text": "Dată de începere",
+    "transcription": "/dˈatə de ˌɨntʃepˈeɾe/"
+  },
+  "working_hours": {
+    "text": "Program de lucru",
+    "transcription": "/proɡrˈam de lˈukru/"
+  },
+  "team": {
+    "text": "Echipă",
+    "transcription": "/ekˈipə/"
+  },
+  "colleague": {
+    "text": "Coleg",
+    "transcription": "/kolˈeɡ/"
+  },
+  "manager": {
+    "text": "Șef",
+    "transcription": "/ʃˈef/"
+  },
+  "client": {
+    "text": "Client",
+    "transcription": "/kljˈent/"
+  },
+  "meeting": {
+    "text": "Ședință",
+    "transcription": "/ʃedˈintsə/"
+  },
+  "task": {
+    "text": "Sarcină",
+    "transcription": "/sˈartʃinˌə/"
+  },
+  "deadline": {
+    "text": "Termen-limită",
+    "transcription": "/tˈermenlˈimitˌə/"
+  },
+  "report": {
+    "text": "Raport",
+    "transcription": "/rapˈort/"
+  },
+  "schedule": {
+    "text": "Orar",
+    "transcription": "/oɾˈar/"
+  },
+  "shift": {
+    "text": "Tură de lucru",
+    "transcription": "/tˈuɾə de lˈukru/"
+  }
+}

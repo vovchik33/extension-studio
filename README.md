@@ -19,7 +19,7 @@ npm run build
 
 Open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked**, and select this project's **dist** directory. Pin Daily Vocabulary Flashcard and click its icon. Load `dist`, not the repository root. For development, `npm run dev` watches builds; reload the extension in Chrome after rebuilding.
 
-Open **Settings** in the popup to choose native and target languages and topics. English, Bulgarian, Spanish, and Ukrainian are included initially, with Greetings and Hotel topics. The initial selection is Bulgarian → English; change it in settings.
+Open **Settings** in the popup to choose native and target languages and topics. The initial selection is A1 Bulgarian → English with the Greetings and Hotel topics. Select A2 to study any of the seven learning languages.
 
 ## Popup behavior
 
@@ -51,7 +51,7 @@ src/data/levels/A1/topics/
     examples/<lang>.json
 ```
 
-Each level (`A1`, `A2`, `B1`, `B2`, `C1`, `C2`) has its own `topics/` folder with this structure. A1 contains 12 topics, with 30 entries and two examples per entry in each of English, Bulgarian, Spanish and Ukrainian (360 cards and 720 translated example pairs for any language combination). Topics cover greetings, numbers and time, family and people, food and drinks, home, daily routine, shopping, travel and transport, places and directions, hotel, weather and seasons, and feelings and basic needs. Other levels are empty placeholders. Add a topic folder with matching language files to any level and rebuild to make it available. Select a level in Settings; only its topics appear. The level syncs with preferences, and progress and positions stay separate between levels. Existing A1 progress is preserved.
+Each level (`A1`, `A2`, `B1`, `B2`, `C1`, `C2`) has its own `topics/` folder with this structure. A1 contains 12 topics, with 30 entries and two examples per entry in each of English, Bulgarian, Spanish and Ukrainian (360 cards and 720 translated example pairs for any language combination). Topics cover greetings, numbers and time, family and people, food and drinks, home, daily routine, shopping, travel and transport, places and directions, hotel, weather and seasons, and feelings and basic needs. A2 contains 15 topics and adds German, Polish, and Romanian to those four languages. Any A2 language pair has 450 cards and 900 translated example pairs. B1 through C2 are empty placeholders. Choose native and target languages in Settings, then select an available level or language-specific group. The dropdown lists CEFR levels followed by groups for the target language. Changing the language pair preserves the current selection when available, otherwise it selects the first available level or group. The level syncs with preferences, and progress and positions stay separate between levels. Existing A1 progress is preserved.
 
 A word file uses shared semantic IDs:
 
@@ -77,6 +77,18 @@ An example file maps the same word IDs to matching sentence IDs:
 ```
 
 Every topic must have at least two languages, with matching word and example IDs across its languages. Topics may support different language subsets. `text` is required; `transcription` and `cue` are optional. Add a topic folder or language files and rebuild; Vite discovers them automatically. Add friendly language names and preferred voice locales to `src/config.ts` when introducing a language. `npm run validate:data` checks the files and runs before every build.
+
+## Language-specific groups
+
+Language-specific groups are discovered from `src/data/lang/<target>/<group>/topics/<topic>/`. For example, English Phrasal Verbs lives under `src/data/lang/en/phrasal_verbs/topics/`, with `come`, `get`, `go`, `look`, `put`, and `take` topics. Each topic has 30 phrases or distinct meanings, IPA, and eight usage examples per entry (180 entries and 1,440 examples per language pair). English is the target language, with Bulgarian, German, Spanish, Polish, Romanian, and Ukrainian translations.
+
+Keep the existing `words/<language>.json` and `examples/<language>.json` format inside each topic. The owner language must have both files, alongside at least one translation language. Match word IDs and example IDs across languages. Use stable IDs without colons. Future groups can have different topic and entry counts.
+
+Add a folder and rebuild to make a group available for its target language and supported native languages. Add matching UI dictionary keys such as `groups.en.phrasal_verbs` and `topics.lang.en.phrasal_verbs.get` to translate its labels. Folder names provide readable fallback labels.
+
+The existing preferences `level` field stores CEFR values or a group identifier such as `lang:en:phrasal_verbs`. Group card IDs include that entire identifier. Existing CEFR progress keys are retained, and each group has separate progress and saved positions. The Settings page, popup, and side panel normalize unavailable selections using the same rules.
+
+The authoring command `node scripts/fill-transcriptions.mjs` fills missing IPA in both data trees using eSpeak NG. Set `ESPEAK_NG_BIN` and, when needed, `ESPEAK_NG_DATA_PATH` to its executable and data directory. IPA stays bundled in the JSON.
 
 ## Voice playback
 
@@ -120,7 +132,7 @@ No release commits, tags, ZIPs, or publication are performed by this project set
 
 ## UI translations
 
-`src/data/system/` sits beside `src/data/levels/` and holds `en.json`, `bg.json`, `es.json`, and `uk.json`. These matching key/value dictionaries translate popup and Settings labels, tooltips, accessibility labels, topics, messages, and page titles. The selected native language controls the UI; Changing the native language saves it immediately and switches both Settings and the popup. All options apply immediately. English is the fallback for missing languages or keys. Vocabulary and examples still use their own native/target languages. Parameters such as `{count}` and `{level}` must stay unchanged in translations. Add a `topics.<id>` key for each new topic; otherwise its readable folder name is used.
+`src/data/system/` sits beside `src/data/levels/` and holds seven matching dictionaries. These translate popup and Settings labels, tooltips, accessibility labels, topics, messages, and page titles. The UI language setting applies to both Settings and the popup independently of the learning languages. All options apply immediately. English is the fallback for missing languages or keys. Vocabulary and examples still use their own native/target languages. Parameters such as `{count}` and `{level}` must stay unchanged in translations. Add a `topics.<id>` key for each new topic; otherwise its readable folder name is used.
 
 ## UI themes
 

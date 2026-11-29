@@ -1,6 +1,7 @@
 export type Theme =
   "light" | "dark" | "dark-grass" | "sage" | "ocean" | "lavender";
 export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
+export type LearningGroupId = Level | `lang:${string}:${string}`;
 export interface Word {
   text: string;
   transcription?: string;
@@ -8,7 +9,8 @@ export interface Word {
 }
 export type Examples = Record<string, Record<string, string>>;
 export interface Topic {
-  level: Level;
+  level: LearningGroupId;
+  targetLanguage?: string;
   id: string;
   label: string;
   words: Record<string, Record<string, Word>>;
@@ -17,7 +19,7 @@ export interface Topic {
 export interface Preferences {
   uiLanguage: "en" | "uk" | "bg" | "es" | "ro" | "de" | "pl";
   theme: Theme | "system";
-  level: Level;
+  level: LearningGroupId;
   nativeLanguage: string;
   targetLanguage: string;
   topics: string[];

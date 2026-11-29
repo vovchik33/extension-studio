@@ -1,0 +1,122 @@
+{
+  "take_off_coat": {
+    "text": "Събличам палто",
+    "transcription": "/səblˈitʃɐm pˈaɫto/"
+  },
+  "take_off_plane": {
+    "text": "Излитам със самолет",
+    "transcription": "/izlˈitɐm sˌəssamˈolet/"
+  },
+  "take_off_day": {
+    "text": "Вземам си почивен ден",
+    "transcription": "/vzˈemɐm siː potʃˈiven dˈen/"
+  },
+  "take_up_hobby": {
+    "text": "Започвам да рисувам",
+    "transcription": "/zapˈotʃvɐm dɐ risˈuvɐm/"
+  },
+  "take_up_space": {
+    "text": "Заемам по-малко място",
+    "transcription": "/zaˈemɐm pomˈaɫko mʲˈasto/"
+  },
+  "take_up_offer": {
+    "text": "Приемам предложение",
+    "transcription": "/priˈemɐm prˌedɫoʒˈeniˌe/"
+  },
+  "take_up_issue": {
+    "text": "Обсъждам проблем с ръководител",
+    "transcription": "/opsˈəʒdɐm problˈem srˌəkovodˈitel/"
+  },
+  "take_down_notes": {
+    "text": "Записвам си бележки",
+    "transcription": "/zapˈisvɐm siː belˈeʃkiː/"
+  },
+  "take_down_tent": {
+    "text": "Разглобявам палатка",
+    "transcription": "/rˌɐzɡɫobʲˈavɐm paɫˈatkɐ/"
+  },
+  "take_in_information": {
+    "text": "Усвоявам нова информация",
+    "transcription": "/ˌusvojˈavɐm nˈovɐ ˌinformˈatsiˌɐ/"
+  },
+  "take_in_guest": {
+    "text": "Приютявам гост",
+    "transcription": "/prˌijutʲˈavɐm ɡˈost/"
+  },
+  "take_in_trousers": {
+    "text": "Стеснявам панталон",
+    "transcription": "/stesɲˈavɐm pˌɐntaɫˈon/"
+  },
+  "take_out_rubbish": {
+    "text": "Изхвърлям боклука",
+    "transcription": "/isxvˈərlɐm bokɫˈukɐ/"
+  },
+  "take_out_loan": {
+    "text": "Тегля заем",
+    "transcription": "/tˈeɡlɐ zˈaem/"
+  },
+  "take_out_friend": {
+    "text": "Водя приятел на вечеря",
+    "transcription": "/vˈodʲɐ prijˈateɫ nˌɐvetʃˈerʲɐ/"
+  },
+  "take_back_purchase": {
+    "text": "Връщам покупка в магазина",
+    "transcription": "/vrˈəʃtɐm pokˈupkɐ vmˌɐɡazˈinɐ/"
+  },
+  "take_back_words": {
+    "text": "Оттеглям груба забележка",
+    "transcription": "/otːˈeɡlɐm ɡrˈubɐ zˌɐbelˈeʃkɐ/"
+  },
+  "take_over_business": {
+    "text": "Поемам бизнес",
+    "transcription": "/poˈemɐm bˈiznes/"
+  },
+  "take_over_shift": {
+    "text": "Поемам работна смяна",
+    "transcription": "/poˈemɐm rabˈotnɐ smʲˈanɐ/"
+  },
+  "take_on_responsibility": {
+    "text": "Поемам повече отговорност",
+    "transcription": "/poˈemɐm povˈetʃe ˌodɡovˈornost/"
+  },
+  "take_on_staff": {
+    "text": "Наемам нови служители",
+    "transcription": "/naˈemɐm nˈoviː sɫˌuʒitˈeliː/"
+  },
+  "take_on_opponent": {
+    "text": "Изправям се срещу силен противник",
+    "transcription": "/isprˈavʲɐm se srˌeʃtusˈilen protˈivnik/"
+  },
+  "take_after_parent": {
+    "text": "Приличам на родител",
+    "transcription": "/prilˈitʃɐm nˌɐrodˈitel/"
+  },
+  "take_apart_radio": {
+    "text": "Разглобявам радио",
+    "transcription": "/rˌɐzɡɫobʲˈavɐm radˈio/"
+  },
+  "take_away_plates": {
+    "text": "Отнасям празните чинии",
+    "transcription": "/otnˈaʂɐm praznˈite tʃinˈiiː/"
+  },
+  "take_away_food": {
+    "text": "Вземам храна за вкъщи",
+    "transcription": "/vzˈemɐm xrˈanɐ zafkˈəʃtiː/"
+  },
+  "take_away_pain": {
+    "text": "Облекчавам болката",
+    "transcription": "/ˌoblektʃˈavɐm boɫkˈatɐ/"
+  },
+  "take_aback_surprise": {
+    "text": "Изненадан съм от новината",
+    "transcription": "/ˌiznenˈadɐn səm ˈot nˌovinˈatɐ/"
+  },
+  "take_to_colleague": {
+    "text": "Харесвам нов колега",
+    "transcription": "/xarˈesvɐm nˈof kolˈeɡɐ/"
+  },
+  "take_through_plan": {
+    "text": "Обяснявам план стъпка по стъпка",
+    "transcription": "/ˌobʲasɲˈavɐm pɫˈan stˈəpkɐ postˈəpkɐ/"
+  }
+}

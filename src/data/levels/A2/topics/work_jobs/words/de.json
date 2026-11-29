@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "text": "Buchhalter",
+    "transcription": "/bˈʊxhaltɜ/"
+  },
+  "electrician": {
+    "text": "Elektriker",
+    "transcription": "/eːlˈɛktɾɪkɜ/"
+  },
+  "plumber": {
+    "text": "Klempner",
+    "transcription": "/klˈɛmpnɜ/"
+  },
+  "hairdresser": {
+    "text": "Friseur",
+    "transcription": "/friːzˈøːɾ/"
+  },
+  "mechanic": {
+    "text": "Automechaniker",
+    "transcription": "/ˈaʊtoːmˌɛçanˌɪkɜ/"
+  },
+  "cook_job": {
+    "text": "Koch",
+    "transcription": "/kˈɔx/"
+  },
+  "cashier": {
+    "text": "Kassierer",
+    "transcription": "/kasˈiːrɜ/"
+  },
+  "delivery_driver": {
+    "text": "Paketzusteller",
+    "transcription": "/pakˈeːtsʊʃtˌɛlɜ/"
+  },
+  "office_assistant": {
+    "text": "Bürohilfe",
+    "transcription": "/bˈyːroːˌɪlfə/"
+  },
+  "sales_assistant": {
+    "text": "Verkäufer",
+    "transcription": "/fɛɾkˈɔøfɜ/"
+  },
+  "job_ad": {
+    "text": "Stellenanzeige",
+    "transcription": "/ʃtˈɛlənˌantsaɪɡə/"
+  },
+  "cv": {
+    "text": "Lebenslauf",
+    "transcription": "/lˈeːbənslˌaʊf/"
+  },
+  "cover_letter": {
+    "text": "Anschreiben",
+    "transcription": "/ˈanʃrˌaɪbən/"
+  },
+  "interview": {
+    "text": "Vorstellungsgespräch",
+    "transcription": "/fˈoːɾʃtˌɛlʊŋsɡəʃpɾˌɛːç/"
+  },
+  "work_experience": {
+    "text": "Berufserfahrung",
+    "transcription": "/bərˈʊfzɜfˌɑːrʊŋ/"
+  },
+  "training": {
+    "text": "Berufliche Schulung",
+    "transcription": "/bərˈuːflɪçə ʃˈuːlˌʊŋ/"
+  },
+  "employment_contract": {
+    "text": "Arbeitsvertrag",
+    "transcription": "/ˈaɾbaɪtsfɜtɾˌɑːk/"
+  },
+  "salary": {
+    "text": "Gehalt",
+    "transcription": "/ɡəhˈalt/"
+  },
+  "start_date": {
+    "text": "Arbeitsbeginn",
+    "transcription": "/ˈaɾbaɪtsbˌeːɡɪn/"
+  },
+  "working_hours": {
+    "text": "Arbeitszeiten",
+    "transcription": "/ˈaɾbaɪtstsˌaɪtən/"
+  },
+  "team": {
+    "text": "Team",
+    "transcription": "/tiːm/"
+  },
+  "colleague": {
+    "text": "Kollege",
+    "transcription": "/kɔlˈeːɡə/"
+  },
+  "manager": {
+    "text": "Vorgesetzte",
+    "transcription": "/fˈoːɾɡəzˌɛtstə/"
+  },
+  "client": {
+    "text": "Kunde",
+    "transcription": "/kˈʊndə/"
+  },
+  "meeting": {
+    "text": "Besprechung",
+    "transcription": "/bəʃpɾˈɛçʊŋ/"
+  },
+  "task": {
+    "text": "Aufgabe",
+    "transcription": "/ˈaʊfɡˌɑːbə/"
+  },
+  "deadline": {
+    "text": "Frist",
+    "transcription": "/frˈɪst/"
+  },
+  "report": {
+    "text": "Bericht",
+    "transcription": "/bərˈɪçt/"
+  },
+  "schedule": {
+    "text": "Zeitplan",
+    "transcription": "/tsˈaɪtplˌɑːn/"
+  },
+  "shift": {
+    "text": "Schicht",
+    "transcription": "/ʃˈɪçt/"
+  }
+}

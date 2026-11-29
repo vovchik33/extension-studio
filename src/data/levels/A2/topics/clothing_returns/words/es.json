@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "text": "Blusa",
+    "transcription": "/blˈusa/"
+  },
+  "sweatshirt": {
+    "text": "Sudadera",
+    "transcription": "/sˌuðaðˈeɾa/"
+  },
+  "cardigan": {
+    "text": "Chaqueta de punto",
+    "transcription": "/tʃakˈeta ðe pˈunto/"
+  },
+  "raincoat": {
+    "text": "Impermeable",
+    "transcription": "/ˌimpeɾmeˈaβle/"
+  },
+  "tracksuit": {
+    "text": "Chándal",
+    "transcription": "/tʃˈandal/"
+  },
+  "shorts": {
+    "text": "Pantalones cortos",
+    "transcription": "/pˌantalˈones kˈoɾtos/"
+  },
+  "swimsuit": {
+    "text": "Bañador",
+    "transcription": "/bˌaɲaðˈoɾ/"
+  },
+  "scarf": {
+    "text": "Bufanda",
+    "transcription": "/bufˈanda/"
+  },
+  "belt": {
+    "text": "Cinturón",
+    "transcription": "/θˌintuɾˈon/"
+  },
+  "ankle_boots": {
+    "text": "Botines",
+    "transcription": "/botˈines/"
+  },
+  "button": {
+    "text": "Botón",
+    "transcription": "/botˈon/"
+  },
+  "zip": {
+    "text": "Cremallera",
+    "transcription": "/kɾˌemaʎˈeɾa/"
+  },
+  "pocket": {
+    "text": "Bolsillo",
+    "transcription": "/bolsˈiʎo/"
+  },
+  "sleeve": {
+    "text": "Manga",
+    "transcription": "/mˈaŋɡa/"
+  },
+  "collar": {
+    "text": "Cuello",
+    "transcription": "/kwˈeʎo/"
+  },
+  "hood": {
+    "text": "Capucha",
+    "transcription": "/kapˈutʃa/"
+  },
+  "lining": {
+    "text": "Forro",
+    "transcription": "/fˈoro/"
+  },
+  "seam": {
+    "text": "Costura",
+    "transcription": "/kostˈuɾa/"
+  },
+  "care_label": {
+    "text": "Etiqueta de lavado",
+    "transcription": "/ˌetikˈeta ðe laβˈaðo/"
+  },
+  "price_tag": {
+    "text": "Etiqueta del precio",
+    "transcription": "/ˌetikˈeta ðel pɾˈeθjo/"
+  },
+  "fitting_room": {
+    "text": "Probador",
+    "transcription": "/pɾˌoβaðˈoɾ/"
+  },
+  "size_chart": {
+    "text": "Tabla de tallas",
+    "transcription": "/tˈaβla ðe tˈaʎas/"
+  },
+  "stock": {
+    "text": "Existencias",
+    "transcription": "/ˌeksistˈɛnθjas/"
+  },
+  "clearance": {
+    "text": "Liquidación",
+    "transcription": "/lˌikiðaθjˈon/"
+  },
+  "defect": {
+    "text": "Defecto",
+    "transcription": "/defˈekto/"
+  },
+  "return_item": {
+    "text": "Devolución",
+    "transcription": "/dˌeβoluθjˈon/"
+  },
+  "exchange": {
+    "text": "Cambio de un artículo",
+    "transcription": "/kˈambjo ðe ˈun aɾtˈikulo/"
+  },
+  "refund": {
+    "text": "Reembolso",
+    "transcription": "/rˌeembˈolso/"
+  },
+  "store_credit": {
+    "text": "Saldo a favor en tienda",
+    "transcription": "/sˈalðo a faβˈoɾ en tjˈɛnda/"
+  },
+  "return_period": {
+    "text": "Plazo de devolución",
+    "transcription": "/plˈaθo ðe ðˌeβoluθjˈon/"
+  }
+}

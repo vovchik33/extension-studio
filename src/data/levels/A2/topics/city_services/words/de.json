@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "text": "Rathaus",
+    "transcription": "/rˈataʊs/"
+  },
+  "police_station": {
+    "text": "Polizeiwache",
+    "transcription": "/pˈoːliːtsˌaɪvaxə/"
+  },
+  "fire_station": {
+    "text": "Feuerwache",
+    "transcription": "/fˈɔøɜvˌaxə/"
+  },
+  "community_centre": {
+    "text": "Bürgerzentrum",
+    "transcription": "/bˈʏɾɡɜtsˌɛntɾʊm/"
+  },
+  "tourist_office": {
+    "text": "Touristeninformation",
+    "transcription": "/tˌuːrɪstˌeːnɪnfˌɔɾmatsjˈoːn/"
+  },
+  "recycling_centre": {
+    "text": "Wertstoffhof",
+    "transcription": "/vˈɛɾtstɔfhˌoːf/"
+  },
+  "laundrette": {
+    "text": "Waschsalon",
+    "transcription": "/vˈaʃzˌɑloːn/"
+  },
+  "parcel_locker": {
+    "text": "Packstation",
+    "transcription": "/pˌakstatsjˈoːn/"
+  },
+  "service_desk": {
+    "text": "Serviceschalter",
+    "transcription": "/zˈɛɾviːkˌɛʃaltɜ/"
+  },
+  "lost_property_office": {
+    "text": "Fundbüro",
+    "transcription": "/fˈʊndbyːrˌoː/"
+  },
+  "application_form": {
+    "text": "Antragsformular",
+    "transcription": "/ˈantɾˌaksfɔɾmuːlˌɑːɾ/"
+  },
+  "identity_card": {
+    "text": "Personalausweis",
+    "transcription": "/pɛɾzˈoːnalˌaʊsvaɪs/"
+  },
+  "address": {
+    "text": "Adresse",
+    "transcription": "/adɾˈɛsə/"
+  },
+  "postcode": {
+    "text": "Postleitzahl",
+    "transcription": "/pˈɔstlaɪtsˌɑːl/"
+  },
+  "signature": {
+    "text": "Unterschrift",
+    "transcription": "/ˈʊntɜʃrˌɪft/"
+  },
+  "copy": {
+    "text": "Kopie",
+    "transcription": "/koːpˈiː/"
+  },
+  "original": {
+    "text": "Original",
+    "transcription": "/ˌoːrɪɡiːnˈɑːl/"
+  },
+  "birth_certificate": {
+    "text": "Geburtsurkunde",
+    "transcription": "/ɡəbˈʊɐtzʊɐkˌʊndə/"
+  },
+  "proof_of_address": {
+    "text": "Adressnachweis",
+    "transcription": "/ˈadɾɛsnˌaxvaɪs/"
+  },
+  "photo_id": {
+    "text": "Lichtbildausweis",
+    "transcription": "/lˈɪçtbɪldˌaʊsvaɪs/"
+  },
+  "envelope": {
+    "text": "Umschlag",
+    "transcription": "/ˈʊmʃlˌɑːk/"
+  },
+  "stamp": {
+    "text": "Briefmarke",
+    "transcription": "/bɾˈiːfmaɾkə/"
+  },
+  "postcard": {
+    "text": "Postkarte",
+    "transcription": "/pˈɔstkaɾtə/"
+  },
+  "parcel": {
+    "text": "Paket",
+    "transcription": "/pakˈeːt/"
+  },
+  "label": {
+    "text": "Etikett",
+    "transcription": "/ˌeːtiːkˈɛt/"
+  },
+  "tracking_number": {
+    "text": "Sendungsnummer",
+    "transcription": "/zˈɛndʊŋsnˌʊmɜ/"
+  },
+  "sender": {
+    "text": "Absender",
+    "transcription": "/ˈapzəndɜ/"
+  },
+  "recipient": {
+    "text": "Empfänger",
+    "transcription": "/ɛmpfˈɛŋɜ/"
+  },
+  "delivery_fee": {
+    "text": "Versandgebühr",
+    "transcription": "/fɛɾzˈandɡeːbˌyːɾ/"
+  },
+  "delivery_notice": {
+    "text": "Lieferbenachrichtigung",
+    "transcription": "/lˈiːfɜbˌɛnaxrˌɪçtɪɡˌʊŋ/"
+  }
+}

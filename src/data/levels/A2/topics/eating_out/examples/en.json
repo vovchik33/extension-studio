@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "one": "What can I ask the waiter about? — The menu.",
+    "two": "Do you have a menu?"
+  },
+  "daily_special": {
+    "one": "What can I ask the waiter about? — The daily special.",
+    "two": "Do you have the daily special?"
+  },
+  "starter": {
+    "one": "What would you like as a starter?",
+    "two": "We ordered two starters to share."
+  },
+  "main_course": {
+    "one": "What can I ask the waiter about? — The main course.",
+    "two": "Do you have a main course?"
+  },
+  "side_dish": {
+    "one": "What can I ask the waiter about? — The side dish.",
+    "two": "Do you have a side dish?"
+  },
+  "dessert": {
+    "one": "What can I ask the waiter about? — The dessert.",
+    "two": "Do you have a dessert?"
+  },
+  "kids_menu": {
+    "one": "What can I ask the waiter about? — The kids' menu.",
+    "two": "Do you have a kids' menu?"
+  },
+  "drinks_menu": {
+    "one": "What can I ask the waiter about? — The drinks menu.",
+    "two": "Do you have a drinks menu?"
+  },
+  "vegetarian_option": {
+    "one": "What can I ask the waiter about? — The vegetarian option.",
+    "two": "Do you have a vegetarian option?"
+  },
+  "set_menu": {
+    "one": "What can I ask the waiter about? — The set menu.",
+    "two": "Do you have a set menu?"
+  },
+  "omelette": {
+    "one": "I think I’ll have an omelette.",
+    "two": "How about an omelette for the children?"
+  },
+  "roast_chicken": {
+    "one": "I think I’ll have roast chicken.",
+    "two": "How about roast chicken for the children?"
+  },
+  "grilled_fish": {
+    "one": "I think I’ll have grilled fish.",
+    "two": "How about grilled fish for the children?"
+  },
+  "vegetable_stew": {
+    "one": "I think I’ll have vegetable stew.",
+    "two": "How about vegetable stew for the children?"
+  },
+  "fried_rice": {
+    "one": "I think I’ll have fried rice.",
+    "two": "How about fried rice for the children?"
+  },
+  "mashed_potatoes": {
+    "one": "I think I’ll have mashed potatoes.",
+    "two": "How about mashed potatoes for the children?"
+  },
+  "fruit_salad": {
+    "one": "I think I’ll have fruit salad.",
+    "two": "How about fruit salad for the children?"
+  },
+  "apple_pie": {
+    "one": "I think I’ll have apple pie.",
+    "two": "How about apple pie for the children?"
+  },
+  "ice_cream": {
+    "one": "I think I’ll have ice cream.",
+    "two": "How about ice cream for the children?"
+  },
+  "cheesecake": {
+    "one": "I think I’ll have cheesecake.",
+    "two": "How about cheesecake for the children?"
+  },
+  "spicy": {
+    "one": "Is the food spicy?",
+    "two": "I like it when the food is spicy."
+  },
+  "salty": {
+    "one": "Is the food salty?",
+    "two": "I like it when the food is salty."
+  },
+  "sweet": {
+    "one": "Is the food sweet?",
+    "two": "I like it when the food is sweet."
+  },
+  "sour": {
+    "one": "Is the food sour?",
+    "two": "I like it when the food is sour."
+  },
+  "bitter": {
+    "one": "Is the food bitter?",
+    "two": "I like it when the food is bitter."
+  },
+  "crispy": {
+    "one": "Is the food crispy?",
+    "two": "I like it when the food is crispy."
+  },
+  "greasy": {
+    "one": "Is the food greasy?",
+    "two": "I like it when the food is greasy."
+  },
+  "vegetarian": {
+    "one": "Is the food vegetarian?",
+    "two": "I like it when the food is vegetarian."
+  },
+  "gluten_free": {
+    "one": "Is the food gluten-free?",
+    "two": "I like it when the food is gluten-free."
+  },
+  "homemade": {
+    "one": "Is the food homemade?",
+    "two": "I like it when the food is homemade."
+  }
+}

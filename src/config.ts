@@ -16,6 +16,9 @@ export const locales: Record<string, string> = {
   bg: "bg-BG",
   es: "es-ES",
   uk: "uk-UA",
+  de: "de-DE",
+  pl: "pl-PL",
+  ro: "ro-RO",
 };
 export const levels: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
 export const themes: Theme[] = [

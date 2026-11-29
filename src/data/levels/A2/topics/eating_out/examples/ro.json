@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "one": "Ce pot cere de la ospătar? — Un meniu.",
+    "two": "Aveți un meniu?"
+  },
+  "daily_special": {
+    "one": "Ce pot cere de la ospătar? — Felul zilei.",
+    "two": "Aveți felul zilei?"
+  },
+  "starter": {
+    "one": "Ce doriți ca aperitiv?",
+    "two": "Am comandat două aperitive pe care să le împărțim."
+  },
+  "main_course": {
+    "one": "Ce pot cere de la ospătar? — Un fel principal.",
+    "two": "Aveți un fel principal?"
+  },
+  "side_dish": {
+    "one": "Ce pot cere de la ospătar? — O garnitură.",
+    "two": "Aveți o garnitură?"
+  },
+  "dessert": {
+    "one": "Ce pot cere de la ospătar? — Un desert.",
+    "two": "Aveți un desert?"
+  },
+  "kids_menu": {
+    "one": "Ce pot cere de la ospătar? — Un meniu pentru copii.",
+    "two": "Aveți un meniu pentru copii?"
+  },
+  "drinks_menu": {
+    "one": "Ce pot cere de la ospătar? — Un meniu de băuturi.",
+    "two": "Aveți un meniu de băuturi?"
+  },
+  "vegetarian_option": {
+    "one": "Ce pot cere de la ospătar? — O opțiune vegetariană.",
+    "two": "Aveți o opțiune vegetariană?"
+  },
+  "set_menu": {
+    "one": "Ce pot cere de la ospătar? — Un meniu fix.",
+    "two": "Aveți un meniu fix?"
+  },
+  "omelette": {
+    "one": "Cred că o să iau omletă.",
+    "two": "Ce zici de omletă pentru copii?"
+  },
+  "roast_chicken": {
+    "one": "Cred că o să iau pui la cuptor.",
+    "two": "Ce zici de pui la cuptor pentru copii?"
+  },
+  "grilled_fish": {
+    "one": "Cred că o să iau pește la grătar.",
+    "two": "Ce zici de pește la grătar pentru copii?"
+  },
+  "vegetable_stew": {
+    "one": "Cred că o să iau tocană de legume.",
+    "two": "Ce zici de tocană de legume pentru copii?"
+  },
+  "fried_rice": {
+    "one": "Cred că o să iau orez prăjit.",
+    "two": "Ce zici de orez prăjit pentru copii?"
+  },
+  "mashed_potatoes": {
+    "one": "Cred că o să iau piure de cartofi.",
+    "two": "Ce zici de piure de cartofi pentru copii?"
+  },
+  "fruit_salad": {
+    "one": "Cred că o să iau salată de fructe.",
+    "two": "Ce zici de salată de fructe pentru copii?"
+  },
+  "apple_pie": {
+    "one": "Cred că o să iau plăcintă cu mere.",
+    "two": "Ce zici de plăcintă cu mere pentru copii?"
+  },
+  "ice_cream": {
+    "one": "Cred că o să iau înghețată.",
+    "two": "Ce zici de înghețată pentru copii?"
+  },
+  "cheesecake": {
+    "one": "Cred că o să iau prăjitură cu brânză.",
+    "two": "Ce zici de prăjitură cu brânză pentru copii?"
+  },
+  "spicy": {
+    "one": "Mâncarea e picantă?",
+    "two": "Îmi place când mâncarea e picantă."
+  },
+  "salty": {
+    "one": "Mâncarea e sărată?",
+    "two": "Îmi place când mâncarea e sărată."
+  },
+  "sweet": {
+    "one": "Mâncarea e dulce?",
+    "two": "Îmi place când mâncarea e dulce."
+  },
+  "sour": {
+    "one": "Mâncarea e acră?",
+    "two": "Îmi place când mâncarea e acră."
+  },
+  "bitter": {
+    "one": "Mâncarea e amară?",
+    "two": "Îmi place când mâncarea e amară."
+  },
+  "crispy": {
+    "one": "Mâncarea e crocantă?",
+    "two": "Îmi place când mâncarea e crocantă."
+  },
+  "greasy": {
+    "one": "Mâncarea e grasă?",
+    "two": "Îmi place când mâncarea e grasă."
+  },
+  "vegetarian": {
+    "one": "Mâncarea e vegetariană?",
+    "two": "Îmi place când mâncarea e vegetariană."
+  },
+  "gluten_free": {
+    "one": "Mâncarea e fără gluten?",
+    "two": "Îmi place când mâncarea e fără gluten."
+  },
+  "homemade": {
+    "one": "Mâncarea e de casă?",
+    "two": "Îmi place când mâncarea e de casă."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "text": "Alquiler",
+    "transcription": "/ˌalkilˈeɾ/"
+  },
+  "deposit": {
+    "text": "Fianza",
+    "transcription": "/fjˈanθa/"
+  },
+  "lease": {
+    "text": "Contrato de alquiler",
+    "transcription": "/kontɾˈato ðe ˌalkilˈeɾ/"
+  },
+  "monthly_costs": {
+    "text": "Gastos mensuales",
+    "transcription": "/ɡˈastos menswˈales/"
+  },
+  "move_in_date": {
+    "text": "Fecha de entrada",
+    "transcription": "/fˈetʃa ðe entɾˈaða/"
+  },
+  "parking_space": {
+    "text": "Plaza de aparcamiento",
+    "transcription": "/plˈaθa ðe ˌapaɾkamjˈɛnto/"
+  },
+  "storage_room": {
+    "text": "Trastero",
+    "transcription": "/tɾastˈeɾo/"
+  },
+  "shared_garden": {
+    "text": "Jardín comunitario",
+    "transcription": "/xaɾðˈin kˌomunitˈaɾjo/"
+  },
+  "heating": {
+    "text": "Calefacción",
+    "transcription": "/kˌalefakθjˈon/"
+  },
+  "internet_connection": {
+    "text": "Conexión a internet",
+    "transcription": "/kˌoneksjˈon a ˌinteɾnˈet/"
+  },
+  "leak": {
+    "text": "Fuga de agua",
+    "transcription": "/fˈuɣa ðe ˈaɣwa/"
+  },
+  "crack": {
+    "text": "Grieta",
+    "transcription": "/ɡɾiˈeta/"
+  },
+  "broken_lock": {
+    "text": "Cerradura rota",
+    "transcription": "/θˌeraðˈuɾa rˈota/"
+  },
+  "blocked_drain": {
+    "text": "Desagüe atascado",
+    "transcription": "/dˌesaɣˈue ˌataskˈaðo/"
+  },
+  "dripping_tap": {
+    "text": "Grifo que gotea",
+    "transcription": "/ɡɾˈifo ke ɣotˈea/"
+  },
+  "loose_handle": {
+    "text": "Tirador flojo",
+    "transcription": "/tˌiɾaðˈoɾ flˈoxo/"
+  },
+  "broken_tile": {
+    "text": "Baldosa rota",
+    "transcription": "/balðˈosa rˈota/"
+  },
+  "power_cut": {
+    "text": "Corte de luz",
+    "transcription": "/kˈoɾte ðe lˈuθ/"
+  },
+  "dampness": {
+    "text": "Humedad",
+    "transcription": "/ˌumeðˈad/"
+  },
+  "mould": {
+    "text": "Moho",
+    "transcription": "/mˈoo/"
+  },
+  "hammer": {
+    "text": "Martillo",
+    "transcription": "/maɾtˈiʎo/"
+  },
+  "screwdriver": {
+    "text": "Destornillador",
+    "transcription": "/dˌestoɾnˌiʎaðˈoɾ/"
+  },
+  "wrench": {
+    "text": "Llave inglesa",
+    "transcription": "/ʎˈaβe iŋɡlˈesa/"
+  },
+  "pliers": {
+    "text": "Alicates",
+    "transcription": "/ˌalikˈates/"
+  },
+  "drill": {
+    "text": "Taladro",
+    "transcription": "/talˈaðɾo/"
+  },
+  "measuring_tape": {
+    "text": "Cinta métrica",
+    "transcription": "/θˈinta mˈetɾika/"
+  },
+  "screw": {
+    "text": "Tornillo",
+    "transcription": "/toɾnˈiʎo/"
+  },
+  "nail": {
+    "text": "Clavo",
+    "transcription": "/klˈaβo/"
+  },
+  "duct_tape": {
+    "text": "Cinta americana",
+    "transcription": "/θˈinta ˌameɾikˈana/"
+  },
+  "protective_gloves": {
+    "text": "Guantes de protección",
+    "transcription": "/ɡwˈantes ðe pɾˌotekθjˈon/"
+  }
+}

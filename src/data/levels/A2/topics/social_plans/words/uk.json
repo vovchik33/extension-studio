@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "text": "Запрошення",
+    "transcription": "/zaprˈoʃɛnɲa/"
+  },
+  "get_together": {
+    "text": "Зустріч із друзями",
+    "transcription": "/zust̪rˈiːtʃ ˈiːz druzjˈamɪ/"
+  },
+  "birthday_party": {
+    "text": "Вечірка на день народження",
+    "transcription": "/βɛtʃˈiːrka nˈa dˈɛɲ narˈodʒɛnɲa/"
+  },
+  "host": {
+    "text": "Господар",
+    "transcription": "/hospˈodar/"
+  },
+  "guest_list": {
+    "text": "Список гостей",
+    "transcription": "/spɪsˈok hˈost̪ɛj/"
+  },
+  "meeting_point": {
+    "text": "Місце зустрічі",
+    "transcription": "/mˈiːstsɛ zust̪rˈiːtʃiː/"
+  },
+  "celebration": {
+    "text": "Святкування",
+    "transcription": "/zβjat̪kˈuβanɲa/"
+  },
+  "gift": {
+    "text": "Подарунок",
+    "transcription": "/podarˈunok/"
+  },
+  "surprise": {
+    "text": "Сюрприз",
+    "transcription": "/sjˈurprɪz/"
+  },
+  "congratulations": {
+    "text": "Вітання",
+    "transcription": "/βiːt̪ˈanɲa/"
+  },
+  "invite": {
+    "text": "Запросити когось",
+    "transcription": "/zaprˈosɪt̪ɪ kˈohos/"
+  },
+  "accept": {
+    "text": "Прийняти запрошення",
+    "transcription": "/prɪjɲˈat̪ɪ zaprˈoʃɛnɲa/"
+  },
+  "decline": {
+    "text": "Відхилити запрошення",
+    "transcription": "/βiːtxˈɪlɪt̪ɪ zaprˈoʃɛnɲa/"
+  },
+  "suggest": {
+    "text": "Запропонувати ідею",
+    "transcription": "/zapropˈonuβat̪ɪ iːdˈɛju/"
+  },
+  "confirm": {
+    "text": "Підтвердити домовленість",
+    "transcription": "/piːdd̪βˈɛrdɪt̪ɪ domoβlˈɛɲiːst/"
+  },
+  "reschedule": {
+    "text": "Перенести зустріч",
+    "transcription": "/pɛrˈɛnɛst̪ɪ zust̪rˈiːtʃ/"
+  },
+  "cancel": {
+    "text": "Скасувати зустріч",
+    "transcription": "/skasˈuβat̪ɪ zust̪rˈiːtʃ/"
+  },
+  "bring_a_friend": {
+    "text": "Привести друга",
+    "transcription": "/prɪβˈɛst̪ɪ drˈuha/"
+  },
+  "arrive_on_time": {
+    "text": "Прибути вчасно",
+    "transcription": "/prɪbˈut̪ɪ ftʃˈasno/"
+  },
+  "pick_someone_up": {
+    "text": "Заїхати по когось",
+    "transcription": "/zajˈiːxat̪ɪ pˈo kˈohos/"
+  },
+  "this_weekend": {
+    "text": "Цими вихідними",
+    "transcription": "/tsˈɪmɪ βɪxˈiːdnɪmɪ/"
+  },
+  "next_weekend": {
+    "text": "Наступними вихідними",
+    "transcription": "/nast̪ˈupnɪmɪ βɪxˈiːdnɪmɪ/"
+  },
+  "after_work": {
+    "text": "Після роботи",
+    "transcription": "/pˈiːsʎa robˈot̪ɪ/"
+  },
+  "before_lunch": {
+    "text": "До обіду",
+    "transcription": "/dˈo obˈiːdu/"
+  },
+  "around_noon": {
+    "text": "Близько полудня",
+    "transcription": "/blˈɪzko polˈudɲa/"
+  },
+  "early_in_the_morning": {
+    "text": "Рано-вранці",
+    "transcription": "/rˈanoβrˈantsiː/"
+  },
+  "late_in_the_evening": {
+    "text": "Пізно ввечері",
+    "transcription": "/pˈiːzno ββɛtʃˈɛriː/"
+  },
+  "in_half_an_hour": {
+    "text": "За пів години",
+    "transcription": "/zˈa pˈiːf hodˈɪnɪ/"
+  },
+  "in_a_few_days": {
+    "text": "За кілька днів",
+    "transcription": "/zˈa kˈiːʎka dɲˈiːβ/"
+  },
+  "as_soon_as_possible": {
+    "text": "Якомога швидше",
+    "transcription": "/jakˈomoha ɬβˈɪtʃɛ/"
+  }
+}

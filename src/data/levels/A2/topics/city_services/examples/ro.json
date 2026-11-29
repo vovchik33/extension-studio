@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "one": "Primăria este deschisă sâmbăta?",
+    "two": "Poți lua formularul de la primărie."
+  },
+  "police_station": {
+    "one": "Caut locul acesta: secție de poliție. E departe?",
+    "two": "Ce este lângă parc? — O secție de poliție."
+  },
+  "fire_station": {
+    "one": "Caut locul acesta: stație de pompieri. E departe?",
+    "two": "Ce este lângă parc? — O stație de pompieri."
+  },
+  "community_centre": {
+    "one": "Caut locul acesta: centru comunitar. E departe?",
+    "two": "Ce este lângă parc? — Un centru comunitar."
+  },
+  "tourist_office": {
+    "one": "Caut locul acesta: centru de informare turistică. E departe?",
+    "two": "Ce este lângă parc? — Un centru de informare turistică."
+  },
+  "recycling_centre": {
+    "one": "Caut locul acesta: centru de reciclare. E departe?",
+    "two": "Ce este lângă parc? — Un centru de reciclare."
+  },
+  "laundrette": {
+    "one": "Caut locul acesta: spălătorie cu autoservire. E departe?",
+    "two": "Ce este lângă parc? — O spălătorie cu autoservire."
+  },
+  "parcel_locker": {
+    "one": "Caut locul acesta: automat de colete. E departe?",
+    "two": "Ce este lângă parc? — Un automat de colete."
+  },
+  "service_desk": {
+    "one": "Caut locul acesta: ghișeu de informații. E departe?",
+    "two": "Ce este lângă parc? — Un ghișeu de informații."
+  },
+  "lost_property_office": {
+    "one": "Caut locul acesta: birou de obiecte pierdute. E departe?",
+    "two": "Ce este lângă parc? — Un birou de obiecte pierdute."
+  },
+  "application_form": {
+    "one": "Ce lipsește din dosar? — Un formular de cerere.",
+    "two": "Înainte să depui actele, verifică următorul lucru: formular de cerere."
+  },
+  "identity_card": {
+    "one": "Ce lipsește din dosar? — Un act de identitate.",
+    "two": "Înainte să depui actele, verifică următorul lucru: act de identitate."
+  },
+  "address": {
+    "one": "Ce lipsește din dosar? — O adresă.",
+    "two": "Înainte să depui actele, verifică următorul lucru: adresă."
+  },
+  "postcode": {
+    "one": "Ce lipsește din dosar? — Un cod poștal.",
+    "two": "Înainte să depui actele, verifică următorul lucru: cod poștal."
+  },
+  "signature": {
+    "one": "Ce lipsește din dosar? — O semnătură.",
+    "two": "Înainte să depui actele, verifică următorul lucru: semnătură."
+  },
+  "copy": {
+    "one": "Ce lipsește din dosar? — O copie.",
+    "two": "Înainte să depui actele, verifică următorul lucru: copie."
+  },
+  "original": {
+    "one": "Ce lipsește din dosar? — Un original.",
+    "two": "Înainte să depui actele, verifică următorul lucru: original."
+  },
+  "birth_certificate": {
+    "one": "Ce lipsește din dosar? — Un certificat de naștere.",
+    "two": "Înainte să depui actele, verifică următorul lucru: certificat de naștere."
+  },
+  "proof_of_address": {
+    "one": "Ce lipsește din dosar? — O dovadă a adresei.",
+    "two": "Înainte să depui actele, verifică următorul lucru: dovadă a adresei."
+  },
+  "photo_id": {
+    "one": "Ce lipsește din dosar? — Un act cu fotografie.",
+    "two": "Înainte să depui actele, verifică următorul lucru: act cu fotografie."
+  },
+  "envelope": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: plic.",
+    "two": "Poți verifica pentru mine următorul lucru: plic?"
+  },
+  "stamp": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: timbru poștal.",
+    "two": "Poți verifica pentru mine următorul lucru: timbru poștal?"
+  },
+  "postcard": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: carte poștală.",
+    "two": "Poți verifica pentru mine următorul lucru: carte poștală?"
+  },
+  "parcel": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: colet.",
+    "two": "Poți verifica pentru mine următorul lucru: colet?"
+  },
+  "label": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: etichetă.",
+    "two": "Poți verifica pentru mine următorul lucru: etichetă?"
+  },
+  "tracking_number": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: număr de urmărire.",
+    "two": "Poți verifica pentru mine următorul lucru: număr de urmărire?"
+  },
+  "sender": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: expeditor.",
+    "two": "Poți verifica pentru mine următorul lucru: expeditor?"
+  },
+  "recipient": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: destinatar.",
+    "two": "Poți verifica pentru mine următorul lucru: destinatar?"
+  },
+  "delivery_fee": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: taxă de livrare.",
+    "two": "Poți verifica pentru mine următorul lucru: taxă de livrare?"
+  },
+  "delivery_notice": {
+    "one": "Despre ce întrebi la poștă? — Despre asta: notificare de livrare.",
+    "two": "Poți verifica pentru mine următorul lucru: notificare de livrare?"
+  }
+}

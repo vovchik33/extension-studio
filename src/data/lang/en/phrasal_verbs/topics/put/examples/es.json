@@ -1,0 +1,302 @@
+{
+  "put_on_coat": {
+    "one": "Ponte un abrigo antes de salir.",
+    "two": "¿Cómo puedo ponerme un abrigo?",
+    "three": "Necesito ponerme un abrigo antes de salir a pasear.",
+    "four": "Pensé que tendría que ponerme un abrigo por el viento frío.",
+    "five": "Pude ponerme un abrigo sin molestar al gato.",
+    "six": "Puede que tenga que ponerme un abrigo encima del traje.",
+    "seven": "Me gustaría ponerme un abrigo antes de salir a pasear.",
+    "eight": "¿Tendré que ponerme un abrigo por el viento frío?"
+  },
+  "put_on_play": {
+    "one": "Nuestro colegio va a representar una obra de teatro el mes que viene.",
+    "two": "¿Cómo puedo representar una obra de teatro?",
+    "three": "Necesito representar una obra de teatro en el centro cultural.",
+    "four": "Pensé que tendría que representar una obra de teatro con el grupo de teatro del colegio.",
+    "five": "Pude representar una obra de teatro con poco presupuesto.",
+    "six": "Puede que tenga que representar una obra de teatro para un acto benéfico.",
+    "seven": "Me gustaría representar una obra de teatro en el centro cultural.",
+    "eight": "¿Tendré que representar una obra de teatro con el grupo de teatro del colegio?"
+  },
+  "put_on_weight": {
+    "one": "Ganó peso después de dejar de montar en bici.",
+    "two": "Estos vaqueros me aprietan. ¿He ganado peso?",
+    "three": "Podría ganar peso durante el invierno.",
+    "four": "Pensé que podía ganar peso después de cambiar mi rutina.",
+    "five": "Me preguntaba si podía ganar peso mientras trabajo desde casa.",
+    "six": "Puede que llegue a ganar peso durante las fiestas.",
+    "seven": "Me preocupaba la posibilidad de ganar peso durante el invierno.",
+    "eight": "¿Podría ganar peso después de cambiar mi rutina?"
+  },
+  "put_on_music": {
+    "one": "¿Puedes poner música tranquila?",
+    "two": "¿Cómo puedo poner música?",
+    "three": "Necesito poner música mientras preparo la cena.",
+    "four": "Pensé que tendría que poner música para los invitados.",
+    "five": "Pude poner música con los altavoces nuevos.",
+    "six": "Puede que tenga que poner música cuando los niños se acuesten.",
+    "seven": "Me gustaría poner música mientras preparo la cena.",
+    "eight": "¿Tendré que poner música para los invitados?"
+  },
+  "put_on_accent": {
+    "one": "Imitó un acento francés para la broma.",
+    "two": "¿Cómo puedo imitar un acento?",
+    "three": "Necesito imitar un acento para la obra del colegio.",
+    "four": "Pensé que tendría que imitar un acento sin sonar ridículo.",
+    "five": "Pude imitar un acento para hacer reír a mis amigos.",
+    "six": "Puede que tenga que imitar un acento durante la audición.",
+    "seven": "Me gustaría imitar un acento para la obra del colegio.",
+    "eight": "¿Tendré que imitar un acento sin sonar ridículo?"
+  },
+  "put_off_meeting": {
+    "one": "Aplazamos la reunión hasta el viernes.",
+    "two": "¿Cómo puedo aplazar una reunión?",
+    "three": "Necesito aplazar una reunión hasta que todos estén disponibles.",
+    "four": "Pensé que tendría que aplazar una reunión porque el encargado está fuera.",
+    "five": "Pude aplazar una reunión sin molestar a los clientes.",
+    "six": "Puede que tenga que aplazar una reunión una semana más.",
+    "seven": "Me gustaría aplazar una reunión hasta que todos estén disponibles.",
+    "eight": "¿Tendré que aplazar una reunión porque el encargado está fuera?"
+  },
+  "put_off_visitor": {
+    "one": "El viaje tan largo les quitó las ganas de venir de visita.",
+    "two": "¿Cómo puedo quitarle a alguien las ganas de visitar?",
+    "three": "Podría quitarle a alguien las ganas de visitar mencionando las obras de la carretera.",
+    "four": "Pensé que podía quitarle a alguien las ganas de visitar sin querer.",
+    "five": "Me preguntaba si podía quitarle a alguien las ganas de visitar exagerando el tiempo del viaje.",
+    "six": "Puede que llegue a quitarle a alguien las ganas de visitar con un comentario descuidado.",
+    "seven": "Me preocupaba la posibilidad de quitarle a alguien las ganas de visitar mencionando las obras de la carretera.",
+    "eight": "¿Podría quitarle a alguien las ganas de visitar sin querer?"
+  },
+  "put_off_food": {
+    "one": "Aquel olor desagradable me quitó el apetito.",
+    "two": "¿Cómo puedo quitarle el apetito a alguien?",
+    "three": "Podría quitarle el apetito a alguien describiendo un olor desagradable.",
+    "four": "Pensé que podía quitarle el apetito a alguien en la mesa durante la cena.",
+    "five": "Me preguntaba si podía quitarle el apetito a alguien sin darme cuenta.",
+    "six": "Puede que llegue a quitarle el apetito a alguien con esa historia.",
+    "seven": "Me preocupaba la posibilidad de quitarle el apetito a alguien describiendo un olor desagradable.",
+    "eight": "¿Podría quitarle el apetito a alguien en la mesa durante la cena?"
+  },
+  "put_out_fire": {
+    "one": "Los bomberos apagaron el incendio rápidamente.",
+    "two": "¿Cómo puedo apagar un incendio?",
+    "three": "Necesito apagar un incendio antes de que se extienda.",
+    "four": "Pensé que tendría que apagar un incendio sin ninguna ayuda.",
+    "five": "Pude apagar un incendio con el equipo disponible.",
+    "six": "Puede que tenga que apagar un incendio durante un simulacro de seguridad.",
+    "seven": "Me gustaría apagar un incendio antes de que se extienda.",
+    "eight": "¿Tendré que apagar un incendio sin ninguna ayuda?"
+  },
+  "put_out_rubbish": {
+    "one": "Sacamos los cubos de basura los martes por la noche.",
+    "two": "¿Cómo puedo sacar los cubos para la recogida de basura?",
+    "three": "Necesito sacar los cubos para la recogida de basura antes de que llegue el camión.",
+    "four": "Pensé que tendría que sacar los cubos para la recogida de basura otro día de esta semana.",
+    "five": "Pude sacar los cubos para la recogida de basura a pesar de la nieve.",
+    "six": "Puede que tenga que sacar los cubos para la recogida de basura por un vecino mayor.",
+    "seven": "Me gustaría sacar los cubos para la recogida de basura antes de que llegue el camión.",
+    "eight": "¿Tendré que sacar los cubos para la recogida de basura otro día de esta semana?"
+  },
+  "put_out_statement": {
+    "one": "La empresa publicó un comunicado esta mañana.",
+    "two": "¿Cómo puedo publicar un comunicado?",
+    "three": "Necesito publicar un comunicado antes de la rueda de prensa.",
+    "four": "Pensé que tendría que publicar un comunicado en nombre de la empresa.",
+    "five": "Pude publicar un comunicado en varios idiomas.",
+    "six": "Puede que tenga que publicar un comunicado después de comprobar los hechos.",
+    "seven": "Me gustaría publicar un comunicado antes de la rueda de prensa.",
+    "eight": "¿Tendré que publicar un comunicado en nombre de la empresa?"
+  },
+  "put_away_toys": {
+    "one": "Guarda tus juguetes antes de cenar, por favor.",
+    "two": "¿Cómo puedo guardar los juguetes?",
+    "three": "Necesito guardar los juguetes antes de que lleguen los invitados.",
+    "four": "Pensé que tendría que guardar los juguetes en las cajas correctas.",
+    "five": "Pude guardar los juguetes con ayuda de los niños.",
+    "six": "Puede que tenga que guardar los juguetes sin despertar al bebé.",
+    "seven": "Me gustaría guardar los juguetes antes de que lleguen los invitados.",
+    "eight": "¿Tendré que guardar los juguetes en las cajas correctas?"
+  },
+  "put_away_money": {
+    "one": "Cada mes ahorro un poco de dinero para las vacaciones.",
+    "two": "¿Cómo puedo ahorrar dinero para unas vacaciones?",
+    "three": "Necesito ahorrar dinero para unas vacaciones cada mes.",
+    "four": "Pensé que tendría que ahorrar dinero para unas vacaciones incluso con un sueldo pequeño.",
+    "five": "Pude ahorrar dinero para unas vacaciones reduciendo los gastos innecesarios.",
+    "six": "Puede que tenga que ahorrar dinero para unas vacaciones antes de reservar los vuelos.",
+    "seven": "Me gustaría ahorrar dinero para unas vacaciones cada mes.",
+    "eight": "¿Tendré que ahorrar dinero para unas vacaciones incluso con un sueldo pequeño?"
+  },
+  "put_back_book": {
+    "one": "Devuelve el libro a la estantería cuando termines.",
+    "two": "¿Cómo puedo devolver un libro a la estantería?",
+    "three": "Necesito devolver un libro a la estantería cuando termine de leer.",
+    "four": "Pensé que tendría que devolver un libro a la estantería en el lugar correcto.",
+    "five": "Pude devolver un libro a la estantería sin mover los demás libros.",
+    "six": "Puede que tenga que devolver un libro a la estantería antes de que cierre la biblioteca.",
+    "seven": "Me gustaría devolver un libro a la estantería cuando termine de leer.",
+    "eight": "¿Tendré que devolver un libro a la estantería en el lugar correcto?"
+  },
+  "put_back_clock": {
+    "one": "En otoño atrasamos los relojes una hora.",
+    "two": "¿Cómo puedo atrasar los relojes una hora?",
+    "three": "Necesito atrasar los relojes una hora antes de acostarme.",
+    "four": "Pensé que tendría que atrasar los relojes una hora en cada habitación.",
+    "five": "Pude atrasar los relojes una hora sin cambiar las alarmas.",
+    "six": "Puede que tenga que atrasar los relojes una hora cuando termine el horario de verano.",
+    "seven": "Me gustaría atrasar los relojes una hora antes de acostarme.",
+    "eight": "¿Tendré que atrasar los relojes una hora en cada habitación?"
+  },
+  "put_down_bag": {
+    "one": "Deja esa bolsa pesada en el suelo y descansa.",
+    "two": "¿Cómo puedo dejar una bolsa pesada en el suelo?",
+    "three": "Necesito dejar una bolsa pesada en el suelo para abrir la puerta con llave.",
+    "four": "Pensé que tendría que dejar una bolsa pesada en el suelo en una superficie limpia.",
+    "five": "Pude dejar una bolsa pesada en el suelo sin romper nada de dentro.",
+    "six": "Puede que tenga que dejar una bolsa pesada en el suelo para descansar un poco.",
+    "seven": "Me gustaría dejar una bolsa pesada en el suelo para abrir la puerta con llave.",
+    "eight": "¿Tendré que dejar una bolsa pesada en el suelo en una superficie limpia?"
+  },
+  "put_down_words": {
+    "one": "Intenta anotar tu idea en papel.",
+    "two": "¿Cómo puedo anotar una idea en papel?",
+    "three": "Necesito anotar una idea en papel antes de olvidarla.",
+    "four": "Pensé que tendría que anotar una idea en papel durante el viaje en tren.",
+    "five": "Pude anotar una idea en papel en unas frases claras.",
+    "six": "Puede que tenga que anotar una idea en papel después de hablar con el equipo.",
+    "seven": "Me gustaría anotar una idea en papel antes de olvidarla.",
+    "eight": "¿Tendré que anotar una idea en papel durante el viaje en tren?"
+  },
+  "put_down_person": {
+    "one": "La humilló con un comentario grosero.",
+    "two": "¿Cómo puedo humillar a alguien con un comentario grosero?",
+    "three": "Podría humillar a alguien con un comentario grosero delante de otras personas.",
+    "four": "Pensé que podía humillar a alguien con un comentario grosero durante una discusión.",
+    "five": "Me preguntaba si podía humillar a alguien con un comentario grosero sin querer.",
+    "six": "Puede que llegue a humillar a alguien con un comentario grosero en un correo electrónico.",
+    "seven": "Me preocupaba la posibilidad de humillar a alguien con un comentario grosero delante de otras personas.",
+    "eight": "¿Podría humillar a alguien con un comentario grosero durante una discusión?"
+  },
+  "put_down_deposit": {
+    "one": "Ayer pagamos una señal por el piso.",
+    "two": "¿Cómo puedo pagar una señal?",
+    "three": "Necesito pagar una señal para reservar el piso.",
+    "four": "Pensé que tendría que pagar una señal antes de firmar el contrato.",
+    "five": "Pude pagar una señal con mi tarjeta bancaria.",
+    "six": "Puede que tenga que pagar una señal por una vivienda más pequeña.",
+    "seven": "Me gustaría pagar una señal para reservar el piso.",
+    "eight": "¿Tendré que pagar una señal antes de firmar el contrato?"
+  },
+  "put_up_tent": {
+    "one": "¿Puedes ayudarme a montar la tienda de campaña?",
+    "two": "¿Cómo puedo montar una tienda de campaña?",
+    "three": "Necesito montar una tienda de campaña antes de la puesta de sol.",
+    "four": "Pensé que tendría que montar una tienda de campaña en un terreno irregular.",
+    "five": "Pude montar una tienda de campaña con ayuda de un amigo.",
+    "six": "Puede que tenga que montar una tienda de campaña en el jardín.",
+    "seven": "Me gustaría montar una tienda de campaña antes de la puesta de sol.",
+    "eight": "¿Tendré que montar una tienda de campaña en un terreno irregular?"
+  },
+  "put_up_guest": {
+    "one": "¿Podrías alojarme por una noche?",
+    "two": "¿Cómo puedo alojar a un huésped por una noche?",
+    "three": "Necesito alojar a un huésped por una noche en la habitación libre.",
+    "four": "Pensé que tendría que alojar a un huésped por una noche con muy poca antelación.",
+    "five": "Pude alojar a un huésped por una noche cuando cancelaron el último tren.",
+    "six": "Puede que tenga que alojar a un huésped por una noche durante el festival.",
+    "seven": "Me gustaría alojar a un huésped por una noche en la habitación libre.",
+    "eight": "¿Tendré que alojar a un huésped por una noche con muy poca antelación?"
+  },
+  "put_up_prices": {
+    "one": "La cafetería ha vuelto a subir los precios.",
+    "two": "¿Cómo puedo subir los precios?",
+    "three": "Necesito subir los precios para cubrir unos costes más altos.",
+    "four": "Pensé que tendría que subir los precios a principios de año.",
+    "five": "Pude subir los precios sin perder clientes habituales.",
+    "six": "Puede que tenga que subir los precios después de hablarlo con mis socios.",
+    "seven": "Me gustaría subir los precios para cubrir unos costes más altos.",
+    "eight": "¿Tendré que subir los precios a principios de año?"
+  },
+  "put_up_hand": {
+    "one": "Levanta la mano si tienes una pregunta.",
+    "two": "¿Cómo puedo levantar la mano para preguntar?",
+    "three": "Necesito levantar la mano para preguntar durante la clase.",
+    "four": "Pensé que tendría que levantar la mano para preguntar en lugar de gritar.",
+    "five": "Pude levantar la mano para preguntar sin sentir vergüenza.",
+    "six": "Puede que tenga que levantar la mano para preguntar en un aula grande.",
+    "seven": "Me gustaría levantar la mano para preguntar durante la clase.",
+    "eight": "¿Tendré que levantar la mano para preguntar en lugar de gritar?"
+  },
+  "put_up_with_noise": {
+    "one": "Ya no puedo aguantar más este ruido.",
+    "two": "¿Cómo puedo aguantar el ruido?",
+    "three": "Necesito aguantar el ruido hasta que terminen las obras.",
+    "four": "Pensé que tendría que aguantar el ruido mientras intento estudiar.",
+    "five": "Pude aguantar el ruido cerrando las ventanas.",
+    "six": "Puede que tenga que aguantar el ruido una noche más.",
+    "seven": "Me gustaría aguantar el ruido hasta que terminen las obras.",
+    "eight": "¿Tendré que aguantar el ruido mientras intento estudiar?"
+  },
+  "put_forward_idea": {
+    "one": "Propuso una idea útil en la reunión.",
+    "two": "¿Cómo puedo proponer una idea?",
+    "three": "Necesito proponer una idea en la reunión de mañana.",
+    "four": "Pensé que tendría que proponer una idea sin criticar a nadie.",
+    "five": "Pude proponer una idea con unos ejemplos claros.",
+    "six": "Puede que tenga que proponer una idea para mejorar el servicio.",
+    "seven": "Me gustaría proponer una idea en la reunión de mañana.",
+    "eight": "¿Tendré que proponer una idea sin criticar a nadie?"
+  },
+  "put_aside_feelings": {
+    "one": "Tenemos que dejar a un lado nuestros sentimientos personales y trabajar juntos.",
+    "two": "¿Cómo puedo dejar a un lado los sentimientos personales?",
+    "three": "Necesito dejar a un lado los sentimientos personales por el bien del equipo.",
+    "four": "Pensé que tendría que dejar a un lado los sentimientos personales durante las negociaciones.",
+    "five": "Pude dejar a un lado los sentimientos personales después de escuchar a ambas partes.",
+    "six": "Puede que tenga que dejar a un lado los sentimientos personales al tomar una decisión justa.",
+    "seven": "Me gustaría dejar a un lado los sentimientos personales por el bien del equipo.",
+    "eight": "¿Tendré que dejar a un lado los sentimientos personales durante las negociaciones?"
+  },
+  "put_across_point": {
+    "one": "Expresó su idea con claridad sin levantar la voz.",
+    "two": "¿Cómo puedo expresar una idea con claridad?",
+    "three": "Necesito expresar una idea con claridad sin levantar la voz.",
+    "four": "Pensé que tendría que expresar una idea con claridad en una presentación breve.",
+    "five": "Pude expresar una idea con claridad usando un lenguaje cotidiano.",
+    "six": "Puede que tenga que expresar una idea con claridad a personas que no están de acuerdo.",
+    "seven": "Me gustaría expresar una idea con claridad sin levantar la voz.",
+    "eight": "¿Tendré que expresar una idea con claridad en una presentación breve?"
+  },
+  "put_together_furniture": {
+    "one": "Tardamos una hora en montar la estantería.",
+    "two": "¿Cómo puedo montar una estantería?",
+    "three": "Necesito montar una estantería antes de que lleguen mis invitados.",
+    "four": "Pensé que tendría que montar una estantería sin las instrucciones.",
+    "five": "Pude montar una estantería usando solo un destornillador.",
+    "six": "Puede que tenga que montar una estantería en menos de una hora.",
+    "seven": "Me gustaría montar una estantería antes de que lleguen mis invitados.",
+    "eight": "¿Tendré que montar una estantería sin las instrucciones?"
+  },
+  "put_through_call": {
+    "one": "Pase esta llamada a recepción, por favor.",
+    "two": "¿Cómo puedo pasar una llamada a recepción?",
+    "three": "Necesito pasar una llamada a recepción sin hacer esperar a quien llama.",
+    "four": "Pensé que tendría que pasar una llamada a recepción mientras el encargado está ocupado.",
+    "five": "Pude pasar una llamada a recepción con el sistema telefónico nuevo.",
+    "six": "Puede que tenga que pasar una llamada a recepción antes de dejar mi puesto.",
+    "seven": "Me gustaría pasar una llamada a recepción sin hacer esperar a quien llama.",
+    "eight": "¿Tendré que pasar una llamada a recepción mientras el encargado está ocupado?"
+  },
+  "put_in_application": {
+    "one": "Presenté una solicitud de empleo la semana pasada.",
+    "two": "¿Cómo puedo presentar una solicitud de empleo?",
+    "three": "Necesito presentar una solicitud de empleo antes de la fecha límite.",
+    "four": "Pensé que tendría que presentar una solicitud de empleo con un currículum nuevo.",
+    "five": "Pude presentar una solicitud de empleo a través de la web de la empresa.",
+    "six": "Puede que tenga que presentar una solicitud de empleo mientras sigo trabajando en otro sitio.",
+    "seven": "Me gustaría presentar una solicitud de empleo antes de la fecha límite.",
+    "eight": "¿Tendré que presentar una solicitud de empleo con un currículum nuevo?"
+  }
+}

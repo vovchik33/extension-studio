@@ -1,0 +1,122 @@
+{
+  "town_hall": {
+    "one": "Czy ratusz jest otwarty w sobotę?",
+    "two": "Formularz możesz odebrać w ratuszu."
+  },
+  "police_station": {
+    "one": "Szukam tego miejsca: komisariat. Czy to daleko?",
+    "two": "Co jest obok parku? — Komisariat."
+  },
+  "fire_station": {
+    "one": "Szukam tego miejsca: remiza strażacka. Czy to daleko?",
+    "two": "Co jest obok parku? — Remiza strażacka."
+  },
+  "community_centre": {
+    "one": "Szukam tego miejsca: centrum społeczności lokalnej. Czy to daleko?",
+    "two": "Co jest obok parku? — Centrum społeczności lokalnej."
+  },
+  "tourist_office": {
+    "one": "Szukam tego miejsca: punkt informacji turystycznej. Czy to daleko?",
+    "two": "Co jest obok parku? — Punkt informacji turystycznej."
+  },
+  "recycling_centre": {
+    "one": "Szukam tego miejsca: punkt zbiórki odpadów. Czy to daleko?",
+    "two": "Co jest obok parku? — Punkt zbiórki odpadów."
+  },
+  "laundrette": {
+    "one": "Szukam tego miejsca: pralnia samoobsługowa. Czy to daleko?",
+    "two": "Co jest obok parku? — Pralnia samoobsługowa."
+  },
+  "parcel_locker": {
+    "one": "Szukam tego miejsca: automat paczkowy. Czy to daleko?",
+    "two": "Co jest obok parku? — Automat paczkowy."
+  },
+  "service_desk": {
+    "one": "Szukam tego miejsca: punkt obsługi. Czy to daleko?",
+    "two": "Co jest obok parku? — Punkt obsługi."
+  },
+  "lost_property_office": {
+    "one": "Szukam tego miejsca: biuro rzeczy znalezionych. Czy to daleko?",
+    "two": "Co jest obok parku? — Biuro rzeczy znalezionych."
+  },
+  "application_form": {
+    "one": "Czego brakuje w dokumentach? — Tego: formularz wniosku.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: formularz wniosku."
+  },
+  "identity_card": {
+    "one": "Czego brakuje w dokumentach? — Tego: dowód osobisty.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: dowód osobisty."
+  },
+  "address": {
+    "one": "Czego brakuje w dokumentach? — Tego: adres.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: adres."
+  },
+  "postcode": {
+    "one": "Czego brakuje w dokumentach? — Tego: kod pocztowy.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: kod pocztowy."
+  },
+  "signature": {
+    "one": "Czego brakuje w dokumentach? — Tego: podpis.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: podpis."
+  },
+  "copy": {
+    "one": "Czego brakuje w dokumentach? — Tego: kopia.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: kopia."
+  },
+  "original": {
+    "one": "Czego brakuje w dokumentach? — Tego: oryginał.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: oryginał."
+  },
+  "birth_certificate": {
+    "one": "Czego brakuje w dokumentach? — Tego: akt urodzenia.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: akt urodzenia."
+  },
+  "proof_of_address": {
+    "one": "Czego brakuje w dokumentach? — Tego: potwierdzenie adresu.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: potwierdzenie adresu."
+  },
+  "photo_id": {
+    "one": "Czego brakuje w dokumentach? — Tego: dokument ze zdjęciem.",
+    "two": "Zanim oddasz dokumenty, sprawdź to: dokument ze zdjęciem."
+  },
+  "envelope": {
+    "one": "O co pytasz na poczcie? — O to: koperta.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: koperta?"
+  },
+  "stamp": {
+    "one": "O co pytasz na poczcie? — O to: znaczek pocztowy.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: znaczek pocztowy?"
+  },
+  "postcard": {
+    "one": "O co pytasz na poczcie? — O to: pocztówka.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: pocztówka?"
+  },
+  "parcel": {
+    "one": "O co pytasz na poczcie? — O to: paczka.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: paczka?"
+  },
+  "label": {
+    "one": "O co pytasz na poczcie? — O to: etykieta.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: etykieta?"
+  },
+  "tracking_number": {
+    "one": "O co pytasz na poczcie? — O to: numer przesyłki.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: numer przesyłki?"
+  },
+  "sender": {
+    "one": "O co pytasz na poczcie? — O to: nadawca.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: nadawca?"
+  },
+  "recipient": {
+    "one": "O co pytasz na poczcie? — O to: odbiorca.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: odbiorca?"
+  },
+  "delivery_fee": {
+    "one": "O co pytasz na poczcie? — O to: opłata za dostawę.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: opłata za dostawę?"
+  },
+  "delivery_notice": {
+    "one": "O co pytasz na poczcie? — O to: powiadomienie o dostawie.",
+    "two": "Możesz sprawdzić dla mnie tę rzecz: powiadomienie o dostawie?"
+  }
+}

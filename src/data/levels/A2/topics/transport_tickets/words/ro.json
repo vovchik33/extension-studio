@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "text": "Bilet dus",
+    "transcription": "/bilˈet dˈus/"
+  },
+  "return_ticket": {
+    "text": "Bilet dus-întors",
+    "transcription": "/bilˈet dˈusɨntˈors/"
+  },
+  "day_pass": {
+    "text": "Abonament de o zi",
+    "transcription": "/ˌabonamˈent de o zˈi/"
+  },
+  "monthly_pass": {
+    "text": "Abonament lunar",
+    "transcription": "/ˌabonamˈent lunˈar/"
+  },
+  "student_fare": {
+    "text": "Tarif pentru studenți",
+    "transcription": "/taɾˈif pˌentru studˈentsʲʲ/"
+  },
+  "child_ticket": {
+    "text": "Bilet pentru copii",
+    "transcription": "/bilˈet pˌentru kˈopiɪ/"
+  },
+  "seat_reservation": {
+    "text": "Rezervare de loc",
+    "transcription": "/rezervˈaɾe de lˈok/"
+  },
+  "mobile_ticket": {
+    "text": "Bilet pe telefon",
+    "transcription": "/bilˈet pe tˌelefˈon/"
+  },
+  "zone": {
+    "text": "Zonă tarifară",
+    "transcription": "/zˈonə tˌaɾifˈaɾə/"
+  },
+  "fine": {
+    "text": "Amendă",
+    "transcription": "/amˈendə/"
+  },
+  "tram": {
+    "text": "Tramvai",
+    "transcription": "/tramvˈaɪ/"
+  },
+  "underground": {
+    "text": "Metroul",
+    "transcription": "/metrˈoʊl/"
+  },
+  "ferry": {
+    "text": "Feribot",
+    "transcription": "/fˌeɾibˈot/"
+  },
+  "night_bus": {
+    "text": "Autobuz de noapte",
+    "transcription": "/ˌaʊtobˈuz de nˈɔapte/"
+  },
+  "shuttle": {
+    "text": "Autobuz de transfer",
+    "transcription": "/ˌaʊtobˈuz de transfˈer/"
+  },
+  "express_train": {
+    "text": "Tren expres",
+    "transcription": "/trˈen eksprˈes/"
+  },
+  "regional_train": {
+    "text": "Tren regional",
+    "transcription": "/trˈen redʒjonˈal/"
+  },
+  "connecting_train": {
+    "text": "Tren de legătură",
+    "transcription": "/trˈen de lˌeɡətˈuɾə/"
+  },
+  "replacement_bus": {
+    "text": "Autobuz de înlocuire",
+    "transcription": "/ˌaʊtobˈuz de ˌɨnlokwˈiɾe/"
+  },
+  "taxi_rank": {
+    "text": "Stație de taxiuri",
+    "transcription": "/stˈatsje de taksˈiʊrʲ/"
+  },
+  "timetable": {
+    "text": "Orar de circulație",
+    "transcription": "/oɾˈar de tʃˌirkulˈatsje/"
+  },
+  "departure_board": {
+    "text": "Panou de plecări",
+    "transcription": "/panˈoʊ de plekˈəɾʲʲ/"
+  },
+  "ticket_office": {
+    "text": "Casă de bilete",
+    "transcription": "/kˈasə de bilˈete/"
+  },
+  "ticket_machine": {
+    "text": "Automat de bilete",
+    "transcription": "/ˌaʊtomˈat de bilˈete/"
+  },
+  "ticket_barrier": {
+    "text": "Turnichet",
+    "transcription": "/tˌurnikˈet/"
+  },
+  "announcement": {
+    "text": "Anunț la difuzor",
+    "transcription": "/anˈunts la dˌifuzˈor/"
+  },
+  "delay": {
+    "text": "Întârziere",
+    "transcription": "/ˌɨntɨrzjˈeɾe/"
+  },
+  "platform_change": {
+    "text": "Schimbare de peron",
+    "transcription": "/skimbˈaɾe de peɾˈon/"
+  },
+  "last_train": {
+    "text": "Ultimul tren",
+    "transcription": "/ˈultimul trˈen/"
+  },
+  "rush_hour": {
+    "text": "Oră de vârf",
+    "transcription": "/ˈorə de vˈɨrf/"
+  }
+}

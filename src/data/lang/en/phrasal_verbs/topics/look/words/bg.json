@@ -1,0 +1,122 @@
+{
+  "look_after_child": {
+    "text": "Грижа се за дете",
+    "transcription": "/ɡrˈiʒɐ se zadˈete/"
+  },
+  "look_ahead_week": {
+    "text": "Планирам следващата седмица",
+    "transcription": "/pɫanˈirɐm slˌedvaʃtˈatɐ sedmˈitsɐ/"
+  },
+  "look_around_flat": {
+    "text": "Разглеждам апартамент",
+    "transcription": "/razɡlˈeʒdɐm ˌɐpɐrtamˈent/"
+  },
+  "look_around_shop": {
+    "text": "Разглеждам стоките в магазин",
+    "transcription": "/razɡlˈeʒdɐm stokˈite vmaɡˈazin/"
+  },
+  "look_at_problem": {
+    "text": "Разглеждам проблем",
+    "transcription": "/razɡlˈeʒdɐm problˈem/"
+  },
+  "look_at_bill": {
+    "text": "Изправен съм пред голяма сметка",
+    "transcription": "/isprˈaven səm prˌedɡolˈamɐ smˈetkɐ/"
+  },
+  "look_back_holiday": {
+    "text": "Спомням си за почивка",
+    "transcription": "/spˈomɲɐm siː zˌɐpotʃˈifkɐ/"
+  },
+  "look_down_ground": {
+    "text": "Поглеждам надолу към земята",
+    "transcription": "/poɡlˈeʒdɐm nadˈoɫu kˌəmzemʲˈatɐ/"
+  },
+  "look_down_on_person": {
+    "text": "Гледам отвисоко на някого",
+    "transcription": "/ɡlˈedɐm ˌotvisˈoko nˌɐɲakˈoɡo/"
+  },
+  "look_for_keys": {
+    "text": "Търся ключовете си",
+    "transcription": "/tˈərʂɐ klˌutʃovˈete siː/"
+  },
+  "look_forward_friends": {
+    "text": "Очаквам с нетърпение среща с приятели",
+    "transcription": "/otʃˈakvɐm snˌetərpˈeniˌe srˈeʃtɐ sprˌijatˈeliː/"
+  },
+  "look_in_on_neighbour": {
+    "text": "Навестявам съсед",
+    "transcription": "/nˌɐvestʲˈavɐm səsˈet/"
+  },
+  "look_into_problem": {
+    "text": "Разследвам проблем",
+    "transcription": "/rasslˈedvɐm problˈem/"
+  },
+  "look_on_watching": {
+    "text": "Наблюдавам без да помагам",
+    "transcription": "/nˌɐbludˈavɐm bˈezdɐ pomˈaɡɐm/"
+  },
+  "look_on_as_friend": {
+    "text": "Смятам някого за приятел",
+    "transcription": "/smʲˈatɐm ɲakˈoɡo zˌɐprijˈateɫ/"
+  },
+  "look_onto_garden": {
+    "text": "Апартаментът гледа към градина",
+    "transcription": "/ˌɐpɐrtamˈentət ɡlˈedɐ kˌəmɡradˈinɐ/"
+  },
+  "look_out_window": {
+    "text": "Поглеждам през прозореца",
+    "transcription": "/poɡlˈeʒdɐm prˌesprozorˈetsɐ/"
+  },
+  "look_out_for_traffic": {
+    "text": "Внимавам за движението",
+    "transcription": "/vnimˈavɐm zˌɐdviʒˌeniˈeto/"
+  },
+  "look_out_for_friend": {
+    "text": "Пазя интересите на приятел",
+    "transcription": "/pˈaʑɐ ˌinteresˈite nˌɐprijˈateɫ/"
+  },
+  "look_over_report": {
+    "text": "Преглеждам доклад набързо",
+    "transcription": "/preɡlˈeʒdɐm dokɫˈat nabˈərzo/"
+  },
+  "look_over_wall": {
+    "text": "Надничам над стена",
+    "transcription": "/nadnˈitʃɐm natstˈenɐ/"
+  },
+  "look_through_applications": {
+    "text": "Преглеждам кандидатурите",
+    "transcription": "/preɡlˈeʒdɐm kˌɐndidˌɐturˈite/"
+  },
+  "look_through_person": {
+    "text": "Преструвам се, че не виждам някого",
+    "transcription": "/prestrˈuvɐm se tʃˈene vˈiʒdɐm ɲakˈoɡo/"
+  },
+  "look_to_mentor": {
+    "text": "Обръщам се към наставник за съвет",
+    "transcription": "/obrˈəʃtɐm se kˌəmnastˈavnik zasˈəvet/"
+  },
+  "look_to_expand": {
+    "text": "Имам намерение да разширя бизнес",
+    "transcription": "/ˈimɐm nˌɐmerˈeniˌe dɐ rasʃˈirʲɐ bˈiznes/"
+  },
+  "look_up_word": {
+    "text": "Проверявам дума в речник",
+    "transcription": "/prˌoverʲˈavɐm dˈumɐ vrˈetʃnik/"
+  },
+  "look_up_to_brother": {
+    "text": "Възхищавам се на по-голям брат",
+    "transcription": "/vˌəsçiʃtˈavɐm se nˈapoɡˈolɐm brˈat/"
+  },
+  "look_up_friend": {
+    "text": "Издирвам стар приятел за среща",
+    "transcription": "/izdˈirvɐm stˈar prijˈateɫ zasrˈeʃtɐ/"
+  },
+  "look_up_stars": {
+    "text": "Поглеждам нагоре към звездите",
+    "transcription": "/poɡlˈeʒdɐm naɡˈore kˌəmzvezdˈite/"
+  },
+  "look_up_improve": {
+    "text": "Бизнесът се подобрява",
+    "transcription": "/biznˈesət se pˌodobrʲˈavɐ/"
+  }
+}

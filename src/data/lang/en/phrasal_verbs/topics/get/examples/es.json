@@ -1,0 +1,302 @@
+{
+  "get_up_early": {
+    "one": "Los lunes me levanto temprano.",
+    "two": "¿Cómo puedo levantarme temprano?",
+    "three": "Necesito levantarme temprano para mi nuevo trabajo.",
+    "four": "Pensé que tendría que levantarme temprano entre semana.",
+    "five": "Pude levantarme temprano para coger el primer tren.",
+    "six": "Puede que tenga que levantarme temprano cuando viajo.",
+    "seven": "Me gustaría levantarme temprano para mi nuevo trabajo.",
+    "eight": "¿Tendré que levantarme temprano entre semana?"
+  },
+  "get_on_bus": {
+    "one": "Subimos al autobús delante de la estación.",
+    "two": "¿Cómo puedo subir al autobús?",
+    "three": "Necesito subir al autobús en la estación central.",
+    "four": "Pensé que tendría que subir al autobús con todo mi equipaje.",
+    "five": "Pude subir al autobús antes de que se cerraran las puertas.",
+    "six": "Puede que tenga que subir al autobús cerca del aeropuerto.",
+    "seven": "Me gustaría subir al autobús en la estación central.",
+    "eight": "¿Tendré que subir al autobús con todo mi equipaje?"
+  },
+  "get_off_bus": {
+    "one": "Baja del autobús en la próxima parada.",
+    "two": "¿Cómo puedo bajar del autobús?",
+    "three": "Necesito bajar del autobús delante del hospital.",
+    "four": "Pensé que tendría que bajar del autobús una parada antes.",
+    "five": "Pude bajar del autobús con mi hermana pequeña.",
+    "six": "Puede que tenga que bajar del autobús en el centro comercial.",
+    "seven": "Me gustaría bajar del autobús delante del hospital.",
+    "eight": "¿Tendré que bajar del autobús una parada antes?"
+  },
+  "get_in_car": {
+    "one": "Entra en el coche. Está empezando a llover.",
+    "two": "¿Cómo puedo entrar en el coche?",
+    "three": "Necesito entrar en el coche antes de la tormenta.",
+    "four": "Pensé que tendría que entrar en el coche con las botas llenas de barro.",
+    "five": "Pude entrar en el coche sin despertar al bebé.",
+    "six": "Puede que tenga que entrar en el coche por la puerta del pasajero.",
+    "seven": "Me gustaría entrar en el coche antes de la tormenta.",
+    "eight": "¿Tendré que entrar en el coche con las botas llenas de barro?"
+  },
+  "get_out_car": {
+    "one": "Salió del coche y abrió la verja.",
+    "two": "¿Cómo puedo salir del coche?",
+    "three": "Necesito salir del coche para abrir la verja.",
+    "four": "Pensé que tendría que salir del coche en una carretera con mucho tráfico.",
+    "five": "Pude salir del coche sin ayuda.",
+    "six": "Puede que tenga que salir del coche bajo la lluvia torrencial.",
+    "seven": "Me gustaría salir del coche para abrir la verja.",
+    "eight": "¿Tendré que salir del coche en una carretera con mucho tráfico?"
+  },
+  "get_back_home": {
+    "one": "¿A qué hora volviste a casa?",
+    "two": "¿Cómo puedo volver a casa?",
+    "three": "Necesito volver a casa antes de medianoche.",
+    "four": "Pensé que tendría que volver a casa en taxi.",
+    "five": "Pude volver a casa a tiempo para cenar.",
+    "six": "Puede que tenga que volver a casa después del concierto.",
+    "seven": "Me gustaría volver a casa antes de medianoche.",
+    "eight": "¿Tendré que volver a casa en taxi?"
+  },
+  "get_away_holiday": {
+    "one": "Nos gustaría irnos de fin de semana.",
+    "two": "¿Cómo puedo irme de fin de semana?",
+    "three": "Necesito irme de fin de semana después de un mes ajetreado.",
+    "four": "Pensé que tendría que irme de fin de semana con mi pareja.",
+    "five": "Pude irme de fin de semana sin gastar mucho.",
+    "six": "Puede que tenga que irme de fin de semana antes de la temporada alta de verano.",
+    "seven": "Me gustaría irme de fin de semana después de un mes ajetreado.",
+    "eight": "¿Tendré que irme de fin de semana con mi pareja?"
+  },
+  "get_away_noise": {
+    "one": "Alejémonos del ruido un momento.",
+    "two": "¿Cómo puedo alejarme del ruido?",
+    "three": "Necesito alejarme del ruido para hacer una llamada.",
+    "four": "Pensé que tendría que alejarme del ruido durante la fiesta.",
+    "five": "Pude alejarme del ruido saliendo al jardín.",
+    "six": "Puede que tenga que alejarme del ruido unos minutos.",
+    "seven": "Me gustaría alejarme del ruido para hacer una llamada.",
+    "eight": "¿Tendré que alejarme del ruido durante la fiesta?"
+  },
+  "get_away_with_cheating": {
+    "one": "Pensó que podía librarse del castigo por copiar.",
+    "two": "¿Cómo puedo librarme del castigo por copiar?",
+    "three": "Podría librarme del castigo por copiar durante el examen.",
+    "four": "Pensé que podía librarme del castigo por copiar sin que nadie se diera cuenta.",
+    "five": "Me preguntaba si podía librarme del castigo por copiar porque la sala estaba llena.",
+    "six": "Puede que llegue a librarme del castigo por copiar en un juego en línea.",
+    "seven": "Me preocupaba la posibilidad de librarme del castigo por copiar durante el examen.",
+    "eight": "¿Podría librarme del castigo por copiar sin que nadie se diera cuenta?"
+  },
+  "get_along_with_neighbour": {
+    "one": "Me llevo bien con mi nuevo vecino.",
+    "two": "¿Cómo puedo llevarme bien con un vecino?",
+    "three": "Necesito llevarme bien con un vecino en una casa compartida.",
+    "four": "Pensé que tendría que llevarme bien con un vecino a pesar de nuestras rutinas distintas.",
+    "five": "Pude llevarme bien con un vecino siendo paciente.",
+    "six": "Puede que tenga que llevarme bien con un vecino durante la reforma.",
+    "seven": "Me gustaría llevarme bien con un vecino en una casa compartida.",
+    "eight": "¿Tendré que llevarme bien con un vecino a pesar de nuestras rutinas distintas?"
+  },
+  "get_over_cold": {
+    "one": "Tardé una semana en recuperarme del resfriado.",
+    "two": "¿Cómo puedo recuperarme de un resfriado?",
+    "three": "Necesito recuperarme de un resfriado antes de mis vacaciones.",
+    "four": "Pensé que tendría que recuperarme de un resfriado en solo unos días.",
+    "five": "Pude recuperarme de un resfriado a tiempo para la boda.",
+    "six": "Puede que tenga que recuperarme de un resfriado antes de volver al trabajo.",
+    "seven": "Me gustaría recuperarme de un resfriado antes de mis vacaciones.",
+    "eight": "¿Tendré que recuperarme de un resfriado en solo unos días?"
+  },
+  "get_through_exam": {
+    "one": "Superó el examen sin problemas.",
+    "two": "¿Cómo puedo superar un examen?",
+    "three": "Necesito superar un examen sin ayuda adicional.",
+    "four": "Pensé que tendría que superar un examen en mi segundo intento.",
+    "five": "Pude superar un examen a pesar de los nervios.",
+    "six": "Puede que tenga que superar un examen con un resultado mejor.",
+    "seven": "Me gustaría superar un examen sin ayuda adicional.",
+    "eight": "¿Tendré que superar un examen en mi segundo intento?"
+  },
+  "get_through_operator": {
+    "one": "Por fin conseguí hablar con un operador.",
+    "two": "¿Cómo puedo conseguir hablar con un operador?",
+    "three": "Necesito conseguir hablar con un operador antes de que cierre la oficina.",
+    "four": "Pensé que tendría que conseguir hablar con un operador después de una larga espera.",
+    "five": "Pude conseguir hablar con un operador en la línea de emergencias.",
+    "six": "Puede que tenga que conseguir hablar con un operador desde el extranjero.",
+    "seven": "Me gustaría conseguir hablar con un operador antes de que cierre la oficina.",
+    "eight": "¿Tendré que conseguir hablar con un operador después de una larga espera?"
+  },
+  "get_down_ladder": {
+    "one": "Baja de la escalera con cuidado.",
+    "two": "¿Cómo puedo bajar de una escalera?",
+    "three": "Necesito bajar de una escalera sin dejar caer las herramientas.",
+    "four": "Pensé que tendría que bajar de una escalera antes de que anochezca.",
+    "five": "Pude bajar de una escalera con ayuda de alguien.",
+    "six": "Puede que tenga que bajar de una escalera por el viento fuerte.",
+    "seven": "Me gustaría bajar de una escalera sin dejar caer las herramientas.",
+    "eight": "¿Tendré que bajar de una escalera antes de que anochezca?"
+  },
+  "get_down_to_work": {
+    "one": "Tenemos que ponernos a trabajar ya.",
+    "two": "¿Cómo puedo ponerme a trabajar?",
+    "three": "Necesito ponerme a trabajar después de la pausa para el café.",
+    "four": "Pensé que tendría que ponerme a trabajar en cuanto llegue.",
+    "five": "Pude ponerme a trabajar en una sala tranquila.",
+    "six": "Puede que tenga que ponerme a trabajar antes que los demás.",
+    "seven": "Me gustaría ponerme a trabajar después de la pausa para el café.",
+    "eight": "¿Tendré que ponerme a trabajar en cuanto llegue?"
+  },
+  "get_into_habit": {
+    "one": "Quiero adquirir el hábito de leer cada noche.",
+    "two": "¿Cómo puedo adquirir el hábito de leer?",
+    "three": "Necesito adquirir el hábito de leer antes de acostarme.",
+    "four": "Pensé que tendría que adquirir el hábito de leer en el tren al trabajo.",
+    "five": "Pude adquirir el hábito de leer eligiendo libros cortos.",
+    "six": "Puede que tenga que adquirir el hábito de leer durante el verano.",
+    "seven": "Me gustaría adquirir el hábito de leer antes de acostarme.",
+    "eight": "¿Tendré que adquirir el hábito de leer en el tren al trabajo?"
+  },
+  "get_out_of_chores": {
+    "one": "Siempre intenta librarse de fregar los platos.",
+    "two": "¿Cómo puedo librarme de fregar los platos?",
+    "three": "Necesito librarme de fregar los platos después de la comida familiar.",
+    "four": "Pensé que tendría que librarme de fregar los platos ofreciéndome a cocinar en su lugar.",
+    "five": "Pude librarme de fregar los platos en mi cumpleaños.",
+    "six": "Puede que tenga que librarme de fregar los platos sin molestar a nadie.",
+    "seven": "Me gustaría librarme de fregar los platos después de la comida familiar.",
+    "eight": "¿Tendré que librarme de fregar los platos ofreciéndome a cocinar en su lugar?"
+  },
+  "get_round_to_email": {
+    "one": "Por fin encontré tiempo para responder a tu correo.",
+    "two": "¿Cómo puedo encontrar tiempo para responder a un correo?",
+    "three": "Necesito encontrar tiempo para responder a un correo después de comer.",
+    "four": "Pensé que tendría que encontrar tiempo para responder a un correo antes de que termine la semana.",
+    "five": "Pude encontrar tiempo para responder a un correo durante una tarde tranquila.",
+    "six": "Puede que tenga que encontrar tiempo para responder a un correo después de varios recordatorios.",
+    "seven": "Me gustaría encontrar tiempo para responder a un correo después de comer.",
+    "eight": "¿Tendré que encontrar tiempo para responder a un correo antes de que termine la semana?"
+  },
+  "get_across_message": {
+    "one": "La imagen nos ayudó a transmitir el mensaje con claridad.",
+    "two": "¿Cómo puedo transmitir un mensaje con claridad?",
+    "three": "Necesito transmitir un mensaje con claridad a un público numeroso.",
+    "four": "Pensé que tendría que transmitir un mensaje con claridad sin usar palabras difíciles.",
+    "five": "Pude transmitir un mensaje con claridad con un dibujo sencillo.",
+    "six": "Puede que tenga que transmitir un mensaje con claridad en un vídeo corto.",
+    "seven": "Me gustaría transmitir un mensaje con claridad a un público numeroso.",
+    "eight": "¿Tendré que transmitir un mensaje con claridad sin usar palabras difíciles?"
+  },
+  "get_ahead_work": {
+    "one": "Aprender nuevas habilidades la ayudó a progresar en el trabajo.",
+    "two": "¿Cómo puedo progresar en el trabajo?",
+    "three": "Necesito progresar en el trabajo aprendiendo otro idioma.",
+    "four": "Pensé que tendría que progresar en el trabajo sin trabajar todos los fines de semana.",
+    "five": "Pude progresar en el trabajo haciendo un curso de formación.",
+    "six": "Puede que tenga que progresar en el trabajo en una empresa nueva.",
+    "seven": "Me gustaría progresar en el trabajo aprendiendo otro idioma.",
+    "eight": "¿Tendré que progresar en el trabajo sin trabajar todos los fines de semana?"
+  },
+  "get_behind_studies": {
+    "one": "Me retrasé con los trabajos del curso cuando estuve enfermo.",
+    "two": "¿Cómo puedo retrasarme con los trabajos del curso?",
+    "three": "Podría retrasarme con los trabajos del curso después de faltar a varias clases.",
+    "four": "Pensé que podía retrasarme con los trabajos del curso mientras trabajo a jornada completa.",
+    "five": "Me preguntaba si podía retrasarme con los trabajos del curso durante un trimestre ajetreado.",
+    "six": "Puede que llegue a retrasarme con los trabajos del curso si dejo de organizar mi semana.",
+    "seven": "Me preocupaba la posibilidad de retrasarme con los trabajos del curso después de faltar a varias clases.",
+    "eight": "¿Podría retrasarme con los trabajos del curso mientras trabajo a jornada completa?"
+  },
+  "get_by_money": {
+    "one": "Se las arreglan con muy poco dinero.",
+    "two": "¿Cómo puedo arreglarme con poco dinero?",
+    "three": "Necesito arreglarme con poco dinero hasta el próximo día de cobro.",
+    "four": "Pensé que tendría que arreglarme con poco dinero mientras busco trabajo.",
+    "five": "Pude arreglarme con poco dinero cocinando en casa.",
+    "six": "Puede que tenga que arreglarme con poco dinero durante mis estudios.",
+    "seven": "Me gustaría arreglarme con poco dinero hasta el próximo día de cobro.",
+    "eight": "¿Tendré que arreglarme con poco dinero mientras busco trabajo?"
+  },
+  "get_together_friends": {
+    "one": "Nos reunimos con amigos todos los viernes.",
+    "two": "¿Cómo puedo reunirme con amigos?",
+    "three": "Necesito reunirme con amigos después del trabajo.",
+    "four": "Pensé que tendría que reunirme con amigos a finales de mes.",
+    "five": "Pude reunirme con amigos para una cena de cumpleaños.",
+    "six": "Puede que tenga que reunirme con amigos durante las fiestas.",
+    "seven": "Me gustaría reunirme con amigos después del trabajo.",
+    "eight": "¿Tendré que reunirme con amigos a finales de mes?"
+  },
+  "get_rid_of_clutter": {
+    "one": "Tengo que deshacerme de esta ropa vieja.",
+    "two": "¿Cómo puedo deshacerme de ropa vieja?",
+    "three": "Necesito deshacerme de ropa vieja antes de mudarme.",
+    "four": "Pensé que tendría que deshacerme de ropa vieja donándola.",
+    "five": "Pude deshacerme de ropa vieja para hacer sitio en mi armario.",
+    "six": "Puede que tenga que deshacerme de ropa vieja este fin de semana.",
+    "seven": "Me gustaría deshacerme de ropa vieja antes de mudarme.",
+    "eight": "¿Tendré que deshacerme de ropa vieja donándola?"
+  },
+  "get_back_at_bully": {
+    "one": "Quería vengarse del acosador.",
+    "two": "¿Cómo puedo vengarme de un acosador?",
+    "three": "Podría vengarme de un acosador sin pensar en las consecuencias.",
+    "four": "Pensé que podía vengarme de un acosador después de años de silencio.",
+    "five": "Me preguntaba si podía vengarme de un acosador gastándole una broma.",
+    "six": "Puede que llegue a vengarme de un acosador durante una discusión.",
+    "seven": "Me preocupaba la posibilidad de vengarme de un acosador sin pensar en las consecuencias.",
+    "eight": "¿Podría vengarme de un acosador después de años de silencio?"
+  },
+  "get_back_to_client": {
+    "one": "Volveré a contactar con el cliente esta tarde.",
+    "two": "¿Cómo puedo volver a contactar con un cliente?",
+    "three": "Necesito volver a contactar con un cliente antes de que cierre la oficina.",
+    "four": "Pensé que tendría que volver a contactar con un cliente con la información correcta.",
+    "five": "Pude volver a contactar con un cliente en una hora.",
+    "six": "Puede que tenga que volver a contactar con un cliente después de comprobar el precio.",
+    "seven": "Me gustaría volver a contactar con un cliente antes de que cierre la oficina.",
+    "eight": "¿Tendré que volver a contactar con un cliente con la información correcta?"
+  },
+  "get_on_with_work": {
+    "one": "Dejad de hablar y seguid con la tarea, por favor.",
+    "two": "¿Cómo puedo seguir con una tarea?",
+    "three": "Necesito seguir con una tarea sin más interrupciones.",
+    "four": "Pensé que tendría que seguir con una tarea mientras los demás están fuera.",
+    "five": "Pude seguir con una tarea después de la reunión.",
+    "six": "Puede que tenga que seguir con una tarea por mi cuenta.",
+    "seven": "Me gustaría seguir con una tarea sin más interrupciones.",
+    "eight": "¿Tendré que seguir con una tarea mientras los demás están fuera?"
+  },
+  "get_off_lightly": {
+    "one": "Salió con un castigo leve: solo una advertencia.",
+    "two": "¿Cómo puedo salir con un castigo leve?",
+    "three": "Podría salir con un castigo leve con solo una advertencia.",
+    "four": "Pensé que podía salir con un castigo leve porque era mi primera infracción.",
+    "five": "Me preguntaba si podía salir con un castigo leve después de explicar el error.",
+    "six": "Puede que llegue a salir con un castigo leve a pesar de causar muchos problemas.",
+    "seven": "Me preocupaba la posibilidad de salir con un castigo leve con solo una advertencia.",
+    "eight": "¿Podría salir con un castigo leve porque era mi primera infracción?"
+  },
+  "get_around_city": {
+    "one": "Es fácil moverse por la ciudad en bici.",
+    "two": "¿Cómo puedo moverme por la ciudad?",
+    "three": "Necesito moverme por la ciudad sin coche.",
+    "four": "Pensé que tendría que moverme por la ciudad usando el transporte público.",
+    "five": "Pude moverme por la ciudad con ayuda de un mapa.",
+    "six": "Puede que tenga que moverme por la ciudad en hora punta.",
+    "seven": "Me gustaría moverme por la ciudad sin coche.",
+    "eight": "¿Tendré que moverme por la ciudad usando el transporte público?"
+  },
+  "get_at_food": {
+    "one": "Los niños no pueden alcanzar la comida de ese estante.",
+    "two": "¿Cómo puedo alcanzar la comida en un estante alto?",
+    "three": "Necesito alcanzar la comida en un estante alto sin una escalerilla.",
+    "four": "Pensé que tendría que alcanzar la comida en un estante alto moviendo las cajas.",
+    "five": "Pude alcanzar la comida en un estante alto con ayuda de alguien.",
+    "six": "Puede que tenga que alcanzar la comida en un estante alto manteniendo el equilibrio.",
+    "seven": "Me gustaría alcanzar la comida en un estante alto sin una escalerilla.",
+    "eight": "¿Tendré que alcanzar la comida en un estante alto moviendo las cajas?"
+  }
+}

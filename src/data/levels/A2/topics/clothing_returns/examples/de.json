@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "one": "Ich suche etwas in der Art: Bluse. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Die Bluse."
+  },
+  "sweatshirt": {
+    "one": "Ich suche etwas in der Art: Sweatshirt. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Das Sweatshirt."
+  },
+  "cardigan": {
+    "one": "Ich suche etwas in der Art: Strickjacke. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Die Strickjacke."
+  },
+  "raincoat": {
+    "one": "Ich suche etwas in der Art: Regenmantel. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Der Regenmantel."
+  },
+  "tracksuit": {
+    "one": "Ich suche etwas in der Art: Trainingsanzug. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Der Trainingsanzug."
+  },
+  "shorts": {
+    "one": "Ich suche etwas in der Art: kurze Hose. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Die kurze Hose."
+  },
+  "swimsuit": {
+    "one": "Ich suche etwas in der Art: Badeanzug. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Der Badeanzug."
+  },
+  "scarf": {
+    "one": "Ich suche etwas in der Art: Schal. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Der Schal."
+  },
+  "belt": {
+    "one": "Ich suche etwas in der Art: Gürtel. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Der Gürtel."
+  },
+  "ankle_boots": {
+    "one": "Ich suche etwas in der Art: Stiefeletten. Was haben Sie in Blau?",
+    "two": "Was packst du für die Reise ein? — Die Stiefeletten."
+  },
+  "button": {
+    "one": "Schau dir dieses Detail an der Jacke an: Knopf.",
+    "two": "Was ist am Mantel kaputt? — Der Knopf."
+  },
+  "zip": {
+    "one": "Schau dir dieses Detail an der Jacke an: Reißverschluss.",
+    "two": "Was ist am Mantel kaputt? — Der Reißverschluss."
+  },
+  "pocket": {
+    "one": "Schau dir dieses Detail an der Jacke an: Tasche.",
+    "two": "Was ist am Mantel kaputt? — Die Tasche."
+  },
+  "sleeve": {
+    "one": "Schau dir dieses Detail an der Jacke an: Ärmel.",
+    "two": "Was ist am Mantel kaputt? — Der Ärmel."
+  },
+  "collar": {
+    "one": "Schau dir dieses Detail an der Jacke an: Kragen.",
+    "two": "Was ist am Mantel kaputt? — Der Kragen."
+  },
+  "hood": {
+    "one": "Schau dir dieses Detail an der Jacke an: Kapuze.",
+    "two": "Was ist am Mantel kaputt? — Die Kapuze."
+  },
+  "lining": {
+    "one": "Schau dir dieses Detail an der Jacke an: Futter.",
+    "two": "Was ist am Mantel kaputt? — Das Futter."
+  },
+  "seam": {
+    "one": "Schau dir dieses Detail an der Jacke an: Naht.",
+    "two": "Was ist am Mantel kaputt? — Die Naht."
+  },
+  "care_label": {
+    "one": "Schau dir dieses Detail an der Jacke an: Pflegeetikett.",
+    "two": "Was ist am Mantel kaputt? — Das Pflegeetikett."
+  },
+  "price_tag": {
+    "one": "Schau dir dieses Detail an der Jacke an: Preisschild.",
+    "two": "Was ist am Mantel kaputt? — Das Preisschild."
+  },
+  "fitting_room": {
+    "one": "Wo sind die Umkleidekabinen?",
+    "two": "Ich habe meine Tasche in der Umkleidekabine gelassen."
+  },
+  "size_chart": {
+    "one": "Kann ich vor der Bestellung jemanden dazu fragen: Größentabelle?",
+    "two": "Hast du auf der Website des Ladens etwas dazu gefunden: Größentabelle?"
+  },
+  "stock": {
+    "one": "Kann ich vor der Bestellung jemanden dazu fragen: Lagerbestand?",
+    "two": "Hast du auf der Website des Ladens etwas dazu gefunden: Lagerbestand?"
+  },
+  "clearance": {
+    "one": "Kann ich vor der Bestellung jemanden dazu fragen: Ausverkauf?",
+    "two": "Hast du auf der Website des Ladens etwas dazu gefunden: Ausverkauf?"
+  },
+  "defect": {
+    "one": "Kann ich vor der Bestellung jemanden dazu fragen: Mangel?",
+    "two": "Hast du auf der Website des Ladens etwas dazu gefunden: Mangel?"
+  },
+  "return_item": {
+    "one": "Kann ich vor der Bestellung jemanden dazu fragen: Rückgabe?",
+    "two": "Hast du auf der Website des Ladens etwas dazu gefunden: Rückgabe?"
+  },
+  "exchange": {
+    "one": "Kann ich vor der Bestellung jemanden dazu fragen: Umtausch?",
+    "two": "Hast du auf der Website des Ladens etwas dazu gefunden: Umtausch?"
+  },
+  "refund": {
+    "one": "Kann ich vor der Bestellung jemanden dazu fragen: Rückerstattung?",
+    "two": "Hast du auf der Website des Ladens etwas dazu gefunden: Rückerstattung?"
+  },
+  "store_credit": {
+    "one": "Kann ich vor der Bestellung jemanden dazu fragen: Ladenguthaben?",
+    "two": "Hast du auf der Website des Ladens etwas dazu gefunden: Ladenguthaben?"
+  },
+  "return_period": {
+    "one": "Kann ich vor der Bestellung jemanden dazu fragen: Rückgabefrist?",
+    "two": "Hast du auf der Website des Ladens etwas dazu gefunden: Rückgabefrist?"
+  }
+}

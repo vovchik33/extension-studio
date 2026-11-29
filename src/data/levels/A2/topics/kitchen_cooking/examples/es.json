@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "one": "Echa un poco de aceite en la sartén.",
+    "two": "Esta sartén es demasiado pequeña para cuatro huevos."
+  },
+  "saucepan": {
+    "one": "¿Qué has puesto en la encimera? — El cazo.",
+    "two": "¿Qué hay que sacar antes de cocinar? — El cazo."
+  },
+  "lid": {
+    "one": "¿Qué has puesto en la encimera? — La tapa.",
+    "two": "¿Qué hay que sacar antes de cocinar? — La tapa."
+  },
+  "cutting_board": {
+    "one": "¿Qué has puesto en la encimera? — La tabla de cortar.",
+    "two": "¿Qué hay que sacar antes de cocinar? — La tabla de cortar."
+  },
+  "wooden_spoon": {
+    "one": "¿Qué has puesto en la encimera? — La cuchara de madera.",
+    "two": "¿Qué hay que sacar antes de cocinar? — La cuchara de madera."
+  },
+  "whisk": {
+    "one": "¿Qué has puesto en la encimera? — Las varillas.",
+    "two": "¿Qué hay que sacar antes de cocinar? — Las varillas."
+  },
+  "grater": {
+    "one": "¿Qué has puesto en la encimera? — El rallador.",
+    "two": "¿Qué hay que sacar antes de cocinar? — El rallador."
+  },
+  "colander": {
+    "one": "¿Qué has puesto en la encimera? — El colador.",
+    "two": "¿Qué hay que sacar antes de cocinar? — El colador."
+  },
+  "measuring_cup": {
+    "one": "¿Qué has puesto en la encimera? — El vaso medidor.",
+    "two": "¿Qué hay que sacar antes de cocinar? — El vaso medidor."
+  },
+  "apron": {
+    "one": "¿Qué has puesto en la encimera? — El delantal.",
+    "two": "¿Qué hay que sacar antes de cocinar? — El delantal."
+  },
+  "flour": {
+    "one": "Para esta receta necesitamos harina.",
+    "two": "¿Qué más añado? — Harina."
+  },
+  "yeast": {
+    "one": "Para esta receta necesitamos levadura.",
+    "two": "¿Qué más añado? — Levadura."
+  },
+  "olive_oil": {
+    "one": "Para esta receta necesitamos aceite de oliva.",
+    "two": "¿Qué más añado? — Aceite de oliva."
+  },
+  "vinegar": {
+    "one": "Para esta receta necesitamos vinagre.",
+    "two": "¿Qué más añado? — Vinagre."
+  },
+  "garlic": {
+    "one": "Para esta receta necesitamos ajo.",
+    "two": "¿Qué más añado? — Ajo."
+  },
+  "cinnamon": {
+    "one": "Para esta receta necesitamos canela.",
+    "two": "¿Qué más añado? — Canela."
+  },
+  "mustard": {
+    "one": "Para esta receta necesitamos mostaza.",
+    "two": "¿Qué más añado? — Mostaza."
+  },
+  "cocoa": {
+    "one": "Para esta receta necesitamos cacao en polvo.",
+    "two": "¿Qué más añado? — Cacao en polvo."
+  },
+  "lentils": {
+    "one": "Para esta receta necesitamos lentejas.",
+    "two": "¿Qué más añado? — Lentejas."
+  },
+  "chickpeas": {
+    "one": "Para esta receta necesitamos garbanzos.",
+    "two": "¿Qué más añado? — Garbanzos."
+  },
+  "slice": {
+    "one": "¿Puedes enseñarme cómo cortar en rodajas esto?",
+    "two": "¿Tengo que cortar en rodajas esto ahora o espero un poco?"
+  },
+  "peel": {
+    "one": "¿Puedes enseñarme cómo pelar esto?",
+    "two": "¿Tengo que pelar esto ahora o espero un poco?"
+  },
+  "chop": {
+    "one": "¿Puedes enseñarme cómo picar esto?",
+    "two": "¿Tengo que picar esto ahora o espero un poco?"
+  },
+  "mix": {
+    "one": "¿Puedes enseñarme cómo mezclar esto?",
+    "two": "¿Tengo que mezclar esto ahora o espero un poco?"
+  },
+  "whisk_verb": {
+    "one": "¿Puedes enseñarme cómo batir con varillas esto?",
+    "two": "¿Tengo que batir con varillas esto ahora o espero un poco?"
+  },
+  "grate": {
+    "one": "¿Puedes enseñarme cómo rallar esto?",
+    "two": "¿Tengo que rallar esto ahora o espero un poco?"
+  },
+  "fry": {
+    "one": "¿Puedes enseñarme cómo freír esto?",
+    "two": "¿Tengo que freír esto ahora o espero un poco?"
+  },
+  "bake": {
+    "one": "¿Puedes enseñarme cómo hornear esto?",
+    "two": "¿Tengo que hornear esto ahora o espero un poco?"
+  },
+  "steam": {
+    "one": "¿Puedes enseñarme cómo cocer al vapor esto?",
+    "two": "¿Tengo que cocer al vapor esto ahora o espero un poco?"
+  },
+  "strain": {
+    "one": "¿Puedes enseñarme cómo colar esto?",
+    "two": "¿Tengo que colar esto ahora o espero un poco?"
+  }
+}

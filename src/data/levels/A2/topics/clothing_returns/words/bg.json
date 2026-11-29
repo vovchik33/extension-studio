@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "text": "Блуза",
+    "transcription": "/bɫˈuzɐ/"
+  },
+  "sweatshirt": {
+    "text": "Суитшърт",
+    "transcription": "/suˈitʃərt/"
+  },
+  "cardigan": {
+    "text": "Жилетка",
+    "transcription": "/ʒilˈetkɐ/"
+  },
+  "raincoat": {
+    "text": "Дъждобран",
+    "transcription": "/dˌəʒdobrˈan/"
+  },
+  "tracksuit": {
+    "text": "Спортен екип",
+    "transcription": "/spˈorten ekˈip/"
+  },
+  "shorts": {
+    "text": "Къси панталони",
+    "transcription": "/kˈəsiː pˌɐntaɫˈoniː/"
+  },
+  "swimsuit": {
+    "text": "Бански костюм",
+    "transcription": "/bˈanskiː kˈostʲum/"
+  },
+  "scarf": {
+    "text": "Шал",
+    "transcription": "/ʃˈaɫ/"
+  },
+  "belt": {
+    "text": "Колан",
+    "transcription": "/koɫˈan/"
+  },
+  "ankle_boots": {
+    "text": "Боти",
+    "transcription": "/bˈotiː/"
+  },
+  "button": {
+    "text": "Копче",
+    "transcription": "/kˈoptʃe/"
+  },
+  "zip": {
+    "text": "Цип",
+    "transcription": "/tsˈip/"
+  },
+  "pocket": {
+    "text": "Джоб",
+    "transcription": "/dʒˈop/"
+  },
+  "sleeve": {
+    "text": "Ръкав",
+    "transcription": "/rəkˈaf/"
+  },
+  "collar": {
+    "text": "Яка",
+    "transcription": "/jˈakɐ/"
+  },
+  "hood": {
+    "text": "Качулка",
+    "transcription": "/katʃˈuɫkɐ/"
+  },
+  "lining": {
+    "text": "Подплата",
+    "transcription": "/potpɫˈatɐ/"
+  },
+  "seam": {
+    "text": "Шев",
+    "transcription": "/ʃˈef/"
+  },
+  "care_label": {
+    "text": "Етикет за поддръжка",
+    "transcription": "/ˌetikˈet zˌɐpoddrˈəʃkɐ/"
+  },
+  "price_tag": {
+    "text": "Етикет с цена",
+    "transcription": "/ˌetikˈet stsˈenɐ/"
+  },
+  "fitting_room": {
+    "text": "Пробна",
+    "transcription": "/prˈobnɐ/"
+  },
+  "size_chart": {
+    "text": "Таблица с размери",
+    "transcription": "/tablˈitsɐ srazmˈeriː/"
+  },
+  "stock": {
+    "text": "Наличност",
+    "transcription": "/nalˈitʃnost/"
+  },
+  "clearance": {
+    "text": "Разпродажба на наличности",
+    "transcription": "/rˌɐsprodˈaʒbɐ nˌɐnɐlitʃnˈostiː/"
+  },
+  "defect": {
+    "text": "Дефект",
+    "transcription": "/defˈekt/"
+  },
+  "return_item": {
+    "text": "Връщане на стока",
+    "transcription": "/vrəʃtˈane nastˈokɐ/"
+  },
+  "exchange": {
+    "text": "Замяна на стока",
+    "transcription": "/zamʲˈanɐ nastˈokɐ/"
+  },
+  "refund": {
+    "text": "Възстановяване на сумата",
+    "transcription": "/vˌəsstɐnˌovʲavˈane nˌɐsumˈatɐ/"
+  },
+  "store_credit": {
+    "text": "Кредит за покупки в магазина",
+    "transcription": "/krˈedit zˌɐpokˈupkiː vmˌɐɡazˈinɐ/"
+  },
+  "return_period": {
+    "text": "Срок за връщане",
+    "transcription": "/srˈok zˌɐvrəʃtˈane/"
+  }
+}

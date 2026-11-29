@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "text": "Bratpfanne",
+    "transcription": "/bɾˈatpfanə/"
+  },
+  "saucepan": {
+    "text": "Kochtopf",
+    "transcription": "/kˈɔxtɔpf/"
+  },
+  "lid": {
+    "text": "Deckel",
+    "transcription": "/dˈɛkəl/"
+  },
+  "cutting_board": {
+    "text": "Schneidebrett",
+    "transcription": "/ʃnˌaɪdɛbɾˈɛt/"
+  },
+  "wooden_spoon": {
+    "text": "Holzlöffel",
+    "transcription": "/hˈɔltslœfəl/"
+  },
+  "whisk": {
+    "text": "Schneebesen",
+    "transcription": "/ʃnˈeːbeːzən/"
+  },
+  "grater": {
+    "text": "Reibe",
+    "transcription": "/rˈaɪbə/"
+  },
+  "colander": {
+    "text": "Küchensieb",
+    "transcription": "/kˈʏçɛnzˌiːp/"
+  },
+  "measuring_cup": {
+    "text": "Messbecher",
+    "transcription": "/mˈɛsbɛçɜ/"
+  },
+  "apron": {
+    "text": "Schürze",
+    "transcription": "/ʃˈʏɾtsə/"
+  },
+  "flour": {
+    "text": "Mehl",
+    "transcription": "/mˈeːl/"
+  },
+  "yeast": {
+    "text": "Hefe",
+    "transcription": "/hˈeːfə/"
+  },
+  "olive_oil": {
+    "text": "Olivenöl",
+    "transcription": "/ˈoːliːvˌɛnøːl/"
+  },
+  "vinegar": {
+    "text": "Essig",
+    "transcription": "/ˈɛsɪç/"
+  },
+  "garlic": {
+    "text": "Knoblauch",
+    "transcription": "/knˈɔblaʊx/"
+  },
+  "cinnamon": {
+    "text": "Zimt",
+    "transcription": "/tsˈɪmt/"
+  },
+  "mustard": {
+    "text": "Senf",
+    "transcription": "/zˈɛnf/"
+  },
+  "cocoa": {
+    "text": "Kakaopulver",
+    "transcription": "/kˈɑkaˌoːpʊlvɜ/"
+  },
+  "lentils": {
+    "text": "Linsen",
+    "transcription": "/lˈɪnzən/"
+  },
+  "chickpeas": {
+    "text": "Kichererbsen",
+    "transcription": "/kˈɪçeːrɜpzən/"
+  },
+  "slice": {
+    "text": "In Scheiben schneiden",
+    "transcription": "/ɪn ʃˈaɪbən ʃnˈaɪdən/"
+  },
+  "peel": {
+    "text": "Schälen",
+    "transcription": "/ʃˈɛːlən/"
+  },
+  "chop": {
+    "text": "Hacken",
+    "transcription": "/hˈakən/"
+  },
+  "mix": {
+    "text": "Mischen",
+    "transcription": "/mˈɪʃən/"
+  },
+  "whisk_verb": {
+    "text": "Mit dem Schneebesen schlagen",
+    "transcription": "/mɪt deːm ʃnˈeːbeːzən ʃlˈɑːɡən/"
+  },
+  "grate": {
+    "text": "Reiben",
+    "transcription": "/rˈaɪbən/"
+  },
+  "fry": {
+    "text": "Braten",
+    "transcription": "/bɾˈɑːtən/"
+  },
+  "bake": {
+    "text": "Backen",
+    "transcription": "/bˈakən/"
+  },
+  "steam": {
+    "text": "Dämpfen",
+    "transcription": "/dˈɛmpfən/"
+  },
+  "strain": {
+    "text": "Abseihen",
+    "transcription": "/ˈapzaɪən/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "text": "Пагорб",
+    "transcription": "/pˈahorb/"
+  },
+  "valley": {
+    "text": "Долина",
+    "transcription": "/dolˈɪna/"
+  },
+  "forest": {
+    "text": "Ліс",
+    "transcription": "/ʎˈiːs/"
+  },
+  "meadow": {
+    "text": "Луг",
+    "transcription": "/lˈuh/"
+  },
+  "lake": {
+    "text": "Озеро",
+    "transcription": "/ozˈɛro/"
+  },
+  "waterfall": {
+    "text": "Водоспад",
+    "transcription": "/βodˈospad/"
+  },
+  "stream": {
+    "text": "Струмок",
+    "transcription": "/st̪rumˈok/"
+  },
+  "cave": {
+    "text": "Печера",
+    "transcription": "/pɛtʃˈɛra/"
+  },
+  "cliff": {
+    "text": "Урвище",
+    "transcription": "/urβˈɪʃtʃɛ/"
+  },
+  "beach": {
+    "text": "Пляж",
+    "transcription": "/pʎˈaʒ/"
+  },
+  "trail": {
+    "text": "Туристична стежка",
+    "transcription": "/t̪urˈɪst̪ɪtʃna st̪ˈɛʃka/"
+  },
+  "trail_marker": {
+    "text": "Позначка маршруту",
+    "transcription": "/poznˈatʃka marʃrˈut̪u/"
+  },
+  "picnic_area": {
+    "text": "Зона для пікніка",
+    "transcription": "/zˈona dʎˈa piːkɲˈiːka/"
+  },
+  "mountain_hut": {
+    "text": "Гірський притулок",
+    "transcription": "/hˈiːrskɪj prɪt̪ulˈok/"
+  },
+  "lookout_tower": {
+    "text": "Оглядова вежа",
+    "transcription": "/ohʎˈadoβa βˈɛʒa/"
+  },
+  "footbridge": {
+    "text": "Пішохідний місток",
+    "transcription": "/piːʃoxˈiːdnɪj miːst̪ˈok/"
+  },
+  "stepping_stones": {
+    "text": "Камені для переходу",
+    "transcription": "/kamˈɛɲiː dʎˈa pɛrˈɛxodu/"
+  },
+  "information_sign": {
+    "text": "Інформаційна табличка",
+    "transcription": "/iːnformˈatsiːjna t̪ablˈɪtʃka/"
+  },
+  "nature_reserve": {
+    "text": "Природний заповідник",
+    "transcription": "/prɪrˈodnɪj zapoβˈiːdnɪk/"
+  },
+  "water_fountain": {
+    "text": "Питний фонтанчик",
+    "transcription": "/pˈɪt̪nɪj font̪antʃˈɪk/"
+  },
+  "recycling": {
+    "text": "Переробка відходів",
+    "transcription": "/pɛrˈɛropka βiːtxˈodiːβ/"
+  },
+  "food_waste": {
+    "text": "Харчові відходи",
+    "transcription": "/xartʃˈoβiː βiːtxˈodɪ/"
+  },
+  "plastic_waste": {
+    "text": "Пластикові відходи",
+    "transcription": "/plast̪ɪkˈoβiː βiːtxˈodɪ/"
+  },
+  "packaging": {
+    "text": "Паковання",
+    "transcription": "/pakˈoβanɲa/"
+  },
+  "litter": {
+    "text": "Сміття в громадських місцях",
+    "transcription": "/smˈiːt̪t̪ja f hromˈatskɪx mˈiːstsjax/"
+  },
+  "compost": {
+    "text": "Компост",
+    "transcription": "/kompˈost̪/"
+  },
+  "clean_air": {
+    "text": "Чисте повітря",
+    "transcription": "/tʃˈɪst̪ɛ poβˈiːt̪rja/"
+  },
+  "water_pollution": {
+    "text": "Забруднення води",
+    "transcription": "/zabrˈudnɛnɲa βˈodɪ/"
+  },
+  "solar_energy": {
+    "text": "Сонячна енергія",
+    "transcription": "/soɲˈatʃna ɛnˈɛrhiːja/"
+  },
+  "water_saving": {
+    "text": "Ощадливе використання води",
+    "transcription": "/oʃtʃˈadlɪβɛ βɪkorˈɪst̪anɲa βˈodɪ/"
+  }
+}

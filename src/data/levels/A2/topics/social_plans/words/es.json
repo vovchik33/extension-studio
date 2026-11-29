@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "text": "Invitación",
+    "transcription": "/ˌimbitaθjˈon/"
+  },
+  "get_together": {
+    "text": "Quedada",
+    "transcription": "/keðˈaða/"
+  },
+  "birthday_party": {
+    "text": "Fiesta de cumpleaños",
+    "transcription": "/fjˈesta ðe kˌumpleˈaɲos/"
+  },
+  "host": {
+    "text": "Anfitrión",
+    "transcription": "/ˌanfitɾiˈon/"
+  },
+  "guest_list": {
+    "text": "Lista de invitados",
+    "transcription": "/lˈista ðe ˌimbitˈaðos/"
+  },
+  "meeting_point": {
+    "text": "Punto de encuentro",
+    "transcription": "/pˈunto ðe enkwˈɛntɾo/"
+  },
+  "celebration": {
+    "text": "Celebración",
+    "transcription": "/θˌeleβɾaθjˈon/"
+  },
+  "gift": {
+    "text": "Regalo",
+    "transcription": "/reɣˈalo/"
+  },
+  "surprise": {
+    "text": "Sorpresa",
+    "transcription": "/soɾpɾˈesa/"
+  },
+  "congratulations": {
+    "text": "Felicitaciones",
+    "transcription": "/fˌeliθˌitaθjˈones/"
+  },
+  "invite": {
+    "text": "Invitar a alguien",
+    "transcription": "/ˌimbitˈaɾ a ˈalɣjen/"
+  },
+  "accept": {
+    "text": "Aceptar una invitación",
+    "transcription": "/ˌaθepːtˈaɾ ˈuna ˌimbitaθjˈon/"
+  },
+  "decline": {
+    "text": "Rechazar una invitación",
+    "transcription": "/rˌetʃaθˈaɾ ˈuna ˌimbitaθjˈon/"
+  },
+  "suggest": {
+    "text": "Proponer una idea",
+    "transcription": "/pɾˌoponˈeɾ ˈuna iðˈea/"
+  },
+  "confirm": {
+    "text": "Confirmar los planes",
+    "transcription": "/kˌonfiɾmˈaɾ los plˈanes/"
+  },
+  "reschedule": {
+    "text": "Cambiar la fecha de una cita",
+    "transcription": "/kambjˈaɾ la fˈetʃa ðe ˈuna θˈita/"
+  },
+  "cancel": {
+    "text": "Cancelar una cita",
+    "transcription": "/kˌanθelˈaɾ ˈuna θˈita/"
+  },
+  "bring_a_friend": {
+    "text": "Llevar a un amigo",
+    "transcription": "/ʎeβˈaɾ a ˈun amˈiɣo/"
+  },
+  "arrive_on_time": {
+    "text": "Llegar a tiempo",
+    "transcription": "/ʎeɣˈaɾ a tjˈempo/"
+  },
+  "pick_someone_up": {
+    "text": "Recoger a alguien",
+    "transcription": "/rˌekoxˈeɾ a ˈalɣjen/"
+  },
+  "this_weekend": {
+    "text": "Este fin de semana",
+    "transcription": "/ˈeste fˈin de semˈana/"
+  },
+  "next_weekend": {
+    "text": "Próximo fin de semana",
+    "transcription": "/pɾˈoksimo fˈin de semˈana/"
+  },
+  "after_work": {
+    "text": "Después del trabajo",
+    "transcription": "/despwˈes ðel tɾaβˈaxo/"
+  },
+  "before_lunch": {
+    "text": "Antes de comer",
+    "transcription": "/ˈantes ðe komˈeɾ/"
+  },
+  "around_noon": {
+    "text": "Sobre el mediodía",
+    "transcription": "/sˌoβɾe el mˌeðjoðˈia/"
+  },
+  "early_in_the_morning": {
+    "text": "Temprano por la mañana",
+    "transcription": "/tempɾˈano poɾ la maɲˈana/"
+  },
+  "late_in_the_evening": {
+    "text": "A última hora de la tarde",
+    "transcription": "/a ˈultima ˈoɾa ðe la tˈaɾðe/"
+  },
+  "in_half_an_hour": {
+    "text": "Dentro de media hora",
+    "transcription": "/dˈɛntɾo ðe mˈeðja ˈoɾa/"
+  },
+  "in_a_few_days": {
+    "text": "Dentro de unos días",
+    "transcription": "/dˈɛntɾo ðe ˈunos ðˈias/"
+  },
+  "as_soon_as_possible": {
+    "text": "Lo antes posible",
+    "transcription": "/lo ˈantes posˈiβle/"
+  }
+}

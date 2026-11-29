@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "one": "Was kann ich beim Kellner bestellen? — Die Speisekarte.",
+    "two": "Kann ich mir das hier ansehen: Speisekarte?"
+  },
+  "daily_special": {
+    "one": "Was kann ich beim Kellner bestellen? — Das Tagesgericht.",
+    "two": "Kann ich mir das hier ansehen: Tagesgericht?"
+  },
+  "starter": {
+    "one": "Was möchten Sie als Vorspeise?",
+    "two": "Wir haben zwei Vorspeisen zum Teilen bestellt."
+  },
+  "main_course": {
+    "one": "Was kann ich beim Kellner bestellen? — Das Hauptgericht.",
+    "two": "Kann ich mir das hier ansehen: Hauptgericht?"
+  },
+  "side_dish": {
+    "one": "Was kann ich beim Kellner bestellen? — Die Beilage.",
+    "two": "Kann ich mir das hier ansehen: Beilage?"
+  },
+  "dessert": {
+    "one": "Was kann ich beim Kellner bestellen? — Der Nachtisch.",
+    "two": "Kann ich mir das hier ansehen: Nachtisch?"
+  },
+  "kids_menu": {
+    "one": "Was kann ich beim Kellner bestellen? — Die Kinderkarte.",
+    "two": "Kann ich mir das hier ansehen: Kinderkarte?"
+  },
+  "drinks_menu": {
+    "one": "Was kann ich beim Kellner bestellen? — Die Getränkekarte.",
+    "two": "Kann ich mir das hier ansehen: Getränkekarte?"
+  },
+  "vegetarian_option": {
+    "one": "Was kann ich beim Kellner bestellen? — Das vegetarische Angebot.",
+    "two": "Kann ich mir das hier ansehen: vegetarische Angebot?"
+  },
+  "set_menu": {
+    "one": "Was kann ich beim Kellner bestellen? — Das Menü mit festen Gängen.",
+    "two": "Kann ich mir das hier ansehen: Menü mit festen Gängen?"
+  },
+  "omelette": {
+    "one": "Ich nehme heute dieses Gericht: Omelett.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: Omelett?"
+  },
+  "roast_chicken": {
+    "one": "Ich nehme heute dieses Gericht: Brathähnchen.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: Brathähnchen?"
+  },
+  "grilled_fish": {
+    "one": "Ich nehme heute dieses Gericht: gegrillte Fisch.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: gegrillte Fisch?"
+  },
+  "vegetable_stew": {
+    "one": "Ich nehme heute dieses Gericht: Gemüseeintopf.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: Gemüseeintopf?"
+  },
+  "fried_rice": {
+    "one": "Ich nehme heute dieses Gericht: gebratene Reis.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: gebratene Reis?"
+  },
+  "mashed_potatoes": {
+    "one": "Ich nehme heute dieses Gericht: Kartoffelpüree.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: Kartoffelpüree?"
+  },
+  "fruit_salad": {
+    "one": "Ich nehme heute dieses Gericht: Obstsalat.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: Obstsalat?"
+  },
+  "apple_pie": {
+    "one": "Ich nehme heute dieses Gericht: Apfelkuchen.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: Apfelkuchen?"
+  },
+  "ice_cream": {
+    "one": "Ich nehme heute dieses Gericht: Eis.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: Eis?"
+  },
+  "cheesecake": {
+    "one": "Ich nehme heute dieses Gericht: Käsekuchen.",
+    "two": "Wie wäre es mit folgendem Gericht für die Kinder: Käsekuchen?"
+  },
+  "spicy": {
+    "one": "Ist das Essen scharf?",
+    "two": "Ich mag es, wenn das Essen scharf ist."
+  },
+  "salty": {
+    "one": "Ist das Essen salzig?",
+    "two": "Ich mag es, wenn das Essen salzig ist."
+  },
+  "sweet": {
+    "one": "Ist das Essen süß?",
+    "two": "Ich mag es, wenn das Essen süß ist."
+  },
+  "sour": {
+    "one": "Ist das Essen sauer?",
+    "two": "Ich mag es, wenn das Essen sauer ist."
+  },
+  "bitter": {
+    "one": "Ist das Essen bitter?",
+    "two": "Ich mag es, wenn das Essen bitter ist."
+  },
+  "crispy": {
+    "one": "Ist das Essen knusprig?",
+    "two": "Ich mag es, wenn das Essen knusprig ist."
+  },
+  "greasy": {
+    "one": "Ist das Essen fettig?",
+    "two": "Ich mag es, wenn das Essen fettig ist."
+  },
+  "vegetarian": {
+    "one": "Ist das Essen vegetarisch?",
+    "two": "Ich mag es, wenn das Essen vegetarisch ist."
+  },
+  "gluten_free": {
+    "one": "Ist das Essen glutenfrei?",
+    "two": "Ich mag es, wenn das Essen glutenfrei ist."
+  },
+  "homemade": {
+    "one": "Ist das Essen hausgemacht?",
+    "two": "Ich mag es, wenn das Essen hausgemacht ist."
+  }
+}

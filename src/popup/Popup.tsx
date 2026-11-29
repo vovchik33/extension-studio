@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { catalog, makeDeck } from "../data/catalog";
+import { groupLabel, supportedTopics, topicLabelKey } from "../data/groups";
 import { usePreferences } from "../hooks/usePreferences";
 import { useSpeech } from "../hooks/useSpeech";
 import { useAutoplay, type AutoplayText } from "../hooks/useAutoplay";
@@ -36,6 +37,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
     savePreferences,
   } = usePreferences();
   const t = useUiLanguage(p.uiLanguage, "popup");
+  const selectedGroup = groupLabel(p.level);
   useTheme(p.theme);
   const deck = useMemo(
     () => makeDeck(p),
@@ -347,7 +349,7 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
       </header>
       <div className={s.meta}>
         <span>
-          {languageLabels[p.targetLanguage] || p.targetLanguage} {p.level} ←{" "}
+          {languageLabels[p.targetLanguage] || p.targetLanguage} {t(selectedGroup.key, {}, selectedGroup.fallback)} ←{" "}
           {languageLabels[p.nativeLanguage] || p.nativeLanguage}
         </span>
         {card ? (
@@ -360,18 +362,18 @@ export function Popup({ sidepanel = false }: { sidepanel?: boolean }) {
             }
             title={t("nav.nextTopic", {
               topic: t(
-                `topics.${deck[nextTopicIndex(deck, index)].id.split(":").slice(-2)[0]}`,
+                topicLabelKey(p.level, deck[nextTopicIndex(deck, index)].id.split(":").slice(-2)[0]),
                 {},
                 deck[nextTopicIndex(deck, index)].topic,
               ),
             })}
           >
-            {t(`topics.${card.id.split(":").slice(-2)[0]}`, {}, card.topic)}
+            {t(topicLabelKey(p.level, card.id.split(":").slice(-2)[0]), {}, card.topic)}
           </button>
         ) : (
           <span>
             {t("popup.topicCount", {
-              count: catalog.filter((topic) => topic.level === p.level).length,
+              count: supportedTopics(p, catalog).filter((topic) => topic.level === p.level).length,
             })}
           </span>
         )}

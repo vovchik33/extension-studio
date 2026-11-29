@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "one": "Was ist dein Lieblingsfach? — Mathematik.",
+    "two": "Donnerstags haben wir Mathematik."
+  },
+  "history": {
+    "one": "Was ist dein Lieblingsfach? — Geschichte.",
+    "two": "Donnerstags haben wir Geschichte."
+  },
+  "geography": {
+    "one": "Was ist dein Lieblingsfach? — Geografie.",
+    "two": "Donnerstags haben wir Geografie."
+  },
+  "biology": {
+    "one": "Was ist dein Lieblingsfach? — Biologie.",
+    "two": "Donnerstags haben wir Biologie."
+  },
+  "chemistry": {
+    "one": "Was ist dein Lieblingsfach? — Chemie.",
+    "two": "Donnerstags haben wir Chemie."
+  },
+  "physics": {
+    "one": "Was ist dein Lieblingsfach? — Physik.",
+    "two": "Donnerstags haben wir Physik."
+  },
+  "literature": {
+    "one": "Was ist dein Lieblingsfach? — Literatur.",
+    "two": "Donnerstags haben wir Literatur."
+  },
+  "computing": {
+    "one": "Was ist dein Lieblingsfach? — Informatik.",
+    "two": "Donnerstags haben wir Informatik."
+  },
+  "art_class": {
+    "one": "Was ist dein Lieblingsfach? — Kunst.",
+    "two": "Donnerstags haben wir Kunst."
+  },
+  "physical_education": {
+    "one": "Was ist dein Lieblingsfach? — Sportunterricht.",
+    "two": "Donnerstags haben wir Sportunterricht."
+  },
+  "notebook": {
+    "one": "Schreib das Datum oben auf die Seite in deinem Heft.",
+    "two": "Ich habe mein Heft zu Hause gelassen."
+  },
+  "textbook": {
+    "one": "In meiner Tasche ist noch Platz für diese Sache: Lehrbuch.",
+    "two": "Was liegt auf deinem Tisch? — Das Lehrbuch."
+  },
+  "dictionary": {
+    "one": "In meiner Tasche ist noch Platz für diese Sache: Wörterbuch.",
+    "two": "Was liegt auf deinem Tisch? — Das Wörterbuch."
+  },
+  "folder": {
+    "one": "In meiner Tasche ist noch Platz für diese Sache: Mappe.",
+    "two": "Was liegt auf deinem Tisch? — Die Mappe."
+  },
+  "ruler": {
+    "one": "In meiner Tasche ist noch Platz für diese Sache: Lineal.",
+    "two": "Was liegt auf deinem Tisch? — Das Lineal."
+  },
+  "eraser": {
+    "one": "In meiner Tasche ist noch Platz für diese Sache: Radiergummi.",
+    "two": "Was liegt auf deinem Tisch? — Der Radiergummi."
+  },
+  "highlighter": {
+    "one": "In meiner Tasche ist noch Platz für diese Sache: Textmarker.",
+    "two": "Was liegt auf deinem Tisch? — Der Textmarker."
+  },
+  "calculator": {
+    "one": "In meiner Tasche ist noch Platz für diese Sache: Taschenrechner.",
+    "two": "Was liegt auf deinem Tisch? — Der Taschenrechner."
+  },
+  "glue_stick": {
+    "one": "In meiner Tasche ist noch Platz für diese Sache: Klebestift.",
+    "two": "Was liegt auf deinem Tisch? — Der Klebestift."
+  },
+  "pencil_case": {
+    "one": "In meiner Tasche ist noch Platz für diese Sache: Federmäppchen.",
+    "two": "Was liegt auf deinem Tisch? — Das Federmäppchen."
+  },
+  "homework": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: Hausaufgaben.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: Hausaufgaben."
+  },
+  "exercise_task": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: Übung.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: Übung."
+  },
+  "project": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: Projekt.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: Projekt."
+  },
+  "group_work": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: Gruppenarbeit.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: Gruppenarbeit."
+  },
+  "presentation": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: Referat.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: Referat."
+  },
+  "oral_exam": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: mündliche Prüfung.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: mündliche Prüfung."
+  },
+  "written_exam": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: schriftliche Prüfung.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: schriftliche Prüfung."
+  },
+  "revision": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: Wiederholung.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: Wiederholung."
+  },
+  "grade": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: Note.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: Note."
+  },
+  "certificate": {
+    "one": "Wovon hat der Lehrer dir erzählt? — Von Folgendem: Bescheinigung.",
+    "two": "Vor dem Unterricht müssen wir noch über diesen Punkt sprechen: Bescheinigung."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "text": "Математика",
+    "transcription": "/mˌɐtematˈikɐ/"
+  },
+  "history": {
+    "text": "История",
+    "transcription": "/ˌistorˈijɐ/"
+  },
+  "geography": {
+    "text": "География",
+    "transcription": "/ɡˌeoɡrafˈijɐ/"
+  },
+  "biology": {
+    "text": "Биология",
+    "transcription": "/bˌioɫoɡˈijɐ/"
+  },
+  "chemistry": {
+    "text": "Химия",
+    "transcription": "/çimˈijɐ/"
+  },
+  "physics": {
+    "text": "Физика",
+    "transcription": "/fizˈikɐ/"
+  },
+  "literature": {
+    "text": "Литература",
+    "transcription": "/lˌiteratˈurɐ/"
+  },
+  "computing": {
+    "text": "Информатика",
+    "transcription": "/ˌinformatˈikɐ/"
+  },
+  "art_class": {
+    "text": "Изобразително изкуство",
+    "transcription": "/ˌizobrˌɐzitˈeɫno iskˈustvo/"
+  },
+  "physical_education": {
+    "text": "Физическо възпитание",
+    "transcription": "/fˌizitʃˈesko vˌəspitˈaniˌe/"
+  },
+  "notebook": {
+    "text": "Тетрадка",
+    "transcription": "/tetrˈatkɐ/"
+  },
+  "textbook": {
+    "text": "Учебник",
+    "transcription": "/utʃˈebnik/"
+  },
+  "dictionary": {
+    "text": "Речник",
+    "transcription": "/rˈetʃnik/"
+  },
+  "folder": {
+    "text": "Папка",
+    "transcription": "/pˈapkɐ/"
+  },
+  "ruler": {
+    "text": "Линия",
+    "transcription": "/linˈijɐ/"
+  },
+  "eraser": {
+    "text": "Гума",
+    "transcription": "/ɡˈumɐ/"
+  },
+  "highlighter": {
+    "text": "Текстмаркер",
+    "transcription": "/tekstmˈarker/"
+  },
+  "calculator": {
+    "text": "Калкулатор",
+    "transcription": "/kˌɐɫkuɫˈator/"
+  },
+  "glue_stick": {
+    "text": "Сухо лепило",
+    "transcription": "/sˈuxo lepˈiɫo/"
+  },
+  "pencil_case": {
+    "text": "Несесер за моливи",
+    "transcription": "/nˌesesˈer zˌɐmolˈiviː/"
+  },
+  "homework": {
+    "text": "Домашна работа",
+    "transcription": "/domˈaʃnɐ rabˈotɐ/"
+  },
+  "exercise_task": {
+    "text": "Упражнение",
+    "transcription": "/ˌupraʒnˈeniˌe/"
+  },
+  "project": {
+    "text": "Проект",
+    "transcription": "/proˈekt/"
+  },
+  "group_work": {
+    "text": "Групова работа",
+    "transcription": "/ɡrupˈovɐ rabˈotɐ/"
+  },
+  "presentation": {
+    "text": "Презентация",
+    "transcription": "/prˌezentˈatsiˌɐ/"
+  },
+  "oral_exam": {
+    "text": "Устен изпит",
+    "transcription": "/ˈusten ˈispit/"
+  },
+  "written_exam": {
+    "text": "Писмен изпит",
+    "transcription": "/pˈismen ˈispit/"
+  },
+  "revision": {
+    "text": "Преговор",
+    "transcription": "/prˈeɡovˌor/"
+  },
+  "grade": {
+    "text": "Оценка",
+    "transcription": "/otsˈenkɐ/"
+  },
+  "certificate": {
+    "text": "Удостоверение",
+    "transcription": "/ˌudostˌoverˈeniˌe/"
+  }
+}

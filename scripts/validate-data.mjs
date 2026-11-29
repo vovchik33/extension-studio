@@ -5,7 +5,11 @@ export function validateTopic(topic, words, examples, expected = {}) {
   const languages = Object.keys(words);
   if (languages.length < 2)
     throw Error(`${topic}: at least two languages required`);
+  if (expected.targetLanguage && !words[expected.targetLanguage])
+    throw Error(`${topic}: missing target language ${expected.targetLanguage}`);
   const ids = Object.keys(words[languages[0]]).sort();
+  if (ids.some((id) => id.includes(":")))
+    throw Error(`${topic}: word IDs must not contain colons`);
   if (!ids.length) throw Error(`${topic}: no words`);
   if (expected.words !== undefined && ids.length !== expected.words)
     throw Error(
@@ -63,6 +67,7 @@ export async function validateDirectory(
   let total = 0;
   for (const topic of await readdir(root, { withFileTypes: true })) {
     if (!topic.isDirectory()) continue;
+    if (topic.name.includes(":")) throw Error(`${topic.name}: topic IDs must not contain colons`);
     const content = { words: {}, examples: {} };
     for (const kind of ["words", "examples"])
       for (const file of await readdir(path.join(root, topic.name, kind))) {
@@ -89,9 +94,35 @@ export async function validateLevels(root) {
     total += await validateDirectory(
       path.join(root, level, "topics"),
       true,
-      level === "A1" ? { words: 30, examples: 2 } : {},
+      level === "A1" || level === "A2" ? { words: 30, examples: 2 } : {},
     );
   if (!total) throw Error("No vocabulary found across levels");
+  return total;
+}
+export async function validateLanguageGroups(root) {
+  if (root instanceof URL) root = fileURLToPath(root);
+  let languages;
+  try {
+    languages = await readdir(root, { withFileTypes: true });
+  } catch (error) {
+    if (error.code === "ENOENT") return 0;
+    throw error;
+  }
+  let total = 0;
+  for (const language of languages) {
+    if (!language.isDirectory()) continue;
+    if (language.name.includes(":")) throw Error("Language IDs must not contain colons");
+    const directory = path.join(root, language.name);
+    for (const group of await readdir(directory, { withFileTypes: true })) {
+      if (!group.isDirectory()) continue;
+      if (group.name.includes(":")) throw Error("Group IDs must not contain colons");
+      total += await validateDirectory(
+        path.join(directory, group.name, "topics"),
+        true,
+        { targetLanguage: language.name },
+      );
+    }
+  }
   return total;
 }
 export async function validateSystem(root) {
@@ -129,10 +160,13 @@ if (
   const count = await validateLevels(
     fileURLToPath(new URL("../src/data/levels/", import.meta.url)),
   );
+  const groupCount = await validateLanguageGroups(
+    new URL("../src/data/lang/", import.meta.url),
+  );
   const languages = await validateSystem(
     new URL("../src/data/system/", import.meta.url),
   );
   console.log(
-    `Validated ${count} topics and ${languages} UI dictionaries: matching IDs, keys and placeholders.`,
+    `Validated ${count + groupCount} topics and ${languages} UI dictionaries: matching IDs, keys and placeholders.`,
   );
 }

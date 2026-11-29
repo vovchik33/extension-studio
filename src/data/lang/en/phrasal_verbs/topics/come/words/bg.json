@@ -1,0 +1,122 @@
+{
+  "come_across_photo": {
+    "text": "Попадам на стара снимка",
+    "transcription": "/popˈadɐm nastˈarɐ snˈimkɐ/"
+  },
+  "come_across_as_confident": {
+    "text": "Създавам впечатление на уверен човек",
+    "transcription": "/səzdˈavɐm fpˌetʃatlˈeniˌe nˌɐuvˈeren tʃovˈek/"
+  },
+  "come_along_trip": {
+    "text": "Идвам на пътуване с другите",
+    "transcription": "/ˈidvɐm nˌɐpətuvˈane zdruɡˈite/"
+  },
+  "come_along_progress": {
+    "text": "Проектът напредва добре",
+    "transcription": "/proˈektət naprˈedvɐ dˈobre/"
+  },
+  "come_apart_seams": {
+    "text": "Чанта се разшива по шевовете",
+    "transcription": "/tʃˈantɐ se rasʃˈivɐ pˌoʃevovˈete/"
+  },
+  "come_round_visit": {
+    "text": "Идвам на гости",
+    "transcription": "/ˈidvɐm naɡˈostiː/"
+  },
+  "come_round_opinion": {
+    "text": "Приемам идея след колебание",
+    "transcription": "/priˈemɐm idˈejɐ slˌetkolebˈaniˌe/"
+  },
+  "come_round_consciousness": {
+    "text": "Свестявам се след припадък",
+    "transcription": "/svestʲˈavɐm se slˌetpripˈadək/"
+  },
+  "come_back_holiday": {
+    "text": "Връщам се от почивка",
+    "transcription": "/vrˈəʃtɐm se ˈot potʃˈifkɐ/"
+  },
+  "come_back_fashion": {
+    "text": "Стилът отново излиза на мода",
+    "transcription": "/stˈiɫət otnˈovo izlˈizɐ namˈodɐ/"
+  },
+  "come_up_to_person": {
+    "text": "Приближавам се до някого",
+    "transcription": "/prˌibliʒˈavɐm se dˌoɲakˈoɡo/"
+  },
+  "come_between_friends": {
+    "text": "Заставам между двама приятели",
+    "transcription": "/zastˈavɐm mˌeʒdudvˈamɐ prˌijatˈeliː/"
+  },
+  "come_by_house": {
+    "text": "Минавам през къщата",
+    "transcription": "/minˈavɐm prˌeskəʃtˈatɐ/"
+  },
+  "come_by_ticket": {
+    "text": "Сдобивам се с излишен билет",
+    "transcription": "/zdobˈivɐm se sizlˈiʃen bilˈet/"
+  },
+  "come_down_stairs": {
+    "text": "Слизам надолу по стълбите",
+    "transcription": "/slˈizɐm nadˈoɫu pˌostəɫbˈite/"
+  },
+  "come_down_with_cold": {
+    "text": "Разболявам се от настинка",
+    "transcription": "/rˌɐzbolˈavɐm se ˈot nastˈinkɐ/"
+  },
+  "come_forward_witness": {
+    "text": "Явявам се доброволно като свидетел",
+    "transcription": "/javʲˈavɐm se dˌobrovˈoɫno kˌɐtosvidˈeteɫ/"
+  },
+  "come_from_village": {
+    "text": "Произхождам от малко село",
+    "transcription": "/prˌoisxˈoʒdɐm ˈot mˈaɫko sˈeɫo/"
+  },
+  "come_in_room": {
+    "text": "Влизам в стаята",
+    "transcription": "/vlˈizɐm fstajˈatɐ/"
+  },
+  "come_in_handy": {
+    "text": "Инструментът се оказва полезен",
+    "transcription": "/ˌinstrumˈentət se okˈazvɐ polˈezen/"
+  },
+  "come_into_money": {
+    "text": "Получавам пари по наследство",
+    "transcription": "/pˌoɫutʃˈavɐm pˈariː pˌonaslˈetstvo/"
+  },
+  "come_off_button": {
+    "text": "Копчето се откъсва",
+    "transcription": "/koptʃˈeto se otkˈəsvɐ/"
+  },
+  "come_off_plan": {
+    "text": "Планът се осъществява успешно",
+    "transcription": "/pɫˈanət se ˌosəʃtestvʲˈavɐ uspˈeʃno/"
+  },
+  "come_on_heater": {
+    "text": "Отоплителният уред се включва",
+    "transcription": "/ˌotoplˌiteɫnˈijɐt ˈuret se fklˈutʃvɐ/"
+  },
+  "come_out_building": {
+    "text": "Излизам от сграда",
+    "transcription": "/izlˈizɐm ˈot zɡrˈadɐ/"
+  },
+  "come_out_truth": {
+    "text": "Истината излиза наяве",
+    "transcription": "/ˌistinˈatɐ izlˈizɐ najˈave/"
+  },
+  "come_out_book": {
+    "text": "Книга излиза от печат",
+    "transcription": "/knˈiɡɐ izlˈizɐ ˈot petʃˈat/"
+  },
+  "come_through_difficulty": {
+    "text": "Излизам успешно от труден период",
+    "transcription": "/izlˈizɐm uspˈeʃno ˈot trˈuden pˌeriˈot/"
+  },
+  "come_up_question": {
+    "text": "Възниква въпрос",
+    "transcription": "/vəznˈikvɐ vəprˈos/"
+  },
+  "come_up_with_idea": {
+    "text": "Измислям идея",
+    "transcription": "/izmˈislɐm idˈejɐ/"
+  }
+}

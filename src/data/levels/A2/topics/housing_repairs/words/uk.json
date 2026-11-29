@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "text": "Орендна плата",
+    "transcription": "/orˈɛndna plˈat̪a/"
+  },
+  "deposit": {
+    "text": "Гарантійний внесок",
+    "transcription": "/harant̪ˈiːjnɪj βnɛsˈok/"
+  },
+  "lease": {
+    "text": "Договір оренди",
+    "transcription": "/dohˈoβiːr orˈɛndɪ/"
+  },
+  "monthly_costs": {
+    "text": "Щомісячні витрати",
+    "transcription": "/ʃtʃomiːsjˈatʃɲiː βɪt̪rˈat̪ɪ/"
+  },
+  "move_in_date": {
+    "text": "Дата заселення",
+    "transcription": "/dˈat̪a zasˈɛlɛnɲa/"
+  },
+  "parking_space": {
+    "text": "Паркомісце",
+    "transcription": "/parkˈomiːstsɛ/"
+  },
+  "storage_room": {
+    "text": "Комора",
+    "transcription": "/komˈora/"
+  },
+  "shared_garden": {
+    "text": "Спільний сад",
+    "transcription": "/spˈiːʎnɪj sˈad/"
+  },
+  "heating": {
+    "text": "Опалення",
+    "transcription": "/opˈalɛnɲa/"
+  },
+  "internet_connection": {
+    "text": "Підключення до інтернету",
+    "transcription": "/piːtkʎˈutʃɛnɲa dˈo iːnt̪ˈɛrnɛt̪u/"
+  },
+  "leak": {
+    "text": "Протікання",
+    "transcription": "/prot̪ˈiːkanɲa/"
+  },
+  "crack": {
+    "text": "Тріщина",
+    "transcription": "/t̪riːʃtʃˈɪna/"
+  },
+  "broken_lock": {
+    "text": "Зламаний замок",
+    "transcription": "/zlamˈanɪj zamˈok/"
+  },
+  "blocked_drain": {
+    "text": "Засмічений злив",
+    "transcription": "/zasmiːtʃˈɛnɪj zlˈɪβ/"
+  },
+  "dripping_tap": {
+    "text": "Кран, що капає",
+    "transcription": "/krˈan ʃtʃˈo kapˈajɛ/"
+  },
+  "loose_handle": {
+    "text": "Розхитана ручка",
+    "transcription": "/rosxˈɪt̪ana rˈutʃka/"
+  },
+  "broken_tile": {
+    "text": "Розбита плитка",
+    "transcription": "/rozbˈɪt̪a plˈɪt̪ka/"
+  },
+  "power_cut": {
+    "text": "Відключення електрики",
+    "transcription": "/βiːtkʎˈutʃɛnɲa ɛlˈɛkt̪rɪkɪ/"
+  },
+  "dampness": {
+    "text": "Вогкість",
+    "transcription": "/βˈohkiːst/"
+  },
+  "mould": {
+    "text": "Пліснява",
+    "transcription": "/pʎiːsɲˈaβa/"
+  },
+  "hammer": {
+    "text": "Молоток",
+    "transcription": "/molot̪ˈok/"
+  },
+  "screwdriver": {
+    "text": "Викрутка",
+    "transcription": "/βɪkrˈut̪ka/"
+  },
+  "wrench": {
+    "text": "Розвідний ключ",
+    "transcription": "/rozβˈiːdnɪj kʎˈutʃ/"
+  },
+  "pliers": {
+    "text": "Плоскогубці",
+    "transcription": "/ploskohˈuptsiː/"
+  },
+  "drill": {
+    "text": "Дриль",
+    "transcription": "/drˈɪʎ/"
+  },
+  "measuring_tape": {
+    "text": "Рулетка",
+    "transcription": "/rulˈɛt̪ka/"
+  },
+  "screw": {
+    "text": "Гвинт",
+    "transcription": "/hβˈɪnt̪/"
+  },
+  "nail": {
+    "text": "Цвях",
+    "transcription": "/dzβjˈax/"
+  },
+  "duct_tape": {
+    "text": "Армована клейка стрічка",
+    "transcription": "/armˈoβana klˈɛjka st̪rˈiːtʃka/"
+  },
+  "protective_gloves": {
+    "text": "Захисні рукавички",
+    "transcription": "/zaxˈɪsɲiː rukˈaβɪtʃkɪ/"
+  }
+}

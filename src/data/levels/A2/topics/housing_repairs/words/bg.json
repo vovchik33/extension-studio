@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "text": "Наем",
+    "transcription": "/nˈaem/"
+  },
+  "deposit": {
+    "text": "Гаранционен депозит",
+    "transcription": "/ɡˌɐrɐntsiˈonen depˈozit/"
+  },
+  "lease": {
+    "text": "Договор за наем",
+    "transcription": "/dˈoɡovˌor zanˈaem/"
+  },
+  "monthly_costs": {
+    "text": "Месечни разходи",
+    "transcription": "/mesˈetʃniː rasxˈodiː/"
+  },
+  "move_in_date": {
+    "text": "Дата на нанасяне",
+    "transcription": "/dˌɐtɐ nˌɐnɐnaʂˈane/"
+  },
+  "parking_space": {
+    "text": "Паркомясто",
+    "transcription": "/pˌɐrkomʲˈasto/"
+  },
+  "storage_room": {
+    "text": "Складово помещение",
+    "transcription": "/skɫadˈovo pˌomeʃtˈeniˌe/"
+  },
+  "shared_garden": {
+    "text": "Обща градина",
+    "transcription": "/ˈopʃtɐ ɡradˈinɐ/"
+  },
+  "heating": {
+    "text": "Отопление",
+    "transcription": "/ˌotoplˈeniˌe/"
+  },
+  "internet_connection": {
+    "text": "Интернет връзка",
+    "transcription": "/intˈernet vrˈəskɐ/"
+  },
+  "leak": {
+    "text": "Теч",
+    "transcription": "/tˈetʃ/"
+  },
+  "crack": {
+    "text": "Пукнатина",
+    "transcription": "/pˌuknatˈinɐ/"
+  },
+  "broken_lock": {
+    "text": "Повредена брава",
+    "transcription": "/pˌovredˈenɐ brˈavɐ/"
+  },
+  "blocked_drain": {
+    "text": "Запушен сифон",
+    "transcription": "/zapˈuʃen sifˈon/"
+  },
+  "dripping_tap": {
+    "text": "Капещ кран",
+    "transcription": "/kˈapeʃt krˈan/"
+  },
+  "loose_handle": {
+    "text": "Разхлабена дръжка",
+    "transcription": "/rˌɐsxɫabˈenɐ drˈəʃkɐ/"
+  },
+  "broken_tile": {
+    "text": "Счупена плочка",
+    "transcription": "/stʃupˈenɐ pɫˈotʃkɐ/"
+  },
+  "power_cut": {
+    "text": "Прекъсване на тока",
+    "transcription": "/prˌekəsvˈane natˈokɐ/"
+  },
+  "dampness": {
+    "text": "Влага",
+    "transcription": "/vɫˈaɡɐ/"
+  },
+  "mould": {
+    "text": "Мухъл",
+    "transcription": "/mˈuxəɫ/"
+  },
+  "hammer": {
+    "text": "Чук",
+    "transcription": "/tʃˈuk/"
+  },
+  "screwdriver": {
+    "text": "Отвертка",
+    "transcription": "/otvˈertkɐ/"
+  },
+  "wrench": {
+    "text": "Гаечен ключ",
+    "transcription": "/ɡaˈetʃen klˈutʃ/"
+  },
+  "pliers": {
+    "text": "Клещи",
+    "transcription": "/klˈeʃtiː/"
+  },
+  "drill": {
+    "text": "Бормашина",
+    "transcription": "/bˌormaʃˈinɐ/"
+  },
+  "measuring_tape": {
+    "text": "Рулетка",
+    "transcription": "/rulˈetkɐ/"
+  },
+  "screw": {
+    "text": "Винт",
+    "transcription": "/vˈint/"
+  },
+  "nail": {
+    "text": "Пирон",
+    "transcription": "/pirˈon/"
+  },
+  "duct_tape": {
+    "text": "Здраво тиксо",
+    "transcription": "/zdrˈavo tˈikso/"
+  },
+  "protective_gloves": {
+    "text": "Предпазни ръкавици",
+    "transcription": "/pretpˈazniː rˌəkavˈitsiː/"
+  }
+}

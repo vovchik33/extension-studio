@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "one": "Szukam czegoś takiego: bluzka. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Bluzka."
+  },
+  "sweatshirt": {
+    "one": "Szukam czegoś takiego: bluza dresowa. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Bluza dresowa."
+  },
+  "cardigan": {
+    "one": "Szukam czegoś takiego: kardigan. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Kardigan."
+  },
+  "raincoat": {
+    "one": "Szukam czegoś takiego: płaszcz przeciwdeszczowy. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Płaszcz przeciwdeszczowy."
+  },
+  "tracksuit": {
+    "one": "Szukam czegoś takiego: dres. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Dres."
+  },
+  "shorts": {
+    "one": "Szukam czegoś takiego: krótkie spodenki. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Krótkie spodenki."
+  },
+  "swimsuit": {
+    "one": "Szukam czegoś takiego: strój kąpielowy. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Strój kąpielowy."
+  },
+  "scarf": {
+    "one": "Szukam czegoś takiego: szalik. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Szalik."
+  },
+  "belt": {
+    "one": "Szukam czegoś takiego: pasek. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Pasek."
+  },
+  "ankle_boots": {
+    "one": "Szukam czegoś takiego: botki. Co mają państwo w kolorze niebieskim?",
+    "two": "Co pakujesz na wyjazd? — Botki."
+  },
+  "button": {
+    "one": "Zobacz ten szczegół na kurtce: guzik.",
+    "two": "Co jest uszkodzone w płaszczu? — Guzik."
+  },
+  "zip": {
+    "one": "Zobacz ten szczegół na kurtce: zamek błyskawiczny.",
+    "two": "Co jest uszkodzone w płaszczu? — Zamek błyskawiczny."
+  },
+  "pocket": {
+    "one": "Zobacz ten szczegół na kurtce: kieszeń.",
+    "two": "Co jest uszkodzone w płaszczu? — Kieszeń."
+  },
+  "sleeve": {
+    "one": "Zobacz ten szczegół na kurtce: rękaw.",
+    "two": "Co jest uszkodzone w płaszczu? — Rękaw."
+  },
+  "collar": {
+    "one": "Zobacz ten szczegół na kurtce: kołnierz.",
+    "two": "Co jest uszkodzone w płaszczu? — Kołnierz."
+  },
+  "hood": {
+    "one": "Zobacz ten szczegół na kurtce: kaptur.",
+    "two": "Co jest uszkodzone w płaszczu? — Kaptur."
+  },
+  "lining": {
+    "one": "Zobacz ten szczegół na kurtce: podszewka.",
+    "two": "Co jest uszkodzone w płaszczu? — Podszewka."
+  },
+  "seam": {
+    "one": "Zobacz ten szczegół na kurtce: szew.",
+    "two": "Co jest uszkodzone w płaszczu? — Szew."
+  },
+  "care_label": {
+    "one": "Zobacz ten szczegół na kurtce: metka z instrukcją prania.",
+    "two": "Co jest uszkodzone w płaszczu? — Metka z instrukcją prania."
+  },
+  "price_tag": {
+    "one": "Zobacz ten szczegół na kurtce: metka z ceną.",
+    "two": "Co jest uszkodzone w płaszczu? — Metka z ceną."
+  },
+  "fitting_room": {
+    "one": "Gdzie są przymierzalnie?",
+    "two": "Zostawiłam torbę w przymierzalni."
+  },
+  "size_chart": {
+    "one": "Czy mogę kogoś zapytać o tę sprawę przed zamówieniem: tabela rozmiarów?",
+    "two": "Czy znalazłeś na stronie sklepu coś na ten temat: tabela rozmiarów?"
+  },
+  "stock": {
+    "one": "Czy mogę kogoś zapytać o tę sprawę przed zamówieniem: stan magazynowy?",
+    "two": "Czy znalazłeś na stronie sklepu coś na ten temat: stan magazynowy?"
+  },
+  "clearance": {
+    "one": "Czy mogę kogoś zapytać o tę sprawę przed zamówieniem: wyprzedaż?",
+    "two": "Czy znalazłeś na stronie sklepu coś na ten temat: wyprzedaż?"
+  },
+  "defect": {
+    "one": "Czy mogę kogoś zapytać o tę sprawę przed zamówieniem: wada?",
+    "two": "Czy znalazłeś na stronie sklepu coś na ten temat: wada?"
+  },
+  "return_item": {
+    "one": "Czy mogę kogoś zapytać o tę sprawę przed zamówieniem: zwrot towaru?",
+    "two": "Czy znalazłeś na stronie sklepu coś na ten temat: zwrot towaru?"
+  },
+  "exchange": {
+    "one": "Czy mogę kogoś zapytać o tę sprawę przed zamówieniem: wymiana towaru?",
+    "two": "Czy znalazłeś na stronie sklepu coś na ten temat: wymiana towaru?"
+  },
+  "refund": {
+    "one": "Czy mogę kogoś zapytać o tę sprawę przed zamówieniem: zwrot pieniędzy?",
+    "two": "Czy znalazłeś na stronie sklepu coś na ten temat: zwrot pieniędzy?"
+  },
+  "store_credit": {
+    "one": "Czy mogę kogoś zapytać o tę sprawę przed zamówieniem: saldo do wykorzystania w sklepie?",
+    "two": "Czy znalazłeś na stronie sklepu coś na ten temat: saldo do wykorzystania w sklepie?"
+  },
+  "return_period": {
+    "one": "Czy mogę kogoś zapytać o tę sprawę przed zamówieniem: termin zwrotu?",
+    "two": "Czy znalazłeś na stronie sklepu coś na ten temat: termin zwrotu?"
+  }
+}

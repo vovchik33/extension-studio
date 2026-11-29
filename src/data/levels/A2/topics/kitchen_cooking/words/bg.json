@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "text": "Тиган",
+    "transcription": "/tiɡˈan/"
+  },
+  "saucepan": {
+    "text": "Малка тенджера",
+    "transcription": "/mˈaɫkɐ tendʒˈerɐ/"
+  },
+  "lid": {
+    "text": "Капак",
+    "transcription": "/kapˈak/"
+  },
+  "cutting_board": {
+    "text": "Дъска за рязане",
+    "transcription": "/dˈəskɐ zˌɐrʲazˈane/"
+  },
+  "wooden_spoon": {
+    "text": "Дървена лъжица",
+    "transcription": "/dərvˈenɐ ɫəʒˈitsɐ/"
+  },
+  "whisk": {
+    "text": "Телена бъркалка",
+    "transcription": "/telˈenɐ bərkˈaɫkɐ/"
+  },
+  "grater": {
+    "text": "Ренде",
+    "transcription": "/rˈende/"
+  },
+  "colander": {
+    "text": "Гевгир",
+    "transcription": "/ɡevɡˈir/"
+  },
+  "measuring_cup": {
+    "text": "Мерителна чаша",
+    "transcription": "/mˌeritˈeɫnɐ tʃˈaʃɐ/"
+  },
+  "apron": {
+    "text": "Престилка",
+    "transcription": "/prestˈiɫkɐ/"
+  },
+  "flour": {
+    "text": "Брашно",
+    "transcription": "/brˈaʃno/"
+  },
+  "yeast": {
+    "text": "Мая",
+    "transcription": "/mˈajɐ/"
+  },
+  "olive_oil": {
+    "text": "Зехтин",
+    "transcription": "/zextˈin/"
+  },
+  "vinegar": {
+    "text": "Оцет",
+    "transcription": "/otsˈet/"
+  },
+  "garlic": {
+    "text": "Чесън",
+    "transcription": "/tʃˈesən/"
+  },
+  "cinnamon": {
+    "text": "Канела",
+    "transcription": "/kanˈeɫɐ/"
+  },
+  "mustard": {
+    "text": "Горчица",
+    "transcription": "/ɡortʃˈitsɐ/"
+  },
+  "cocoa": {
+    "text": "Какао на прах",
+    "transcription": "/kakˈao nˈaprɐx/"
+  },
+  "lentils": {
+    "text": "Леща",
+    "transcription": "/lˈeʃtɐ/"
+  },
+  "chickpeas": {
+    "text": "Нахут",
+    "transcription": "/naxˈut/"
+  },
+  "slice": {
+    "text": "Да нарежа на филийки",
+    "transcription": "/dɐ narˈeʒɐ nˌɐfilˈijkiː/"
+  },
+  "peel": {
+    "text": "Да обеля",
+    "transcription": "/dɐ obˈelɐ/"
+  },
+  "chop": {
+    "text": "Да накълцам",
+    "transcription": "/dɐ nakˈəɫtsɐm/"
+  },
+  "mix": {
+    "text": "Да разбъркам",
+    "transcription": "/dɐ razbˈərkɐm/"
+  },
+  "whisk_verb": {
+    "text": "Да разбия с бъркалка",
+    "transcription": "/dɐ razbˈijɐ zbərkˈaɫkɐ/"
+  },
+  "grate": {
+    "text": "Да настържа",
+    "transcription": "/dɐ nastˈərʒɐ/"
+  },
+  "fry": {
+    "text": "Да изпържа",
+    "transcription": "/dɐ ispˈərʒɐ/"
+  },
+  "bake": {
+    "text": "Да изпека",
+    "transcription": "/dɐ ispˈekɐ/"
+  },
+  "steam": {
+    "text": "Да сготвя на пара",
+    "transcription": "/dɐ zɡˈotvʲɐ napˈarɐ/"
+  },
+  "strain": {
+    "text": "Да прецедя",
+    "transcription": "/dɐ pretsˈedʲɐ/"
+  }
+}

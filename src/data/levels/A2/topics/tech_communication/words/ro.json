@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "text": "Încărcător",
+    "transcription": "/ˌɨnkərkətˈor/"
+  },
+  "battery": {
+    "text": "Baterie",
+    "transcription": "/batˈeɾje/"
+  },
+  "screen": {
+    "text": "Ecran",
+    "transcription": "/ekrˈan/"
+  },
+  "headphones": {
+    "text": "Căști",
+    "transcription": "/kˈəʃtʲʲ/"
+  },
+  "microphone": {
+    "text": "Microfon",
+    "transcription": "/mˌikrofˈon/"
+  },
+  "keyboard": {
+    "text": "Tastatură",
+    "transcription": "/tˌastatˈuɾə/"
+  },
+  "webcam": {
+    "text": "Cameră web",
+    "transcription": "/kˈameɾˌə wˈeb/"
+  },
+  "printer": {
+    "text": "Imprimantă",
+    "transcription": "/ˌimprimˈantə/"
+  },
+  "usb_cable": {
+    "text": "Cablu USB",
+    "transcription": "/kˈablu ˌusˌebˈe/"
+  },
+  "memory_card": {
+    "text": "Card de memorie",
+    "transcription": "/kˈard de memˈoɾje/"
+  },
+  "message": {
+    "text": "Mesaj",
+    "transcription": "/mesˈaʒ/"
+  },
+  "email": {
+    "text": "E-mail",
+    "transcription": "/jemˈaɪl/"
+  },
+  "attachment": {
+    "text": "Atașament",
+    "transcription": "/ˌataʃamˈent/"
+  },
+  "link": {
+    "text": "Link",
+    "transcription": "/lˈiŋk/"
+  },
+  "voice_message": {
+    "text": "Mesaj vocal",
+    "transcription": "/mesˈaʒ vokˈal/"
+  },
+  "video_call": {
+    "text": "Apel video",
+    "transcription": "/apˈel vˈideo/"
+  },
+  "group_chat": {
+    "text": "Chat de grup",
+    "transcription": "/kˈat de ɡrˈup/"
+  },
+  "screenshot": {
+    "text": "Captură de ecran",
+    "transcription": "/kaptˈuɾə de ekrˈan/"
+  },
+  "username": {
+    "text": "Nume de utilizator",
+    "transcription": "/nˈume de ˌutilˌizatˈor/"
+  },
+  "notification": {
+    "text": "Notificare",
+    "transcription": "/nˌotifikˈaɾe/"
+  },
+  "log_in": {
+    "text": "A se autentifica",
+    "transcription": "/a se ˌaʊtentˈifikˌa/"
+  },
+  "log_out": {
+    "text": "A se deconecta",
+    "transcription": "/a se dˌekonektˈa/"
+  },
+  "download": {
+    "text": "A descărca un fișier",
+    "transcription": "/a deskˈərka un fiʃjˈer/"
+  },
+  "upload": {
+    "text": "A încărca un fișier",
+    "transcription": "/a ˌɨnkərkˈa un fiʃjˈer/"
+  },
+  "delete": {
+    "text": "A șterge un fișier",
+    "transcription": "/a ʃtˈerdʒe un fiʃjˈer/"
+  },
+  "save": {
+    "text": "A salva un document",
+    "transcription": "/a salvˈa un dˌokumˈent/"
+  },
+  "forward": {
+    "text": "A redirecționa un mesaj",
+    "transcription": "/a redˌiɾektsjonˈa un mesˈaʒ/"
+  },
+  "share_link": {
+    "text": "A distribui un link",
+    "transcription": "/a dˌistribuˈi un lˈiŋk/"
+  },
+  "mute": {
+    "text": "A opri microfonul",
+    "transcription": "/a oprˈi mˌikrofˈonul/"
+  },
+  "reset_password": {
+    "text": "A reseta o parolă",
+    "transcription": "/a resˈeta o paɾˈolə/"
+  }
+}

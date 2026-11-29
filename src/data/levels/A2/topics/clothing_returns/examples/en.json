@@ -1,0 +1,122 @@
+{
+  "blouse": {
+    "one": "I’m looking for a blouse. What do you have in blue?",
+    "two": "What are you packing for the trip? — A blouse."
+  },
+  "sweatshirt": {
+    "one": "I’m looking for a sweatshirt. What do you have in blue?",
+    "two": "What are you packing for the trip? — A sweatshirt."
+  },
+  "cardigan": {
+    "one": "I’m looking for a cardigan. What do you have in blue?",
+    "two": "What are you packing for the trip? — A cardigan."
+  },
+  "raincoat": {
+    "one": "I’m looking for a raincoat. What do you have in blue?",
+    "two": "What are you packing for the trip? — A raincoat."
+  },
+  "tracksuit": {
+    "one": "I’m looking for a tracksuit. What do you have in blue?",
+    "two": "What are you packing for the trip? — A tracksuit."
+  },
+  "shorts": {
+    "one": "I’m looking for shorts. What do you have in blue?",
+    "two": "What are you packing for the trip? — Shorts."
+  },
+  "swimsuit": {
+    "one": "I’m looking for a swimsuit. What do you have in blue?",
+    "two": "What are you packing for the trip? — A swimsuit."
+  },
+  "scarf": {
+    "one": "I’m looking for a scarf. What do you have in blue?",
+    "two": "What are you packing for the trip? — A scarf."
+  },
+  "belt": {
+    "one": "I’m looking for a belt. What do you have in blue?",
+    "two": "What are you packing for the trip? — A belt."
+  },
+  "ankle_boots": {
+    "one": "I’m looking for ankle boots. What do you have in blue?",
+    "two": "What are you packing for the trip? — Ankle boots."
+  },
+  "button": {
+    "one": "Look at the button on this jacket.",
+    "two": "Which part of the coat is damaged? — The button."
+  },
+  "zip": {
+    "one": "Look at the zip on this jacket.",
+    "two": "Which part of the coat is damaged? — The zip."
+  },
+  "pocket": {
+    "one": "Look at the pocket on this jacket.",
+    "two": "Which part of the coat is damaged? — The pocket."
+  },
+  "sleeve": {
+    "one": "Look at the sleeve on this jacket.",
+    "two": "Which part of the coat is damaged? — The sleeve."
+  },
+  "collar": {
+    "one": "Look at the collar on this jacket.",
+    "two": "Which part of the coat is damaged? — The collar."
+  },
+  "hood": {
+    "one": "Look at the hood on this jacket.",
+    "two": "Which part of the coat is damaged? — The hood."
+  },
+  "lining": {
+    "one": "Look at the lining on this jacket.",
+    "two": "Which part of the coat is damaged? — The lining."
+  },
+  "seam": {
+    "one": "Look at the seam on this jacket.",
+    "two": "Which part of the coat is damaged? — The seam."
+  },
+  "care_label": {
+    "one": "Look at the care label on this jacket.",
+    "two": "Which part of the coat is damaged? — The care label."
+  },
+  "price_tag": {
+    "one": "Look at the price tag on this jacket.",
+    "two": "Which part of the coat is damaged? — The price tag."
+  },
+  "fitting_room": {
+    "one": "Where are the fitting rooms?",
+    "two": "I left my bag in the fitting room."
+  },
+  "size_chart": {
+    "one": "Can I ask someone about the size chart before I order?",
+    "two": "Did you find anything about the size chart on the shop’s website?"
+  },
+  "stock": {
+    "one": "Can I ask someone about the stock before I order?",
+    "two": "Did you find anything about the stock on the shop’s website?"
+  },
+  "clearance": {
+    "one": "Can I ask someone about the clearance sale before I order?",
+    "two": "Did you find anything about the clearance sale on the shop’s website?"
+  },
+  "defect": {
+    "one": "Can I ask someone about the defect before I order?",
+    "two": "Did you find anything about the defect on the shop’s website?"
+  },
+  "return_item": {
+    "one": "Can I ask someone about the return before I order?",
+    "two": "Did you find anything about the return on the shop’s website?"
+  },
+  "exchange": {
+    "one": "Can I ask someone about the exchange before I order?",
+    "two": "Did you find anything about the exchange on the shop’s website?"
+  },
+  "refund": {
+    "one": "Can I ask someone about the refund before I order?",
+    "two": "Did you find anything about the refund on the shop’s website?"
+  },
+  "store_credit": {
+    "one": "Can I ask someone about the store credit before I order?",
+    "two": "Did you find anything about the store credit on the shop’s website?"
+  },
+  "return_period": {
+    "one": "Can I ask someone about the return period before I order?",
+    "two": "Did you find anything about the return period on the shop’s website?"
+  }
+}

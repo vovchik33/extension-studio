@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "one": "Ich habe seit heute Morgen Kopfschmerzen.",
+    "two": "Nach dem Mittagessen waren die Kopfschmerzen weg."
+  },
+  "sore_throat": {
+    "one": "Seit gestern geht es mir nicht gut. Mein Hauptsymptom: Halsschmerzen.",
+    "two": "Welches Symptom macht Ihnen am meisten Sorgen? — Die Halsschmerzen."
+  },
+  "runny_nose": {
+    "one": "Seit gestern geht es mir nicht gut. Mein Hauptsymptom: laufende Nase.",
+    "two": "Welches Symptom macht Ihnen am meisten Sorgen? — Die laufende Nase."
+  },
+  "cough": {
+    "one": "Seit gestern geht es mir nicht gut. Mein Hauptsymptom: Husten.",
+    "two": "Welches Symptom macht Ihnen am meisten Sorgen? — Der Husten."
+  },
+  "fever": {
+    "one": "Seit gestern geht es mir nicht gut. Mein Hauptsymptom: Fieber.",
+    "two": "Welches Symptom macht Ihnen am meisten Sorgen? — Das Fieber."
+  },
+  "earache": {
+    "one": "Seit gestern geht es mir nicht gut. Mein Hauptsymptom: Ohrenschmerzen.",
+    "two": "Welches Symptom macht Ihnen am meisten Sorgen? — Die Ohrenschmerzen."
+  },
+  "stomachache": {
+    "one": "Seit gestern geht es mir nicht gut. Mein Hauptsymptom: Bauchschmerzen.",
+    "two": "Welches Symptom macht Ihnen am meisten Sorgen? — Die Bauchschmerzen."
+  },
+  "nausea": {
+    "one": "Seit gestern geht es mir nicht gut. Mein Hauptsymptom: Übelkeit.",
+    "two": "Welches Symptom macht Ihnen am meisten Sorgen? — Die Übelkeit."
+  },
+  "rash": {
+    "one": "Seit gestern geht es mir nicht gut. Mein Hauptsymptom: Hautausschlag.",
+    "two": "Welches Symptom macht Ihnen am meisten Sorgen? — Der Hautausschlag."
+  },
+  "dizziness": {
+    "one": "Seit gestern geht es mir nicht gut. Mein Hauptsymptom: Schwindel.",
+    "two": "Welches Symptom macht Ihnen am meisten Sorgen? — Der Schwindel."
+  },
+  "thermometer": {
+    "one": "Ich suche Folgendes: Thermometer. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Das Thermometer."
+  },
+  "bandage": {
+    "one": "Ich suche Folgendes: Verband. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Der Verband."
+  },
+  "plaster": {
+    "one": "Ich suche Folgendes: Pflaster. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Das Pflaster."
+  },
+  "cough_syrup": {
+    "one": "Ich suche Folgendes: Hustensaft. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Der Hustensaft."
+  },
+  "throat_lozenges": {
+    "one": "Ich suche Folgendes: Lutschtabletten. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Die Lutschtabletten."
+  },
+  "eye_drops": {
+    "one": "Ich suche Folgendes: Augentropfen. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Die Augentropfen."
+  },
+  "nasal_spray": {
+    "one": "Ich suche Folgendes: Nasenspray. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Das Nasenspray."
+  },
+  "ointment": {
+    "one": "Ich suche Folgendes: Salbe. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Die Salbe."
+  },
+  "painkiller": {
+    "one": "Ich suche Folgendes: Schmerzmittel. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Das Schmerzmittel."
+  },
+  "first_aid_kit": {
+    "one": "Ich suche Folgendes: Erste-Hilfe-Kasten. Haben Sie das da?",
+    "two": "Was hast du in der Apotheke gekauft? — Der Erste-Hilfe-Kasten."
+  },
+  "appointment": {
+    "one": "Ich habe eine Frage zu folgendem Thema: Arzttermin.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: Arzttermin."
+  },
+  "health_card": {
+    "one": "Ich habe eine Frage zu folgendem Thema: Gesundheitskarte.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: Gesundheitskarte."
+  },
+  "waiting_room": {
+    "one": "Ich habe eine Frage zu folgendem Thema: Wartezimmer.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: Wartezimmer."
+  },
+  "medical_form": {
+    "one": "Ich habe eine Frage zu folgendem Thema: medizinische Formular.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: medizinische Formular."
+  },
+  "checkup": {
+    "one": "Ich habe eine Frage zu folgendem Thema: Vorsorgeuntersuchung.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: Vorsorgeuntersuchung."
+  },
+  "blood_test": {
+    "one": "Ich habe eine Frage zu folgendem Thema: Blutuntersuchung.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: Blutuntersuchung."
+  },
+  "blood_pressure": {
+    "one": "Ich habe eine Frage zu folgendem Thema: Blutdruck.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: Blutdruck."
+  },
+  "allergy": {
+    "one": "Ich habe eine Frage zu folgendem Thema: Allergie.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: Allergie."
+  },
+  "prescription": {
+    "one": "Ich habe eine Frage zu folgendem Thema: Rezept.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: Rezept."
+  },
+  "sick_note": {
+    "one": "Ich habe eine Frage zu folgendem Thema: Krankschreibung.",
+    "two": "Worüber habt ihr in der Praxis gesprochen? — Über Folgendes: Krankschreibung."
+  }
+}

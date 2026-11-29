@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "text": "Hügel",
+    "transcription": "/hˈyːɡəl/"
+  },
+  "valley": {
+    "text": "Tal",
+    "transcription": "/tˈɑːl/"
+  },
+  "forest": {
+    "text": "Wald",
+    "transcription": "/vˈalt/"
+  },
+  "meadow": {
+    "text": "Wiese",
+    "transcription": "/vˈiːzə/"
+  },
+  "lake": {
+    "text": "See",
+    "transcription": "/zˈeː/"
+  },
+  "waterfall": {
+    "text": "Wasserfall",
+    "transcription": "/vˈasɜfˌal/"
+  },
+  "stream": {
+    "text": "Bach",
+    "transcription": "/bˈax/"
+  },
+  "cave": {
+    "text": "Höhle",
+    "transcription": "/hˈøːlə/"
+  },
+  "cliff": {
+    "text": "Steilklippe",
+    "transcription": "/ʃtˈaɪlklɪpə/"
+  },
+  "beach": {
+    "text": "Strand",
+    "transcription": "/ʃtɾˈant/"
+  },
+  "trail": {
+    "text": "Wanderweg",
+    "transcription": "/vˈandɜvˌeːk/"
+  },
+  "trail_marker": {
+    "text": "Wegmarkierung",
+    "transcription": "/vˌɛɡmaɾkˈiːrʊŋ/"
+  },
+  "picnic_area": {
+    "text": "Picknickplatz",
+    "transcription": "/pˈɪknɪkplˌats/"
+  },
+  "mountain_hut": {
+    "text": "Berghütte",
+    "transcription": "/bˈɛɾkhʏtə/"
+  },
+  "lookout_tower": {
+    "text": "Aussichtsturm",
+    "transcription": "/ˈaʊszˌɪçtstʊɐm/"
+  },
+  "footbridge": {
+    "text": "Fußgängerbrücke",
+    "transcription": "/fˈʊsɡɛŋɜbɾˌʏkə/"
+  },
+  "stepping_stones": {
+    "text": "Trittsteine",
+    "transcription": "/tɾˈɪtʃtaɪnə/"
+  },
+  "information_sign": {
+    "text": "Infotafel",
+    "transcription": "/ˈɪnfoːtˌɑfəl/"
+  },
+  "nature_reserve": {
+    "text": "Naturschutzgebiet",
+    "transcription": "/nɑːtˈuːɾʃˌʊtsɡeːbˌiːt/"
+  },
+  "water_fountain": {
+    "text": "Trinkbrunnen",
+    "transcription": "/tɾˈɪŋkbɾʊnən/"
+  },
+  "recycling": {
+    "text": "Recycling",
+    "transcription": "/rˈeːsʏklˌɪŋ/"
+  },
+  "food_waste": {
+    "text": "Lebensmittelabfälle",
+    "transcription": "/lˈeːbənsmˌɪtəlˌapfɛlə/"
+  },
+  "plastic_waste": {
+    "text": "Plastikmüll",
+    "transcription": "/plˈastɪkmˌʏl/"
+  },
+  "packaging": {
+    "text": "Verpackungen",
+    "transcription": "/fɛɾpˈakʊŋən/"
+  },
+  "litter": {
+    "text": "Achtlos weggeworfene Müll",
+    "transcription": "/ˈaxtloːs vˈɛɡeːvˌɔɾfənə mˈʏl/"
+  },
+  "compost": {
+    "text": "Kompost",
+    "transcription": "/kˈɔmpɔst/"
+  },
+  "clean_air": {
+    "text": "Saubere Luft",
+    "transcription": "/zˈaʊbərə lˈʊft/"
+  },
+  "water_pollution": {
+    "text": "Wasserverschmutzung",
+    "transcription": "/vˈasɜfɛɾʃmˌʊtsʊŋ/"
+  },
+  "solar_energy": {
+    "text": "Solarenergie",
+    "transcription": "/zˌoːlarˌɛnɜɡˈiː/"
+  },
+  "water_saving": {
+    "text": "Wassersparen",
+    "transcription": "/vˈasɜʃpˌɑːrən/"
+  }
+}

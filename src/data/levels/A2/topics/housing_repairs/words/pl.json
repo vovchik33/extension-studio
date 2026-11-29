@@ -1,0 +1,122 @@
+{
+  "rent": {
+    "text": "Czynsz",
+    "transcription": "/tʃˈɨnʃ/"
+  },
+  "deposit": {
+    "text": "Kaucja",
+    "transcription": "/kˈawtsja/"
+  },
+  "lease": {
+    "text": "Umowa najmu",
+    "transcription": "/umˈɔva nˈajmu/"
+  },
+  "monthly_costs": {
+    "text": "Koszty miesięczne",
+    "transcription": "/kˈɔʃtɨ mʲɛɕˈɛntʃnɛ/"
+  },
+  "move_in_date": {
+    "text": "Termin wprowadzenia się",
+    "transcription": "/tˈɛrmin fprˌɔvadʑˈɛɲʲa ɕɛ/"
+  },
+  "parking_space": {
+    "text": "Miejsce parkingowe",
+    "transcription": "/mʲˈɛjstsɛ pˌarkiŋɡˈɔvɛ/"
+  },
+  "storage_room": {
+    "text": "Komórka lokatorska",
+    "transcription": "/kɔmˈurka lˌɔkatˈɔrska/"
+  },
+  "shared_garden": {
+    "text": "Wspólny ogród",
+    "transcription": "/fspˈulnɨ ˈɔɡrut/"
+  },
+  "heating": {
+    "text": "Ogrzewanie",
+    "transcription": "/ˌɔɡʒɛvˈaɲʲɛ/"
+  },
+  "internet_connection": {
+    "text": "Łącze internetowe",
+    "transcription": "/wˈɔntʃɛ ˌintɛrnɛtˈɔvɛ/"
+  },
+  "leak": {
+    "text": "Wyciek wody",
+    "transcription": "/vˈɨtɕɛɡ vˈɔdɨ/"
+  },
+  "crack": {
+    "text": "Pęknięcie",
+    "transcription": "/pɛŋkɲʲˈɛɲtɕɛ/"
+  },
+  "broken_lock": {
+    "text": "Zepsuty zamek",
+    "transcription": "/zɛpsˈutɨ zˈamɛk/"
+  },
+  "blocked_drain": {
+    "text": "Zatkany odpływ",
+    "transcription": "/zatkˈanɨ ˈɔtpwɨf/"
+  },
+  "dripping_tap": {
+    "text": "Kapiący kran",
+    "transcription": "/kapʲˈɔntsɨ krˈan/"
+  },
+  "loose_handle": {
+    "text": "Luźny uchwyt",
+    "transcription": "/lˈuʑnɨ ˈuxfɨt/"
+  },
+  "broken_tile": {
+    "text": "Pęknięta płytka",
+    "transcription": "/pɛŋkɲʲˈɛnta pwˈɨtka/"
+  },
+  "power_cut": {
+    "text": "Przerwa w dostawie prądu",
+    "transcription": "/pʃˈɛrva w dɔstˈavʲɛ prˈɔndu/"
+  },
+  "dampness": {
+    "text": "Wilgoć",
+    "transcription": "/vˈilɡɔtɕ/"
+  },
+  "mould": {
+    "text": "Pleśń",
+    "transcription": "/plˈɛɕɲ/"
+  },
+  "hammer": {
+    "text": "Młotek",
+    "transcription": "/mwˈɔtɛk/"
+  },
+  "screwdriver": {
+    "text": "Śrubokręt",
+    "transcription": "/ɕrubˈɔkrɛnt/"
+  },
+  "wrench": {
+    "text": "Klucz nastawny",
+    "transcription": "/klˈutʃ nastˈavnɨ/"
+  },
+  "pliers": {
+    "text": "Szczypce",
+    "transcription": "/ʃtʃˈɨptsɛ/"
+  },
+  "drill": {
+    "text": "Wiertarka",
+    "transcription": "/vʲɛrtˈarka/"
+  },
+  "measuring_tape": {
+    "text": "Miarka zwijana",
+    "transcription": "/mʲˈarka zvijˈana/"
+  },
+  "screw": {
+    "text": "Śruba",
+    "transcription": "/ɕrˈuba/"
+  },
+  "nail": {
+    "text": "Gwóźdź",
+    "transcription": "/ɡvˈuɕtɕ/"
+  },
+  "duct_tape": {
+    "text": "Taśma naprawcza",
+    "transcription": "/tˈaɕma naprˈaftʃa/"
+  },
+  "protective_gloves": {
+    "text": "Rękawice ochronne",
+    "transcription": "/rˌɛŋkavˈitsɛ ɔxrˈɔnnɛ/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "text": "Zaproszenie",
+    "transcription": "/zˌaprɔʃˈɛɲʲɛ/"
+  },
+  "get_together": {
+    "text": "Spotkanie towarzyskie",
+    "transcription": "/spɔtkˈaɲʲɛ tˌɔvaʒˈɨskʲɛ/"
+  },
+  "birthday_party": {
+    "text": "Przyjęcie urodzinowe",
+    "transcription": "/pʃɨjˈɛɲtɕɛ ˌurɔdʑinˈɔvɛ/"
+  },
+  "host": {
+    "text": "Gospodarz",
+    "transcription": "/ɡɔspˈɔdaʃ/"
+  },
+  "guest_list": {
+    "text": "Lista gości",
+    "transcription": "/lˈista ɡˈɔɕtɕi/"
+  },
+  "meeting_point": {
+    "text": "Miejsce spotkania",
+    "transcription": "/mʲˈɛjstsɛ spɔtkˈaɲʲa/"
+  },
+  "celebration": {
+    "text": "Uroczystość",
+    "transcription": "/ˌurɔtʃˈɨstɔɕtɕ/"
+  },
+  "gift": {
+    "text": "Prezent",
+    "transcription": "/prˈɛzɛnt/"
+  },
+  "surprise": {
+    "text": "Niespodzianka",
+    "transcription": "/ɲʲˌɛspɔdʑˈaŋka/"
+  },
+  "congratulations": {
+    "text": "Gratulacje",
+    "transcription": "/ɡrˌatulˈatsjɛ/"
+  },
+  "invite": {
+    "text": "Zaprosić kogoś",
+    "transcription": "/zaprˈɔɕitɕ kˈɔɡɔɕ/"
+  },
+  "accept": {
+    "text": "Przyjąć zaproszenie",
+    "transcription": "/pʃˈɨjɔɲdʑ zˌaprɔʃˈɛɲʲɛ/"
+  },
+  "decline": {
+    "text": "Odmówić przyjęcia zaproszenia",
+    "transcription": "/ɔdmˈuvitɕ pʃɨjˈɛɲtɕa zˌaprɔʃˈɛɲʲa/"
+  },
+  "suggest": {
+    "text": "Zaproponować pomysł",
+    "transcription": "/zˌaprɔpɔnˈɔvatɕ pˈɔmɨsw/"
+  },
+  "confirm": {
+    "text": "Potwierdzić plany",
+    "transcription": "/pɔtfʲˈɛrdʑitɕ plˈanɨ/"
+  },
+  "reschedule": {
+    "text": "Przełożyć spotkanie",
+    "transcription": "/pʃɛwˈɔʒɨtɕ spɔtkˈaɲʲɛ/"
+  },
+  "cancel": {
+    "text": "Odwołać spotkanie",
+    "transcription": "/ɔdvˈɔwatɕ spɔtkˈaɲʲɛ/"
+  },
+  "bring_a_friend": {
+    "text": "Przyprowadzić znajomego",
+    "transcription": "/pʃˌɨprɔvˈadʑidʑ znˌajɔmˈɛɡɔ/"
+  },
+  "arrive_on_time": {
+    "text": "Przyjść na czas",
+    "transcription": "/pʃˈɨjɕtɕ na tʃˈas/"
+  },
+  "pick_someone_up": {
+    "text": "Odebrać kogoś",
+    "transcription": "/ɔdˈɛbratɕ kˈɔɡɔɕ/"
+  },
+  "this_weekend": {
+    "text": "W ten weekend",
+    "transcription": "/f tɛn wˈikɛnt/"
+  },
+  "next_weekend": {
+    "text": "W przyszły weekend",
+    "transcription": "/f pʃˈɨʃwɨ wˈikɛnt/"
+  },
+  "after_work": {
+    "text": "Po pracy",
+    "transcription": "/pɔ prˈatsɨ/"
+  },
+  "before_lunch": {
+    "text": "Przed obiadem",
+    "transcription": "/pʃɛt ɔbjˈadɛm/"
+  },
+  "around_noon": {
+    "text": "Około południa",
+    "transcription": "/ɔkˈɔwɔ pɔwˈudɲʲa/"
+  },
+  "early_in_the_morning": {
+    "text": "Wcześnie rano",
+    "transcription": "/ftʃˈɛɕɲʲɛ rˈanɔ/"
+  },
+  "late_in_the_evening": {
+    "text": "Późnym wieczorem",
+    "transcription": "/pˈuʑnɨm vʲɛtʃˈɔrɛm/"
+  },
+  "in_half_an_hour": {
+    "text": "Za pół godziny",
+    "transcription": "/za pˈuw ɡɔdʑˈinɨ/"
+  },
+  "in_a_few_days": {
+    "text": "Za kilka dni",
+    "transcription": "/za kˈilka dɲˈi/"
+  },
+  "as_soon_as_possible": {
+    "text": "Jak najszybciej",
+    "transcription": "/jˈak najʃˈɨptɕɛj/"
+  }
+}

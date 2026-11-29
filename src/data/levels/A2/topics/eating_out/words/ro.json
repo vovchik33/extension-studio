@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "text": "Meniu",
+    "transcription": "/mˈeniʊ/"
+  },
+  "daily_special": {
+    "text": "Felul zilei",
+    "transcription": "/fˈelul zˈileɪ/"
+  },
+  "starter": {
+    "text": "Aperitiv",
+    "transcription": "/ˌapeɾitˈiv/"
+  },
+  "main_course": {
+    "text": "Fel principal",
+    "transcription": "/fˈel prˌintʃipˈal/"
+  },
+  "side_dish": {
+    "text": "Garnitură",
+    "transcription": "/ɡˌarnitˈuɾə/"
+  },
+  "dessert": {
+    "text": "Desert",
+    "transcription": "/desˈert/"
+  },
+  "kids_menu": {
+    "text": "Meniu pentru copii",
+    "transcription": "/mˈeniʊ pˌentru kˈopiɪ/"
+  },
+  "drinks_menu": {
+    "text": "Meniu de băuturi",
+    "transcription": "/mˈeniʊ de bˌəutˈurʲ/"
+  },
+  "vegetarian_option": {
+    "text": "Opțiune vegetariană",
+    "transcription": "/optsjˈune vˌedʒetaɾjˈanə/"
+  },
+  "set_menu": {
+    "text": "Meniu fix",
+    "transcription": "/mˈeniʊ fˈiks/"
+  },
+  "omelette": {
+    "text": "Omletă",
+    "transcription": "/omlˈetə/"
+  },
+  "roast_chicken": {
+    "text": "Pui la cuptor",
+    "transcription": "/pˈuɪ la kuptˈor/"
+  },
+  "grilled_fish": {
+    "text": "Pește la grătar",
+    "transcription": "/pˈeʃte la ɡrətˈar/"
+  },
+  "vegetable_stew": {
+    "text": "Tocană de legume",
+    "transcription": "/tokˈanə de leɡˈume/"
+  },
+  "fried_rice": {
+    "text": "Orez prăjit",
+    "transcription": "/oɾˈez prəʒˈit/"
+  },
+  "mashed_potatoes": {
+    "text": "Piure de cartofi",
+    "transcription": "/pˈiʊɾe de kartˈofʲʲ/"
+  },
+  "fruit_salad": {
+    "text": "Salată de fructe",
+    "transcription": "/salˈatə de frˈukte/"
+  },
+  "apple_pie": {
+    "text": "Plăcintă cu mere",
+    "transcription": "/plətʃˈintə ku mˈeɾe/"
+  },
+  "ice_cream": {
+    "text": "Înghețată",
+    "transcription": "/ˌɨŋɡetsˈatə/"
+  },
+  "cheesecake": {
+    "text": "Prăjitură cu brânză",
+    "transcription": "/prˌəʒitˈuɾə ku brˈɨnzə/"
+  },
+  "spicy": {
+    "text": "Picantă",
+    "transcription": "/pikˈantə/"
+  },
+  "salty": {
+    "text": "Sărată",
+    "transcription": "/səɾˈatə/"
+  },
+  "sweet": {
+    "text": "Dulce",
+    "transcription": "/dˈultʃe/"
+  },
+  "sour": {
+    "text": "Acră",
+    "transcription": "/ˈakrə/"
+  },
+  "bitter": {
+    "text": "Amară",
+    "transcription": "/amˈaɾə/"
+  },
+  "crispy": {
+    "text": "Crocantă",
+    "transcription": "/krokˈantə/"
+  },
+  "greasy": {
+    "text": "Grasă",
+    "transcription": "/ɡrˈasə/"
+  },
+  "vegetarian": {
+    "text": "Vegetariană",
+    "transcription": "/vˌedʒetaɾjˈanə/"
+  },
+  "gluten_free": {
+    "text": "Fără gluten",
+    "transcription": "/fˈərə ɡlutˈen/"
+  },
+  "homemade": {
+    "text": "De casă",
+    "transcription": "/de kˈasə/"
+  }
+}

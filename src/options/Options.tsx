@@ -1,12 +1,19 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { catalog, languages, makeDeck } from "../data/catalog";
-import { languageLabels, languageOptions, levels, themes } from "../config";
+import {
+  availableGroups,
+  groupLabel,
+  normalizeLearningSelection,
+  supportedTopics,
+  topicLabelKey,
+} from "../data/groups";
+import { languageLabels, languageOptions, themes } from "../config";
 import { usePreferences } from "../hooks/usePreferences";
 import { useSpeech } from "../hooks/useSpeech";
 import { availableVoices, voiceMatches } from "../utils/speech";
 import { useStorageSync } from "../hooks/useStorageSync";
 import type {
-  Level,
+  LearningGroupId,
   Theme,
   Preferences,
   SyncedRecord,
@@ -15,8 +22,8 @@ import type {
 import { useTheme } from "../hooks/useTheme";
 import { useUiLanguage } from "../hooks/useUiLanguage";
 import s from "./Options.module.scss";
-const availableLevels = levels.filter((level) =>
-  catalog.some((topic) => topic.level === level),
+const learningLanguages = [...languages].sort((a, b) =>
+  (languageLabels[a] || a).localeCompare(languageLabels[b] || b, "en"),
 );
 
 export function Options() {
@@ -30,21 +37,6 @@ export function Options() {
   const t = useUiLanguage(draft.uiLanguage, "options");
   useTheme(draft.theme);
   const speech = useSpeech(voiceDraft, draft.uiLanguage);
-  useEffect(() => {
-    if (
-      !ready ||
-      availableLevels.includes(preferences.level) ||
-      !availableLevels.length
-    )
-      return;
-    const level = availableLevels[0];
-    savePreferences({
-      level,
-      topics: catalog
-        .filter((topic) => topic.level === level)
-        .map((topic) => topic.id),
-    }).catch(() => setStatus("error.saveSetting"));
-  }, [ready, preferences.level]);
   const previousPreferences = useRef(preferences);
   const previousVoices = useRef(voices);
   useEffect(() => {
@@ -84,6 +76,17 @@ export function Options() {
       .catch(refresh);
   }, [refresh]);
   useStorageSync(["records", "syncError"], refresh, "local");
+  const groups = availableGroups(draft, catalog).sort((a, b) => {
+    if (a.startsWith("lang:") && b.startsWith("lang:")) {
+      const first = groupLabel(a);
+      const second = groupLabel(b);
+      return t(first.key, {}, first.fallback).localeCompare(
+        t(second.key, {}, second.fallback),
+        draft.uiLanguage,
+      );
+    }
+    return a.localeCompare(b);
+  });
   const deck = makeDeck(draft);
   const activeKeys = new Set(
     deck.map((c) => `progress:${draft.targetLanguage}:${c.id}`),
@@ -92,7 +95,7 @@ export function Options() {
     ([key, r]) => activeKeys.has(key) && r.kind === "progress",
   );
   function update<K extends keyof Preferences>(key: K, value: Preferences[K]) {
-    setDraft((d) => ({ ...d, [key]: value }));
+    setDraft((d) => normalizeLearningSelection({ ...d, [key]: value }, catalog));
     setStatus("");
     savePreferences({ [key]: value }).catch(() =>
       setStatus("error.saveSetting"),
@@ -101,6 +104,15 @@ export function Options() {
   function updateVoices(changes: Partial<VoicePreferences>) {
     setVoiceDraft((v) => ({ ...v, ...changes }));
     saveVoices(changes).catch(() => setStatus("error.saveSetting"));
+  }
+  function changeLevel(level: LearningGroupId) {
+    const topics = supportedTopics(draft, catalog)
+      .filter((topic) => topic.level === level)
+      .map((topic) => topic.id);
+    setDraft((d) => ({ ...d, level, topics }));
+    setStatus("");
+    speech.stop();
+    savePreferences({ level, topics }).catch(() => setStatus("error.saveSetting"));
   }
   function voiceSelect(role: "native" | "target") {
     const language =
@@ -186,7 +198,7 @@ export function Options() {
                       speech.stop();
                     }}
                   >
-                    {[...languages].sort((a, b) => (languageLabels[a] || a).localeCompare(languageLabels[b] || b, "en")).map((lang) => (
+                    {learningLanguages.map((lang) => (
                       <option
                         key={lang}
                         value={lang}
@@ -209,35 +221,29 @@ export function Options() {
             <label style={{ display: "block", marginTop: 20 }}>
               {t("options.level")}
               <select
-                value={draft.level}
-                onChange={(e) => {
-                  const level = e.target.value as Level;
-                  const topics = catalog.filter((t) => t.level === level);
-                  setDraft((d) => ({
-                    ...d,
-                    level,
-                    topics: topics.map((t) => t.id),
-                  }));
-                  savePreferences({
-                    level,
-                    topics: topics.map((t) => t.id),
-                  }).catch(() => setStatus("error.saveSetting"));
-                }}
+                value={groups.includes(draft.level) ? draft.level : ""}
+                onChange={(e) => changeLevel(e.target.value as LearningGroupId)}
               >
-                {availableLevels.map((level) => (
-                  <option key={level} value={level}>
-                    {level}
-                  </option>
-                ))}
+                {!groups.length && <option value="">{t("options.emptyGroups")}</option>}
+                {groups.map((level) => {
+                  const label = groupLabel(level);
+                  return (
+                    <option key={level} value={level}>
+                      {t(label.key, {}, label.fallback)}
+                    </option>
+                  );
+                })}
               </select>
             </label>
             <h2 style={{ marginTop: 20 }}>{t("options.topics")}</h2>
-            {!catalog.some((t) => t.level === draft.level) && (
-              <p>{t("options.emptyLevel", { level: draft.level })}</p>
-            )}
+            {!groups.length && <p>{t("popup.chooseHint")}</p>}
             <div className={s.topics}>
               {catalog
-                .filter((topic) => topic.level === draft.level)
+                .filter(
+                  (topic) =>
+                    topic.level === draft.level &&
+                    (!topic.targetLanguage || topic.targetLanguage === draft.targetLanguage),
+                )
                 .map((topic) => {
                   const supported = Boolean(
                     topic.words[draft.nativeLanguage] &&
@@ -259,7 +265,7 @@ export function Options() {
                           );
                         }}
                       />{" "}
-                      {t(`topics.${topic.id}`, {}, topic.label)}
+                      {t(topicLabelKey(draft.level, topic.id), {}, topic.label)}
                       {!supported ? t("options.unavailable") : ""}
                     </label>
                   );

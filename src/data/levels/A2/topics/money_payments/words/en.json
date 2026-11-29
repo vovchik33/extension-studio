@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "text": "Bank account",
+    "transcription": "/bˈaŋk ɐkˈaʊnt/"
+  },
+  "savings_account": {
+    "text": "Savings account",
+    "transcription": "/sˈeɪvɪŋz ɐkˈaʊnt/"
+  },
+  "account_number": {
+    "text": "Account number",
+    "transcription": "/ɐkˈaʊnt nˈʌmbə/"
+  },
+  "balance": {
+    "text": "Account balance",
+    "transcription": "/ɐkˈaʊnt bˈaləns/"
+  },
+  "bank_statement": {
+    "text": "Bank statement",
+    "transcription": "/bˈaŋk stˈeɪtmənt/"
+  },
+  "cash_machine": {
+    "text": "Cash machine",
+    "transcription": "/kˈaʃ məʃˈiːn/"
+  },
+  "withdrawal": {
+    "text": "Cash withdrawal",
+    "transcription": "/kˈaʃ wɪθdɹˈɔːl/"
+  },
+  "cash_deposit": {
+    "text": "Cash deposit",
+    "transcription": "/kˈaʃ dɪpˈɒzɪt/"
+  },
+  "bank_transfer": {
+    "text": "Bank transfer",
+    "transcription": "/bˈaŋk tɹˈansfɜː/"
+  },
+  "bank_fee": {
+    "text": "Bank fee",
+    "transcription": "/bˈaŋk fˈiː/"
+  },
+  "debit_card": {
+    "text": "Debit card",
+    "transcription": "/dˈɛbɪt kˈɑːd/"
+  },
+  "credit_card": {
+    "text": "Credit card",
+    "transcription": "/kɹˈɛdɪt kˈɑːd/"
+  },
+  "pin": {
+    "text": "PIN",
+    "transcription": "/pˈɪn/"
+  },
+  "contactless_payment": {
+    "text": "Contactless payment",
+    "transcription": "/kˈɒntaktləs pˈeɪmənt/"
+  },
+  "card_terminal": {
+    "text": "Card terminal",
+    "transcription": "/kˈɑːd tˈɜːmɪnəl/"
+  },
+  "online_payment": {
+    "text": "Online payment",
+    "transcription": "/ˈɒnlaɪn pˈeɪmənt/"
+  },
+  "payment_link": {
+    "text": "Payment link",
+    "transcription": "/pˈeɪmənt lˈɪŋk/"
+  },
+  "payment_confirmation": {
+    "text": "Payment confirmation",
+    "transcription": "/pˈeɪmənt kɒnfəmˈeɪʃən/"
+  },
+  "invoice": {
+    "text": "Invoice",
+    "transcription": "/ˈɪnvɔɪs/"
+  },
+  "due_date": {
+    "text": "Due date",
+    "transcription": "/djˈuː dˈeɪt/"
+  },
+  "budget": {
+    "text": "Budget",
+    "transcription": "/bˈʌdʒɪt/"
+  },
+  "income": {
+    "text": "Income",
+    "transcription": "/ˈɪŋkʌm/"
+  },
+  "expenses": {
+    "text": "Expenses",
+    "transcription": "/ɛkspˈɛnsɪz/"
+  },
+  "savings": {
+    "text": "Savings",
+    "transcription": "/sˈeɪvɪŋz/"
+  },
+  "budget_limit": {
+    "text": "Spending limit",
+    "transcription": "/spˈɛndɪŋ lˈɪmɪt/"
+  },
+  "pocket_money": {
+    "text": "Pocket money",
+    "transcription": "/pˈɒkɪt mˈʌni/"
+  },
+  "subscription": {
+    "text": "Subscription",
+    "transcription": "/sʌbskɹˈɪpʃən/"
+  },
+  "instalment": {
+    "text": "Instalment",
+    "transcription": "/ɪnstˈɔːlmənt/"
+  },
+  "currency": {
+    "text": "Currency",
+    "transcription": "/kˈʌɹənsi/"
+  },
+  "exchange_rate": {
+    "text": "Exchange rate",
+    "transcription": "/ɛkstʃˈeɪndʒ ɹˈeɪt/"
+  }
+}

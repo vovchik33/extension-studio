@@ -1,0 +1,122 @@
+{
+  "menu": {
+    "one": "¿Qué puedo pedirle al camarero? — La carta.",
+    "two": "¿Tienen carta?"
+  },
+  "daily_special": {
+    "one": "¿Qué puedo pedirle al camarero? — El plato del día.",
+    "two": "¿Tienen plato del día?"
+  },
+  "starter": {
+    "one": "¿Qué quiere de entrante?",
+    "two": "Hemos pedido dos entrantes para compartir."
+  },
+  "main_course": {
+    "one": "¿Qué puedo pedirle al camarero? — El plato principal.",
+    "two": "¿Tienen plato principal?"
+  },
+  "side_dish": {
+    "one": "¿Qué puedo pedirle al camarero? — La guarnición.",
+    "two": "¿Tienen guarnición?"
+  },
+  "dessert": {
+    "one": "¿Qué puedo pedirle al camarero? — El postre.",
+    "two": "¿Tienen postre?"
+  },
+  "kids_menu": {
+    "one": "¿Qué puedo pedirle al camarero? — El menú infantil.",
+    "two": "¿Tienen menú infantil?"
+  },
+  "drinks_menu": {
+    "one": "¿Qué puedo pedirle al camarero? — La carta de bebidas.",
+    "two": "¿Tienen carta de bebidas?"
+  },
+  "vegetarian_option": {
+    "one": "¿Qué puedo pedirle al camarero? — La opción vegetariana.",
+    "two": "¿Tienen opción vegetariana?"
+  },
+  "set_menu": {
+    "one": "¿Qué puedo pedirle al camarero? — El menú del día.",
+    "two": "¿Tienen menú del día?"
+  },
+  "omelette": {
+    "one": "Creo que voy a pedir tortilla francesa.",
+    "two": "¿Qué tal tortilla francesa para los niños?"
+  },
+  "roast_chicken": {
+    "one": "Creo que voy a pedir pollo asado.",
+    "two": "¿Qué tal pollo asado para los niños?"
+  },
+  "grilled_fish": {
+    "one": "Creo que voy a pedir pescado a la plancha.",
+    "two": "¿Qué tal pescado a la plancha para los niños?"
+  },
+  "vegetable_stew": {
+    "one": "Creo que voy a pedir guiso de verduras.",
+    "two": "¿Qué tal guiso de verduras para los niños?"
+  },
+  "fried_rice": {
+    "one": "Creo que voy a pedir arroz frito.",
+    "two": "¿Qué tal arroz frito para los niños?"
+  },
+  "mashed_potatoes": {
+    "one": "Creo que voy a pedir puré de patatas.",
+    "two": "¿Qué tal puré de patatas para los niños?"
+  },
+  "fruit_salad": {
+    "one": "Creo que voy a pedir macedonia de frutas.",
+    "two": "¿Qué tal macedonia de frutas para los niños?"
+  },
+  "apple_pie": {
+    "one": "Creo que voy a pedir tarta de manzana.",
+    "two": "¿Qué tal tarta de manzana para los niños?"
+  },
+  "ice_cream": {
+    "one": "Creo que voy a pedir helado.",
+    "two": "¿Qué tal helado para los niños?"
+  },
+  "cheesecake": {
+    "one": "Creo que voy a pedir tarta de queso.",
+    "two": "¿Qué tal tarta de queso para los niños?"
+  },
+  "spicy": {
+    "one": "¿La comida es picante?",
+    "two": "Me gusta cuando la comida es picante."
+  },
+  "salty": {
+    "one": "¿La comida es salada?",
+    "two": "Me gusta cuando la comida es salada."
+  },
+  "sweet": {
+    "one": "¿La comida es dulce?",
+    "two": "Me gusta cuando la comida es dulce."
+  },
+  "sour": {
+    "one": "¿La comida es ácida?",
+    "two": "Me gusta cuando la comida es ácida."
+  },
+  "bitter": {
+    "one": "¿La comida es amarga?",
+    "two": "Me gusta cuando la comida es amarga."
+  },
+  "crispy": {
+    "one": "¿La comida es crujiente?",
+    "two": "Me gusta cuando la comida es crujiente."
+  },
+  "greasy": {
+    "one": "¿La comida es grasienta?",
+    "two": "Me gusta cuando la comida es grasienta."
+  },
+  "vegetarian": {
+    "one": "¿La comida es vegetariana?",
+    "two": "Me gusta cuando la comida es vegetariana."
+  },
+  "gluten_free": {
+    "one": "¿La comida es sin gluten?",
+    "two": "Me gusta cuando la comida es sin gluten."
+  },
+  "homemade": {
+    "one": "¿La comida es casera?",
+    "two": "Me gusta cuando la comida es casera."
+  }
+}

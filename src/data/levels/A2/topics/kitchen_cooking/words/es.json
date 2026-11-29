@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "text": "Sartén",
+    "transcription": "/saɾtˈen/"
+  },
+  "saucepan": {
+    "text": "Cazo",
+    "transcription": "/kˈaθo/"
+  },
+  "lid": {
+    "text": "Tapa",
+    "transcription": "/tˈapa/"
+  },
+  "cutting_board": {
+    "text": "Tabla de cortar",
+    "transcription": "/tˈaβla ðe koɾtˈaɾ/"
+  },
+  "wooden_spoon": {
+    "text": "Cuchara de madera",
+    "transcription": "/kutʃˈaɾa ðe maðˈeɾa/"
+  },
+  "whisk": {
+    "text": "Varillas",
+    "transcription": "/baɾˈiʎas/"
+  },
+  "grater": {
+    "text": "Rallador",
+    "transcription": "/rˌaʎaðˈoɾ/"
+  },
+  "colander": {
+    "text": "Colador",
+    "transcription": "/kˌolaðˈoɾ/"
+  },
+  "measuring_cup": {
+    "text": "Vaso medidor",
+    "transcription": "/bˈaso mˌeðiðˈoɾ/"
+  },
+  "apron": {
+    "text": "Delantal",
+    "transcription": "/dˌelantˈal/"
+  },
+  "flour": {
+    "text": "Harina",
+    "transcription": "/aɾˈina/"
+  },
+  "yeast": {
+    "text": "Levadura",
+    "transcription": "/lˌeβaðˈuɾa/"
+  },
+  "olive_oil": {
+    "text": "Aceite de oliva",
+    "transcription": "/aθˈeɪte ðe olˈiβa/"
+  },
+  "vinegar": {
+    "text": "Vinagre",
+    "transcription": "/binˈaɣɾe/"
+  },
+  "garlic": {
+    "text": "Ajo",
+    "transcription": "/ˈaxo/"
+  },
+  "cinnamon": {
+    "text": "Canela",
+    "transcription": "/kanˈela/"
+  },
+  "mustard": {
+    "text": "Mostaza",
+    "transcription": "/mostˈaθa/"
+  },
+  "cocoa": {
+    "text": "Cacao en polvo",
+    "transcription": "/kakˈao em pˈolβo/"
+  },
+  "lentils": {
+    "text": "Lentejas",
+    "transcription": "/lentˈexas/"
+  },
+  "chickpeas": {
+    "text": "Garbanzos",
+    "transcription": "/ɡaɾβˈanθos/"
+  },
+  "slice": {
+    "text": "Cortar en rodajas",
+    "transcription": "/koɾtˈaɾ en roðˈaxas/"
+  },
+  "peel": {
+    "text": "Pelar",
+    "transcription": "/pelˈaɾ/"
+  },
+  "chop": {
+    "text": "Picar",
+    "transcription": "/pikˈaɾ/"
+  },
+  "mix": {
+    "text": "Mezclar",
+    "transcription": "/meθklˈaɾ/"
+  },
+  "whisk_verb": {
+    "text": "Batir con varillas",
+    "transcription": "/batˈiɾ kom baɾˈiʎas/"
+  },
+  "grate": {
+    "text": "Rallar",
+    "transcription": "/raʎˈaɾ/"
+  },
+  "fry": {
+    "text": "Freír",
+    "transcription": "/fɾeˈiɾ/"
+  },
+  "bake": {
+    "text": "Hornear",
+    "transcription": "/ˌoɾneˈaɾ/"
+  },
+  "steam": {
+    "text": "Cocer al vapor",
+    "transcription": "/koθˈeɾ al βapˈoɾ/"
+  },
+  "strain": {
+    "text": "Colar",
+    "transcription": "/kolˈaɾ/"
+  }
+}

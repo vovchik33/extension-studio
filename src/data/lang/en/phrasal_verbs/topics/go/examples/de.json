@@ -1,0 +1,302 @@
+{
+  "go_ahead_plan": {
+    "one": "Wir beschlossen, mit dem Plan weiterzumachen.",
+    "two": "Wie kann ich mit einem Plan weitermachen?",
+    "three": "Ich muss trotz der Verzögerung mit einem Plan weitermachen.",
+    "four": "Ich dachte, ich müsste nach der Besprechung mit einem Plan weitermachen.",
+    "five": "Ich konnte trotz der Verzögerung mit einem Plan weitermachen.",
+    "six": "Vielleicht muss ich nach der Besprechung mit einem Plan weitermachen.",
+    "seven": "Ich würde trotz der Verzögerung gern mit einem Plan weitermachen.",
+    "eight": "Muss ich nach der Besprechung mit einem Plan weitermachen?"
+  },
+  "go_along_with_idea": {
+    "one": "Diesmal werde ich deiner Idee zustimmen.",
+    "two": "Wie kann ich einer Idee zustimmen?",
+    "three": "Ich muss nach dem Anhören der Gründe einer Idee zustimmen.",
+    "four": "Ich dachte, ich müsste dem Team zuliebe einer Idee zustimmen.",
+    "five": "Ich konnte nach dem Anhören der Gründe einer Idee zustimmen.",
+    "six": "Vielleicht muss ich dem Team zuliebe einer Idee zustimmen.",
+    "seven": "Ich würde nach dem Anhören der Gründe gern einer Idee zustimmen.",
+    "eight": "Muss ich dem Team zuliebe einer Idee zustimmen?"
+  },
+  "go_around_city": {
+    "one": "Wir gingen mit einem örtlichen Führer durch die Stadt.",
+    "two": "Wie kann ich durch die Stadt gehen?",
+    "three": "Ich muss vor dem Mittagessen durch die Stadt gehen.",
+    "four": "Ich dachte, ich müsste zu Fuß durch die Stadt gehen.",
+    "five": "Ich konnte vor dem Mittagessen durch die Stadt gehen.",
+    "six": "Vielleicht muss ich zu Fuß durch die Stadt gehen.",
+    "seven": "Ich würde vor dem Mittagessen gern durch die Stadt gehen.",
+    "eight": "Muss ich zu Fuß durch die Stadt gehen?"
+  },
+  "go_around_rumour": {
+    "one": "Es geht ein Gerücht über den neuen Vorgesetzten um.",
+    "two": "Könnte das Gerücht im Büro umgehen?",
+    "three": "Das Gerücht könnte sehr schnell umgehen.",
+    "four": "Ich dachte, das Gerücht könnte im Büro umgehen.",
+    "five": "Ich hätte nicht gedacht, dass das Gerücht sehr schnell umgehen könnte.",
+    "six": "Vielleicht könnte das Gerücht im Büro umgehen.",
+    "seven": "Ich denke, dass das Gerücht sehr schnell umgehen könnte.",
+    "eight": "Kann das Gerücht im Büro umgehen?"
+  },
+  "go_away_holiday": {
+    "one": "Sie fahren jeden August in den Urlaub.",
+    "two": "Wie kann ich in den Urlaub fahren?",
+    "three": "Ich muss für eine Woche in den Urlaub fahren.",
+    "four": "Ich dachte, ich müsste mit meiner Familie in den Urlaub fahren.",
+    "five": "Ich konnte für eine Woche in den Urlaub fahren.",
+    "six": "Vielleicht muss ich mit meiner Familie in den Urlaub fahren.",
+    "seven": "Ich würde für eine Woche gern in den Urlaub fahren.",
+    "eight": "Muss ich mit meiner Familie in den Urlaub fahren?"
+  },
+  "go_back_home": {
+    "one": "Ich ging nach Hause zurück, um meine Schlüssel zu holen.",
+    "two": "Wie kann ich nach Hause zurückgehen?",
+    "three": "Ich muss mit dem Zug nach Hause zurückgehen.",
+    "four": "Ich dachte, ich müsste vor Einbruch der Dunkelheit nach Hause zurückgehen.",
+    "five": "Ich konnte mit dem Zug nach Hause zurückgehen.",
+    "six": "Vielleicht muss ich vor Einbruch der Dunkelheit nach Hause zurückgehen.",
+    "seven": "Ich würde mit dem Zug gern nach Hause zurückgehen.",
+    "eight": "Muss ich vor Einbruch der Dunkelheit nach Hause zurückgehen?"
+  },
+  "go_back_on_promise": {
+    "one": "Sie bricht nie ein Versprechen.",
+    "two": "Könnte ich ein Versprechen brechen?",
+    "three": "Vielleicht könnte ich unbemerkt ein Versprechen brechen.",
+    "four": "Ich dachte, ich könnte unter Druck ein Versprechen brechen.",
+    "five": "Ich dachte nicht, dass ich unbemerkt ein Versprechen brechen würde.",
+    "six": "Ich könnte unter Druck ein Versprechen brechen.",
+    "seven": "Ich würde unbemerkt wahrscheinlich ein Versprechen brechen.",
+    "eight": "Könnte ich unter Druck ein Versprechen brechen?"
+  },
+  "go_by_time": {
+    "one": "Die Zeit vergeht schnell, wenn man Spaß hat.",
+    "two": "Könnte die Zeit unbemerkt vergehen?",
+    "three": "Die Zeit könnte sehr langsam vergehen.",
+    "four": "Ich dachte, die Zeit könnte unbemerkt vergehen.",
+    "five": "Ich hätte nicht gedacht, dass die Zeit sehr langsam vergehen könnte.",
+    "six": "Vielleicht könnte die Zeit unbemerkt vergehen.",
+    "seven": "Ich denke, dass die Zeit sehr langsam vergehen könnte.",
+    "eight": "Kann die Zeit unbemerkt vergehen?"
+  },
+  "go_by_rules": {
+    "one": "Bei diesem Wettbewerb müssen wir uns an die Regeln halten.",
+    "two": "Wie kann ich mich an die Regeln halten?",
+    "three": "Ich muss mich in jeder Situation an die Regeln halten.",
+    "four": "Ich dachte, ich müsste mich auch bei Schwierigkeiten an die Regeln halten.",
+    "five": "Ich konnte mich in jeder Situation an die Regeln halten.",
+    "six": "Vielleicht muss ich mich auch bei Schwierigkeiten an die Regeln halten.",
+    "seven": "Ich würde mich in jeder Situation gern an die Regeln halten.",
+    "eight": "Muss ich mich auch bei Schwierigkeiten an die Regeln halten?"
+  },
+  "go_down_stairs": {
+    "one": "Geh die Treppe hinunter und dann nach links.",
+    "two": "Wie kann ich die Treppe hinuntergehen?",
+    "three": "Ich muss geräuschlos die Treppe hinuntergehen.",
+    "four": "Ich dachte, ich müsste mit einem Koffer die Treppe hinuntergehen.",
+    "five": "Ich konnte geräuschlos die Treppe hinuntergehen.",
+    "six": "Vielleicht muss ich mit einem Koffer die Treppe hinuntergehen.",
+    "seven": "Ich würde geräuschlos gern die Treppe hinuntergehen.",
+    "eight": "Muss ich mit einem Koffer die Treppe hinuntergehen?"
+  },
+  "go_down_price": {
+    "one": "Der Preis dieses Laptops ist gesunken.",
+    "two": "Könnte der Preis nach den Feiertagen sinken?",
+    "three": "Der Preis könnte um zehn Prozent sinken.",
+    "four": "Ich dachte, der Preis könnte nach den Feiertagen sinken.",
+    "five": "Ich hätte nicht gedacht, dass der Preis um zehn Prozent sinken könnte.",
+    "six": "Vielleicht könnte der Preis nach den Feiertagen sinken.",
+    "seven": "Ich denke, dass der Preis um zehn Prozent sinken könnte.",
+    "eight": "Kann der Preis nach den Feiertagen sinken?"
+  },
+  "go_down_well": {
+    "one": "Die Nachricht vom zusätzlichen freien Tag kam gut an.",
+    "two": "Könnte die Nachricht bei den Mitarbeitern gut ankommen?",
+    "three": "Die Nachricht könnte bei der Besprechung gut ankommen.",
+    "four": "Ich dachte, die Nachricht könnte bei den Mitarbeitern gut ankommen.",
+    "five": "Ich hätte nicht gedacht, dass die Nachricht bei der Besprechung gut ankommen könnte.",
+    "six": "Vielleicht könnte die Nachricht bei den Mitarbeitern gut ankommen.",
+    "seven": "Ich denke, dass die Nachricht bei der Besprechung gut ankommen könnte.",
+    "eight": "Kann die Nachricht bei den Mitarbeitern gut ankommen?"
+  },
+  "go_for_walk": {
+    "one": "Lass uns nach dem Mittagessen spazieren gehen.",
+    "two": "Wie kann ich spazieren gehen?",
+    "three": "Ich muss vor dem Frühstück spazieren gehen.",
+    "four": "Ich dachte, ich müsste am Fluss spazieren gehen.",
+    "five": "Ich konnte vor dem Frühstück spazieren gehen.",
+    "six": "Vielleicht muss ich am Fluss spazieren gehen.",
+    "seven": "Ich würde vor dem Frühstück gern spazieren gehen.",
+    "eight": "Muss ich am Fluss spazieren gehen?"
+  },
+  "go_for_job": {
+    "one": "Du solltest dich um die Stelle im Museum bewerben.",
+    "two": "Wie kann ich mich um eine Stelle bewerben?",
+    "three": "Ich muss mich mit mehr Verantwortung um eine Stelle bewerben.",
+    "four": "Ich dachte, ich müsste mich in einer anderen Stadt um eine Stelle bewerben.",
+    "five": "Ich konnte mich mit mehr Verantwortung um eine Stelle bewerben.",
+    "six": "Vielleicht muss ich mich in einer anderen Stadt um eine Stelle bewerben.",
+    "seven": "Ich würde mich mit mehr Verantwortung gern um eine Stelle bewerben.",
+    "eight": "Muss ich mich in einer anderen Stadt um eine Stelle bewerben?"
+  },
+  "go_in_room": {
+    "one": "Bitte klopf an, bevor du ins Zimmer hineingehst.",
+    "two": "Wie kann ich in ein Zimmer hineingehen?",
+    "three": "Ich muss durch die Seitentür in ein Zimmer hineingehen.",
+    "four": "Ich dachte, ich müsste ohne jede Störung in ein Zimmer hineingehen.",
+    "five": "Ich konnte durch die Seitentür in ein Zimmer hineingehen.",
+    "six": "Vielleicht muss ich ohne jede Störung in ein Zimmer hineingehen.",
+    "seven": "Ich würde durch die Seitentür gern in ein Zimmer hineingehen.",
+    "eight": "Muss ich ohne jede Störung in ein Zimmer hineingehen?"
+  },
+  "go_into_details": {
+    "one": "Wir haben jetzt keine Zeit, auf alle Einzelheiten einzugehen.",
+    "two": "Wie kann ich auf die Einzelheiten eingehen?",
+    "three": "Ich muss schriftlich auf die Einzelheiten eingehen.",
+    "four": "Ich dachte, ich müsste während des Gesprächs auf die Einzelheiten eingehen.",
+    "five": "Ich konnte schriftlich auf die Einzelheiten eingehen.",
+    "six": "Vielleicht muss ich während des Gesprächs auf die Einzelheiten eingehen.",
+    "seven": "Ich würde schriftlich gern auf die Einzelheiten eingehen.",
+    "eight": "Muss ich während des Gesprächs auf die Einzelheiten eingehen?"
+  },
+  "go_off_alarm": {
+    "one": "Mein Wecker klingelte heute Morgen um sechs.",
+    "two": "Könnte der Wecker mitten in der Nacht klingeln?",
+    "three": "Der Wecker könnte ohne Vorwarnung klingeln.",
+    "four": "Ich dachte, der Wecker könnte mitten in der Nacht klingeln.",
+    "five": "Ich hätte nicht gedacht, dass der Wecker ohne Vorwarnung klingeln könnte.",
+    "six": "Vielleicht könnte der Wecker mitten in der Nacht klingeln.",
+    "seven": "Ich denke, dass der Wecker ohne Vorwarnung klingeln könnte.",
+    "eight": "Kann der Wecker mitten in der Nacht klingeln?"
+  },
+  "go_off_food": {
+    "one": "Die Milch wurde schlecht, weil wir sie draußen stehen ließen.",
+    "two": "Könnte die Milch bei warmem Wetter schlecht werden?",
+    "three": "Die Milch könnte vor dem Datum auf der Flasche schlecht werden.",
+    "four": "Ich dachte, die Milch könnte bei warmem Wetter schlecht werden.",
+    "five": "Ich hätte nicht gedacht, dass die Milch vor dem Datum auf der Flasche schlecht werden könnte.",
+    "six": "Vielleicht könnte die Milch bei warmem Wetter schlecht werden.",
+    "seven": "Ich denke, dass die Milch vor dem Datum auf der Flasche schlecht werden könnte.",
+    "eight": "Kann die Milch bei warmem Wetter schlecht werden?"
+  },
+  "go_off_person": {
+    "one": "Ich mochte ihn nicht mehr, nachdem er mich angelogen hatte.",
+    "two": "Könnte ich jemanden nicht mehr mögen?",
+    "three": "Vielleicht könnte ich mit der Zeit jemanden nicht mehr mögen.",
+    "four": "Ich dachte, ich könnte nach einer unhöflichen Bemerkung jemanden nicht mehr mögen.",
+    "five": "Ich dachte nicht, dass ich mit der Zeit jemanden nicht mehr mögen würde.",
+    "six": "Ich könnte nach einer unhöflichen Bemerkung jemanden nicht mehr mögen.",
+    "seven": "Ich würde mit der Zeit wahrscheinlich jemanden nicht mehr mögen.",
+    "eight": "Könnte ich nach einer unhöflichen Bemerkung jemanden nicht mehr mögen?"
+  },
+  "go_on_work": {
+    "one": "Sie arbeitete weiter, nachdem alle anderen gegangen waren.",
+    "two": "Wie kann ich weiterarbeiten?",
+    "three": "Ich muss ohne Pause weiterarbeiten.",
+    "four": "Ich dachte, ich müsste bis Mitternacht weiterarbeiten.",
+    "five": "Ich konnte ohne Pause weiterarbeiten.",
+    "six": "Vielleicht muss ich bis Mitternacht weiterarbeiten.",
+    "seven": "Ich würde ohne Pause gern weiterarbeiten.",
+    "eight": "Muss ich bis Mitternacht weiterarbeiten?"
+  },
+  "go_on_happen": {
+    "one": "Was geht vor dem Bahnhof vor sich?",
+    "two": "Könnte etwas hinter den Kulissen vor sich gehen?",
+    "three": "Etwas könnte ohne unser Wissen vor sich gehen.",
+    "four": "Ich dachte, etwas könnte hinter den Kulissen vor sich gehen.",
+    "five": "Ich hätte nicht gedacht, dass etwas ohne unser Wissen vor sich gehen könnte.",
+    "six": "Vielleicht könnte etwas hinter den Kulissen vor sich gehen.",
+    "seven": "Ich denke, dass etwas ohne unser Wissen vor sich gehen könnte.",
+    "eight": "Kann etwas hinter den Kulissen vor sich gehen?"
+  },
+  "go_out_friends": {
+    "one": "Freitags gehen wir oft mit Freunden aus.",
+    "two": "Wie kann ich mit Freunden ausgehen?",
+    "three": "Ich muss zum Essen mit Freunden ausgehen.",
+    "four": "Ich dachte, ich müsste nach der Arbeit mit Freunden ausgehen.",
+    "five": "Ich konnte zum Essen mit Freunden ausgehen.",
+    "six": "Vielleicht muss ich nach der Arbeit mit Freunden ausgehen.",
+    "seven": "Ich würde zum Essen gern mit Freunden ausgehen.",
+    "eight": "Muss ich nach der Arbeit mit Freunden ausgehen?"
+  },
+  "go_out_light": {
+    "one": "Während des Sturms ging das Licht aus.",
+    "two": "Könnte das Licht ohne Vorwarnung ausgehen?",
+    "three": "Das Licht könnte während der Vorstellung ausgehen.",
+    "four": "Ich dachte, das Licht könnte ohne Vorwarnung ausgehen.",
+    "five": "Ich hätte nicht gedacht, dass das Licht während der Vorstellung ausgehen könnte.",
+    "six": "Vielleicht könnte das Licht ohne Vorwarnung ausgehen.",
+    "seven": "Ich denke, dass das Licht während der Vorstellung ausgehen könnte.",
+    "eight": "Kann das Licht ohne Vorwarnung ausgehen?"
+  },
+  "go_out_with_partner": {
+    "one": "Sie waren zwei Jahre lang zusammen.",
+    "two": "Könnte ich mit jemandem zusammen sein?",
+    "three": "Vielleicht könnte ich während meines Auslandsstudiums mit jemandem zusammen sein.",
+    "four": "Ich dachte, ich könnte aus einer anderen Stadt mit jemandem zusammen sein.",
+    "five": "Ich dachte nicht, dass ich während meines Auslandsstudiums mit jemandem zusammen sein würde.",
+    "six": "Ich könnte aus einer anderen Stadt mit jemandem zusammen sein.",
+    "seven": "Ich würde während meines Auslandsstudiums wahrscheinlich mit jemandem zusammen sein.",
+    "eight": "Könnte ich aus einer anderen Stadt mit jemandem zusammen sein?"
+  },
+  "go_over_notes": {
+    "one": "Ich ging vor der Prüfung meine Notizen durch.",
+    "two": "Wie kann ich meine Notizen durchgehen?",
+    "three": "Ich muss noch einmal meine Notizen durchgehen.",
+    "four": "Ich dachte, ich müsste mit einem Mitschüler meine Notizen durchgehen.",
+    "five": "Ich konnte noch einmal meine Notizen durchgehen.",
+    "six": "Vielleicht muss ich mit einem Mitschüler meine Notizen durchgehen.",
+    "seven": "Ich würde noch einmal gern meine Notizen durchgehen.",
+    "eight": "Muss ich mit einem Mitschüler meine Notizen durchgehen?"
+  },
+  "go_through_documents": {
+    "one": "Bitte sieh die Unterlagen sorgfältig durch.",
+    "two": "Wie kann ich die Unterlagen durchsehen?",
+    "three": "Ich muss mit meinem Anwalt die Unterlagen durchsehen.",
+    "four": "Ich dachte, ich müsste vor der Unterschrift die Unterlagen durchsehen.",
+    "five": "Ich konnte mit meinem Anwalt die Unterlagen durchsehen.",
+    "six": "Vielleicht muss ich vor der Unterschrift die Unterlagen durchsehen.",
+    "seven": "Ich würde mit meinem Anwalt gern die Unterlagen durchsehen.",
+    "eight": "Muss ich vor der Unterschrift die Unterlagen durchsehen?"
+  },
+  "go_through_difficult_time": {
+    "one": "Nach dem Verlust seiner Arbeit machte er eine schwierige Zeit durch.",
+    "two": "Könnte ich eine schwierige Zeit durchmachen?",
+    "three": "Vielleicht könnte ich während meines Studiums eine schwierige Zeit durchmachen.",
+    "four": "Ich dachte, ich könnte ohne Unterstützung eine schwierige Zeit durchmachen.",
+    "five": "Ich dachte nicht, dass ich während meines Studiums eine schwierige Zeit durchmachen würde.",
+    "six": "Ich könnte ohne Unterstützung eine schwierige Zeit durchmachen.",
+    "seven": "Ich würde während meines Studiums wahrscheinlich eine schwierige Zeit durchmachen.",
+    "eight": "Könnte ich ohne Unterstützung eine schwierige Zeit durchmachen?"
+  },
+  "go_through_with_plan": {
+    "one": "Sie war nervös, führte den Plan aber zu Ende.",
+    "two": "Wie kann ich einen Plan zu Ende führen?",
+    "three": "Ich muss ohne Änderungen einen Plan zu Ende führen.",
+    "four": "Ich dachte, ich müsste trotz meiner Zweifel einen Plan zu Ende führen.",
+    "five": "Ich konnte ohne Änderungen einen Plan zu Ende führen.",
+    "six": "Vielleicht muss ich trotz meiner Zweifel einen Plan zu Ende führen.",
+    "seven": "Ich würde ohne Änderungen gern einen Plan zu Ende führen.",
+    "eight": "Muss ich trotz meiner Zweifel einen Plan zu Ende führen?"
+  },
+  "go_up_price": {
+    "one": "Der Kaffeepreis ist wieder gestiegen.",
+    "two": "Könnte der Preis nächsten Monat steigen?",
+    "three": "Der Preis könnte fast ohne Vorwarnung steigen.",
+    "four": "Ich dachte, der Preis könnte nächsten Monat steigen.",
+    "five": "Ich hätte nicht gedacht, dass der Preis fast ohne Vorwarnung steigen könnte.",
+    "six": "Vielleicht könnte der Preis nächsten Monat steigen.",
+    "seven": "Ich denke, dass der Preis fast ohne Vorwarnung steigen könnte.",
+    "eight": "Kann der Preis nächsten Monat steigen?"
+  },
+  "go_without_lunch": {
+    "one": "Ich musste ohne Mittagessen auskommen, weil die Besprechung länger dauerte.",
+    "two": "Wie kann ich ohne Mittagessen auskommen?",
+    "three": "Ich muss bis zum späten Nachmittag ohne Mittagessen auskommen.",
+    "four": "Ich dachte, ich müsste auf einer langen Reise ohne Mittagessen auskommen.",
+    "five": "Ich konnte bis zum späten Nachmittag ohne Mittagessen auskommen.",
+    "six": "Vielleicht muss ich auf einer langen Reise ohne Mittagessen auskommen.",
+    "seven": "Ich würde bis zum späten Nachmittag gern ohne Mittagessen auskommen.",
+    "eight": "Muss ich auf einer langen Reise ohne Mittagessen auskommen?"
+  }
+}

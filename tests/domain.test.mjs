@@ -66,7 +66,7 @@ test("data validation catches missing word translations and unmatched example ke
 test("all six level folders validate, including empty future levels", async () => {
   assert.equal(
     await validateLevels(new URL("../src/data/levels", import.meta.url)),
-    12,
+    27,
   );
 });
 test("level progress and positions are isolated while A1 retains saved keys", () => {

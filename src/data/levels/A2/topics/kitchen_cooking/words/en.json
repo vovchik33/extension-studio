@@ -1,0 +1,122 @@
+{
+  "frying_pan": {
+    "text": "Frying pan",
+    "transcription": "/fɹˈaɪɪŋ pˈan/"
+  },
+  "saucepan": {
+    "text": "Saucepan",
+    "transcription": "/sˈɔːspən/"
+  },
+  "lid": {
+    "text": "Lid",
+    "transcription": "/lˈɪd/"
+  },
+  "cutting_board": {
+    "text": "Cutting board",
+    "transcription": "/kˈʌtɪŋ bˈɔːd/"
+  },
+  "wooden_spoon": {
+    "text": "Wooden spoon",
+    "transcription": "/wˈʊdən spˈuːn/"
+  },
+  "whisk": {
+    "text": "Whisk",
+    "transcription": "/wˈɪsk/"
+  },
+  "grater": {
+    "text": "Grater",
+    "transcription": "/ɡɹˈeɪtə/"
+  },
+  "colander": {
+    "text": "Colander",
+    "transcription": "/kˈɒləndə/"
+  },
+  "measuring_cup": {
+    "text": "Measuring cup",
+    "transcription": "/mˈɛʒəɹɪŋ kˈʌp/"
+  },
+  "apron": {
+    "text": "Apron",
+    "transcription": "/ˈeɪpɹən/"
+  },
+  "flour": {
+    "text": "Flour",
+    "transcription": "/flˈaʊə/"
+  },
+  "yeast": {
+    "text": "Yeast",
+    "transcription": "/jˈiːst/"
+  },
+  "olive_oil": {
+    "text": "Olive oil",
+    "transcription": "/ˈɒlɪv ˈɔɪl/"
+  },
+  "vinegar": {
+    "text": "Vinegar",
+    "transcription": "/vˈɪnɪɡə/"
+  },
+  "garlic": {
+    "text": "Garlic",
+    "transcription": "/ɡˈɑːlɪk/"
+  },
+  "cinnamon": {
+    "text": "Cinnamon",
+    "transcription": "/sˈɪnəmən/"
+  },
+  "mustard": {
+    "text": "Mustard",
+    "transcription": "/mˈʌstəd/"
+  },
+  "cocoa": {
+    "text": "Cocoa powder",
+    "transcription": "/kˈəʊkəʊ pˈaʊdə/"
+  },
+  "lentils": {
+    "text": "Lentils",
+    "transcription": "/lˈɛntəlz/"
+  },
+  "chickpeas": {
+    "text": "Chickpeas",
+    "transcription": "/tʃˈɪkpiːz/"
+  },
+  "slice": {
+    "text": "Slice",
+    "transcription": "/slˈaɪs/"
+  },
+  "peel": {
+    "text": "Peel",
+    "transcription": "/pˈiːl/"
+  },
+  "chop": {
+    "text": "Chop",
+    "transcription": "/tʃˈɒp/"
+  },
+  "mix": {
+    "text": "Mix",
+    "transcription": "/mˈɪks/"
+  },
+  "whisk_verb": {
+    "text": "Beat with a whisk",
+    "transcription": "/bˈiːt wɪð ɐ wˈɪsk/"
+  },
+  "grate": {
+    "text": "Grate",
+    "transcription": "/ɡɹˈeɪt/"
+  },
+  "fry": {
+    "text": "Fry",
+    "transcription": "/fɹˈaɪ/"
+  },
+  "bake": {
+    "text": "Bake",
+    "transcription": "/bˈeɪk/"
+  },
+  "steam": {
+    "text": "Steam",
+    "transcription": "/stˈiːm/"
+  },
+  "strain": {
+    "text": "Strain",
+    "transcription": "/stɹˈeɪn/"
+  }
+}

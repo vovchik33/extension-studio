@@ -1,0 +1,302 @@
+{
+  "put_on_coat": {
+    "one": "Zieh einen Mantel an, bevor du rausgehst.",
+    "two": "Wie kann ich einen Mantel anziehen?",
+    "three": "Ich muss vor dem Spaziergang einen Mantel anziehen.",
+    "four": "Ich dachte, ich müsste wegen des kalten Winds einen Mantel anziehen.",
+    "five": "Ich konnte einen Mantel anziehen, ohne die Katze zu stören.",
+    "six": "Vielleicht muss ich einen Mantel über meinen Anzug anziehen.",
+    "seven": "Ich würde vor dem Spaziergang gern einen Mantel anziehen.",
+    "eight": "Muss ich wegen des kalten Winds einen Mantel anziehen?"
+  },
+  "put_on_play": {
+    "one": "Unsere Schule führt nächsten Monat ein Theaterstück auf.",
+    "two": "Wie kann ich ein Theaterstück aufführen?",
+    "three": "Ich muss im Gemeindezentrum ein Theaterstück aufführen.",
+    "four": "Ich dachte, ich müsste mit der Schultheatergruppe ein Theaterstück aufführen.",
+    "five": "Ich konnte mit einem kleinen Budget ein Theaterstück aufführen.",
+    "six": "Vielleicht muss ich für eine Wohltätigkeitsveranstaltung ein Theaterstück aufführen.",
+    "seven": "Ich würde im Gemeindezentrum gern ein Theaterstück aufführen.",
+    "eight": "Muss ich mit der Schultheatergruppe ein Theaterstück aufführen?"
+  },
+  "put_on_weight": {
+    "one": "Er nahm zu, nachdem er mit dem Radfahren aufgehört hatte.",
+    "two": "Diese Jeans sitzt eng. Habe ich zugenommen?",
+    "three": "Ich könnte über den Winter zunehmen.",
+    "four": "Ich dachte, ich könnte nach einer Änderung meines Tagesablaufs zunehmen.",
+    "five": "Ich fragte mich, ob ich bei der Arbeit von zu Hause zunehmen könnte.",
+    "six": "Vielleicht könnte ich an den Feiertagen zunehmen.",
+    "seven": "Ich hatte Angst, dass ich über den Winter zunehmen könnte.",
+    "eight": "Könnte ich nach einer Änderung meines Tagesablaufs zunehmen?"
+  },
+  "put_on_music": {
+    "one": "Kannst du leise Musik anmachen?",
+    "two": "Wie kann ich Musik anmachen?",
+    "three": "Ich muss beim Kochen des Abendessens Musik anmachen.",
+    "four": "Ich dachte, ich müsste für die Gäste Musik anmachen.",
+    "five": "Ich konnte mit den neuen Lautsprechern Musik anmachen.",
+    "six": "Vielleicht muss ich nach dem Zubettgehen der Kinder Musik anmachen.",
+    "seven": "Ich würde beim Kochen des Abendessens gern Musik anmachen.",
+    "eight": "Muss ich für die Gäste Musik anmachen?"
+  },
+  "put_on_accent": {
+    "one": "Sie ahmte für den Witz einen französischen Akzent nach.",
+    "two": "Wie kann ich einen Akzent nachahmen?",
+    "three": "Ich muss für das Schultheaterstück einen Akzent nachahmen.",
+    "four": "Ich dachte, ich müsste einen Akzent nachahmen, ohne albern zu klingen.",
+    "five": "Ich konnte zur Belustigung meiner Freunde einen Akzent nachahmen.",
+    "six": "Vielleicht muss ich beim Vorsprechen einen Akzent nachahmen.",
+    "seven": "Ich würde für das Schultheaterstück gern einen Akzent nachahmen.",
+    "eight": "Muss ich einen Akzent nachahmen, ohne albern zu klingen?"
+  },
+  "put_off_meeting": {
+    "one": "Wir haben das Treffen auf Freitag verschoben.",
+    "two": "Wie kann ich ein Treffen verschieben?",
+    "three": "Ich muss bis zu einem gemeinsamen freien Termin ein Treffen verschieben.",
+    "four": "Ich dachte, ich müsste wegen der Abwesenheit des Vorgesetzten ein Treffen verschieben.",
+    "five": "Ich konnte ein Treffen verschieben, ohne die Kunden zu verärgern.",
+    "six": "Vielleicht muss ich um eine weitere Woche ein Treffen verschieben.",
+    "seven": "Ich würde bis zu einem gemeinsamen freien Termin gern ein Treffen verschieben.",
+    "eight": "Muss ich wegen der Abwesenheit des Vorgesetzten ein Treffen verschieben?"
+  },
+  "put_off_visitor": {
+    "one": "Die lange Fahrt hielt sie von einem Besuch ab.",
+    "two": "Wie kann ich jemanden von einem Besuch abhalten?",
+    "three": "Ich könnte durch den Hinweis auf die Straßenarbeiten jemanden von einem Besuch abhalten.",
+    "four": "Ich dachte, ich könnte unabsichtlich jemanden von einem Besuch abhalten.",
+    "five": "Ich fragte mich, ob ich durch Übertreibung der Fahrzeit jemanden von einem Besuch abhalten könnte.",
+    "six": "Vielleicht könnte ich mit einer unbedachten Bemerkung jemanden von einem Besuch abhalten.",
+    "seven": "Ich hatte Angst, dass ich durch den Hinweis auf die Straßenarbeiten jemanden von einem Besuch abhalten könnte.",
+    "eight": "Könnte ich unabsichtlich jemanden von einem Besuch abhalten?"
+  },
+  "put_off_food": {
+    "one": "Dieser unangenehme Geruch hat mir den Appetit verdorben.",
+    "two": "Wie kann ich jemandem den Appetit verderben?",
+    "three": "Ich könnte durch die Beschreibung eines unangenehmen Geruchs jemandem den Appetit verderben.",
+    "four": "Ich dachte, ich könnte am Abendbrottisch jemandem den Appetit verderben.",
+    "five": "Ich fragte mich, ob ich jemandem den Appetit verderben könnte, ohne es zu merken.",
+    "six": "Vielleicht könnte ich mit dieser Geschichte jemandem den Appetit verderben.",
+    "seven": "Ich hatte Angst, dass ich durch die Beschreibung eines unangenehmen Geruchs jemandem den Appetit verderben könnte.",
+    "eight": "Könnte ich am Abendbrottisch jemandem den Appetit verderben?"
+  },
+  "put_out_fire": {
+    "one": "Die Feuerwehr hat das Feuer schnell gelöscht.",
+    "two": "Wie kann ich ein Feuer löschen?",
+    "three": "Ich muss vor einer weiteren Ausbreitung ein Feuer löschen.",
+    "four": "Ich dachte, ich müsste ganz ohne Hilfe ein Feuer löschen.",
+    "five": "Ich konnte mit der bereitgestellten Ausrüstung ein Feuer löschen.",
+    "six": "Vielleicht muss ich bei einer Sicherheitsübung ein Feuer löschen.",
+    "seven": "Ich würde vor einer weiteren Ausbreitung gern ein Feuer löschen.",
+    "eight": "Muss ich ganz ohne Hilfe ein Feuer löschen?"
+  },
+  "put_out_rubbish": {
+    "one": "Wir stellen die Mülltonnen dienstagabends zur Abholung raus.",
+    "two": "Wie kann ich die Mülltonnen zur Abholung rausstellen?",
+    "three": "Ich muss vor Ankunft des Müllwagens die Mülltonnen zur Abholung rausstellen.",
+    "four": "Ich dachte, ich müsste an einem anderen Tag dieser Woche die Mülltonnen zur Abholung rausstellen.",
+    "five": "Ich konnte trotz des Schnees die Mülltonnen zur Abholung rausstellen.",
+    "six": "Vielleicht muss ich für einen älteren Nachbarn die Mülltonnen zur Abholung rausstellen.",
+    "seven": "Ich würde vor Ankunft des Müllwagens gern die Mülltonnen zur Abholung rausstellen.",
+    "eight": "Muss ich an einem anderen Tag dieser Woche die Mülltonnen zur Abholung rausstellen?"
+  },
+  "put_out_statement": {
+    "one": "Das Unternehmen hat heute Morgen eine Erklärung veröffentlicht.",
+    "two": "Wie kann ich eine Erklärung veröffentlichen?",
+    "three": "Ich muss vor der Pressekonferenz eine Erklärung veröffentlichen.",
+    "four": "Ich dachte, ich müsste im Namen des Unternehmens eine Erklärung veröffentlichen.",
+    "five": "Ich konnte in mehreren Sprachen eine Erklärung veröffentlichen.",
+    "six": "Vielleicht muss ich nach Prüfung der Fakten eine Erklärung veröffentlichen.",
+    "seven": "Ich würde vor der Pressekonferenz gern eine Erklärung veröffentlichen.",
+    "eight": "Muss ich im Namen des Unternehmens eine Erklärung veröffentlichen?"
+  },
+  "put_away_toys": {
+    "one": "Räum bitte vor dem Abendessen deine Spielsachen weg.",
+    "two": "Wie kann ich die Spielsachen wegräumen?",
+    "three": "Ich muss vor Ankunft der Gäste die Spielsachen wegräumen.",
+    "four": "Ich dachte, ich müsste die Spielsachen in die richtigen Kisten wegräumen.",
+    "five": "Ich konnte mit Hilfe der Kinder die Spielsachen wegräumen.",
+    "six": "Vielleicht muss ich die Spielsachen wegräumen, ohne das Baby zu wecken.",
+    "seven": "Ich würde vor Ankunft der Gäste gern die Spielsachen wegräumen.",
+    "eight": "Muss ich die Spielsachen in die richtigen Kisten wegräumen?"
+  },
+  "put_away_money": {
+    "one": "Ich lege jeden Monat etwas Geld für einen Urlaub zurück.",
+    "two": "Wie kann ich Geld für einen Urlaub zurücklegen?",
+    "three": "Ich muss jeden Monat Geld für einen Urlaub zurücklegen.",
+    "four": "Ich dachte, ich müsste auch mit einem kleinen Gehalt Geld für einen Urlaub zurücklegen.",
+    "five": "Ich konnte durch weniger unnötige Ausgaben Geld für einen Urlaub zurücklegen.",
+    "six": "Vielleicht muss ich vor der Flugbuchung Geld für einen Urlaub zurücklegen.",
+    "seven": "Ich würde jeden Monat gern Geld für einen Urlaub zurücklegen.",
+    "eight": "Muss ich auch mit einem kleinen Gehalt Geld für einen Urlaub zurücklegen?"
+  },
+  "put_back_book": {
+    "one": "Stell das Buch zurück ins Regal, wenn du fertig bist.",
+    "two": "Wie kann ich ein Buch ins Regal zurückstellen?",
+    "three": "Ich muss nach dem Lesen ein Buch ins Regal zurückstellen.",
+    "four": "Ich dachte, ich müsste an den richtigen Platz ein Buch ins Regal zurückstellen.",
+    "five": "Ich konnte ein Buch ins Regal zurückstellen, ohne die anderen Bücher zu bewegen.",
+    "six": "Vielleicht muss ich vor Schließung der Bibliothek ein Buch ins Regal zurückstellen.",
+    "seven": "Ich würde nach dem Lesen gern ein Buch ins Regal zurückstellen.",
+    "eight": "Muss ich an den richtigen Platz ein Buch ins Regal zurückstellen?"
+  },
+  "put_back_clock": {
+    "one": "Im Herbst stellen wir die Uhren eine Stunde zurück.",
+    "two": "Wie kann ich die Uhren eine Stunde zurückstellen?",
+    "three": "Ich muss vor dem Schlafengehen die Uhren eine Stunde zurückstellen.",
+    "four": "Ich dachte, ich müsste in jedem Zimmer die Uhren eine Stunde zurückstellen.",
+    "five": "Ich konnte ohne Änderung der Weckereinstellungen die Uhren eine Stunde zurückstellen.",
+    "six": "Vielleicht muss ich am Ende der Sommerzeit die Uhren eine Stunde zurückstellen.",
+    "seven": "Ich würde vor dem Schlafengehen gern die Uhren eine Stunde zurückstellen.",
+    "eight": "Muss ich in jedem Zimmer die Uhren eine Stunde zurückstellen?"
+  },
+  "put_down_bag": {
+    "one": "Stell die schwere Tasche ab und ruh dich aus.",
+    "two": "Wie kann ich eine schwere Tasche abstellen?",
+    "three": "Ich muss zum Aufschließen der Tür eine schwere Tasche abstellen.",
+    "four": "Ich dachte, ich müsste auf einer sauberen Fläche eine schwere Tasche abstellen.",
+    "five": "Ich konnte eine schwere Tasche abstellen, ohne etwas darin zu zerbrechen.",
+    "six": "Vielleicht muss ich für eine kurze Pause eine schwere Tasche abstellen.",
+    "seven": "Ich würde zum Aufschließen der Tür gern eine schwere Tasche abstellen.",
+    "eight": "Muss ich auf einer sauberen Fläche eine schwere Tasche abstellen?"
+  },
+  "put_down_words": {
+    "one": "Versuch, deine Idee zu Papier zu bringen.",
+    "two": "Wie kann ich eine Idee zu Papier bringen?",
+    "three": "Ich muss vor dem Vergessen eine Idee zu Papier bringen.",
+    "four": "Ich dachte, ich müsste während der Zugfahrt eine Idee zu Papier bringen.",
+    "five": "Ich konnte in wenigen klaren Sätzen eine Idee zu Papier bringen.",
+    "six": "Vielleicht muss ich nach dem Gespräch mit dem Team eine Idee zu Papier bringen.",
+    "seven": "Ich würde vor dem Vergessen gern eine Idee zu Papier bringen.",
+    "eight": "Muss ich während der Zugfahrt eine Idee zu Papier bringen?"
+  },
+  "put_down_person": {
+    "one": "Er setzte sie mit einer unhöflichen Bemerkung herab.",
+    "two": "Wie kann ich jemanden mit einer unhöflichen Bemerkung herabsetzen?",
+    "three": "Ich könnte vor anderen Leuten jemanden mit einer unhöflichen Bemerkung herabsetzen.",
+    "four": "Ich dachte, ich könnte während eines Streits jemanden mit einer unhöflichen Bemerkung herabsetzen.",
+    "five": "Ich fragte mich, ob ich unabsichtlich jemanden mit einer unhöflichen Bemerkung herabsetzen könnte.",
+    "six": "Vielleicht könnte ich in einer E-Mail jemanden mit einer unhöflichen Bemerkung herabsetzen.",
+    "seven": "Ich hatte Angst, dass ich vor anderen Leuten jemanden mit einer unhöflichen Bemerkung herabsetzen könnte.",
+    "eight": "Könnte ich während eines Streits jemanden mit einer unhöflichen Bemerkung herabsetzen?"
+  },
+  "put_down_deposit": {
+    "one": "Wir haben gestern eine Anzahlung für die Wohnung geleistet.",
+    "two": "Wie kann ich eine Anzahlung leisten?",
+    "three": "Ich muss zur Reservierung der Wohnung eine Anzahlung leisten.",
+    "four": "Ich dachte, ich müsste vor der Vertragsunterzeichnung eine Anzahlung leisten.",
+    "five": "Ich konnte mit meiner Bankkarte eine Anzahlung leisten.",
+    "six": "Vielleicht muss ich für eine kleinere Immobilie eine Anzahlung leisten.",
+    "seven": "Ich würde zur Reservierung der Wohnung gern eine Anzahlung leisten.",
+    "eight": "Muss ich vor der Vertragsunterzeichnung eine Anzahlung leisten?"
+  },
+  "put_up_tent": {
+    "one": "Kannst du mir helfen, das Zelt aufzubauen?",
+    "two": "Wie kann ich ein Zelt aufbauen?",
+    "three": "Ich muss vor Sonnenuntergang ein Zelt aufbauen.",
+    "four": "Ich dachte, ich müsste auf unebenem Boden ein Zelt aufbauen.",
+    "five": "Ich konnte mit Hilfe eines Freundes ein Zelt aufbauen.",
+    "six": "Vielleicht muss ich im Garten ein Zelt aufbauen.",
+    "seven": "Ich würde vor Sonnenuntergang gern ein Zelt aufbauen.",
+    "eight": "Muss ich auf unebenem Boden ein Zelt aufbauen?"
+  },
+  "put_up_guest": {
+    "one": "Könntest du mich für die Nacht unterbringen?",
+    "two": "Wie kann ich einen Gast für die Nacht unterbringen?",
+    "three": "Ich muss im freien Zimmer einen Gast für die Nacht unterbringen.",
+    "four": "Ich dachte, ich müsste sehr kurzfristig einen Gast für die Nacht unterbringen.",
+    "five": "Ich konnte nach dem Ausfall des letzten Zugs einen Gast für die Nacht unterbringen.",
+    "six": "Vielleicht muss ich während des Festivals einen Gast für die Nacht unterbringen.",
+    "seven": "Ich würde im freien Zimmer gern einen Gast für die Nacht unterbringen.",
+    "eight": "Muss ich sehr kurzfristig einen Gast für die Nacht unterbringen?"
+  },
+  "put_up_prices": {
+    "one": "Das Café hat die Preise schon wieder erhöht.",
+    "two": "Wie kann ich die Preise erhöhen?",
+    "three": "Ich muss zur Deckung höherer Kosten die Preise erhöhen.",
+    "four": "Ich dachte, ich müsste am Jahresanfang die Preise erhöhen.",
+    "five": "Ich konnte die Preise erhöhen, ohne Stammkunden zu verlieren.",
+    "six": "Vielleicht muss ich nach Rücksprache mit meinen Partnern die Preise erhöhen.",
+    "seven": "Ich würde zur Deckung höherer Kosten gern die Preise erhöhen.",
+    "eight": "Muss ich am Jahresanfang die Preise erhöhen?"
+  },
+  "put_up_hand": {
+    "one": "Heb die Hand, wenn du eine Frage hast.",
+    "two": "Wie kann ich die Hand heben, um eine Frage zu stellen?",
+    "three": "Ich muss während des Unterrichts die Hand heben, um eine Frage zu stellen.",
+    "four": "Ich dachte, ich müsste anstelle eines Zwischenrufs die Hand heben, um eine Frage zu stellen.",
+    "five": "Ich konnte ohne Verlegenheit die Hand heben, um eine Frage zu stellen.",
+    "six": "Vielleicht muss ich in einem großen Hörsaal die Hand heben, um eine Frage zu stellen.",
+    "seven": "Ich würde während des Unterrichts gern die Hand heben, um eine Frage zu stellen.",
+    "eight": "Muss ich anstelle eines Zwischenrufs die Hand heben, um eine Frage zu stellen?"
+  },
+  "put_up_with_noise": {
+    "one": "Ich kann diesen Lärm nicht länger ertragen.",
+    "two": "Wie kann ich den Lärm ertragen?",
+    "three": "Ich muss bis zum Ende der Reparaturen den Lärm ertragen.",
+    "four": "Ich dachte, ich müsste beim Lernen den Lärm ertragen.",
+    "five": "Ich konnte bei geschlossenen Fenstern den Lärm ertragen.",
+    "six": "Vielleicht muss ich für eine weitere Nacht den Lärm ertragen.",
+    "seven": "Ich würde bis zum Ende der Reparaturen gern den Lärm ertragen.",
+    "eight": "Muss ich beim Lernen den Lärm ertragen?"
+  },
+  "put_forward_idea": {
+    "one": "Sie schlug bei der Besprechung eine nützliche Idee vor.",
+    "two": "Wie kann ich eine Idee vorschlagen?",
+    "three": "Ich muss bei der morgigen Besprechung eine Idee vorschlagen.",
+    "four": "Ich dachte, ich müsste ohne Kritik an anderen eine Idee vorschlagen.",
+    "five": "Ich konnte mit einigen klaren Beispielen eine Idee vorschlagen.",
+    "six": "Vielleicht muss ich zur Verbesserung des Services eine Idee vorschlagen.",
+    "seven": "Ich würde bei der morgigen Besprechung gern eine Idee vorschlagen.",
+    "eight": "Muss ich ohne Kritik an anderen eine Idee vorschlagen?"
+  },
+  "put_aside_feelings": {
+    "one": "Wir müssen unsere persönlichen Gefühle beiseiteschieben und zusammenarbeiten.",
+    "two": "Wie kann ich persönliche Gefühle beiseiteschieben?",
+    "three": "Ich muss zum Wohl des Teams persönliche Gefühle beiseiteschieben.",
+    "four": "Ich dachte, ich müsste während der Verhandlungen persönliche Gefühle beiseiteschieben.",
+    "five": "Ich konnte nach dem Anhören beider Seiten persönliche Gefühle beiseiteschieben.",
+    "six": "Vielleicht muss ich bei einer fairen Entscheidung persönliche Gefühle beiseiteschieben.",
+    "seven": "Ich würde zum Wohl des Teams gern persönliche Gefühle beiseiteschieben.",
+    "eight": "Muss ich während der Verhandlungen persönliche Gefühle beiseiteschieben?"
+  },
+  "put_across_point": {
+    "one": "Er vermittelte seinen Standpunkt klar, ohne laut zu werden.",
+    "two": "Wie kann ich einen Standpunkt klar vermitteln?",
+    "three": "Ich muss einen Standpunkt klar vermitteln, ohne laut zu werden.",
+    "four": "Ich dachte, ich müsste in einer kurzen Präsentation einen Standpunkt klar vermitteln.",
+    "five": "Ich konnte mit Alltagssprache einen Standpunkt klar vermitteln.",
+    "six": "Vielleicht muss ich gegenüber Andersdenkenden einen Standpunkt klar vermitteln.",
+    "seven": "Ich würde gern einen Standpunkt klar vermitteln, ohne laut zu werden.",
+    "eight": "Muss ich in einer kurzen Präsentation einen Standpunkt klar vermitteln?"
+  },
+  "put_together_furniture": {
+    "one": "Wir haben eine Stunde gebraucht, um das Bücherregal zusammenzubauen.",
+    "two": "Wie kann ich ein Bücherregal zusammenbauen?",
+    "three": "Ich muss vor Ankunft meiner Gäste ein Bücherregal zusammenbauen.",
+    "four": "Ich dachte, ich müsste ohne Anleitung ein Bücherregal zusammenbauen.",
+    "five": "Ich konnte nur mit einem Schraubendreher ein Bücherregal zusammenbauen.",
+    "six": "Vielleicht muss ich in weniger als einer Stunde ein Bücherregal zusammenbauen.",
+    "seven": "Ich würde vor Ankunft meiner Gäste gern ein Bücherregal zusammenbauen.",
+    "eight": "Muss ich ohne Anleitung ein Bücherregal zusammenbauen?"
+  },
+  "put_through_call": {
+    "one": "Stellen Sie diesen Anruf bitte zur Rezeption durch.",
+    "two": "Wie kann ich einen Anruf zur Rezeption durchstellen?",
+    "three": "Ich muss ohne Wartezeit für den Anrufer einen Anruf zur Rezeption durchstellen.",
+    "four": "Ich dachte, ich müsste bei einem beschäftigten Vorgesetzten einen Anruf zur Rezeption durchstellen.",
+    "five": "Ich konnte mit der neuen Telefonanlage einen Anruf zur Rezeption durchstellen.",
+    "six": "Vielleicht muss ich vor dem Verlassen meines Schreibtischs einen Anruf zur Rezeption durchstellen.",
+    "seven": "Ich würde ohne Wartezeit für den Anrufer gern einen Anruf zur Rezeption durchstellen.",
+    "eight": "Muss ich bei einem beschäftigten Vorgesetzten einen Anruf zur Rezeption durchstellen?"
+  },
+  "put_in_application": {
+    "one": "Ich habe letzte Woche eine Bewerbung eingereicht.",
+    "two": "Wie kann ich eine Bewerbung einreichen?",
+    "three": "Ich muss vor Ablauf der Bewerbungsfrist eine Bewerbung einreichen.",
+    "four": "Ich dachte, ich müsste mit einem neuen Lebenslauf eine Bewerbung einreichen.",
+    "five": "Ich konnte über die Firmenwebsite eine Bewerbung einreichen.",
+    "six": "Vielleicht muss ich während einer anderen Beschäftigung eine Bewerbung einreichen.",
+    "seven": "Ich würde vor Ablauf der Bewerbungsfrist gern eine Bewerbung einreichen.",
+    "eight": "Muss ich mit einem neuen Lebenslauf eine Bewerbung einreichen?"
+  }
+}

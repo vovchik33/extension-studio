@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "text": "Mathematik",
+    "transcription": "/mˌatematˈiːk/"
+  },
+  "history": {
+    "text": "Geschichte",
+    "transcription": "/ɡəʃˈɪçtə/"
+  },
+  "geography": {
+    "text": "Geografie",
+    "transcription": "/ɡˌeːoːɡɾafˈiː/"
+  },
+  "biology": {
+    "text": "Biologie",
+    "transcription": "/bˌɪoːloːɡˈiː/"
+  },
+  "chemistry": {
+    "text": "Chemie",
+    "transcription": "/çeːmˈiː/"
+  },
+  "physics": {
+    "text": "Physik",
+    "transcription": "/fyːzˈiːk/"
+  },
+  "literature": {
+    "text": "Literatur",
+    "transcription": "/lˌiːteːratˈuːɾ/"
+  },
+  "computing": {
+    "text": "Informatik",
+    "transcription": "/ˌɪnfɔɾmˈɑtiːk/"
+  },
+  "art_class": {
+    "text": "Kunst",
+    "transcription": "/kˈʊnst/"
+  },
+  "physical_education": {
+    "text": "Sportunterricht",
+    "transcription": "/ʃpˈɔɾtʊntɜrˌɪçt/"
+  },
+  "notebook": {
+    "text": "Heft",
+    "transcription": "/hˈɛft/"
+  },
+  "textbook": {
+    "text": "Lehrbuch",
+    "transcription": "/lˈeːɾbˌuːx/"
+  },
+  "dictionary": {
+    "text": "Wörterbuch",
+    "transcription": "/vˈœɾtɜbˌʊx/"
+  },
+  "folder": {
+    "text": "Mappe",
+    "transcription": "/mˈapə/"
+  },
+  "ruler": {
+    "text": "Lineal",
+    "transcription": "/lˌiːneːˈɑːl/"
+  },
+  "eraser": {
+    "text": "Radiergummi",
+    "transcription": "/rˌɑdiːɾɡˈʊmiː/"
+  },
+  "highlighter": {
+    "text": "Textmarker",
+    "transcription": "/tˈɛkstmaɾkɜ/"
+  },
+  "calculator": {
+    "text": "Taschenrechner",
+    "transcription": "/tˈaʃənrˌɛçnɜ/"
+  },
+  "glue_stick": {
+    "text": "Klebestift",
+    "transcription": "/klˈeːbɛstˌɪft/"
+  },
+  "pencil_case": {
+    "text": "Federmäppchen",
+    "transcription": "/fˈeːdɜmˌɛpçən/"
+  },
+  "homework": {
+    "text": "Hausaufgaben",
+    "transcription": "/hˈaʊsˌaʊfɡˌɑːbən/"
+  },
+  "exercise_task": {
+    "text": "Übung",
+    "transcription": "/ˈyːbʊŋ/"
+  },
+  "project": {
+    "text": "Projekt",
+    "transcription": "/pɾoːjˈɛkt/"
+  },
+  "group_work": {
+    "text": "Gruppenarbeit",
+    "transcription": "/ɡɾˈʊpənˌaɾbaɪt/"
+  },
+  "presentation": {
+    "text": "Referat",
+    "transcription": "/rˌeːfeːrˈɑːt/"
+  },
+  "oral_exam": {
+    "text": "Mündliche Prüfung",
+    "transcription": "/mˈʏntlɪçə pɾˈyːfʊŋ/"
+  },
+  "written_exam": {
+    "text": "Schriftliche Prüfung",
+    "transcription": "/ʃrˈɪftlɪçə pɾˈyːfʊŋ/"
+  },
+  "revision": {
+    "text": "Wiederholung",
+    "transcription": "/viːdɜhˈoːlʊŋ/"
+  },
+  "grade": {
+    "text": "Note",
+    "transcription": "/nˈoːtə/"
+  },
+  "certificate": {
+    "text": "Bescheinigung",
+    "transcription": "/bəʃˈaɪnɪɡˌʊŋ/"
+  }
+}

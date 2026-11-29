@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "one": "Have you seen my phone charger?",
+    "two": "I need a new charger for this laptop."
+  },
+  "battery": {
+    "one": "What do you need for the computer? — A battery.",
+    "two": "Did you pack a battery in your bag?"
+  },
+  "screen": {
+    "one": "What do you need for the computer? — A screen.",
+    "two": "Did you pack a screen in your bag?"
+  },
+  "headphones": {
+    "one": "What do you need for the computer? — Headphones.",
+    "two": "Did you pack headphones in your bag?"
+  },
+  "microphone": {
+    "one": "What do you need for the computer? — A microphone.",
+    "two": "Did you pack a microphone in your bag?"
+  },
+  "keyboard": {
+    "one": "What do you need for the computer? — A keyboard.",
+    "two": "Did you pack a keyboard in your bag?"
+  },
+  "webcam": {
+    "one": "What do you need for the computer? — A webcam.",
+    "two": "Did you pack a webcam in your bag?"
+  },
+  "printer": {
+    "one": "What do you need for the computer? — A printer.",
+    "two": "Did you pack a printer in your bag?"
+  },
+  "usb_cable": {
+    "one": "What do you need for the computer? — A USB cable.",
+    "two": "Did you pack a USB cable in your bag?"
+  },
+  "memory_card": {
+    "one": "What do you need for the computer? — A memory card.",
+    "two": "Did you pack a memory card in your bag?"
+  },
+  "message": {
+    "one": "What did she mention online? — A message.",
+    "two": "Ask Alex about the message tomorrow."
+  },
+  "email": {
+    "one": "What did she mention online? — An email.",
+    "two": "Ask Alex about the email tomorrow."
+  },
+  "attachment": {
+    "one": "What did she mention online? — An attachment.",
+    "two": "Ask Alex about the attachment tomorrow."
+  },
+  "link": {
+    "one": "What did she mention online? — A link.",
+    "two": "Ask Alex about the link tomorrow."
+  },
+  "voice_message": {
+    "one": "What did she mention online? — A voice message.",
+    "two": "Ask Alex about the voice message tomorrow."
+  },
+  "video_call": {
+    "one": "What did she mention online? — A video call.",
+    "two": "Ask Alex about the video call tomorrow."
+  },
+  "group_chat": {
+    "one": "What did she mention online? — A group chat.",
+    "two": "Ask Alex about the group chat tomorrow."
+  },
+  "screenshot": {
+    "one": "What did she mention online? — A screenshot.",
+    "two": "Ask Alex about the screenshot tomorrow."
+  },
+  "username": {
+    "one": "What did she mention online? — A username.",
+    "two": "Ask Alex about the username tomorrow."
+  },
+  "notification": {
+    "one": "What did she mention online? — A notification.",
+    "two": "Ask Alex about the notification tomorrow."
+  },
+  "log_in": {
+    "one": "Can I log in from my phone?",
+    "two": "I forgot to log in yesterday."
+  },
+  "log_out": {
+    "one": "Can I log out from my phone?",
+    "two": "I forgot to log out yesterday."
+  },
+  "download": {
+    "one": "Can I download a file from my phone?",
+    "two": "I forgot to download a file yesterday."
+  },
+  "upload": {
+    "one": "Can I upload a file from my phone?",
+    "two": "I forgot to upload a file yesterday."
+  },
+  "delete": {
+    "one": "Can I delete a file from my phone?",
+    "two": "I forgot to delete a file yesterday."
+  },
+  "save": {
+    "one": "Can I save a document from my phone?",
+    "two": "I forgot to save a document yesterday."
+  },
+  "forward": {
+    "one": "Can I forward a message from my phone?",
+    "two": "I forgot to forward a message yesterday."
+  },
+  "share_link": {
+    "one": "Can I share a link from my phone?",
+    "two": "I forgot to share a link yesterday."
+  },
+  "mute": {
+    "one": "Can I mute the microphone from my phone?",
+    "two": "I forgot to mute the microphone yesterday."
+  },
+  "reset_password": {
+    "one": "Can I reset a password from my phone?",
+    "two": "I forgot to reset a password yesterday."
+  }
+}

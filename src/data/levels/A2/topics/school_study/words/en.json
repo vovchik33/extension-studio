@@ -1,0 +1,122 @@
+{
+  "maths": {
+    "text": "Maths",
+    "transcription": "/mˈaθs/"
+  },
+  "history": {
+    "text": "History",
+    "transcription": "/hˈɪstəɹi/"
+  },
+  "geography": {
+    "text": "Geography",
+    "transcription": "/dʒɪˈɒɡɹəfi/"
+  },
+  "biology": {
+    "text": "Biology",
+    "transcription": "/baɪˈɒlədʒi/"
+  },
+  "chemistry": {
+    "text": "Chemistry",
+    "transcription": "/kˈɛmɪstɹi/"
+  },
+  "physics": {
+    "text": "Physics",
+    "transcription": "/fˈɪzɪks/"
+  },
+  "literature": {
+    "text": "Literature",
+    "transcription": "/lˈɪtɹɪtʃə/"
+  },
+  "computing": {
+    "text": "Computing",
+    "transcription": "/kəmpjˈuːtɪŋ/"
+  },
+  "art_class": {
+    "text": "Art",
+    "transcription": "/ˈɑːt/"
+  },
+  "physical_education": {
+    "text": "Physical education",
+    "transcription": "/fˈɪzɪkəl ˌɛdʒuːkˈeɪʃən/"
+  },
+  "notebook": {
+    "text": "Notebook",
+    "transcription": "/nˈəʊtbʊk/"
+  },
+  "textbook": {
+    "text": "Textbook",
+    "transcription": "/tˈɛkstbʊk/"
+  },
+  "dictionary": {
+    "text": "Dictionary",
+    "transcription": "/dˈɪkʃənəɹi/"
+  },
+  "folder": {
+    "text": "Folder",
+    "transcription": "/fˈəʊldə/"
+  },
+  "ruler": {
+    "text": "Ruler",
+    "transcription": "/ɹˈuːlə/"
+  },
+  "eraser": {
+    "text": "Eraser",
+    "transcription": "/ɪɹˈeɪzə/"
+  },
+  "highlighter": {
+    "text": "Highlighter",
+    "transcription": "/hˈaɪlaɪtə/"
+  },
+  "calculator": {
+    "text": "Calculator",
+    "transcription": "/kˈalkjʊlˌeɪtə/"
+  },
+  "glue_stick": {
+    "text": "Glue stick",
+    "transcription": "/ɡlˈuː stˈɪk/"
+  },
+  "pencil_case": {
+    "text": "Pencil case",
+    "transcription": "/pˈɛnsəl kˈeɪs/"
+  },
+  "homework": {
+    "text": "Homework",
+    "transcription": "/hˈəʊmwɜːk/"
+  },
+  "exercise_task": {
+    "text": "Exercise",
+    "transcription": "/ˈɛksəsˌaɪz/"
+  },
+  "project": {
+    "text": "Project",
+    "transcription": "/pɹˈɒdʒɛkt/"
+  },
+  "group_work": {
+    "text": "Group work",
+    "transcription": "/ɡɹˈuːp wˈɜːk/"
+  },
+  "presentation": {
+    "text": "Presentation",
+    "transcription": "/pɹˌɛzəntˈeɪʃən/"
+  },
+  "oral_exam": {
+    "text": "Oral exam",
+    "transcription": "/ˈɔːɹəl ɛɡzˈam/"
+  },
+  "written_exam": {
+    "text": "Written exam",
+    "transcription": "/ɹˈɪtən ɛɡzˈam/"
+  },
+  "revision": {
+    "text": "Revision",
+    "transcription": "/ɹɪvˈɪʒən/"
+  },
+  "grade": {
+    "text": "Grade",
+    "transcription": "/ɡɹˈeɪd/"
+  },
+  "certificate": {
+    "text": "Certificate",
+    "transcription": "/sətˈɪfɪkət/"
+  }
+}

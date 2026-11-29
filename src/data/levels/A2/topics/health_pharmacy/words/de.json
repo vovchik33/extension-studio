@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "text": "Kopfschmerzen",
+    "transcription": "/kˈɔpfʃmɜtsən/"
+  },
+  "sore_throat": {
+    "text": "Halsschmerzen",
+    "transcription": "/hˈalsçmɜtsən/"
+  },
+  "runny_nose": {
+    "text": "Laufende Nase",
+    "transcription": "/lˈaʊfəndə nˈɑːzə/"
+  },
+  "cough": {
+    "text": "Husten",
+    "transcription": "/hˈuːstən/"
+  },
+  "fever": {
+    "text": "Fieber",
+    "transcription": "/fˈiːbɜ/"
+  },
+  "earache": {
+    "text": "Ohrenschmerzen",
+    "transcription": "/ˈoːrənʃmɜtsən/"
+  },
+  "stomachache": {
+    "text": "Bauchschmerzen",
+    "transcription": "/bˈaʊxʃmɜtsən/"
+  },
+  "nausea": {
+    "text": "Übelkeit",
+    "transcription": "/ˈyːbəlkˌaɪt/"
+  },
+  "rash": {
+    "text": "Hautausschlag",
+    "transcription": "/hˈaʊtaʊsçlˌɑːk/"
+  },
+  "dizziness": {
+    "text": "Schwindel",
+    "transcription": "/ʃvˈɪndəl/"
+  },
+  "thermometer": {
+    "text": "Thermometer",
+    "transcription": "/tˌɛɾmoːmˈeːtɜ/"
+  },
+  "bandage": {
+    "text": "Verband",
+    "transcription": "/fɛɾbˈant/"
+  },
+  "plaster": {
+    "text": "Pflaster",
+    "transcription": "/pflˈastɜ/"
+  },
+  "cough_syrup": {
+    "text": "Hustensaft",
+    "transcription": "/hˈʊstənzˌaft/"
+  },
+  "throat_lozenges": {
+    "text": "Lutschtabletten",
+    "transcription": "/lˌʊtʃtablˈɛtən/"
+  },
+  "eye_drops": {
+    "text": "Augentropfen",
+    "transcription": "/ˈaʊɡəntɾˌɔpfən/"
+  },
+  "nasal_spray": {
+    "text": "Nasenspray",
+    "transcription": "/nˈɑzənʃpɾˌɛɪ/"
+  },
+  "ointment": {
+    "text": "Salbe",
+    "transcription": "/zˈalbə/"
+  },
+  "painkiller": {
+    "text": "Schmerzmittel",
+    "transcription": "/ʃmˈɛɾtsmɪtəl/"
+  },
+  "first_aid_kit": {
+    "text": "Erste-Hilfe-Kasten",
+    "transcription": "/ˈeːɾstəhˈɪlfəkˈastən/"
+  },
+  "appointment": {
+    "text": "Arzttermin",
+    "transcription": "/ˌaɾtstɜmˈiːn/"
+  },
+  "health_card": {
+    "text": "Gesundheitskarte",
+    "transcription": "/ɡəzˈʊnthaɪtskˌaɾtə/"
+  },
+  "waiting_room": {
+    "text": "Wartezimmer",
+    "transcription": "/vˈaɾteːtsˌɪmɜ/"
+  },
+  "medical_form": {
+    "text": "Medizinische Formular",
+    "transcription": "/mˌeːdiːtsˈiːnɪʃə fˌɔɾmuːlˈɑːɾ/"
+  },
+  "checkup": {
+    "text": "Vorsorgeuntersuchung",
+    "transcription": "/fˈoːɾzˌɔɾɡɔøntɜzˌuːxʊŋ/"
+  },
+  "blood_test": {
+    "text": "Blutuntersuchung",
+    "transcription": "/blˈuːtʊntɜzˌuːxʊŋ/"
+  },
+  "blood_pressure": {
+    "text": "Blutdruck",
+    "transcription": "/blˈʊtdɾʊk/"
+  },
+  "allergy": {
+    "text": "Allergie",
+    "transcription": "/ˈalɜɡˌiː/"
+  },
+  "prescription": {
+    "text": "Rezept",
+    "transcription": "/reːtsˈɛpt/"
+  },
+  "sick_note": {
+    "text": "Krankschreibung",
+    "transcription": "/kɾˈaŋkʃrˌaɪbʊŋ/"
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "put_on_coat": {
+    "one": "Put on a coat before you go outside.",
+    "two": "How can I put on a coat?",
+    "three": "I need to put on a coat before going for a walk.",
+    "four": "I thought I would have to put on a coat because of the cold wind.",
+    "five": "I was able to put on a coat without disturbing the cat.",
+    "six": "I might have to put on a coat over my suit.",
+    "seven": "I would like to put on a coat before going for a walk.",
+    "eight": "Will I have to put on a coat because of the cold wind?"
+  },
+  "put_on_play": {
+    "one": "Our school is putting on a play next month.",
+    "two": "How can I put on a play?",
+    "three": "I need to put on a play at the community centre.",
+    "four": "I thought I would have to put on a play with the school drama club.",
+    "five": "I was able to put on a play on a small budget.",
+    "six": "I might have to put on a play for a charity event.",
+    "seven": "I would like to put on a play at the community centre.",
+    "eight": "Will I have to put on a play with the school drama club?"
+  },
+  "put_on_weight": {
+    "one": "He put on weight after he stopped cycling.",
+    "two": "These jeans feel tight. Have I put on weight?",
+    "three": "I could put on weight over the winter.",
+    "four": "I thought I could put on weight after changing my routine.",
+    "five": "I wondered if I could put on weight while working from home.",
+    "six": "I might put on weight during the holidays.",
+    "seven": "I was worried I might put on weight over the winter.",
+    "eight": "Could I put on weight after changing my routine?"
+  },
+  "put_on_music": {
+    "one": "Can you put on some quiet music?",
+    "two": "How can I put on some music?",
+    "three": "I need to put on some music while preparing dinner.",
+    "four": "I thought I would have to put on some music for the guests.",
+    "five": "I was able to put on some music using the new speakers.",
+    "six": "I might have to put on some music after the children go to bed.",
+    "seven": "I would like to put on some music while preparing dinner.",
+    "eight": "Will I have to put on some music for the guests?"
+  },
+  "put_on_accent": {
+    "one": "She put on a French accent for the joke.",
+    "two": "How can I put on an accent?",
+    "three": "I need to put on an accent for the school play.",
+    "four": "I thought I would have to put on an accent without sounding silly.",
+    "five": "I was able to put on an accent to make my friends laugh.",
+    "six": "I might have to put on an accent during the audition.",
+    "seven": "I would like to put on an accent for the school play.",
+    "eight": "Will I have to put on an accent without sounding silly?"
+  },
+  "put_off_meeting": {
+    "one": "We put off the meeting until Friday.",
+    "two": "How can I put off a meeting?",
+    "three": "I need to put off a meeting until everyone is available.",
+    "four": "I thought I would have to put off a meeting because the manager is away.",
+    "five": "I was able to put off a meeting without upsetting the clients.",
+    "six": "I might have to put off a meeting for another week.",
+    "seven": "I would like to put off a meeting until everyone is available.",
+    "eight": "Will I have to put off a meeting because the manager is away?"
+  },
+  "put_off_visitor": {
+    "one": "The long journey put them off visiting.",
+    "two": "How can I put someone off visiting?",
+    "three": "I could put someone off visiting by mentioning the roadworks.",
+    "four": "I thought I could put someone off visiting without meaning to.",
+    "five": "I wondered if I could put someone off visiting by exaggerating the journey time.",
+    "six": "I might put someone off visiting with a careless comment.",
+    "seven": "I was worried I might put someone off visiting by mentioning the roadworks.",
+    "eight": "Could I put someone off visiting without meaning to?"
+  },
+  "put_off_food": {
+    "one": "That unpleasant smell put me off my food.",
+    "two": "How can I put someone off their food?",
+    "three": "I could put someone off their food by describing an unpleasant smell.",
+    "four": "I thought I could put someone off their food at the dinner table.",
+    "five": "I wondered if I could put someone off their food without realising it.",
+    "six": "I might put someone off their food with that story.",
+    "seven": "I was worried I might put someone off their food by describing an unpleasant smell.",
+    "eight": "Could I put someone off their food at the dinner table?"
+  },
+  "put_out_fire": {
+    "one": "The firefighters put out the fire quickly.",
+    "two": "How can I put out a fire?",
+    "three": "I need to put out a fire before it spreads.",
+    "four": "I thought I would have to put out a fire without any help.",
+    "five": "I was able to put out a fire using the equipment provided.",
+    "six": "I might have to put out a fire during a safety exercise.",
+    "seven": "I would like to put out a fire before it spreads.",
+    "eight": "Will I have to put out a fire without any help?"
+  },
+  "put_out_rubbish": {
+    "one": "We put out the bins on Tuesday evenings.",
+    "two": "How can I put out the bins for collection?",
+    "three": "I need to put out the bins for collection before the truck arrives.",
+    "four": "I thought I would have to put out the bins for collection on a different day this week.",
+    "five": "I was able to put out the bins for collection despite the snow.",
+    "six": "I might have to put out the bins for collection for an elderly neighbour.",
+    "seven": "I would like to put out the bins for collection before the truck arrives.",
+    "eight": "Will I have to put out the bins for collection on a different day this week?"
+  },
+  "put_out_statement": {
+    "one": "The company put out a statement this morning.",
+    "two": "How can I put out a statement?",
+    "three": "I need to put out a statement before the news conference.",
+    "four": "I thought I would have to put out a statement on behalf of the company.",
+    "five": "I was able to put out a statement in several languages.",
+    "six": "I might have to put out a statement after checking the facts.",
+    "seven": "I would like to put out a statement before the news conference.",
+    "eight": "Will I have to put out a statement on behalf of the company?"
+  },
+  "put_away_toys": {
+    "one": "Please put away your toys before dinner.",
+    "two": "How can I put away the toys?",
+    "three": "I need to put away the toys before the guests arrive.",
+    "four": "I thought I would have to put away the toys in the right boxes.",
+    "five": "I was able to put away the toys with help from the children.",
+    "six": "I might have to put away the toys without waking the baby.",
+    "seven": "I would like to put away the toys before the guests arrive.",
+    "eight": "Will I have to put away the toys in the right boxes?"
+  },
+  "put_away_money": {
+    "one": "I put a little money away for a holiday each month.",
+    "two": "How can I put money away for a holiday?",
+    "three": "I need to put money away for a holiday every month.",
+    "four": "I thought I would have to put money away for a holiday even on a small salary.",
+    "five": "I was able to put money away for a holiday by cutting unnecessary expenses.",
+    "six": "I might have to put money away for a holiday before booking the flights.",
+    "seven": "I would like to put money away for a holiday every month.",
+    "eight": "Will I have to put money away for a holiday even on a small salary?"
+  },
+  "put_back_book": {
+    "one": "Put the book back on the shelf when you finish.",
+    "two": "How can I put a book back on the shelf?",
+    "three": "I need to put a book back on the shelf when I finish reading.",
+    "four": "I thought I would have to put a book back on the shelf in the correct place.",
+    "five": "I was able to put a book back on the shelf without moving the other books.",
+    "six": "I might have to put a book back on the shelf before the library closes.",
+    "seven": "I would like to put a book back on the shelf when I finish reading.",
+    "eight": "Will I have to put a book back on the shelf in the correct place?"
+  },
+  "put_back_clock": {
+    "one": "We put the clocks back an hour in autumn.",
+    "two": "How can I put the clocks back an hour?",
+    "three": "I need to put the clocks back an hour before going to bed.",
+    "four": "I thought I would have to put the clocks back an hour in every room.",
+    "five": "I was able to put the clocks back an hour without changing the alarm settings.",
+    "six": "I might have to put the clocks back an hour when daylight saving time ends.",
+    "seven": "I would like to put the clocks back an hour before going to bed.",
+    "eight": "Will I have to put the clocks back an hour in every room?"
+  },
+  "put_down_bag": {
+    "one": "Put down that heavy bag and rest.",
+    "two": "How can I put down a heavy bag?",
+    "three": "I need to put down a heavy bag to unlock the door.",
+    "four": "I thought I would have to put down a heavy bag on a clean surface.",
+    "five": "I was able to put down a heavy bag without breaking anything inside.",
+    "six": "I might have to put down a heavy bag for a short rest.",
+    "seven": "I would like to put down a heavy bag to unlock the door.",
+    "eight": "Will I have to put down a heavy bag on a clean surface?"
+  },
+  "put_down_words": {
+    "one": "Try to put your idea down on paper.",
+    "two": "How can I put an idea down on paper?",
+    "three": "I need to put an idea down on paper before I forget it.",
+    "four": "I thought I would have to put an idea down on paper during the train journey.",
+    "five": "I was able to put an idea down on paper in a few clear sentences.",
+    "six": "I might have to put an idea down on paper after talking to the team.",
+    "seven": "I would like to put an idea down on paper before I forget it.",
+    "eight": "Will I have to put an idea down on paper during the train journey?"
+  },
+  "put_down_person": {
+    "one": "He put her down with a rude remark.",
+    "two": "How can I put someone down with a rude remark?",
+    "three": "I could put someone down with a rude remark in front of other people.",
+    "four": "I thought I could put someone down with a rude remark during an argument.",
+    "five": "I wondered if I could put someone down with a rude remark without meaning to.",
+    "six": "I might put someone down with a rude remark in an email.",
+    "seven": "I was worried I might put someone down with a rude remark in front of other people.",
+    "eight": "Could I put someone down with a rude remark during an argument?"
+  },
+  "put_down_deposit": {
+    "one": "We put down a deposit on the flat yesterday.",
+    "two": "How can I put down a deposit?",
+    "three": "I need to put down a deposit to reserve the flat.",
+    "four": "I thought I would have to put down a deposit before signing the contract.",
+    "five": "I was able to put down a deposit with my bank card.",
+    "six": "I might have to put down a deposit on a smaller property.",
+    "seven": "I would like to put down a deposit to reserve the flat.",
+    "eight": "Will I have to put down a deposit before signing the contract?"
+  },
+  "put_up_tent": {
+    "one": "Can you help me put up the tent?",
+    "two": "How can I put up a tent?",
+    "three": "I need to put up a tent before sunset.",
+    "four": "I thought I would have to put up a tent on uneven ground.",
+    "five": "I was able to put up a tent with help from a friend.",
+    "six": "I might have to put up a tent in the garden.",
+    "seven": "I would like to put up a tent before sunset.",
+    "eight": "Will I have to put up a tent on uneven ground?"
+  },
+  "put_up_guest": {
+    "one": "Could you put me up for the night?",
+    "two": "How can I put a guest up for the night?",
+    "three": "I need to put a guest up for the night in the spare room.",
+    "four": "I thought I would have to put a guest up for the night at very short notice.",
+    "five": "I was able to put a guest up for the night when the last train was cancelled.",
+    "six": "I might have to put a guest up for the night during the festival.",
+    "seven": "I would like to put a guest up for the night in the spare room.",
+    "eight": "Will I have to put a guest up for the night at very short notice?"
+  },
+  "put_up_prices": {
+    "one": "The café has put up its prices again.",
+    "two": "How can I put up the prices?",
+    "three": "I need to put up the prices to cover higher costs.",
+    "four": "I thought I would have to put up the prices at the start of the year.",
+    "five": "I was able to put up the prices without losing regular customers.",
+    "six": "I might have to put up the prices after discussing it with my partners.",
+    "seven": "I would like to put up the prices to cover higher costs.",
+    "eight": "Will I have to put up the prices at the start of the year?"
+  },
+  "put_up_hand": {
+    "one": "Put up your hand if you have a question.",
+    "two": "How can I put up a hand to ask a question?",
+    "three": "I need to put up a hand to ask a question during the lesson.",
+    "four": "I thought I would have to put up a hand to ask a question instead of calling out.",
+    "five": "I was able to put up a hand to ask a question without feeling embarrassed.",
+    "six": "I might have to put up a hand to ask a question in a large lecture hall.",
+    "seven": "I would like to put up a hand to ask a question during the lesson.",
+    "eight": "Will I have to put up a hand to ask a question instead of calling out?"
+  },
+  "put_up_with_noise": {
+    "one": "I can’t put up with this noise any longer.",
+    "two": "How can I put up with the noise?",
+    "three": "I need to put up with the noise until the repairs are finished.",
+    "four": "I thought I would have to put up with the noise while trying to study.",
+    "five": "I was able to put up with the noise by closing the windows.",
+    "six": "I might have to put up with the noise for one more night.",
+    "seven": "I would like to put up with the noise until the repairs are finished.",
+    "eight": "Will I have to put up with the noise while trying to study?"
+  },
+  "put_forward_idea": {
+    "one": "She put forward a useful idea at the meeting.",
+    "two": "How can I put forward an idea?",
+    "three": "I need to put forward an idea at tomorrow's meeting.",
+    "four": "I thought I would have to put forward an idea without criticising anyone.",
+    "five": "I was able to put forward an idea with a few clear examples.",
+    "six": "I might have to put forward an idea to improve the service.",
+    "seven": "I would like to put forward an idea at tomorrow's meeting.",
+    "eight": "Will I have to put forward an idea without criticising anyone?"
+  },
+  "put_aside_feelings": {
+    "one": "We need to put aside our personal feelings and work together.",
+    "two": "How can I put aside personal feelings?",
+    "three": "I need to put aside personal feelings for the good of the team.",
+    "four": "I thought I would have to put aside personal feelings during the negotiations.",
+    "five": "I was able to put aside personal feelings after listening to both sides.",
+    "six": "I might have to put aside personal feelings when making a fair decision.",
+    "seven": "I would like to put aside personal feelings for the good of the team.",
+    "eight": "Will I have to put aside personal feelings during the negotiations?"
+  },
+  "put_across_point": {
+    "one": "He put his point across clearly without raising his voice.",
+    "two": "How can I put a point across clearly?",
+    "three": "I need to put a point across clearly without raising my voice.",
+    "four": "I thought I would have to put a point across clearly in a short presentation.",
+    "five": "I was able to put a point across clearly by using everyday language.",
+    "six": "I might have to put a point across clearly to people who disagree.",
+    "seven": "I would like to put a point across clearly without raising my voice.",
+    "eight": "Will I have to put a point across clearly in a short presentation?"
+  },
+  "put_together_furniture": {
+    "one": "It took us an hour to put the bookshelf together.",
+    "two": "How can I put together a bookshelf?",
+    "three": "I need to put together a bookshelf before my guests arrive.",
+    "four": "I thought I would have to put together a bookshelf without the instructions.",
+    "five": "I was able to put together a bookshelf using only a screwdriver.",
+    "six": "I might have to put together a bookshelf in less than an hour.",
+    "seven": "I would like to put together a bookshelf before my guests arrive.",
+    "eight": "Will I have to put together a bookshelf without the instructions?"
+  },
+  "put_through_call": {
+    "one": "Please put this call through to reception.",
+    "two": "How can I put a call through to reception?",
+    "three": "I need to put a call through to reception without keeping the caller waiting.",
+    "four": "I thought I would have to put a call through to reception while the manager is busy.",
+    "five": "I was able to put a call through to reception on the new phone system.",
+    "six": "I might have to put a call through to reception before leaving my desk.",
+    "seven": "I would like to put a call through to reception without keeping the caller waiting.",
+    "eight": "Will I have to put a call through to reception while the manager is busy?"
+  },
+  "put_in_application": {
+    "one": "I put in a job application last week.",
+    "two": "How can I put in a job application?",
+    "three": "I need to put in a job application before the closing date.",
+    "four": "I thought I would have to put in a job application with a new CV.",
+    "five": "I was able to put in a job application through the company's website.",
+    "six": "I might have to put in a job application while still working elsewhere.",
+    "seven": "I would like to put in a job application before the closing date.",
+    "eight": "Will I have to put in a job application with a new CV?"
+  }
+}

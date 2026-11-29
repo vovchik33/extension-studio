@@ -1,0 +1,122 @@
+{
+  "accountant": {
+    "text": "Accountant",
+    "transcription": "/ɐkˈaʊntənt/"
+  },
+  "electrician": {
+    "text": "Electrician",
+    "transcription": "/ɪlɛktɹˈɪʃən/"
+  },
+  "plumber": {
+    "text": "Plumber",
+    "transcription": "/plˈʌmə/"
+  },
+  "hairdresser": {
+    "text": "Hairdresser",
+    "transcription": "/hˈeədɹɛsə/"
+  },
+  "mechanic": {
+    "text": "Mechanic",
+    "transcription": "/mɪkˈanɪk/"
+  },
+  "cook_job": {
+    "text": "Cook",
+    "transcription": "/kˈʊk/"
+  },
+  "cashier": {
+    "text": "Cashier",
+    "transcription": "/kaʃˈiə/"
+  },
+  "delivery_driver": {
+    "text": "Delivery driver",
+    "transcription": "/dɪlˈɪvəɹi dɹˈaɪvə/"
+  },
+  "office_assistant": {
+    "text": "Office assistant",
+    "transcription": "/ˈɒfɪs ɐsˈɪstənt/"
+  },
+  "sales_assistant": {
+    "text": "Sales assistant",
+    "transcription": "/sˈeɪlz ɐsˈɪstənt/"
+  },
+  "job_ad": {
+    "text": "Job advert",
+    "transcription": "/dʒˈɒb ˈadvɜːt/"
+  },
+  "cv": {
+    "text": "CV",
+    "transcription": "/sˌiːvˈiː/"
+  },
+  "cover_letter": {
+    "text": "Cover letter",
+    "transcription": "/kˈʌvə lˈɛtə/"
+  },
+  "interview": {
+    "text": "Job interview",
+    "transcription": "/dʒˈɒb ˈɪntəvjˌuː/"
+  },
+  "work_experience": {
+    "text": "Work experience",
+    "transcription": "/wˈɜːk ɛkspˈiəɹɪəns/"
+  },
+  "training": {
+    "text": "Job training",
+    "transcription": "/dʒˈɒb tɹˈeɪnɪŋ/"
+  },
+  "employment_contract": {
+    "text": "Employment contract",
+    "transcription": "/ɛmplˈɔɪmənt kˈɒntɹakt/"
+  },
+  "salary": {
+    "text": "Salary",
+    "transcription": "/sˈaləɹi/"
+  },
+  "start_date": {
+    "text": "Start date",
+    "transcription": "/stˈɑːt dˈeɪt/"
+  },
+  "working_hours": {
+    "text": "Working hours",
+    "transcription": "/wˈɜːkɪŋ ˈaʊəz/"
+  },
+  "team": {
+    "text": "Team",
+    "transcription": "/tˈiːm/"
+  },
+  "colleague": {
+    "text": "Colleague",
+    "transcription": "/kˈɒliːɡ/"
+  },
+  "manager": {
+    "text": "Manager",
+    "transcription": "/mˈanɪdʒə/"
+  },
+  "client": {
+    "text": "Client",
+    "transcription": "/klˈaɪənt/"
+  },
+  "meeting": {
+    "text": "Meeting",
+    "transcription": "/mˈiːtɪŋ/"
+  },
+  "task": {
+    "text": "Task",
+    "transcription": "/tˈask/"
+  },
+  "deadline": {
+    "text": "Deadline",
+    "transcription": "/dˈɛdlaɪn/"
+  },
+  "report": {
+    "text": "Report",
+    "transcription": "/ɹɪpˈɔːt/"
+  },
+  "schedule": {
+    "text": "Schedule",
+    "transcription": "/ʃˈɛdjuːl/"
+  },
+  "shift": {
+    "text": "Shift",
+    "transcription": "/ʃˈɪft/"
+  }
+}

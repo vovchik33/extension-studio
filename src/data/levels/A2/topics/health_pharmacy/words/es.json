@@ -1,0 +1,122 @@
+{
+  "headache": {
+    "text": "Dolor de cabeza",
+    "transcription": "/dolˈoɾ ðe kaβˈeθa/"
+  },
+  "sore_throat": {
+    "text": "Dolor de garganta",
+    "transcription": "/dolˈoɾ ðe ɣaɾɣˈanta/"
+  },
+  "runny_nose": {
+    "text": "Goteo nasal",
+    "transcription": "/ɡotˈeo nasˈal/"
+  },
+  "cough": {
+    "text": "Tos",
+    "transcription": "/tˈos/"
+  },
+  "fever": {
+    "text": "Fiebre",
+    "transcription": "/fjˈeβɾe/"
+  },
+  "earache": {
+    "text": "Dolor de oído",
+    "transcription": "/dolˈoɾ ðe oˈiðo/"
+  },
+  "stomachache": {
+    "text": "Dolor de barriga",
+    "transcription": "/dolˈoɾ ðe βarˈiɣa/"
+  },
+  "nausea": {
+    "text": "Náuseas",
+    "transcription": "/nˈausˌeas/"
+  },
+  "rash": {
+    "text": "Erupción cutánea",
+    "transcription": "/ˌeɾupθjˈon kutˈanea/"
+  },
+  "dizziness": {
+    "text": "Mareo",
+    "transcription": "/maɾˈeo/"
+  },
+  "thermometer": {
+    "text": "Termómetro",
+    "transcription": "/teɾmˈometɾo/"
+  },
+  "bandage": {
+    "text": "Venda",
+    "transcription": "/bˈɛnda/"
+  },
+  "plaster": {
+    "text": "Tirita",
+    "transcription": "/tiɾˈita/"
+  },
+  "cough_syrup": {
+    "text": "Jarabe para la tos",
+    "transcription": "/xaɾˈaβe pˌaɾa la tˈos/"
+  },
+  "throat_lozenges": {
+    "text": "Pastillas para chupar",
+    "transcription": "/pastˈiʎas pˌaɾa tʃupˈaɾ/"
+  },
+  "eye_drops": {
+    "text": "Gotas para los ojos",
+    "transcription": "/ɡˈotas pˌaɾa los ˈoxos/"
+  },
+  "nasal_spray": {
+    "text": "Espray nasal",
+    "transcription": "/espɾˈaɪ nasˈal/"
+  },
+  "ointment": {
+    "text": "Pomada",
+    "transcription": "/pomˈaða/"
+  },
+  "painkiller": {
+    "text": "Analgésico",
+    "transcription": "/ˌanalxˈesiko/"
+  },
+  "first_aid_kit": {
+    "text": "Botiquín",
+    "transcription": "/bˌotikˈin/"
+  },
+  "appointment": {
+    "text": "Cita médica",
+    "transcription": "/θˈita mˈeðika/"
+  },
+  "health_card": {
+    "text": "Tarjeta sanitaria",
+    "transcription": "/taɾxˈeta sˌanitˈaɾja/"
+  },
+  "waiting_room": {
+    "text": "Sala de espera",
+    "transcription": "/sˈala ðe espˈeɾa/"
+  },
+  "medical_form": {
+    "text": "Formulario médico",
+    "transcription": "/fˌoɾmulˈaɾjo mˈeðiko/"
+  },
+  "checkup": {
+    "text": "Revisión médica",
+    "transcription": "/rˌeβisjˈon mˈeðika/"
+  },
+  "blood_test": {
+    "text": "Análisis de sangre",
+    "transcription": "/anˈalisis ðe sˈaŋɡɾe/"
+  },
+  "blood_pressure": {
+    "text": "Presión arterial",
+    "transcription": "/pɾesjˈon ˌaɾteɾjˈal/"
+  },
+  "allergy": {
+    "text": "Alergia",
+    "transcription": "/alˈeɾxja/"
+  },
+  "prescription": {
+    "text": "Receta médica",
+    "transcription": "/reθˈeta mˈeðika/"
+  },
+  "sick_note": {
+    "text": "Justificante médico",
+    "transcription": "/xˌustifikˈante mˈeðiko/"
+  }
+}

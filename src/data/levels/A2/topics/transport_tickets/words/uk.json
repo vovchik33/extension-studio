@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "text": "Квиток в один бік",
+    "transcription": "/ɡβɪt̪ˈoɡ β ˈodɪn bˈiːk/"
+  },
+  "return_ticket": {
+    "text": "Квиток туди й назад",
+    "transcription": "/ɡβɪt̪ˈok t̪ˈudɪ j nˈazad/"
+  },
+  "day_pass": {
+    "text": "Денний проїзний",
+    "transcription": "/dˈɛnnɪj projˈiːznɪj/"
+  },
+  "monthly_pass": {
+    "text": "Місячний проїзний",
+    "transcription": "/miːsjˈatʃnɪj projˈiːznɪj/"
+  },
+  "student_fare": {
+    "text": "Студентський тариф",
+    "transcription": "/st̪udˈɛnt̪skɪj t̪ˈarɪf/"
+  },
+  "child_ticket": {
+    "text": "Дитячий квиток",
+    "transcription": "/dɪt̪jˈatʃɪj ɡβɪt̪ˈok/"
+  },
+  "seat_reservation": {
+    "text": "Бронювання місця",
+    "transcription": "/broɲˈuβanɲa mˈiːstsja/"
+  },
+  "mobile_ticket": {
+    "text": "Мобільний квиток",
+    "transcription": "/mobˈiːʎnɪj ɡβɪt̪ˈok/"
+  },
+  "zone": {
+    "text": "Тарифна зона",
+    "transcription": "/t̪arˈɪfna zˈona/"
+  },
+  "fine": {
+    "text": "Штраф",
+    "transcription": "/ʃt̪rˈaf/"
+  },
+  "tram": {
+    "text": "Трамвай",
+    "transcription": "/t̪rˈamβaj/"
+  },
+  "underground": {
+    "text": "Метро",
+    "transcription": "/mˈɛt̪ro/"
+  },
+  "ferry": {
+    "text": "Пором",
+    "transcription": "/pˈorom/"
+  },
+  "night_bus": {
+    "text": "Нічний автобус",
+    "transcription": "/ɲˈiːtʃnɪj aft̪ˈobus/"
+  },
+  "shuttle": {
+    "text": "Автобус-шатл",
+    "transcription": "/aft̪ˈobusʃˈat̪l/"
+  },
+  "express_train": {
+    "text": "Експрес",
+    "transcription": "/ˈɛksprɛs/"
+  },
+  "regional_train": {
+    "text": "Регіональний поїзд",
+    "transcription": "/rɛhiːˈonaʎnɪj pˈojiːzd/"
+  },
+  "connecting_train": {
+    "text": "Поїзд для пересадки",
+    "transcription": "/pˈojiːzd dʎˈa pɛrˈɛsatkɪ/"
+  },
+  "replacement_bus": {
+    "text": "Автобус на заміну",
+    "transcription": "/aft̪ˈobus nˈa zamˈiːnu/"
+  },
+  "taxi_rank": {
+    "text": "Стоянка таксі",
+    "transcription": "/st̪ojˈanka t̪ˈaksiː/"
+  },
+  "timetable": {
+    "text": "Розклад руху",
+    "transcription": "/rˈosklad rˈuxu/"
+  },
+  "departure_board": {
+    "text": "Табло відправлень",
+    "transcription": "/t̪ˈablo βiːtprˈaβlɛɲ/"
+  },
+  "ticket_office": {
+    "text": "Квиткова каса",
+    "transcription": "/ɡβɪt̪kˈoβa kˈasa/"
+  },
+  "ticket_machine": {
+    "text": "Квитковий автомат",
+    "transcription": "/ɡβɪt̪kˈoβɪj aft̪omˈat̪/"
+  },
+  "ticket_barrier": {
+    "text": "Турнікет",
+    "transcription": "/t̪urɲiːkˈɛt̪/"
+  },
+  "announcement": {
+    "text": "Оголошення через гучномовець",
+    "transcription": "/oholˈoʃɛnɲa tʃˈɛrɛs hutʃnomˈoβɛts/"
+  },
+  "delay": {
+    "text": "Затримка",
+    "transcription": "/zat̪rˈɪmka/"
+  },
+  "platform_change": {
+    "text": "Зміна платформи",
+    "transcription": "/zmˈiːna plat̪fˈormɪ/"
+  },
+  "last_train": {
+    "text": "Останній поїзд",
+    "transcription": "/ost̪ˈanɲiːj pˈojiːzd/"
+  },
+  "rush_hour": {
+    "text": "Година пік",
+    "transcription": "/hodˈɪna pˈiːk/"
+  }
+}

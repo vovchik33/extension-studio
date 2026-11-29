@@ -1,0 +1,122 @@
+{
+  "board_game": {
+    "one": "¿Qué propones para el fin de semana? — El juego de mesa.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con el juego de mesa."
+  },
+  "jigsaw": {
+    "one": "¿Qué propones para el fin de semana? — El puzle.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con el puzle."
+  },
+  "crossword": {
+    "one": "¿Qué propones para el fin de semana? — El crucigrama.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con el crucigrama."
+  },
+  "photography": {
+    "one": "¿Qué propones para el fin de semana? — La fotografía.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con la fotografía."
+  },
+  "drawing": {
+    "one": "¿Qué propones para el fin de semana? — El dibujo.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con el dibujo."
+  },
+  "painting_hobby": {
+    "one": "¿Qué propones para el fin de semana? — La pintura.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con la pintura."
+  },
+  "knitting": {
+    "one": "¿Qué propones para el fin de semana? — El tejido a dos agujas.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con el tejido a dos agujas."
+  },
+  "gardening": {
+    "one": "¿Qué propones para el fin de semana? — La jardinería.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con la jardinería."
+  },
+  "dance_class": {
+    "one": "¿Qué propones para el fin de semana? — La clase de baile.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con la clase de baile."
+  },
+  "choir": {
+    "one": "¿Qué propones para el fin de semana? — El coro.",
+    "two": "¿Qué te gusta hacer en tu tiempo libre? — Algo relacionado con el coro."
+  },
+  "concert": {
+    "one": "El concierto empieza a las ocho.",
+    "two": "¿Cuánto cuestan las entradas para el concierto?"
+  },
+  "exhibition": {
+    "one": "¿Qué hay en la ciudad este fin de semana? — La exposición.",
+    "two": "Podríamos ir a este evento juntos: la exposición."
+  },
+  "festival": {
+    "one": "¿Qué hay en la ciudad este fin de semana? — El festival.",
+    "two": "Podríamos ir a este evento juntos: el festival."
+  },
+  "play": {
+    "one": "¿Qué hay en la ciudad este fin de semana? — La obra de teatro.",
+    "two": "Podríamos ir a este evento juntos: la obra de teatro."
+  },
+  "film_screening": {
+    "one": "¿Qué hay en la ciudad este fin de semana? — La proyección de cine.",
+    "two": "Podríamos ir a este evento juntos: la proyección de cine."
+  },
+  "standup_show": {
+    "one": "¿Qué hay en la ciudad este fin de semana? — El espectáculo de monólogos.",
+    "two": "Podríamos ir a este evento juntos: el espectáculo de monólogos."
+  },
+  "book_fair": {
+    "one": "¿Qué hay en la ciudad este fin de semana? — La feria del libro.",
+    "two": "Podríamos ir a este evento juntos: la feria del libro."
+  },
+  "workshop": {
+    "one": "¿Qué hay en la ciudad este fin de semana? — El taller.",
+    "two": "Podríamos ir a este evento juntos: el taller."
+  },
+  "reading_event": {
+    "one": "¿Qué hay en la ciudad este fin de semana? — La lectura pública.",
+    "two": "Podríamos ir a este evento juntos: la lectura pública."
+  },
+  "street_performance": {
+    "one": "¿Qué hay en la ciudad este fin de semana? — La actuación callejera.",
+    "two": "Podríamos ir a este evento juntos: la actuación callejera."
+  },
+  "scene": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: la escena.",
+    "two": "Álex me habló de la escena antes del espectáculo."
+  },
+  "character": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: el personaje.",
+    "two": "Álex me habló del personaje antes del espectáculo."
+  },
+  "ending": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: el final.",
+    "two": "Álex me habló del final antes del espectáculo."
+  },
+  "review": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: la reseña.",
+    "two": "Álex me habló de la reseña antes del espectáculo."
+  },
+  "subtitles": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: los subtítulos.",
+    "two": "Álex me habló de los subtítulos antes del espectáculo."
+  },
+  "soundtrack": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: la banda sonora.",
+    "two": "Álex me habló de la banda sonora antes del espectáculo."
+  },
+  "audience": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: el público.",
+    "two": "Álex me habló del público antes del espectáculo."
+  },
+  "stage": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: el escenario.",
+    "two": "Álex me habló del escenario antes del espectáculo."
+  },
+  "interval": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: el entreacto.",
+    "two": "Álex me habló del entreacto antes del espectáculo."
+  },
+  "opening_night": {
+    "one": "¿De qué hablabais después del espectáculo? — De esto: el estreno.",
+    "two": "Álex me habló del estreno antes del espectáculo."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "charger": {
+    "text": "Зарядний пристрій",
+    "transcription": "/zarjˈadnɪj prˈɪst̪riːj/"
+  },
+  "battery": {
+    "text": "Акумулятор",
+    "transcription": "/akumˈuʎat̪or/"
+  },
+  "screen": {
+    "text": "Екран",
+    "transcription": "/ˈɛkran/"
+  },
+  "headphones": {
+    "text": "Навушники",
+    "transcription": "/naβˈuʃnɪkɪ/"
+  },
+  "microphone": {
+    "text": "Мікрофон",
+    "transcription": "/miːkrˈofon/"
+  },
+  "keyboard": {
+    "text": "Клавіатура",
+    "transcription": "/klaβiːˈat̪ura/"
+  },
+  "webcam": {
+    "text": "Вебкамера",
+    "transcription": "/βɛpkˈamɛra/"
+  },
+  "printer": {
+    "text": "Принтер",
+    "transcription": "/prˈɪnt̪ɛr/"
+  },
+  "usb_cable": {
+    "text": "USB-кабель",
+    "transcription": "/ju ɛs bi ˈkɑbɛlʲ/"
+  },
+  "memory_card": {
+    "text": "Картка пам’яті",
+    "transcription": "/kˈart̪ka pamjˈat̪iː/"
+  },
+  "message": {
+    "text": "Повідомлення",
+    "transcription": "/poβiːdˈomlɛnɲa/"
+  },
+  "email": {
+    "text": "Електронний лист",
+    "transcription": "/ɛlɪkt̪rˈonnɪj lˈɪst̪/"
+  },
+  "attachment": {
+    "text": "Вкладений файл",
+    "transcription": "/fkladˈɛnɪj fˈajl/"
+  },
+  "link": {
+    "text": "Посилання",
+    "transcription": "/posˈɪlanɲa/"
+  },
+  "voice_message": {
+    "text": "Голосове повідомлення",
+    "transcription": "/holˈosoβɛ poβiːdˈomlɛnɲa/"
+  },
+  "video_call": {
+    "text": "Відеодзвінок",
+    "transcription": "/βiːdɪˈodzβiːnok/"
+  },
+  "group_chat": {
+    "text": "Груповий чат",
+    "transcription": "/hrupˈoβɪj tʃˈat̪/"
+  },
+  "screenshot": {
+    "text": "Знімок екрана",
+    "transcription": "/zɲiːmˈok ɛkrˈana/"
+  },
+  "username": {
+    "text": "Ім’я користувача",
+    "transcription": "/ˈiːmja korɪst̪ˈuβatʃa/"
+  },
+  "notification": {
+    "text": "Сповіщення",
+    "transcription": "/spoβˈiːʃtʃɛnɲa/"
+  },
+  "log_in": {
+    "text": "Увійти в обліковий запис",
+    "transcription": "/uβˈiːjt̪ɪ β obʎiːkˈoβɪj zˈapɪs/"
+  },
+  "log_out": {
+    "text": "Вийти з облікового запису",
+    "transcription": "/βˈɪjt̪ɪ z obʎiːkˈoβoho zapˈɪsu/"
+  },
+  "download": {
+    "text": "Завантажити файл",
+    "transcription": "/zaβant̪ˈaʒɪt̪ɪ fˈajl/"
+  },
+  "upload": {
+    "text": "Завантажити файл на сервер",
+    "transcription": "/zaβant̪ˈaʒɪt̪ɪ fˈajl nˈa sˈɛrβɛr/"
+  },
+  "delete": {
+    "text": "Видалити файл",
+    "transcription": "/βɪdˈalɪt̪ɪ fˈajl/"
+  },
+  "save": {
+    "text": "Зберегти документ",
+    "transcription": "/zbɛrˈɛht̪ɪ dokumˈɛnt̪/"
+  },
+  "forward": {
+    "text": "Переслати повідомлення",
+    "transcription": "/pɛrˈɛslat̪ɪ poβiːdˈomlɛnɲa/"
+  },
+  "share_link": {
+    "text": "Поділитися посиланням",
+    "transcription": "/podiːlˈɪt̪ɪsja posɪlˈanɲam/"
+  },
+  "mute": {
+    "text": "Вимкнути мікрофон",
+    "transcription": "/βɪmknˈut̪ɪ miːkrˈofon/"
+  },
+  "reset_password": {
+    "text": "Скинути пароль",
+    "transcription": "/skɪnˈut̪ɪ pˈaroʎ/"
+  }
+}

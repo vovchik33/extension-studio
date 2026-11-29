@@ -1,8 +1,16 @@
 import type { Card, Preferences, Topic } from "../types";
 export function makeDeckForLevel(p: Preferences, catalog: Topic[]): Card[] {
+  if (
+    p.nativeLanguage === p.targetLanguage ||
+    (p.level.startsWith("lang:") && p.level.split(":")[1] !== p.targetLanguage)
+  ) {
+    return [];
+  }
   return p.topics.flatMap((id) => {
     const topic = catalog.find((t) => t.id === id && t.level === p.level);
-    if (!topic) return [];
+    if (!topic || (topic.targetLanguage && topic.targetLanguage !== p.targetLanguage)) {
+      return [];
+    }
     return Object.entries(topic.words[p.targetLanguage] ?? {}).flatMap(
       ([word, target]) => {
         const native = topic.words[p.nativeLanguage]?.[word];

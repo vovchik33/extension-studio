@@ -1,0 +1,122 @@
+{
+  "invitation": {
+    "one": "Thanks for the invitation. I’d love to come.",
+    "two": "Did you get my invitation to the party?"
+  },
+  "get_together": {
+    "one": "What did they talk about before the party? — The get-together.",
+    "two": "Sam sent me a message about the get-together."
+  },
+  "birthday_party": {
+    "one": "What did they talk about before the party? — The birthday party.",
+    "two": "Sam sent me a message about the birthday party."
+  },
+  "host": {
+    "one": "What did they talk about before the party? — The host.",
+    "two": "Sam sent me a message about the host."
+  },
+  "guest_list": {
+    "one": "What did they talk about before the party? — The guest list.",
+    "two": "Sam sent me a message about the guest list."
+  },
+  "meeting_point": {
+    "one": "What did they talk about before the party? — The meeting point.",
+    "two": "Sam sent me a message about the meeting point."
+  },
+  "celebration": {
+    "one": "What did they talk about before the party? — The celebration.",
+    "two": "Sam sent me a message about the celebration."
+  },
+  "gift": {
+    "one": "What did they talk about before the party? — The gift.",
+    "two": "Sam sent me a message about the gift."
+  },
+  "surprise": {
+    "one": "What did they talk about before the party? — The surprise.",
+    "two": "Sam sent me a message about the surprise."
+  },
+  "congratulations": {
+    "one": "What did they talk about before the party? — The congratulations.",
+    "two": "Sam sent me a message about the congratulations."
+  },
+  "invite": {
+    "one": "I’d like to invite someone.",
+    "two": "Should I invite someone, or should you do it?"
+  },
+  "accept": {
+    "one": "I’d like to accept an invitation.",
+    "two": "Should I accept an invitation, or should you do it?"
+  },
+  "decline": {
+    "one": "I’d like to decline an invitation.",
+    "two": "Should I decline an invitation, or should you do it?"
+  },
+  "suggest": {
+    "one": "I’d like to suggest an idea.",
+    "two": "Should I suggest an idea, or should you do it?"
+  },
+  "confirm": {
+    "one": "I’d like to confirm the plans.",
+    "two": "Should I confirm the plans, or should you do it?"
+  },
+  "reschedule": {
+    "one": "I’d like to reschedule a meeting.",
+    "two": "Should I reschedule a meeting, or should you do it?"
+  },
+  "cancel": {
+    "one": "I’d like to cancel a meeting.",
+    "two": "Should I cancel a meeting, or should you do it?"
+  },
+  "bring_a_friend": {
+    "one": "I’d like to bring a friend.",
+    "two": "Should I bring a friend, or should you do it?"
+  },
+  "arrive_on_time": {
+    "one": "I’d like to arrive on time.",
+    "two": "Should I arrive on time, or should you do it?"
+  },
+  "pick_someone_up": {
+    "one": "I’d like to pick someone up.",
+    "two": "Should I pick someone up, or should you do it?"
+  },
+  "this_weekend": {
+    "one": "Can we talk this weekend?",
+    "two": "I can call you this weekend."
+  },
+  "next_weekend": {
+    "one": "Can we talk next weekend?",
+    "two": "I can call you next weekend."
+  },
+  "after_work": {
+    "one": "Can we talk after work?",
+    "two": "I can call you after work."
+  },
+  "before_lunch": {
+    "one": "Can we talk before lunch?",
+    "two": "I can call you before lunch."
+  },
+  "around_noon": {
+    "one": "Can we talk around noon?",
+    "two": "I can call you around noon."
+  },
+  "early_in_the_morning": {
+    "one": "Can we talk early in the morning?",
+    "two": "I can call you early in the morning."
+  },
+  "late_in_the_evening": {
+    "one": "Can we talk late in the evening?",
+    "two": "I can call you late in the evening."
+  },
+  "in_half_an_hour": {
+    "one": "Can we talk in half an hour?",
+    "two": "I can call you in half an hour."
+  },
+  "in_a_few_days": {
+    "one": "Can we talk in a few days?",
+    "two": "I can call you in a few days."
+  },
+  "as_soon_as_possible": {
+    "one": "Can we talk as soon as possible?",
+    "two": "I can call you as soon as possible."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "hill": {
+    "one": "What can you see from here? — A hill.",
+    "two": "I took a photo of the hill."
+  },
+  "valley": {
+    "one": "What can you see from here? — A valley.",
+    "two": "I took a photo of the valley."
+  },
+  "forest": {
+    "one": "What can you see from here? — A forest.",
+    "two": "I took a photo of the forest."
+  },
+  "meadow": {
+    "one": "What can you see from here? — A meadow.",
+    "two": "I took a photo of the meadow."
+  },
+  "lake": {
+    "one": "What can you see from here? — A lake.",
+    "two": "I took a photo of the lake."
+  },
+  "waterfall": {
+    "one": "What can you see from here? — A waterfall.",
+    "two": "I took a photo of the waterfall."
+  },
+  "stream": {
+    "one": "What can you see from here? — A stream.",
+    "two": "I took a photo of the stream."
+  },
+  "cave": {
+    "one": "What can you see from here? — A cave.",
+    "two": "I took a photo of the cave."
+  },
+  "cliff": {
+    "one": "What can you see from here? — A cliff.",
+    "two": "I took a photo of the cliff."
+  },
+  "beach": {
+    "one": "What can you see from here? — A beach.",
+    "two": "I took a photo of the beach."
+  },
+  "trail": {
+    "one": "This trail leads to the lake.",
+    "two": "Stay on the trail until you reach the bridge."
+  },
+  "trail_marker": {
+    "one": "What’s marked on the hiking map? — A trail marker.",
+    "two": "What did you see along the trail? — A trail marker."
+  },
+  "picnic_area": {
+    "one": "What’s marked on the hiking map? — A picnic area.",
+    "two": "What did you see along the trail? — A picnic area."
+  },
+  "mountain_hut": {
+    "one": "What’s marked on the hiking map? — A mountain hut.",
+    "two": "What did you see along the trail? — A mountain hut."
+  },
+  "lookout_tower": {
+    "one": "What’s marked on the hiking map? — A lookout tower.",
+    "two": "What did you see along the trail? — A lookout tower."
+  },
+  "footbridge": {
+    "one": "What’s marked on the hiking map? — A footbridge.",
+    "two": "What did you see along the trail? — A footbridge."
+  },
+  "stepping_stones": {
+    "one": "What’s marked on the hiking map? — Stepping stones.",
+    "two": "What did you see along the trail? — Stepping stones."
+  },
+  "information_sign": {
+    "one": "What’s marked on the hiking map? — An information sign.",
+    "two": "What did you see along the trail? — An information sign."
+  },
+  "nature_reserve": {
+    "one": "What’s marked on the hiking map? — A nature reserve.",
+    "two": "What did you see along the trail? — A nature reserve."
+  },
+  "water_fountain": {
+    "one": "What’s marked on the hiking map? — A drinking fountain.",
+    "two": "What did you see along the trail? — A drinking fountain."
+  },
+  "recycling": {
+    "one": "Our class is doing a project on recycling.",
+    "two": "Did you see the poster about recycling?"
+  },
+  "food_waste": {
+    "one": "Our class is doing a project on food waste.",
+    "two": "Did you see the poster about food waste?"
+  },
+  "plastic_waste": {
+    "one": "Our class is doing a project on plastic waste.",
+    "two": "Did you see the poster about plastic waste?"
+  },
+  "packaging": {
+    "one": "Our class is doing a project on packaging.",
+    "two": "Did you see the poster about packaging?"
+  },
+  "litter": {
+    "one": "Our class is doing a project on litter.",
+    "two": "Did you see the poster about litter?"
+  },
+  "compost": {
+    "one": "Our class is doing a project on compost.",
+    "two": "Did you see the poster about compost?"
+  },
+  "clean_air": {
+    "one": "Our class is doing a project on clean air.",
+    "two": "Did you see the poster about clean air?"
+  },
+  "water_pollution": {
+    "one": "Our class is doing a project on water pollution.",
+    "two": "Did you see the poster about water pollution?"
+  },
+  "solar_energy": {
+    "one": "Our class is doing a project on solar energy.",
+    "two": "Did you see the poster about solar energy?"
+  },
+  "water_saving": {
+    "one": "Our class is doing a project on water saving.",
+    "two": "Did you see the poster about water saving?"
+  }
+}

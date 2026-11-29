@@ -1,0 +1,122 @@
+{
+  "bank_account": {
+    "text": "Банківський рахунок",
+    "transcription": "/bankˈiːfskɪj raxunˈok/"
+  },
+  "savings_account": {
+    "text": "Ощадний рахунок",
+    "transcription": "/oʃtʃˈadnɪj raxunˈok/"
+  },
+  "account_number": {
+    "text": "Номер рахунку",
+    "transcription": "/nˈomɛr raxˈunku/"
+  },
+  "balance": {
+    "text": "Залишок на рахунку",
+    "transcription": "/zalɪʃˈok nˈa raxˈunku/"
+  },
+  "bank_statement": {
+    "text": "Банківська виписка",
+    "transcription": "/bankˈiːfska βɪpˈɪska/"
+  },
+  "cash_machine": {
+    "text": "Банкомат",
+    "transcription": "/bankomˈat̪/"
+  },
+  "withdrawal": {
+    "text": "Зняття готівки",
+    "transcription": "/zɲˈat̪t̪ja hot̪ˈiːfkɪ/"
+  },
+  "cash_deposit": {
+    "text": "Внесення готівки",
+    "transcription": "/βnɛsˈɛnɲa hot̪ˈiːfkɪ/"
+  },
+  "bank_transfer": {
+    "text": "Банківський переказ",
+    "transcription": "/bankˈiːfskɪj pɛrˈɛkaz/"
+  },
+  "bank_fee": {
+    "text": "Банківська комісія",
+    "transcription": "/bankˈiːfska komˈiːsiːja/"
+  },
+  "debit_card": {
+    "text": "Дебетова картка",
+    "transcription": "/dɛbˈɛt̪oβa kˈart̪ka/"
+  },
+  "credit_card": {
+    "text": "Кредитна картка",
+    "transcription": "/krɛdˈɪt̪na kˈart̪ka/"
+  },
+  "pin": {
+    "text": "ПІН-код",
+    "transcription": "/pˈiːnkˈod/"
+  },
+  "contactless_payment": {
+    "text": "Безконтактний платіж",
+    "transcription": "/bɛskont̪ˈakt̪nɪj plˈat̪iːʒ/"
+  },
+  "card_terminal": {
+    "text": "Платіжний термінал",
+    "transcription": "/plat̪ˈiːʒnɪj t̪ɛrmˈiːnal/"
+  },
+  "online_payment": {
+    "text": "Онлайн-платіж",
+    "transcription": "/ˈonlajnplˈat̪iːʒ/"
+  },
+  "payment_link": {
+    "text": "Посилання для оплати",
+    "transcription": "/posˈɪlanɲa dʎˈa oplˈat̪ɪ/"
+  },
+  "payment_confirmation": {
+    "text": "Підтвердження платежу",
+    "transcription": "/piːdd̪βˈɛrdʒɛnɲa plat̪ˈɛʒu/"
+  },
+  "invoice": {
+    "text": "Рахунок-фактура",
+    "transcription": "/raxunˈokfakt̪ˈura/"
+  },
+  "due_date": {
+    "text": "Кінцева дата оплати",
+    "transcription": "/kiːntsˈɛβa dˈat̪a oplˈat̪ɪ/"
+  },
+  "budget": {
+    "text": "Бюджет",
+    "transcription": "/bjudʒˈɛt̪/"
+  },
+  "income": {
+    "text": "Дохід",
+    "transcription": "/dˈoxiːd/"
+  },
+  "expenses": {
+    "text": "Видатки",
+    "transcription": "/βɪdˈat̪kɪ/"
+  },
+  "savings": {
+    "text": "Заощадження",
+    "transcription": "/zaoʃtʃˈadʒɛnɲa/"
+  },
+  "budget_limit": {
+    "text": "Ліміт витрат",
+    "transcription": "/ʎiːmˈiːd̪ βɪt̪rˈat̪/"
+  },
+  "pocket_money": {
+    "text": "Кишенькові гроші",
+    "transcription": "/kɪʃɪɲkˈoβiː hrˈoʃiː/"
+  },
+  "subscription": {
+    "text": "Підписка",
+    "transcription": "/piːtpˈɪska/"
+  },
+  "instalment": {
+    "text": "Частковий платіж",
+    "transcription": "/tʃast̪kˈoβɪj plˈat̪iːʒ/"
+  },
+  "currency": {
+    "text": "Валюта",
+    "transcription": "/βaʎˈut̪a/"
+  },
+  "exchange_rate": {
+    "text": "Обмінний курс",
+    "transcription": "/obmˈiːnnɪj kˈurs/"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "single_ticket": {
+    "text": "Bilet w jedną stronę",
+    "transcription": "/bʲˈilɛt w jˈɛdnɔ̃ strˈɔnɛ/"
+  },
+  "return_ticket": {
+    "text": "Bilet w obie strony",
+    "transcription": "/bʲˈilɛt w ˈɔbjɛ strˈɔnɨ/"
+  },
+  "day_pass": {
+    "text": "Bilet jednodniowy",
+    "transcription": "/bʲˈilɛt jˌɛdnɔdɲʲˈɔvɨ/"
+  },
+  "monthly_pass": {
+    "text": "Bilet miesięczny",
+    "transcription": "/bʲˈilɛt mʲɛɕˈɛntʃnɨ/"
+  },
+  "student_fare": {
+    "text": "Taryfa studencka",
+    "transcription": "/tarˈɨfa studˈɛntska/"
+  },
+  "child_ticket": {
+    "text": "Bilet dziecięcy",
+    "transcription": "/bʲˈilɛd dʑɛtɕˈɛntsɨ/"
+  },
+  "seat_reservation": {
+    "text": "Rezerwacja miejsca",
+    "transcription": "/rˌɛzɛrvˈatsja mʲˈɛjstsa/"
+  },
+  "mobile_ticket": {
+    "text": "Bilet mobilny",
+    "transcription": "/bʲˈilɛt mɔbʲˈilnɨ/"
+  },
+  "zone": {
+    "text": "Strefa taryfowa",
+    "transcription": "/strˈɛfa tˌarɨfˈɔva/"
+  },
+  "fine": {
+    "text": "Mandat",
+    "transcription": "/mˈandat/"
+  },
+  "tram": {
+    "text": "Tramwaj",
+    "transcription": "/trˈamvaj/"
+  },
+  "underground": {
+    "text": "Metro",
+    "transcription": "/mˈɛtrɔ/"
+  },
+  "ferry": {
+    "text": "Prom",
+    "transcription": "/prˈɔm/"
+  },
+  "night_bus": {
+    "text": "Autobus nocny",
+    "transcription": "/awtˈɔbus nˈɔtsnɨ/"
+  },
+  "shuttle": {
+    "text": "Autobus wahadłowy",
+    "transcription": "/awtˈɔbuz vˌaxadwˈɔvɨ/"
+  },
+  "express_train": {
+    "text": "Pociąg ekspresowy",
+    "transcription": "/pˈɔtɕɔŋk ˌɛksprɛsˈɔvɨ/"
+  },
+  "regional_train": {
+    "text": "Pociąg regionalny",
+    "transcription": "/pˈɔtɕɔŋk rˌɛɡʲɔnˈalnɨ/"
+  },
+  "connecting_train": {
+    "text": "Pociąg przesiadkowy",
+    "transcription": "/pˈɔtɕɔŋk pʃˌɛɕatkˈɔvɨ/"
+  },
+  "replacement_bus": {
+    "text": "Autobus zastępczy",
+    "transcription": "/awtˈɔbuz zastˈɛmptʃɨ/"
+  },
+  "taxi_rank": {
+    "text": "Postój taksówek",
+    "transcription": "/pˈɔstuj taksˈuvɛk/"
+  },
+  "timetable": {
+    "text": "Rozkład jazdy",
+    "transcription": "/rˈɔskwat jˈazdɨ/"
+  },
+  "departure_board": {
+    "text": "Tablica odjazdów",
+    "transcription": "/tablˈitsa ɔdjˈazduf/"
+  },
+  "ticket_office": {
+    "text": "Kasa biletowa",
+    "transcription": "/kˈasa bʲˌilɛtˈɔva/"
+  },
+  "ticket_machine": {
+    "text": "Biletomat",
+    "transcription": "/bʲˌilɛtˈɔmat/"
+  },
+  "ticket_barrier": {
+    "text": "Bramka biletowa",
+    "transcription": "/brˈamka bʲˌilɛtˈɔva/"
+  },
+  "announcement": {
+    "text": "Komunikat przez głośnik",
+    "transcription": "/kˌɔmuɲˈikat pʃˈɛz ɡwˈɔɕɲik/"
+  },
+  "delay": {
+    "text": "Opóźnienie",
+    "transcription": "/ˌɔpuʑɲʲˈɛɲʲɛ/"
+  },
+  "platform_change": {
+    "text": "Zmiana peronu",
+    "transcription": "/zmʲˈana pɛrˈɔnu/"
+  },
+  "last_train": {
+    "text": "Ostatni pociąg",
+    "transcription": "/ɔstˈatɲi pˈɔtɕɔŋk/"
+  },
+  "rush_hour": {
+    "text": "Godziny szczytu",
+    "transcription": "/ɡɔdʑˈinɨ ʃtʃˈɨtu/"
+  }
+}
