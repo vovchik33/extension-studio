@@ -1,3 +1,4 @@
+if (process.env.EXTENSION_STUDIO_LEGACY_FIXTURE !== "1") throw new Error("Historical single-repository release command. Use the root release workflow.");
 import { getSortedTags, tagVersion } from "./package-utils.mjs";
 
 const tags = getSortedTags();

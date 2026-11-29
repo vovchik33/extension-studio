@@ -1,0 +1,20 @@
+{
+  "theme.select": "Motyw",
+  "theme.system": "Systemowy",
+  "theme.light": "Jasny",
+  "theme.dark": "Ciemny",
+  "theme.dark-grass": "Ciemnozielony",
+  "theme.sage": "Szałwia",
+  "theme.ocean": "Ocean",
+  "theme.lavender": "Lawenda",
+  "ui.theme": "Motyw",
+  "ui.language": "Język interfejsu",
+  "ui.settings": "Ustawienia",
+  "ui.ready": "Wszystko gotowe do tworzenia rozszerzenia.",
+  "ui.loading": "Ładowanie…",
+  "ui.error": "Nie udało się zapisać lub wczytać ustawień. Spróbuj ponownie.",
+  "ui.openSettings": "Otwórz ustawienia",
+  "ui.ping": "Sprawdź proces w tle",
+  "ui.pong": "Proces w tle jest gotowy. Wersja {version}.",
+  "app.name": "Extension Starter"
+}

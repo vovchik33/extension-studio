@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process';
 
 test('deployment scripts bump versions, package ZIPs, rebuild, list and remove a release in an isolated repository', async () => {
   const root = await mkdtemp(path.join(tmpdir(), 'vocab-package-test-'));
-  const env = { ...process.env, GIT_AUTHOR_NAME: 'Packaging Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Packaging Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
+  const env = { ...process.env, EXTENSION_STUDIO_LEGACY_FIXTURE: "1", GIT_AUTHOR_NAME: 'Packaging Test', GIT_AUTHOR_EMAIL: 'test@example.invalid', GIT_COMMITTER_NAME: 'Packaging Test', GIT_COMMITTER_EMAIL: 'test@example.invalid' };
   const run = (command, args) => execFileSync(command, args, { cwd: root, env, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
   const json = async file => JSON.parse(await readFile(path.join(root,file),'utf8'));
   try {

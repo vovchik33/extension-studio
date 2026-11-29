@@ -1,3 +1,4 @@
+import { ThemeSelect, LanguageSelect } from "@extensions/ui";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { catalog, languages, makeDeck } from "../data/catalog";
 import {
@@ -176,9 +177,7 @@ export function Options() {
             <h2>{t("options.languages")}</h2>
             <label>
               {t("options.uiLanguage")}
-              <select aria-label={t("options.uiLanguage")} value={draft.uiLanguage} onChange={event => update("uiLanguage", event.target.value as Preferences["uiLanguage"])}>
-                {languageOptions.map(([code, label]) => <option key={code} value={code}>{label}</option>)}
-              </select>
+              <LanguageSelect aria-label={t("options.uiLanguage")} value={draft.uiLanguage} onValueChange={language=>update("uiLanguage",language)} />
             </label>
             <div className={s.grid}>
               {(["targetLanguage", "nativeLanguage"] as const).map((key) => (
@@ -279,19 +278,7 @@ export function Options() {
             <h2>{t("theme.heading")}</h2>
             <label>
               {t("theme.select")}
-              <select
-                value={draft.theme === "system" ? "light" : draft.theme}
-                onChange={(e) => {
-                  const theme = e.target.value as Theme;
-                  update("theme", theme);
-                }}
-              >
-                {themes.map((theme) => (
-                  <option key={theme} value={theme}>
-                    {t(`theme.${theme}`)}
-                  </option>
-                ))}
-              </select>
+              <ThemeSelect includeSystem={false} value={draft.theme === "system" ? "light" : draft.theme} onValueChange={theme=>update("theme",theme)} labelForTheme={theme=>t(`theme.${theme}`)} />
             </label>
             <label className={s.row}>
               <input

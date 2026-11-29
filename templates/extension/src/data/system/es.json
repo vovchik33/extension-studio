@@ -1,0 +1,20 @@
+{
+  "theme.select": "Tema",
+  "theme.system": "Sistema",
+  "theme.light": "Claro",
+  "theme.dark": "Oscuro",
+  "theme.dark-grass": "Hierba oscura",
+  "theme.sage": "Salvia",
+  "theme.ocean": "Océano",
+  "theme.lavender": "Lavanda",
+  "ui.theme": "Tema",
+  "ui.language": "Idioma de la interfaz",
+  "ui.settings": "Configuración",
+  "ui.ready": "Todo listo para tu extensión.",
+  "ui.loading": "Cargando…",
+  "ui.error": "No se pudo guardar o cargar la configuración. Inténtalo de nuevo.",
+  "ui.openSettings": "Abrir configuración",
+  "ui.ping": "Comprobar el proceso en segundo plano",
+  "ui.pong": "El proceso está listo. Versión {version}.",
+  "app.name": "Extension Starter"
+}

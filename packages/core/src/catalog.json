@@ -1,0 +1,20 @@
+{
+  "themes": [
+    "system",
+    "light",
+    "dark",
+    "dark-grass",
+    "sage",
+    "ocean",
+    "lavender"
+  ],
+  "languages": {
+    "de": "Deutsch",
+    "en": "English",
+    "uk": "Українська",
+    "bg": "Български",
+    "es": "Español",
+    "pl": "Polski",
+    "ro": "Română"
+  }
+}

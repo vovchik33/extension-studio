@@ -1,3 +1,4 @@
+throw new Error("Historical single-repository release command. Use the root release workflow.");
 import { getSortedTags, run, runCapture, tagVersion } from "./package-utils.mjs";
 
 const tags = getSortedTags();

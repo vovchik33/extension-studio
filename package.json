@@ -1,0 +1,41 @@
+{
+  "name": "extension-studio",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "templates/extension"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node tooling/cli.mjs dev",
+    "build": "node tooling/cli.mjs build",
+    "lint": "node tooling/cli.mjs lint",
+    "test": "node tooling/cli.mjs test",
+    "check": "node tooling/cli.mjs check",
+    "create:extension": "node tooling/cli.mjs create",
+    "release:patch": "node tooling/cli.mjs release patch",
+    "release:minor": "node tooling/cli.mjs release minor",
+    "release:major": "node tooling/cli.mjs release major",
+    "add:theme": "node tooling/cli.mjs theme",
+    "add:language": "node tooling/cli.mjs language",
+    "create:description": "node tooling/cli.mjs description",
+    "validate": "node tooling/cli.mjs validate",
+    "sync:agents": "node tooling/cli.mjs agents"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.3.0",
+    "@types/chrome": "^0.0.304",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.2.0",
+    "sass": "^1.101.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.3"
+  }
+}

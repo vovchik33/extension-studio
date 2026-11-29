@@ -1,5 +1,7 @@
 # Tabs Layout Pro
 
+> Workspace development/release commands and shared architecture are documented in [Extension Studio](../../README.md). Historical standalone packaging sections below are superseded by the root release workflow.
+
 Arrange existing Chrome windows into clean grid layouts on the monitor containing the active browser window.
 
 ## Features

@@ -1,3 +1,5 @@
+import { themes as sharedThemes, normalizeLanguage, languageOptions as uiLanguageOptions } from "@extensions/core";
+export { uiLanguageOptions };
 import type { Level, Preferences, Theme, VoicePreferences } from "./types";
 export const languageLabels: Record<string, string> = {
   de: "Deutsch",
@@ -21,14 +23,7 @@ export const locales: Record<string, string> = {
   ro: "ro-RO",
 };
 export const levels: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
-export const themes: Theme[] = [
-  "light",
-  "sage",
-  "ocean",
-  "lavender",
-  "dark",
-  "dark-grass",
-];
+export const themes: Theme[] = sharedThemes.filter(theme=>theme!=="system");
 export const defaultPreferences: Preferences = {
   level: "A1",
   theme: "system",
@@ -53,7 +48,5 @@ export const defaultVoices: VoicePreferences = {
 };
 
 export function normalizeUiLanguage(value: unknown): Preferences["uiLanguage"] {
-  return typeof value === "string" && Object.hasOwn(languageLabels, value)
-    ? (value as Preferences["uiLanguage"])
-    : "en";
+  return normalizeLanguage(value);
 }

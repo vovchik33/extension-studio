@@ -9,7 +9,13 @@ after(() => rm(directory, { recursive: true, force: true }));
 const cache = new Map();
 async function moduleUrl(url) {
   if (cache.has(url.href)) return cache.get(url.href);
-  const text = await readFile(url, "utf8");
+  let text = await readFile(url, "utf8");
+  if (text.includes("import.meta.glob")) {
+    const { readdir } = await import("node:fs/promises");
+    const files = (await readdir(new URL("./", url))).filter(f => f.endsWith(".json"));
+    const entries = await Promise.all(files.map(async f => [f.slice(0, -5), JSON.parse(await readFile(new URL(f, url), "utf8"))]));
+    text = `import {createTranslator} from "@extensions/core"; export const dictionaries=${JSON.stringify(Object.fromEntries(entries))}; export const translate=(language:string)=>createTranslator(language,dictionaries);`;
+  }
   let js = url.pathname.endsWith(".json")
     ? "export default " + text
     : ts.transpileModule(text, {
@@ -30,6 +36,7 @@ async function moduleUrl(url) {
       JSON.stringify(await moduleUrl(dependency)),
     );
   }
+  js=js.replaceAll(JSON.stringify("@extensions/core"),JSON.stringify(import.meta.resolve("@extensions/core")));
   const output = join(
     directory,
     relative(

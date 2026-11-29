@@ -32,7 +32,6 @@
 ## Boilerplate and release
 - Replace identity, icons, store assets, docs, storage keys, and ZIP prefix for forks.
 - Release scripts create commits, tags, and ZIP files and require explicit user approval.
-- Never run `package:tag:remove` without explicit approval; it uses `git reset --hard`.
 - Use repository commit style: `Fix:`, `Improvement:`, or `Chore:` plus an imperative summary.
 
 ## Shared UI conventions
@@ -40,3 +39,8 @@
 - Keep semantic tokens and theme palette aligned; translate UI strings, titles, errors, and accessible labels in all seven dictionaries.
 - Reuse `useUi` for independent UI preferences; use typed worker requests for layout mutations. Do not write `layoutSettings` from UI components.
 - Apply saves edited settings and arranges windows in one worker operation. Reset prepares default spacing/margins with both toggles off; Apply commits the reset. Preserve disabled spacing values and merge dirty fields with conflict detection.
+
+## Workspace
+- Follow root `AGENTS.md` and `docs/architecture.md`; this file records product-specific invariants.
+- Use the root release command with this app slug; archived single-repository scripts are not supported release entry points.
+- Keep this app’s dictionaries, persistence schema, permissions, and worker operations independent.

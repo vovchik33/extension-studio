@@ -1,0 +1,20 @@
+{
+  "theme.select": "Temă",
+  "theme.system": "Sistem",
+  "theme.light": "Luminoasă",
+  "theme.dark": "Întunecată",
+  "theme.dark-grass": "Verde închis",
+  "theme.sage": "Salvie",
+  "theme.ocean": "Ocean",
+  "theme.lavender": "Lavandă",
+  "ui.theme": "Temă",
+  "ui.language": "Limba interfeței",
+  "ui.settings": "Setări",
+  "ui.ready": "Totul este pregătit pentru extensia ta.",
+  "ui.loading": "Se încarcă…",
+  "ui.error": "Setările nu au putut fi salvate sau încărcate. Încearcă din nou.",
+  "ui.openSettings": "Deschide setările",
+  "ui.ping": "Verifică procesul din fundal",
+  "ui.pong": "Procesul din fundal este pregătit. Versiunea {version}.",
+  "app.name": "Extension Starter"
+}

@@ -12,6 +12,7 @@ async function moduleUrl(url) {
     const dependency = new URL(path.endsWith(".ts") ? path : path + ".ts", url);
     js = js.replaceAll(JSON.stringify(path), JSON.stringify(await moduleUrl(dependency)));
   }
+  js=js.replaceAll(JSON.stringify("@extensions/core"),JSON.stringify(import.meta.resolve("@extensions/core")));
   const result = `data:text/javascript;base64,${Buffer.from(js).toString("base64")}`;
   cache.set(url.href, result);
   return result;

@@ -1,0 +1,20 @@
+{
+  "theme.select": "Theme",
+  "theme.system": "System",
+  "theme.light": "Light",
+  "theme.dark": "Dark",
+  "theme.dark-grass": "Dark Grass",
+  "theme.sage": "Sage",
+  "theme.ocean": "Ocean",
+  "theme.lavender": "Lavender",
+  "ui.theme": "Theme",
+  "ui.language": "Interface language",
+  "ui.settings": "Settings",
+  "ui.ready": "Ready for your extension.",
+  "ui.loading": "Loading…",
+  "ui.error": "Could not save or load settings. Please try again.",
+  "ui.openSettings": "Open settings",
+  "ui.ping": "Check background worker",
+  "ui.pong": "Worker is ready. Version {version}.",
+  "app.name": "Extension Starter"
+}

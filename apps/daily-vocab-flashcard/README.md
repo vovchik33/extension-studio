@@ -1,5 +1,7 @@
 # Daily Vocabulary Flashcard
 
+> Workspace development/release commands and shared architecture are documented in [Extension Studio](../../README.md). Historical standalone packaging sections below are superseded by the root release workflow.
+
 A Chrome Manifest V3 extension with a 400 × 400 toolbar popup for topic-based vocabulary practice. Vocabulary is bundled as JSON. No backend, API key, or external vocabulary download is required.
 
 ## Stack

@@ -1,5 +1,7 @@
 # Tabs Groups Pro — Chrome Extension Boilerplate
 
+> Workspace development/release commands and shared architecture are documented in [Extension Studio](../../README.md). Historical standalone packaging sections below are superseded by the root release workflow.
+
 A production-ready Chrome Manifest V3 extension built with React, TypeScript, Vite, CRXJS, and SCSS modules. The current app assigns tabs through domain, path, new-tab, and manual rules; tags filter which groups are visible. The repository can also be reused as a starting point for other extensions.
 
 ## Prerequisites

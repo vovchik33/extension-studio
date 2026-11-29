@@ -1,3 +1,4 @@
+import { ThemeSelect, LanguageSelect } from "@extensions/ui";
 import {
   type ChangeEvent,
   type FormEvent,
@@ -9,7 +10,7 @@ import {
 import { createDefaultLayoutSettings } from "../data/defaultLayouts";
 import { useStorageSync } from "../hooks/useStorageSync";
 import { useUi } from "../hooks/useUi";
-import { languageOptions, themes } from "../config";
+
 import type { LayoutMargins, LayoutSettings } from "../types";
 import {
   GRID_LIMITS,
@@ -260,41 +261,11 @@ export function Options() {
         <div className={styles.fieldGrid}>
           <label className={styles.field}>
             <span>{t("theme.select")}</span>
-            <select
-              disabled={!ready}
-              aria-label={t("theme.select")}
-              value={preferences.theme}
-              onChange={(event) =>
-                savePreferences({
-                  theme: event.target.value as typeof preferences.theme,
-                })
-              }
-            >
-              {themes.map((theme) => (
-                <option key={theme} value={theme}>
-                  {t(`theme.${theme}`)}
-                </option>
-              ))}
-            </select>
+            <ThemeSelect disabled={!ready} aria-label={t("theme.select")} value={preferences.theme} onValueChange={theme=>savePreferences({theme})} labelForTheme={theme=>t(`theme.${theme}`)} />
           </label>
           <label className={styles.field}>
             <span>{t("options.uiLanguage")}</span>
-            <select
-              disabled={!ready}
-              aria-label={t("options.uiLanguage")}
-              value={preferences.language}
-              onChange={(event) =>
-                savePreferences({
-                  language: event.target.value as typeof preferences.language,
-                })
-              }
-            >
-              {languageOptions.map(([code, label]) => (
-                <option key={code} value={code}>
-                  {label}
-                </option>
-              ))}
-            </select>
+            <LanguageSelect disabled={!ready} aria-label={t("options.uiLanguage")} value={preferences.language} onValueChange={language=>savePreferences({language})} />
           </label>
         </div>
       </section>

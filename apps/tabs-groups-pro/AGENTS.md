@@ -48,17 +48,12 @@
 - `close-all-tabs { windowId }`: close all normal windows/tabs while preserving one replacement tab.
 - Keep command names aligned with `manifest.json`; `organize-tabs` is currently a legacy code-only alias.
 
-## Using this repository as a boilerplate
-- Use `REQUEST.md` as the fill-in prompt when an AI agent is creating a new extension from this repository.
-- Rename the package, manifest name/description, README heading, metadata, icon assets, and release ZIP prefix.
-- Replace popup/options UIs while retaining their HTML and React entry-point pattern.
-- Replace default groups and domain utilities when the new extension has different business logic.
-- Add commands in `manifest.json` and handle them in `src/background.ts`.
-- Build with `npm run build`, then load and manually test `dist/` in Chrome.
-- Release scripts require a clean tree and create version commits, tags, and ZIP commits; use `package:build:patch|minor|major` deliberately.
-- `package:tag:remove` rewrites local history with `git reset --hard`; never run it without explicit instruction.
-
 ## Commit messages
 - Use `Fix: <imperative summary>`, `Improvement: <imperative summary>`, or `Chore: <imperative summary>`.
 - Releases use `Release vX.Y.Z` and `Add release vX.Y.Z`.
 - Example: `Fix: Match only exact domains and www variants`.
+
+## Workspace
+- Follow root `AGENTS.md` and `docs/architecture.md`; this file records product-specific invariants.
+- Use the root release command with this app slug; archived single-repository scripts are not supported release entry points.
+- Keep this app’s dictionaries, persistence schema, permissions, and worker operations independent.

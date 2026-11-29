@@ -1,0 +1,17 @@
+{
+  "name": "@extensions/ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.tsx",
+    "./styles": "./src/global.scss",
+    "./tokens": "./src/_tokens.scss"
+  },
+  "dependencies": {
+    "@extensions/core": "0.0.0"
+  },
+  "peerDependencies": {
+    "react": "^19.2.7"
+  }
+}

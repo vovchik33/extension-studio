@@ -1,3 +1,4 @@
+throw new Error("Historical single-repository release command. Use the root release workflow.");
 import {
   commitReleaseZip,
   getSortedTags,

@@ -1,0 +1,20 @@
+{
+  "theme.select": "Тема",
+  "theme.system": "Системна",
+  "theme.light": "Светла",
+  "theme.dark": "Тъмна",
+  "theme.dark-grass": "Тъмна тревиста",
+  "theme.sage": "Салвия",
+  "theme.ocean": "Океан",
+  "theme.lavender": "Лавандула",
+  "ui.theme": "Тема",
+  "ui.language": "Език на интерфейса",
+  "ui.settings": "Настройки",
+  "ui.ready": "Готово за вашето разширение.",
+  "ui.loading": "Зареждане…",
+  "ui.error": "Настройките не могат да се запазят или заредят. Опитайте отново.",
+  "ui.openSettings": "Отваряне на настройките",
+  "ui.ping": "Проверка на фоновия процес",
+  "ui.pong": "Фоновият процес е готов. Версия {version}.",
+  "app.name": "Extension Starter"
+}

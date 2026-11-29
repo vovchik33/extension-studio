@@ -1,0 +1,20 @@
+{
+  "theme.select": "Тема",
+  "theme.system": "Системна",
+  "theme.light": "Світла",
+  "theme.dark": "Темна",
+  "theme.dark-grass": "Темна трав'яна",
+  "theme.sage": "Шавлія",
+  "theme.ocean": "Океан",
+  "theme.lavender": "Лаванда",
+  "ui.theme": "Тема",
+  "ui.language": "Мова інтерфейсу",
+  "ui.settings": "Налаштування",
+  "ui.ready": "Готово до створення вашого розширення.",
+  "ui.loading": "Завантаження…",
+  "ui.error": "Не вдалося зберегти або завантажити налаштування. Спробуйте ще раз.",
+  "ui.openSettings": "Відкрити налаштування",
+  "ui.ping": "Перевірити фоновий процес",
+  "ui.pong": "Фоновий процес готовий. Версія {version}.",
+  "app.name": "Extension Starter"
+}

@@ -1,0 +1,20 @@
+{
+  "theme.select": "Design",
+  "theme.system": "System",
+  "theme.light": "Hell",
+  "theme.dark": "Dunkel",
+  "theme.dark-grass": "Dunkelgrün",
+  "theme.sage": "Salbei",
+  "theme.ocean": "Ozean",
+  "theme.lavender": "Lavendel",
+  "ui.theme": "Design",
+  "ui.language": "Oberflächensprache",
+  "ui.settings": "Einstellungen",
+  "ui.ready": "Bereit für deine Erweiterung.",
+  "ui.loading": "Wird geladen…",
+  "ui.error": "Die Einstellungen konnten nicht gespeichert oder geladen werden. Bitte erneut versuchen.",
+  "ui.openSettings": "Einstellungen öffnen",
+  "ui.ping": "Hintergrundprozess prüfen",
+  "ui.pong": "Der Hintergrundprozess ist bereit. Version {version}.",
+  "app.name": "Extension Starter"
+}

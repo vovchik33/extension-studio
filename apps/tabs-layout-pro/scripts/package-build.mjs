@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+if (existsSync(new URL("../../../package.json",import.meta.url))) { throw new Error("Use the root npm run release:patch|minor|major -- tabs-layout-pro command."); }
 import {
   assertCleanWorkingTree,
   commitReleaseZip,

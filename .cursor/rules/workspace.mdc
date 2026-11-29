@@ -1,0 +1,5 @@
+---
+description: Extension Studio architecture and product guidance
+alwaysApply: true
+---
+Read root AGENTS.md and docs/architecture.md, then the target app’s AGENTS.md. Use canonical workspace skills and tooling.

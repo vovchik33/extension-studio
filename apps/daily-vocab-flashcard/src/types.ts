@@ -1,5 +1,5 @@
-export type Theme =
-  "light" | "dark" | "dark-grass" | "sage" | "ocean" | "lavender";
+import type { ThemeId, UiLanguage } from "@extensions/core";
+export type Theme = Exclude<ThemeId,"system">;
 export type Level = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 export type LearningGroupId = Level | `lang:${string}:${string}`;
 export interface Word {
@@ -17,7 +17,7 @@ export interface Topic {
   examples: Record<string, Examples>;
 }
 export interface Preferences {
-  uiLanguage: "en" | "uk" | "bg" | "es" | "ro" | "de" | "pl";
+  uiLanguage: UiLanguage;
   theme: Theme | "system";
   level: LearningGroupId;
   nativeLanguage: string;

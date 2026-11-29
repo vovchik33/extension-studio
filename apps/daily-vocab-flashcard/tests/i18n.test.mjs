@@ -1,3 +1,4 @@
+import { languageLabels } from "@extensions/core";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -6,7 +7,7 @@ import { createTranslator } from "../src/utils/i18n.ts";
 import { validateSystem } from "../scripts/validate-data.mjs";
 const dictionaries = Object.fromEntries(
   await Promise.all(
-    ["en", "bg", "es", "uk", "ro", "de", "pl"].map(async (lang) => [
+    Object.keys(languageLabels).map(async (lang) => [
       lang,
       JSON.parse(
         await readFile(
@@ -20,7 +21,7 @@ const dictionaries = Object.fromEntries(
 test("all bundled UI dictionaries have matching nonempty keys and placeholders", async () => {
   assert.equal(
     await validateSystem(new URL("../src/data/system", import.meta.url)),
-    7,
+    Object.keys(languageLabels).length,
   );
 });
 test("UI language selects translated labels, errors and count interpolation", () => {
@@ -42,7 +43,7 @@ test("UI language selects translated labels, errors and count interpolation", ()
 });
 test("missing language and key fallback remains readable", () => {
   assert.equal(
-    createTranslator("fr", dictionaries)("toggle.translation"),
+    createTranslator("~invalid", dictionaries)("toggle.translation"),
     "Translation",
   );
   assert.equal(
@@ -58,8 +59,8 @@ test("missing language and key fallback remains readable", () => {
 });
 
 test("missing or invalid UI language defaults to English independently of learning languages", () => {
-  for (const value of [undefined, null, "fr", "__proto__", 7]) assert.equal(normalizeUiLanguage(value), "en");
-  for (const value of ["en", "uk", "bg", "es", "ro", "de", "pl"]) assert.equal(normalizeUiLanguage(value), value);
+  for (const value of [undefined, null, "~invalid", "__proto__", 7]) assert.equal(normalizeUiLanguage(value), "en");
+  for (const value of Object.keys(languageLabels)) assert.equal(normalizeUiLanguage(value), value);
   assert.equal(defaultPreferences.uiLanguage, "en");
   assert.equal(defaultPreferences.nativeLanguage, "bg");
   assert.equal(defaultPreferences.targetLanguage, "en");

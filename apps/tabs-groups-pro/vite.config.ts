@@ -4,6 +4,7 @@ import { defineConfig } from "vite";
 import manifest from "./manifest.json";
 
 export default defineConfig({
+  resolve: { dedupe: ["react", "react-dom"] },
   plugins: [react(), crx({ manifest })],
   build: {
     outDir: "dist",
