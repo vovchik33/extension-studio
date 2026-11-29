@@ -227,6 +227,8 @@ npm run package:build:major
 
 They synchronize `package.json`, `package-lock.json`, and `manifest.json`, create `Release vX.Y.Z`, tag `vX.Y.Z`, build the extension, create `releases/tabs-layout-pro_vX.Y.Z.zip`, and commit `Add release vX.Y.Z`.
 
+Release commands prepend a dated entry to [CHANGELOG.md](CHANGELOG.md) using commit subjects since the previous release. The release tag includes that entry. Rebuilding an existing release keeps its notes.
+
 The ZIP contains the contents of `dist/`, with `manifest.json` at its root. Release archives are tracked through Git LFS. `package:tag:remove` rewrites local history with `git reset --hard`; use it only for an explicitly approved unpublished release rollback.
 
 ## Publish
