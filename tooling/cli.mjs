@@ -1,3 +1,8 @@
+import { dropVersion } from "./drop-version.mjs";
+import { currentChangelog } from "./changelog.mjs";
+import { storeConfig, publishDraft } from "./webstore-upload.mjs";
+import { storeAsset } from "./webstore-assets.mjs";
+import { captureWebstore } from "./capture-webstore.mjs";
 import { join } from "node:path";
 import { existsSync, readFileSync } from "node:fs";
 import {
@@ -13,7 +18,7 @@ import {
   syncRegistry,
 } from "./lib.mjs";
 import { scaffold } from "./scaffold.mjs";
-import { theme, language } from "./catalog.mjs";
+import { manageUi } from "./ui.mjs";
 import { release } from "./release.mjs";
 const [command, ...args] = process.argv.slice(2);
 function option(name) {
@@ -25,7 +30,8 @@ function option(name) {
 }
 try {
   if (command === "create") scaffold(args[0], { title: option("name") });
-  else if (command === "release") release(args[1], args[0]);
+  else if (command === "release")
+    release(args[0], option("bump") ?? args[1] ?? "patch");
   else if (["check", "lint", "test", "build"].includes(command))
     check(ROOT, args[0], { mode: command });
   else if (command === "validate") validate();
@@ -34,50 +40,38 @@ try {
   else if (command === "dev") {
     if (!args[0]) throw Error("Specify one extension slug.");
     run("npm", ["run", "dev"], app(ROOT, args[0]).path);
-  } else if (command === "theme")
-    theme(args[0], {
-      file: option("file"),
-      prepare: args.includes("--prepare"),
-    });
-  else if (command === "language")
-    language(args[0], {
-      file: option("file"),
-      label: option("label"),
-      prepare: args.includes("--prepare"),
-    });
-  else if (command === "description") {
-    const p = app(ROOT, args[0]),
-      manifest = json(join(p.path, "manifest.json")),
-      file = join(p.path, "assets/chrome-web-store/description.en.md");
-    if (existsSync(file) && !args.includes("--check"))
-      throw Error(
-        "Description exists; edit it using the create-description skill.",
-      );
-    if (args.includes("--check")) {
-      const text = readFileSync(file, "utf8"),
-        short = text.split("## Short description\n\n")[1]?.split("\n")[0];
-      if (
-        !short ||
-        short.length > 132 ||
-        !text.includes("## Detailed description") ||
-        /TODO|TRANSLATE_ME/.test(text)
-      )
-        throw Error("Invalid store description.");
-      console.log("Store text validated.");
-    } else {
-      write(
-        file,
-        `# ${manifest.name}\n\n## Short description\n\n${manifest.description}\n\n## Detailed description\n\n${manifest.description}\n`,
-      );
-      console.log(
-        "Prepared " +
-          file +
-          ". The AI workflow expands this from implemented features.",
-      );
-    }
+  } else if (["theme", "lang"].includes(command))
+    console.log(
+      manageUi(command, args[0], args[1], args[2], {
+        file: option("file"),
+        label: option("label"),
+        prepare: args.includes("--prepare"),
+      }),
+    );
+  else if (command === "drop-version")
+    console.log(dropVersion(args[0], { preview: args.includes("--preview") }));
+  else if (command === "changelog")
+    console.log(currentChangelog(args[0], { all: args.includes("--all") }));
+  else if (command === "publish") {
+    if (args.includes("--setup"))
+      console.log(storeConfig(args[0], { setup: true }));
+    else
+      await publishDraft(args[0], {
+        resume: args.includes("--resume"),
+        preflightOnly: args.includes("--preflight"),
+      });
+  } else if (command === "webstore") {
+    const [type, name] = args;
+    if (args.includes("--capture")) {
+      if (!["screenshots", "video"].includes(type))
+        throw Error("--capture is available for screenshots and video.");
+      await captureWebstore(name, { video: type === "video" });
+      console.log(storeAsset(type, name, { check: true }));
+    } else
+      console.log(storeAsset(type, name, { check: args.includes("--check") }));
   } else
     throw Error(
-      "Commands: create, dev, check, lint, test, build, release, theme, language, description, validate, agents",
+      "Commands: create, dev, check, lint, test, build, release, publish, changelog, webstore, theme, language, validate, agents",
     );
 } catch (error) {
   console.error(error.message);

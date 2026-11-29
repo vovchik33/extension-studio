@@ -3,6 +3,7 @@ import {
   defaultPreferences,
   defaultVoices,
   normalizeUiLanguage,
+  normalizeUiTheme,
 } from "../config";
 import type { Preferences, VoicePreferences } from "../types";
 import { catalog } from "../data/catalog";
@@ -27,6 +28,7 @@ export function usePreferences() {
               ...defaultPreferences,
               ...p,
               uiLanguage: normalizeUiLanguage(p.uiLanguage),
+              theme: normalizeUiTheme(p.theme),
             },
             catalog,
           ),
@@ -56,6 +58,7 @@ export function usePreferences() {
             ...current,
             ...p,
             uiLanguage: normalizeUiLanguage(p.uiLanguage ?? current.uiLanguage),
+            theme: normalizeUiTheme(p.theme ?? current.theme),
           },
           catalog,
         );

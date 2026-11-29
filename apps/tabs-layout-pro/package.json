@@ -8,9 +8,9 @@
     "build": "vite build",
     "clean": "rm -rf dist",
     "lint": "tsc --noEmit",
-    "package:build:patch": "node ../../tooling/cli.mjs release patch tabs-layout-pro",
-    "package:build:minor": "node ../../tooling/cli.mjs release minor tabs-layout-pro",
-    "package:build:major": "node ../../tooling/cli.mjs release major tabs-layout-pro",
+    "package:build:patch": "node ../../tooling/cli.mjs release tabs-layout-pro patch",
+    "package:build:minor": "node ../../tooling/cli.mjs release tabs-layout-pro minor",
+    "package:build:major": "node ../../tooling/cli.mjs release tabs-layout-pro major",
     "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {

@@ -5,6 +5,7 @@ import ts from 'typescript';
 const source = await readFile(new URL('../src/config.ts', import.meta.url), 'utf8');
 let compiled = ts.transpileModule(source, {compilerOptions: {module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022}}).outputText.replace(/import\.meta\.env\.VITE_SYNC_URL/g, 'undefined');
 compiled=compiled.replaceAll(JSON.stringify("@extensions/core"),JSON.stringify(import.meta.resolve("@extensions/core")));
+compiled=compiled.replaceAll(JSON.stringify("./ui-catalog.ts"),JSON.stringify(new URL("../src/ui-catalog.ts",import.meta.url).href));
 const config = await import(`data:text/javascript;base64,${Buffer.from(compiled).toString('base64')}`);
 test('preferences normalize unsupported and missing values without losing valid choices', () => {
  for (const invalid of [null, undefined, [], {theme:'missing', language:'xx'}]) assert.deepEqual(config.normalizeUiPreferences(invalid), {theme:'system',language:'en'});

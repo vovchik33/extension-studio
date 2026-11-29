@@ -95,7 +95,10 @@ export function release(
       "package-lock.json",
     ])
       .split("\n")
-      .filter((s) => s && !/^(Release |Add release|Rebuild release)/.test(s));
+      .filter(
+        (s) =>
+          s && !/^(?:Chore: )?(Release |Add release|Rebuild release)/.test(s),
+      );
     const manifest = json(manifestFile),
       lock = json(lockFile);
     pkg.version = version;
@@ -151,7 +154,7 @@ export function release(
       throw Error("Release ZIP is not configured for Git LFS.");
     const relativeFiles = files.map((p) => p.slice(root.length + 1));
     git(root, ["add", "--", ...relativeFiles]);
-    git(root, ["commit", "-m", `Release ${name} v${version}`]);
+    git(root, ["commit", "-m", `Chore: Release ${name} v${version}`]);
     committed = true;
     newHead = git(root, ["rev-parse", "HEAD"]);
     git(root, ["tag", tag]);

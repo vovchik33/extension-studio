@@ -8,9 +8,9 @@
     "build": "vite build",
     "clean": "rm -rf dist",
     "lint": "tsc --noEmit",
-    "package:build:patch": "node ../../tooling/cli.mjs release patch tabs-groups-pro",
-    "package:build:minor": "node ../../tooling/cli.mjs release minor tabs-groups-pro",
-    "package:build:major": "node ../../tooling/cli.mjs release major tabs-groups-pro",
+    "package:build:patch": "node ../../tooling/cli.mjs release tabs-groups-pro patch",
+    "package:build:minor": "node ../../tooling/cli.mjs release tabs-groups-pro minor",
+    "package:build:major": "node ../../tooling/cli.mjs release tabs-groups-pro major",
     "test": "node --test tests/*.test.mjs"
   },
   "devDependencies": {

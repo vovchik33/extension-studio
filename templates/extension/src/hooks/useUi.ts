@@ -3,7 +3,7 @@ import {
   defaultUiPreferences,
   normalizeUiPreferences,
   type UiPreferences,
-} from "@extensions/core";
+} from "../config";
 import { translate } from "../data/system";
 export function useUi() {
   const [preferences, setPreferences] = useState(defaultUiPreferences),

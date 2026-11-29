@@ -1,0 +1,1 @@
+Follow the canonical workflow in .agents/skills/ui-theme/SKILL.md from the repository root. Read that file before acting. UI action: add. The first argument is the extension slug. Arguments: $ARGUMENTS

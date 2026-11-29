@@ -10,9 +10,9 @@
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "build": "npm run validate:data && vite build",
     "clean": "rm -rf dist",
-    "package:build:patch": "node ../../tooling/cli.mjs release patch daily-vocab-flashcard",
-    "package:build:minor": "node ../../tooling/cli.mjs release minor daily-vocab-flashcard",
-    "package:build:major": "node ../../tooling/cli.mjs release major daily-vocab-flashcard"
+    "package:build:patch": "node ../../tooling/cli.mjs release daily-vocab-flashcard patch",
+    "package:build:minor": "node ../../tooling/cli.mjs release daily-vocab-flashcard minor",
+    "package:build:major": "node ../../tooling/cli.mjs release daily-vocab-flashcard major"
   },
   "dependencies": {
     "react": "19.3.0",

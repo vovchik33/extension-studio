@@ -1,0 +1,1 @@
+Follow the canonical workflow in .agents/skills/ui-lang/SKILL.md from the repository root. Read that file before acting. UI action: enable. The first argument is the extension slug. Arguments: $ARGUMENTS

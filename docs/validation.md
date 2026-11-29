@@ -13,3 +13,11 @@
 Remaining manual acceptance: physical multi-monitor operations, upgrades of installed store products under their actual extension IDs, and command-menu discovery in each AI host. See chrome-acceptance.md. Real translations should receive language review before publication.
 
 Run npm run check from the monorepo root. For optional browser automation, see the README and tooling/browser-smoke.mjs.
+
+## Command catalog and lifecycle update
+
+- Public extension commands use ext:*; release takes extension first and defaults to patch. UI commands use ui:theme:<action> and ui:lang:<action> with a selected extension.
+- Per-app catalogs control actual selectors and normalization. Isolated Chromium verified that disabled Ocean/Bulgarian options disappeared only from the selected app, while another app retained both. Defaults were re-enabled after testing.
+- Local screenshot/video capture was exercised against a disposable built extension; output dimensions/opacity and WebM structure passed asset checks. No marketing material was generated into the production apps by this setup task.
+- V2 draft upload is covered using mocked HTTP responses, including credential preflight, refresh, processing, failure, token redaction and same-version retry. Live account access requires local OAuth configuration and real publisher/item IDs; no live upload was performed.
+- Local drop-version tests preserve source commits, reject later/mixed changes, and restore metadata when an atomic ref update is rejected. No actual product release/tag was removed.

@@ -1,3 +1,7 @@
+import {
+  themes as availableThemes,
+  languageOptions as availableLanguages,
+} from "./config";
 import { useState } from "react";
 import { ThemeSelect, LanguageSelect } from "@extensions/ui";
 import { useUi } from "./hooks/useUi";
@@ -25,6 +29,7 @@ export function App({ page }: { page: "popup" | "options" }) {
         <label>
           {t("ui.theme")}
           <ThemeSelect
+            availableThemes={availableThemes}
             value={preferences.theme}
             onValueChange={(theme) => save({ theme })}
             labelForTheme={(theme) => t(`theme.${theme}`)}
@@ -33,6 +38,7 @@ export function App({ page }: { page: "popup" | "options" }) {
         <label>
           {t("ui.language")}
           <LanguageSelect
+            availableLanguages={availableLanguages}
             value={preferences.language}
             onValueChange={(language) => save({ language })}
           />

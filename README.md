@@ -16,10 +16,10 @@ Load `apps/<slug>/dist` in Chrome’s extensions page with Developer mode enable
 
 ## Create a product
 
-Ask the AI to use `create-extension` with your product idea. It records a brief, creates the scaffold, implements the features, translates the UI, and checks the app. Terminal-only scaffolding:
+Ask the AI to use `ext-create` with your product idea. It records a brief, creates the scaffold, implements the features, translates the UI, and checks the app. Terminal-only scaffolding:
 
 ```bash
-npm run create:extension -- reading-helper --name "Reading Helper"
+npm run ext:create -- reading-helper --name "Reading Helper"
 npm run check -- reading-helper
 ```
 
@@ -27,22 +27,24 @@ The scaffold includes popup/settings, a minimal worker, deterministic product ic
 
 ## Reusable workflows
 
-- Codex: `$create-extension`, `$release-extension`, `$add-theme`, `$add-language`, `$create-description`.
-- Cursor / Claude Code: `/create-extension`, `/release-extension`, `/add-theme`, `/add-language`, `/create-description`.
-- In any tool, plain language such as “Use add-language to add French everywhere” works when it can read the canonical skill file.
-
-These workflows use local files and the active agent; they need no separate model API subscription. Skills live in `.agents/skills`; Claude adapters reference them rather than duplicating instructions. `npm run sync:agents` regenerates adapters; validation detects drift. Tool menus may need a new session to discover new skills.
+See [all command names and arguments](docs/commands.md). The extension workflows use `/ext:*`, while per-app UI management uses `/ui:theme:*` and `/ui:lang:*`. Portable Codex skills use hyphenated identifiers such as `$ext-create` and `$ui-theme`; command adapters provide the colon names in Cursor/Claude Code.
 
 ```bash
-npm run add:language -- fr --prepare
-npm run add:theme -- sepia --prepare
-npm run create:description -- tabs-layout-pro
-npm run release:patch -- tabs-layout-pro
+npm run ext:create -- reading-helper --name "Reading Helper"
+npm run ext:release -- tabs-layout-pro
+npm run ext:changelog -- tabs-layout-pro
+npm run ext:webstore:description -- tabs-layout-pro
+npm run ui:theme:disable -- tabs-layout-pro ocean
+npm run ui:lang:add -- tabs-groups-pro fr --label Français --prepare
 ```
 
-Language/theme preparation writes an ignored draft under `.artifacts`. The AI fills it, then applies it with `--file`. Incomplete dictionaries or labels cannot be registered. Each app owns its translations, even when a language is added everywhere. The vocabulary app’s learning languages and datasets are separate.
+UI actions take the extension first and an item ID second; review may omit the ID. Disable retains data, remove unregisters from that app, and explicit all operations include the starter. Dictionaries remain separate per app; vocabulary learning content is unaffected. See [UI lifecycle behavior](docs/ui-workflows.md).
 
-Release commands require a clean workspace, validate all apps, and create one local commit, an app-specific tag, and a Git LFS ZIP. They never push or upload. See [architecture](docs/architecture.md), [migration provenance](docs/migration.json), and [Chrome acceptance checks](docs/chrome-acceptance.md).
+Releases default to patch (minor/major may be supplied after the extension). They create local commits/tags/ZIPs only. `/ext:drop-version` removes a verified latest local generated release while keeping source commits; see [local version cleanup](docs/drop-version.md). `/ext:publish` additionally uploads that patch ZIP to an existing Web Store draft, without submitting it for review. Configure publisher/item IDs and ignored local credentials before using it. See [draft upload setup](docs/webstore-publishing.md). This repository does not include account credentials and setting up the commands does not invoke a live upload.
+
+Web Store commands cover descriptions, icons, real screenshots/video, promotional tiles, and product/publisher/support pages. Scripts prepare seeds/briefs or capture and validate actual files; the AI skills complete the product-specific deliverables. See [asset workflows](docs/webstore-assets.md).
+
+All commands reference canonical skills in `.agents/skills`. Run `npm run sync:agents` to regenerate the thin Cursor/Claude adapters; validation detects drift. No separate model API service is required for normal agent workflows. [Architecture](docs/architecture.md), [migration provenance](docs/migration.json), and [Chrome acceptance checks](docs/chrome-acceptance.md) describe product boundaries and verification.
 
 ## Optional browser smoke test
 

@@ -1,3 +1,4 @@
+import uiConfig from "../src/ui.config.json" with {type:"json"};
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
@@ -24,7 +25,7 @@ for (const { name: id } of topicEntries.filter((entry) => entry.isDirectory())) 
 
 test("A2 contains fifteen fully translated topics with IPA and two examples per entry", async () => {
   assert.equal(topics.length, 15);
-  for (const language of languages) {
+  for (const language of uiConfig.languages) {
     const dictionary = JSON.parse(
       await readFile(new URL(`../src/data/system/${language}.json`, import.meta.url), "utf8"),
     );

@@ -89,7 +89,7 @@ test("adding a language keeps dictionaries separate and rejects partial or malfo
   writeJson(draft, data);
   assert.throws(
     () => language("fr", { root, label: "Français", file: draft }),
-    /every app/,
+    /every.*app/,
   );
   assert.equal(readFileSync(catalogFile, "utf8"), before);
   for (const p of all)
@@ -153,7 +153,7 @@ test("catalog registration restores all files if another project fails validatio
   writeJson(draft, data);
   const catalog = join(root, "packages/core/src/catalog.json"),
     before = readFileSync(catalog, "utf8");
-  write(join(root, ".claude/commands/add-theme.md"), "drift");
+  write(join(root, ".claude/commands/ui:theme:add.md"), "drift");
   assert.throws(
     () => language("fr", { root, file: draft, label: "Français" }),
     /drift/,
@@ -203,7 +203,7 @@ test("scaffolding creates unique identity/icons and refuses unsafe or existing d
 });
 test("Claude adapters detect drift and can be regenerated", (t) => {
   const root = fixture(t);
-  write(join(root, ".claude/commands/create-extension.md"), "drift");
+  write(join(root, ".claude/commands/ext:create.md"), "drift");
   assert.throws(() => adapters(root, { check: true }), /drift/);
   adapters(root);
   adapters(root, { check: true });

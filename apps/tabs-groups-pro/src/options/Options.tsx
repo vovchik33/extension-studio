@@ -1,3 +1,4 @@
+import {themes as availableThemes, languageOptions as availableLanguages} from "../config";
 import { ThemeSelect, LanguageSelect } from "@extensions/ui";
 import { type UiPreferences } from "../config";
 import { useUi } from "../hooks/useUi";
@@ -355,8 +356,8 @@ export function Options() {
       <section className={styles.preferences} aria-label={t("Appearance & language")}>
         <h2>{t("Appearance & language")}</h2>
         <div className={styles.preferenceFields}>
-          <label>{t("Theme")}<ThemeSelect disabled={!ready} value={preferences.theme} onValueChange={theme=>savePreferences({theme})} labelForTheme={theme=>t(`theme.${theme}`)} /></label>
-          <label>{t("Interface language")}<LanguageSelect disabled={!ready} value={preferences.language} onValueChange={language=>savePreferences({language})} /></label>
+          <label>{t("Theme")}<ThemeSelect availableThemes={availableThemes} disabled={!ready} value={preferences.theme} onValueChange={theme=>savePreferences({theme})} labelForTheme={theme=>t(`theme.${theme}`)} /></label>
+          <label>{t("Interface language")}<LanguageSelect availableLanguages={availableLanguages} disabled={!ready} value={preferences.language} onValueChange={language=>savePreferences({language})} /></label>
         </div>
         <p>{t("Preferences save automatically and update all open extension pages.")}</p>
         {preferenceError && <p role="alert">{t("Unable to save preferences. Please try again.")}</p>}

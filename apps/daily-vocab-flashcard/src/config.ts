@@ -1,5 +1,6 @@
-import { themes as sharedThemes, normalizeLanguage, languageOptions as uiLanguageOptions } from "@extensions/core";
-export { uiLanguageOptions };
+import { normalizeUiPreferences as normalizeShared } from "@extensions/core";
+import { uiCatalog } from "./ui-catalog.ts";
+export const uiLanguageOptions = uiCatalog.languageOptions;
 import type { Level, Preferences, Theme, VoicePreferences } from "./types";
 export const languageLabels: Record<string, string> = {
   de: "Deutsch",
@@ -10,8 +11,8 @@ export const languageLabels: Record<string, string> = {
   ro: "Română",
   uk: "Українська",
 };
-export const languageOptions = Object.entries(languageLabels).sort(([, a], [, b]) =>
-  a.localeCompare(b, "en"),
+export const languageOptions = Object.entries(languageLabels).sort(
+  ([, a], [, b]) => a.localeCompare(b, "en"),
 );
 export const locales: Record<string, string> = {
   en: "en-US",
@@ -23,7 +24,9 @@ export const locales: Record<string, string> = {
   ro: "ro-RO",
 };
 export const levels: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
-export const themes: Theme[] = sharedThemes.filter(theme=>theme!=="system");
+export const themes: Theme[] = uiCatalog.themes.filter(
+  (theme) => theme !== "system",
+);
 export const defaultPreferences: Preferences = {
   level: "A1",
   theme: "system",
@@ -48,5 +51,8 @@ export const defaultVoices: VoicePreferences = {
 };
 
 export function normalizeUiLanguage(value: unknown): Preferences["uiLanguage"] {
-  return normalizeLanguage(value);
+  return normalizeShared({ language: value }, uiCatalog).language;
 }
+
+export const normalizeUiTheme = (value: unknown) =>
+  normalizeShared({ theme: value }, uiCatalog).theme;

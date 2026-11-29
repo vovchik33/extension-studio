@@ -8,7 +8,7 @@ import {
   supportedTopics,
   topicLabelKey,
 } from "../data/groups";
-import { languageLabels, languageOptions, themes } from "../config";
+import { languageLabels, languageOptions, uiLanguageOptions, themes } from "../config";
 import { usePreferences } from "../hooks/usePreferences";
 import { useSpeech } from "../hooks/useSpeech";
 import { availableVoices, voiceMatches } from "../utils/speech";
@@ -177,7 +177,7 @@ export function Options() {
             <h2>{t("options.languages")}</h2>
             <label>
               {t("options.uiLanguage")}
-              <LanguageSelect aria-label={t("options.uiLanguage")} value={draft.uiLanguage} onValueChange={language=>update("uiLanguage",language)} />
+              <LanguageSelect availableLanguages={uiLanguageOptions} aria-label={t("options.uiLanguage")} value={draft.uiLanguage} onValueChange={language=>update("uiLanguage",language)} />
             </label>
             <div className={s.grid}>
               {(["targetLanguage", "nativeLanguage"] as const).map((key) => (
@@ -278,7 +278,7 @@ export function Options() {
             <h2>{t("theme.heading")}</h2>
             <label>
               {t("theme.select")}
-              <ThemeSelect includeSystem={false} value={draft.theme === "system" ? "light" : draft.theme} onValueChange={theme=>update("theme",theme)} labelForTheme={theme=>t(`theme.${theme}`)} />
+              <ThemeSelect availableThemes={["system",...themes]} includeSystem={false} value={draft.theme === "system" ? "light" : draft.theme} onValueChange={theme=>update("theme",theme)} labelForTheme={theme=>t(`theme.${theme}`)} />
             </label>
             <label className={s.row}>
               <input

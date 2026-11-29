@@ -1,3 +1,4 @@
+import {themes as availableThemes, languageOptions as availableLanguages} from "../config";
 import { ThemeSelect, LanguageSelect } from "@extensions/ui";
 import {
   type ChangeEvent,
@@ -261,11 +262,11 @@ export function Options() {
         <div className={styles.fieldGrid}>
           <label className={styles.field}>
             <span>{t("theme.select")}</span>
-            <ThemeSelect disabled={!ready} aria-label={t("theme.select")} value={preferences.theme} onValueChange={theme=>savePreferences({theme})} labelForTheme={theme=>t(`theme.${theme}`)} />
+            <ThemeSelect availableThemes={availableThemes} disabled={!ready} aria-label={t("theme.select")} value={preferences.theme} onValueChange={theme=>savePreferences({theme})} labelForTheme={theme=>t(`theme.${theme}`)} />
           </label>
           <label className={styles.field}>
             <span>{t("options.uiLanguage")}</span>
-            <LanguageSelect disabled={!ready} aria-label={t("options.uiLanguage")} value={preferences.language} onValueChange={language=>savePreferences({language})} />
+            <LanguageSelect availableLanguages={availableLanguages} disabled={!ready} aria-label={t("options.uiLanguage")} value={preferences.language} onValueChange={language=>savePreferences({language})} />
           </label>
         </div>
       </section>

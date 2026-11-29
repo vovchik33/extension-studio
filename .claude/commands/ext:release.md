@@ -1,0 +1,1 @@
+Follow the canonical workflow in .agents/skills/ext-release/SKILL.md from the repository root. Read that file before acting. The first argument is the extension slug; default to patch unless minor or major is requested. Arguments: $ARGUMENTS

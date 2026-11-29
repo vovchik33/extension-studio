@@ -14,10 +14,12 @@ export function ThemeSelect({
   onValueChange,
   labelForTheme,
   includeSystem = true,
+  availableThemes = themes,
   ...props
 }: Props<ThemeId> & {
   labelForTheme: (theme: ThemeId) => string;
   includeSystem?: boolean;
+  availableThemes?: readonly ThemeId[];
 }) {
   return (
     <select
@@ -25,7 +27,7 @@ export function ThemeSelect({
       value={value}
       onChange={(e) => onValueChange(e.target.value as ThemeId)}
     >
-      {themes
+      {availableThemes
         .filter((t) => includeSystem || t !== "system")
         .map((theme) => (
           <option key={theme} value={theme}>
@@ -36,17 +38,20 @@ export function ThemeSelect({
   );
 }
 export function LanguageSelect({
+  availableLanguages = languageOptions,
   value,
   onValueChange,
   ...props
-}: Props<UiLanguage>) {
+}: Props<UiLanguage> & {
+  availableLanguages?: ReadonlyArray<readonly [string, string]>;
+}) {
   return (
     <select
       {...props}
       value={value}
       onChange={(e) => onValueChange(e.target.value as UiLanguage)}
     >
-      {languageOptions.map(([code, label]) => (
+      {availableLanguages.map(([code, label]) => (
         <option key={code} value={code}>
           {label}
         </option>

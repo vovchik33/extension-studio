@@ -1,4 +1,11 @@
 import {
+  uiState,
+  checkUiState,
+  stateFiles,
+  renderUiState,
+} from "./ui-state.mjs";
+import { commands } from "./commands.mjs";
+import {
   readFileSync,
   writeFileSync,
   mkdirSync,
@@ -59,7 +66,7 @@ export function apps(root = ROOT) {
 export function app(root, name) {
   slug(name);
   const result = apps(root).find((a) => a.slug === name);
-  if (!result) throw Error(`Unknown extension: ${name}`);
+  if (!result) throw Error(`Unknown ext: ${name}`);
   return result;
 }
 export function projects(root = ROOT) {
@@ -124,22 +131,33 @@ export function dictionary(english, messages, label) {
   }
 }
 export function adapters(root = ROOT, { check = false } = {}) {
-  for (const name of [
-    "create-extension",
-    "release-extension",
-    "add-theme",
-    "add-language",
-    "create-description",
-  ]) {
-    const content = `Follow the canonical workflow in .agents/skills/${name}/SKILL.md from the repository root. Read that file before acting. Arguments: $ARGUMENTS\n`;
-    const path = join(root, ".claude/commands", name + ".md");
-    if (check) {
-      if (!existsSync(path) || readFileSync(path, "utf8") !== content)
-        throw Error("Agent adapter drift: " + name);
-    } else write(path, content);
+  for (const { skill, command, instruction } of commands) {
+    const content = `Follow the canonical workflow in .agents/skills/${skill}/SKILL.md from the repository root. Read that file before acting.${instruction ? " " + instruction : ""} Arguments: $ARGUMENTS\n`;
+    const directories = [".claude/commands", ".cursor/commands"];
+    for (const directory of directories) {
+      const path = join(root, directory, command + ".md");
+      if (check) {
+        if (!existsSync(path) || readFileSync(path, "utf8") !== content)
+          throw Error("Agent adapter drift: " + command);
+      } else write(path, content);
+    }
   }
 }
 export function validate(root = ROOT) {
+  if (
+    existsSync(join(root, ".agents/skills")) &&
+    existsSync(join(root, "package.json"))
+  ) {
+    const scripts = json(join(root, "package.json")).scripts ?? {};
+    for (const item of commands) {
+      const expected = `node${item.loadEnv ? " --env-file-if-exists=.env" : ""} tooling/cli.mjs ${item.cli}`;
+      if (scripts[item.command] !== expected)
+        throw Error("Command script drift: " + item.command);
+      if (!existsSync(join(root, ".agents/skills", item.skill, "SKILL.md")))
+        throw Error("Missing canonical skill: " + item.skill);
+    }
+  }
+
   const catalog = json(join(root, "packages/core/src/catalog.json"));
   if (
     readFileSync(join(root, "packages/core/src/registry.ts"), "utf8") !==
@@ -166,7 +184,16 @@ export function validate(root = ROOT) {
       throw Error(p.slug + ": package/manifest versions differ");
     const path = join(p.path, "src/data/system"),
       english = json(join(path, "en.json"));
-    for (const lang of Object.keys(catalog.languages))
+    const state = uiState(p, catalog);
+    checkUiState(state, catalog);
+    const [stateFile, generated] = stateFiles(p);
+    if (
+      existsSync(stateFile) &&
+      (!existsSync(generated) ||
+        readFileSync(generated, "utf8") !== renderUiState(state))
+    )
+      throw Error(p.slug + ": generated UI catalog is stale");
+    for (const lang of state.languages)
       dictionary(
         english,
         json(join(path, lang + ".json")),
@@ -177,10 +204,10 @@ export function validate(root = ROOT) {
       .map((n) => n.slice(0, -5));
     if (
       JSON.stringify(localeFiles.sort()) !==
-      JSON.stringify(Object.keys(catalog.languages).sort())
+      JSON.stringify([...state.languages].sort())
     )
       throw Error(p.slug + ": locale catalog mismatch");
-    for (const theme of catalog.themes)
+    for (const theme of state.themes)
       if (!english["theme." + theme])
         throw Error(p.slug + ": missing theme label " + theme);
     for (const icon of Object.values(manifest.icons ?? {}))

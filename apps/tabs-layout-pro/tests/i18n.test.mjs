@@ -1,3 +1,4 @@
+import uiConfig from "../src/ui.config.json" with {type:"json"};
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -21,11 +22,11 @@ test("every language has matching keys and interpolation parameters", () => {
       );
     }
   }
-  assert.equal(translate("ro")("layout.apply", { id: "custom-1" }), "Aplică custom-1");
-  assert.equal(translate("de")("layout.apply", { id: "custom-1" }), "custom-1 anwenden");
-  assert.equal(translate("pl")("layout.apply", { id: "custom-1" }), "Zastosuj custom-1");
+  if(dictionaries.ro) assert.equal(translate("ro")("layout.apply", { id: "custom-1" }), "Aplică custom-1");
+  if(dictionaries.de) assert.equal(translate("de")("layout.apply", { id: "custom-1" }), "custom-1 anwenden");
+  if(dictionaries.pl) assert.equal(translate("pl")("layout.apply", { id: "custom-1" }), "Zastosuj custom-1");
   assert.equal(translate("unknown")("options.heading"), "Settings");
-  assert.match(translate("uk")("layout.apply", { id: "custom-1" }), /custom-1/);
+  if(dictionaries.uk) assert.match(translate("uk")("layout.apply", { id: "custom-1" }), /custom-1/);
 });
 test("all static UI phrases, theme labels and known errors are translated", async () => {
   for (const path of [
@@ -41,10 +42,10 @@ test("all static UI phrases, theme labels and known errors are translated", asyn
       assert.ok(key in dictionaries.en, path + ": " + key);
   }
   const { themes, languageLabels, normalizeUiPreferences } = await source("config.ts");
-  assert.deepEqual(Object.keys(languageLabels).sort(), Object.keys(dictionaries).sort());
-  assert.equal(normalizeUiPreferences({ language: "ro" }).language, "ro");
-  assert.equal(normalizeUiPreferences({ language: "de" }).language, "de");
-  assert.equal(normalizeUiPreferences({ language: "pl" }).language, "pl");
+  assert.deepEqual([...uiConfig.languages].sort(), Object.keys(dictionaries).sort());
+  assert.equal(normalizeUiPreferences({ language: "ro" }).language, Object.hasOwn(languageLabels,"ro")?"ro":"en");
+  assert.equal(normalizeUiPreferences({ language: "de" }).language, Object.hasOwn(languageLabels,"de")?"de":"en");
+  assert.equal(normalizeUiPreferences({ language: "pl" }).language, Object.hasOwn(languageLabels,"pl")?"pl":"en");
   for (const theme of themes) assert.ok("theme." + theme in dictionaries.en);
   assert.deepEqual(normalizeUiPreferences({ theme: "bad", language: "bad" }), {
     theme: "system",

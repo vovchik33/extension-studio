@@ -1,3 +1,4 @@
+import uiConfig from "../src/ui.config.json" with {type:"json"};
 import test from "node:test";
 import assert from "node:assert/strict";
 import { mkdtemp, readFile, readdir, mkdir, writeFile, rm } from "node:fs/promises";
@@ -178,7 +179,7 @@ test("phrasal verb group contains six topics with thirty complete entries in all
       }
     }
   }
-  for (const lang of languages) {
+  for (const lang of uiConfig.languages) {
     const dictionary = JSON.parse(await readFile(new URL(`../src/data/system/${lang}.json`, import.meta.url), "utf8"));
     assert.ok(dictionary[groupLabel(group).key]);
     for (const topic of content) assert.ok(dictionary[topicLabelKey(group, topic.id)]);
