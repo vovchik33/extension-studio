@@ -5,6 +5,7 @@ import {
   readJson,
   run,
   syncVersionFiles,
+  updateChangelog,
 } from "./package-utils.mjs";
 
 const bumpType = process.argv[2];
@@ -15,13 +16,15 @@ if (bumpType !== "patch" && bumpType !== "minor" && bumpType !== "major") {
 }
 
 assertCleanWorkingTree();
+const previousVersion = readJson("package.json").version;
 
 run(`npm version ${bumpType} --no-git-tag-version`);
 
 const version = readJson("package.json").version;
 syncVersionFiles(version);
+updateChangelog(version, previousVersion);
 
-run("git add package.json package-lock.json manifest.json");
+run("git add package.json package-lock.json manifest.json CHANGELOG.md");
 run(`git commit -m "Release v${version}"`);
 run(`git tag v${version}`);
 

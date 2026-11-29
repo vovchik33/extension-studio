@@ -321,6 +321,8 @@ Replace `patch` with `minor` or `major` when appropriate. The script:
 7. Stores it under `releases/`.
 8. Creates `Add release vX.Y.Z`.
 
+Release commands prepend a dated entry to [CHANGELOG.md](CHANGELOG.md) using commit subjects since the previous release. The release tag includes that entry. Rebuilding an existing release keeps its notes.
+
 The generated ZIP is ready for Chrome Web Store upload. Push both commits and the tag when the release is accepted:
 
 ```bash
