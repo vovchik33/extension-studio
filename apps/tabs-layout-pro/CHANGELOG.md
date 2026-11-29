@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.0.7] - 2026-11-29
+
+- Improvement: Add extension workflows and per-app UI management
+- Chore: Build shared extension workspace and workflows
+
 ## [0.0.6] - 2026-11-08
 
 - Added Polish interface translations.
