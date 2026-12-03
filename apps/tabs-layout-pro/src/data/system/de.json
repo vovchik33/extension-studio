@@ -96,5 +96,10 @@
   "status.savedNoLayouts": "Einstellungen gespeichert. Es ist kein Layout zum Anordnen verfügbar.",
   "status.savedApplyFailed": "Einstellungen gespeichert, aber das Layout konnte nicht angewendet werden: {reason}",
   "status.spacingReset": "Abstände und Ränder zurückgesetzt. Klicke auf Anwenden, um zu speichern und die Fenster anzuordnen.",
-  "status.conflictReview": "Die Einstellungen wurden an anderer Stelle geändert. Prüfe deine Änderungen und klicke erneut auf Anwenden."
+  "status.conflictReview": "Die Einstellungen wurden an anderer Stelle geändert. Prüfe deine Änderungen und klicke erneut auf Anwenden.",
+  "otherProjects.title": "Weitere Projekte",
+  "otherProjects.open": "Im Chrome Web Store öffnen (neuer Tab)",
+  "otherProjects.vocabulary": "Lerne Vokabeln mit Lernkarten.",
+  "otherProjects.groups": "Organisiere Tabs mit Gruppen und Regeln.",
+  "otherProjects.layout": "Ordne Chrome-Fenster in verschiedenen Layouts an."
 }

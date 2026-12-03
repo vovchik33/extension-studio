@@ -96,5 +96,10 @@
   "status.savedNoLayouts": "Settings saved. No layout is available to arrange.",
   "status.savedApplyFailed": "Settings saved, but the layout could not be applied: {reason}",
   "status.spacingReset": "Spacing and margins reset. Click Apply to save and arrange windows.",
-  "status.conflictReview": "Settings changed elsewhere. Review your changes and click Apply again."
+  "status.conflictReview": "Settings changed elsewhere. Review your changes and click Apply again.",
+  "otherProjects.title": "Other projects",
+  "otherProjects.open": "Open in Chrome Web Store (new tab)",
+  "otherProjects.vocabulary": "Learn vocabulary with flashcards.",
+  "otherProjects.groups": "Organize tabs with groups and rules.",
+  "otherProjects.layout": "Arrange Chrome windows into layouts."
 }

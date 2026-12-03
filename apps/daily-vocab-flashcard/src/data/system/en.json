@@ -155,5 +155,10 @@
   "topics.lang.en.phrasal_verbs.put": "Put",
   "topics.lang.en.phrasal_verbs.go": "Go",
   "topics.lang.en.phrasal_verbs.come": "Come",
-  "topics.lang.en.phrasal_verbs.look": "Look"
+  "topics.lang.en.phrasal_verbs.look": "Look",
+  "otherProjects.title": "Other projects",
+  "otherProjects.open": "Open in Chrome Web Store (new tab)",
+  "otherProjects.vocabulary": "Learn vocabulary with flashcards.",
+  "otherProjects.groups": "Organize tabs with groups and rules.",
+  "otherProjects.layout": "Arrange Chrome windows into layouts."
 }

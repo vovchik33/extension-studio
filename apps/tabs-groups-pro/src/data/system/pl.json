@@ -96,5 +96,10 @@
   "Open in sidebar": "Otwórz w panelu bocznym",
   "Unable to open sidebar. Please try again.": "Nie udało się otworzyć panelu bocznego. Spróbuj ponownie.",
   "Open in separate window": "Otwórz w osobnym oknie",
-  "Unable to open separate window. Please try again.": "Nie udało się otworzyć osobnego okna. Spróbuj ponownie."
+  "Unable to open separate window. Please try again.": "Nie udało się otworzyć osobnego okna. Spróbuj ponownie.",
+  "otherProjects.title": "Inne projekty",
+  "otherProjects.open": "Otwórz w Chrome Web Store (nowa karta)",
+  "otherProjects.vocabulary": "Ucz się słownictwa z fiszkami.",
+  "otherProjects.groups": "Porządkuj karty za pomocą grup i reguł.",
+  "otherProjects.layout": "Rozmieszczaj okna Chrome według układów."
 }

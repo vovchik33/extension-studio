@@ -96,5 +96,10 @@
   "status.savedNoLayouts": "Setări salvate. Nu există niciun aranjament disponibil pentru ferestre.",
   "status.savedApplyFailed": "Setări salvate, dar aranjamentul nu a putut fi aplicat: {reason}",
   "status.spacingReset": "Spațierea și marginile au fost resetate. Apasă Aplică pentru a salva și a aranja ferestrele.",
-  "status.conflictReview": "Setările au fost modificate în altă parte. Verifică modificările și apasă din nou Aplică."
+  "status.conflictReview": "Setările au fost modificate în altă parte. Verifică modificările și apasă din nou Aplică.",
+  "otherProjects.title": "Alte proiecte",
+  "otherProjects.open": "Deschide în Magazinul web Chrome (filă nouă)",
+  "otherProjects.vocabulary": "Învață vocabular cu fișe de studiu.",
+  "otherProjects.groups": "Organizează filele cu grupuri și reguli.",
+  "otherProjects.layout": "Aranjează ferestrele Chrome în diferite configurații."
 }

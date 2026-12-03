@@ -1,5 +1,5 @@
 import {themes as availableThemes, languageOptions as availableLanguages} from "../config";
-import { ThemeSelect, LanguageSelect } from "@extensions/ui";
+import { ThemeSelect, LanguageSelect, RelatedProjects } from "@extensions/ui";
 import {
   type ChangeEvent,
   type FormEvent,
@@ -420,6 +420,22 @@ export function Options() {
       </form>
 
       <aside className={styles.note}>{t("options.windowHint")}</aside>
+      <RelatedProjects
+        title={t("otherProjects.title")}
+        openLabel={t("otherProjects.open")}
+        projects={[
+          {
+            name: "Daily Vocabulary Flashcard",
+            description: t("otherProjects.vocabulary"),
+            href: "https://chromewebstore.google.com/detail/mjaifmaoeklebbikofjfigcbkdojpmpf",
+          },
+          {
+            name: "Tabs Groups Pro",
+            description: t("otherProjects.groups"),
+            href: "https://chromewebstore.google.com/detail/jbjbonjgghopgdjghmcjbbkgokbbifji",
+          },
+        ]}
+      />
     </main>
   );
 }

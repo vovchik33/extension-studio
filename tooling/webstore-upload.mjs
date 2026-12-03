@@ -10,6 +10,7 @@ import { createHash } from "node:crypto";
 import { join } from "node:path";
 import { ROOT, app, json, writeJson, git, run } from "./lib.mjs";
 import { release } from "./release.mjs";
+import { draftListing } from "./webstore-listing.mjs";
 
 const API = "https://chromewebstore.googleapis.com";
 const OAUTH = "https://oauth2.googleapis.com/token";
@@ -178,6 +179,7 @@ export async function publishDraft(
     );
     return { state: "PREFLIGHT", itemId: config.itemId };
   }
+  const listing = draftListing(name, { root });
   if (git(root, ["status", "--porcelain"]))
     throw Error("Working tree must be clean before a draft upload.");
   const dir = join(root, ".artifacts/webstore"),
@@ -240,6 +242,14 @@ export async function publishDraft(
       throw Error(
         "The pending release ZIP changed; refusing to upload different bytes.",
       );
+    receipt.listing = listing;
+    writeJson(join(dir, name + "-listing.json"), {
+      app: name,
+      publisherId: config.publisherId,
+      itemId: config.itemId,
+      version: receipt.version,
+      ...listing,
+    });
     receipt.sha256 = digest;
     receipt.updatedAt = new Date().toISOString();
     writeJson(receiptFile, receipt);
@@ -310,6 +320,9 @@ export async function publishDraft(
     writeJson(receiptFile, receipt);
     console.log(
       `Uploaded ${name} v${receipt.version} to the Web Store draft. It was not submitted for review.`,
+    );
+    console.log(
+      `Description update pending: copy the English text from ${join(dir, name + "-listing.json")} into this item’s Store listing in the Developer Dashboard and save the draft. The API upload did not change listing text.`,
     );
     return { ...receipt, zip };
   } catch (error) {

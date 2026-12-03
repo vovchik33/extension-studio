@@ -1,5 +1,5 @@
 import {themes as availableThemes, languageOptions as availableLanguages} from "../config";
-import { ThemeSelect, LanguageSelect } from "@extensions/ui";
+import { ThemeSelect, LanguageSelect, RelatedProjects } from "@extensions/ui";
 import { type UiPreferences } from "../config";
 import { useUi } from "../hooks/useUi";
 import { type FormEvent, useCallback, useEffect, useRef, useState } from "react";
@@ -563,6 +563,22 @@ export function Options() {
 
         </div>
       </div>
+      <RelatedProjects
+        title={t("otherProjects.title")}
+        openLabel={t("otherProjects.open")}
+        projects={[
+          {
+            name: "Daily Vocabulary Flashcard",
+            description: t("otherProjects.vocabulary"),
+            href: "https://chromewebstore.google.com/detail/mjaifmaoeklebbikofjfigcbkdojpmpf",
+          },
+          {
+            name: "Tabs Layout Pro",
+            description: t("otherProjects.layout"),
+            href: "https://chromewebstore.google.com/detail/noomhnojkgbgfiggebfgnljbocjgmipb",
+          },
+        ]}
+      />
     </div>
   );
 }

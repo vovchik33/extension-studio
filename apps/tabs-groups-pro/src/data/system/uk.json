@@ -96,5 +96,10 @@
   "Open in sidebar": "Відкрити на бічній панелі",
   "Unable to open sidebar. Please try again.": "Не вдалося відкрити бічну панель. Спробуйте ще раз.",
   "Open in separate window": "Відкрити в окремому вікні",
-  "Unable to open separate window. Please try again.": "Не вдалося відкрити окреме вікно. Спробуйте ще раз."
+  "Unable to open separate window. Please try again.": "Не вдалося відкрити окреме вікно. Спробуйте ще раз.",
+  "otherProjects.title": "Інші проєкти",
+  "otherProjects.open": "Відкрити у Вебмагазині Chrome (нова вкладка)",
+  "otherProjects.vocabulary": "Вивчайте слова за допомогою карток.",
+  "otherProjects.groups": "Упорядковуйте вкладки за групами й правилами.",
+  "otherProjects.layout": "Розташовуйте вікна Chrome за макетами."
 }

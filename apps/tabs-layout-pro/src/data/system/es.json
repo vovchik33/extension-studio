@@ -96,5 +96,10 @@
   "status.savedNoLayouts": "Ajustes guardados. No hay un diseño para organizar las ventanas.",
   "status.savedApplyFailed": "Ajustes guardados, pero no se pudo aplicar el diseño: {reason}",
   "status.spacingReset": "Separación y márgenes restablecidos. Pulsa Aplicar para guardar y organizar las ventanas.",
-  "status.conflictReview": "Los ajustes cambiaron en otra ventana. Revisa los cambios y pulsa Aplicar de nuevo."
+  "status.conflictReview": "Los ajustes cambiaron en otra ventana. Revisa los cambios y pulsa Aplicar de nuevo.",
+  "otherProjects.title": "Otros proyectos",
+  "otherProjects.open": "Abrir en Chrome Web Store (pestaña nueva)",
+  "otherProjects.vocabulary": "Aprende vocabulario con tarjetas.",
+  "otherProjects.groups": "Organiza pestañas con grupos y reglas.",
+  "otherProjects.layout": "Distribuye las ventanas de Chrome en distintos diseños."
 }

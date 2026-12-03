@@ -96,5 +96,10 @@
   "Open in sidebar": "In Seitenleiste öffnen",
   "Unable to open sidebar. Please try again.": "Seitenleiste konnte nicht geöffnet werden. Bitte versuche es erneut.",
   "Open in separate window": "In separatem Fenster öffnen",
-  "Unable to open separate window. Please try again.": "Separates Fenster konnte nicht geöffnet werden. Bitte versuche es erneut."
+  "Unable to open separate window. Please try again.": "Separates Fenster konnte nicht geöffnet werden. Bitte versuche es erneut.",
+  "otherProjects.title": "Weitere Projekte",
+  "otherProjects.open": "Im Chrome Web Store öffnen (neuer Tab)",
+  "otherProjects.vocabulary": "Lerne Vokabeln mit Lernkarten.",
+  "otherProjects.groups": "Organisiere Tabs mit Gruppen und Regeln.",
+  "otherProjects.layout": "Ordne Chrome-Fenster in verschiedenen Layouts an."
 }

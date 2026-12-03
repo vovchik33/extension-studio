@@ -96,5 +96,10 @@
   "Open in sidebar": "Abrir en la barra lateral",
   "Unable to open sidebar. Please try again.": "No se pudo abrir la barra lateral. Inténtalo de nuevo.",
   "Open in separate window": "Abrir en otra ventana",
-  "Unable to open separate window. Please try again.": "No se pudo abrir una ventana independiente. Inténtalo de nuevo."
+  "Unable to open separate window. Please try again.": "No se pudo abrir una ventana independiente. Inténtalo de nuevo.",
+  "otherProjects.title": "Otros proyectos",
+  "otherProjects.open": "Abrir en Chrome Web Store (pestaña nueva)",
+  "otherProjects.vocabulary": "Aprende vocabulario con tarjetas.",
+  "otherProjects.groups": "Organiza pestañas con grupos y reglas.",
+  "otherProjects.layout": "Distribuye las ventanas de Chrome en distintos diseños."
 }

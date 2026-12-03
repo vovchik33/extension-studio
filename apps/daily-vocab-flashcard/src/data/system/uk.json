@@ -155,5 +155,10 @@
   "topics.lang.en.phrasal_verbs.put": "Put",
   "topics.lang.en.phrasal_verbs.go": "Go",
   "topics.lang.en.phrasal_verbs.come": "Come",
-  "topics.lang.en.phrasal_verbs.look": "Look"
+  "topics.lang.en.phrasal_verbs.look": "Look",
+  "otherProjects.title": "Інші проєкти",
+  "otherProjects.open": "Відкрити у Вебмагазині Chrome (нова вкладка)",
+  "otherProjects.vocabulary": "Вивчайте слова за допомогою карток.",
+  "otherProjects.groups": "Упорядковуйте вкладки за групами й правилами.",
+  "otherProjects.layout": "Розташовуйте вікна Chrome за макетами."
 }

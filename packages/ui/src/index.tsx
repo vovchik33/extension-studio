@@ -59,3 +59,5 @@ export function LanguageSelect({
     </select>
   );
 }
+
+export { RelatedProjects } from "./RelatedProjects";

@@ -1,4 +1,4 @@
-import { ThemeSelect, LanguageSelect } from "@extensions/ui";
+import { ThemeSelect, LanguageSelect, RelatedProjects } from "@extensions/ui";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { catalog, languages, makeDeck } from "../data/catalog";
 import {
@@ -440,6 +440,22 @@ export function Options() {
           </section>
         </div>
       )}
+      <RelatedProjects
+        title={t("otherProjects.title")}
+        openLabel={t("otherProjects.open")}
+        projects={[
+          {
+            name: "Tabs Groups Pro",
+            description: t("otherProjects.groups"),
+            href: "https://chromewebstore.google.com/detail/jbjbonjgghopgdjghmcjbbkgokbbifji",
+          },
+          {
+            name: "Tabs Layout Pro",
+            description: t("otherProjects.layout"),
+            href: "https://chromewebstore.google.com/detail/noomhnojkgbgfiggebfgnljbocjgmipb",
+          },
+        ]}
+      />
     </main>
   );
 }

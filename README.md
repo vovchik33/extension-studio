@@ -41,9 +41,11 @@ In Codex, use hyphenated skills for extension commands, such as `$ext-create`, `
 /ext:create <extension> [product brief]          # Create and implement a new extension
 /ext:release <extension> [patch|minor|major]     # Validate, version, build ZIP, commit and tag; default: patch
 /ext:drop-version <extension>                   # Remove the latest local release commit, tag and ZIP; keep source commits
-/ext:publish <extension>                        # Release a patch and upload its ZIP to an existing Web Store draft
+/ext:publish <extension>                        # Prepare descriptions, release a patch, upload ZIP and update the listing draft
 /ext:changelog <extension>                      # Show current release notes and pending changes
 ```
+
+The publish AI workflow refreshes English listing copy and saves it through the dashboard when authenticated browser control is available. The terminal command validates the copy and prepares a dashboard handoff; Google’s API uploads the ZIP only. Package upload success and pending description updates are reported separately.
 
 Release commands require a clean monorepo. Releases stay local; publish additionally uploads the package to a draft without submitting it for review. See [release cleanup rules](docs/drop-version.md) and [draft upload setup](docs/webstore-publishing.md).
 

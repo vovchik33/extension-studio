@@ -96,5 +96,10 @@
   "status.savedNoLayouts": "Zapisano ustawienia. Brak układu do rozmieszczenia okien.",
   "status.savedApplyFailed": "Zapisano ustawienia, ale nie udało się zastosować układu: {reason}",
   "status.spacingReset": "Zresetowano odstępy i marginesy. Kliknij Zastosuj, aby zapisać i rozmieścić okna.",
-  "status.conflictReview": "Ustawienia zmieniono w innym miejscu. Sprawdź zmiany i ponownie kliknij Zastosuj."
+  "status.conflictReview": "Ustawienia zmieniono w innym miejscu. Sprawdź zmiany i ponownie kliknij Zastosuj.",
+  "otherProjects.title": "Inne projekty",
+  "otherProjects.open": "Otwórz w Chrome Web Store (nowa karta)",
+  "otherProjects.vocabulary": "Ucz się słownictwa z fiszkami.",
+  "otherProjects.groups": "Porządkuj karty za pomocą grup i reguł.",
+  "otherProjects.layout": "Rozmieszczaj okna Chrome według układów."
 }

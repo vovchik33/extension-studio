@@ -96,5 +96,10 @@
   "Open in sidebar": "Отвори в страничната лента",
   "Unable to open sidebar. Please try again.": "Страничната лента не може да бъде отворена. Опитайте отново.",
   "Open in separate window": "Отвори в отделен прозорец",
-  "Unable to open separate window. Please try again.": "Не може да се отвори отделен прозорец. Опитайте отново."
+  "Unable to open separate window. Please try again.": "Не може да се отвори отделен прозорец. Опитайте отново.",
+  "otherProjects.title": "Други проекти",
+  "otherProjects.open": "Отваряне в уеб магазина на Chrome (нов раздел)",
+  "otherProjects.vocabulary": "Учете думи с флашкарти.",
+  "otherProjects.groups": "Подреждайте разделите с групи и правила.",
+  "otherProjects.layout": "Подреждайте прозорците на Chrome по оформления."
 }

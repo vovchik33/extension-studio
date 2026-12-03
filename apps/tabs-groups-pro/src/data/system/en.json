@@ -96,5 +96,10 @@
   "Open in sidebar": "Open in sidebar",
   "Unable to open sidebar. Please try again.": "Unable to open sidebar. Please try again.",
   "Open in separate window": "Open in separate window",
-  "Unable to open separate window. Please try again.": "Unable to open separate window. Please try again."
+  "Unable to open separate window. Please try again.": "Unable to open separate window. Please try again.",
+  "otherProjects.title": "Other projects",
+  "otherProjects.open": "Open in Chrome Web Store (new tab)",
+  "otherProjects.vocabulary": "Learn vocabulary with flashcards.",
+  "otherProjects.groups": "Organize tabs with groups and rules.",
+  "otherProjects.layout": "Arrange Chrome windows into layouts."
 }

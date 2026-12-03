@@ -12,7 +12,7 @@ Use these slash commands in Cursor/Claude Code. Every command has a matching npm
 /ext:changelog <extension>
 ```
 
-Create implements a product from a brief when used as an AI skill; the terminal command scaffolds it. Release defaults to patch, accepts minor/major as the second argument, and creates a validated ZIP, version commit and tag locally. Drop-version removes only the current local generated release commit/tag and keeps source commits; preview/refusal rules are in drop-version.md. Publish creates a patch release and uploads that ZIP to an existing Web Store draft, without submitting for review. Changelog is read-only and supports --all for recorded history. See webstore-publishing.md for OAuth/setup, --preflight and failure resumption.
+Create implements a product from a brief when used as an AI skill; the terminal command scaffolds it. Release defaults to patch, accepts minor/major as the second argument, and creates a validated ZIP, version commit and tag locally. Drop-version removes only the current local generated release commit/tag and keeps source commits; preview/refusal rules are in drop-version.md. Publish refreshes English descriptions, creates a patch release and uploads that ZIP to an existing Web Store draft, without submitting for review. The AI saves the description draft through authenticated browser control when available; terminal tooling validates the copy and produces an explicit pending dashboard handoff because the API cannot edit listing descriptions. Changelog is read-only and supports --all for recorded history. See webstore-publishing.md for OAuth/setup, --preflight and failure resumption.
 
 ## Web Store materials
 

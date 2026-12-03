@@ -96,5 +96,10 @@
   "Open in sidebar": "Deschide în bara laterală",
   "Unable to open sidebar. Please try again.": "Nu s-a putut deschide bara laterală. Încearcă din nou.",
   "Open in separate window": "Deschide într-o fereastră separată",
-  "Unable to open separate window. Please try again.": "Nu s-a putut deschide fereastra separată. Încearcă din nou."
+  "Unable to open separate window. Please try again.": "Nu s-a putut deschide fereastra separată. Încearcă din nou.",
+  "otherProjects.title": "Alte proiecte",
+  "otherProjects.open": "Deschide în Magazinul web Chrome (filă nouă)",
+  "otherProjects.vocabulary": "Învață vocabular cu fișe de studiu.",
+  "otherProjects.groups": "Organizează filele cu grupuri și reguli.",
+  "otherProjects.layout": "Aranjează ferestrele Chrome în diferite configurații."
 }

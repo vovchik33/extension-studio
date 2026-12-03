@@ -47,6 +47,10 @@ function fixture(t) {
     itemId,
   });
   write(
+    join(root, "apps/one/assets/chrome-web-store/description.en.md"),
+    "# One\n\n## Short description\n\nOrganize your work.\n\n## Detailed description\n\nArrange your existing browser windows.\n",
+  );
+  write(
     join(root, "apps/one/build.mjs"),
     'import fs from "node:fs";fs.mkdirSync("dist",{recursive:true});fs.copyFileSync("manifest.json","dist/manifest.json");',
   );
@@ -184,6 +188,17 @@ test("publish makes one patch release and only uploads a draft package", async (
   assert.equal(result.version, "0.1.1");
   assert.equal(result.state, "SUCCEEDED");
   assert.equal(releases.count, 1);
+  assert.equal(result.listing.state, "PENDING_DASHBOARD_UPDATE");
+  const handoff = json(join(root, ".artifacts/webstore/one-listing.json"));
+  assert.equal(handoff.itemId, itemId);
+  assert.equal(handoff.version, "0.1.1");
+  assert.equal(handoff.shortDescription, "Organize your work.");
+  assert.equal(
+    handoff.detailedDescription,
+    "Arrange your existing browser windows.",
+  );
+  assert.equal(handoff.state, "PENDING_DASHBOARD_UPDATE");
+  assert.equal(result.listing.sourceSha256, handoff.sourceSha256);
   assert.equal(requests.length, 2);
   assert.ok(requests.every(([url]) => !url.endsWith(":publish")));
   assert.equal(git(root, ["status", "--porcelain"]), "");
@@ -342,4 +357,32 @@ test("changelog shows the current entry and relevant pending changes without wri
   assert.match(text, /Unreleased commits/);
   assert.match(currentChangelog("one", { root, all: true }), /Older feature/);
   assert.equal(git(root, ["status", "--porcelain"]), before);
+});
+
+test("missing or invalid descriptions prevent release and upload", async (t) => {
+  const root = fixture(t),
+    releases = releasing(root);
+  const file = join(root, "apps/one/assets/chrome-web-store/description.en.md");
+  let uploads = 0;
+  const fetchImpl = async (url) => {
+    if (!url.endsWith(":fetchStatus")) uploads++;
+    return reply({ name: resource });
+  };
+  for (const content of [
+    null,
+    "# One\n\n## Short description\n\n" +
+      "x".repeat(133) +
+      "\n\n## Detailed description\n\nDetails.",
+    "# One\n\n## Short description\n\nShort.\n\n## Detailed description\n\nTODO",
+  ]) {
+    if (content === null) rmSync(file);
+    else write(file, content);
+    await assert.rejects(
+      publishDraft("one", { root, env, fetchImpl, releaseImpl: releases.run }),
+      /Prepare a complete English store description/,
+    );
+  }
+  assert.equal(releases.count, 0);
+  assert.equal(uploads, 0);
+  assert.ok(!existsSync(join(root, ".artifacts/webstore/one.json")));
 });

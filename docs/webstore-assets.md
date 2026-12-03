@@ -24,6 +24,6 @@ Use image generation/editing for new raster promotional artwork and inspect refe
 
 For pages, build a responsive, accessible local result first. Hosting is a separate action when requested. Use actual publisher identity and support contacts; never invent ownership, testimonials, or guarantees. The Official URL in a listing must be verified through the publisher’s domain-ownership process.
 
-The current Web Store V2 API uploads extension packages; this tooling does not promise automated edits to descriptions, images, video URLs, or homepage/support fields. Transfer those materials through the Developer Dashboard unless a separately verified integration supports the exact operation.
+The publish workflow prepares/validates the English description and includes a dashboard-save step when browser control is available, otherwise reporting it as pending. The current Web Store V2 API uploads extension packages; this tooling does not promise automated edits to descriptions, images, video URLs, or homepage/support fields. Transfer those materials through the Developer Dashboard unless a separately verified integration supports the exact operation.
 
 Primary requirements: [images](https://developer.chrome.com/docs/webstore/images), [listing fields](https://developer.chrome.com/docs/webstore/cws-dashboard-listing). Recheck these official requirements when preparing a real store submission.
