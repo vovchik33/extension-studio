@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.0.6] - 2026-12-03
+
+- Chore: Migrate FilterBranches into Extension Studio
+
 ## [0.0.5] — Migration baseline
 
 - Retain the legacy product version, icon artwork, full history and five release ZIPs.
