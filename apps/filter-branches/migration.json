@@ -1,0 +1,17 @@
+{
+  "app": "filter-branches",
+  "source": "/Volumes/STGSSD2TB/__DEVELOPMENT__/VKV_JIRA/bitbucket-extension",
+  "originalHead": "33c35beef255332697b4a7ccfa6e2cf6c778e430",
+  "snapshotCommit": "7ad594f1687fb3ac045ed870fbddcc6f2bfe5892",
+  "legacyTags": 0,
+  "originalStatus": "M .DS_Store\n M .gitignore\n M .idea/.gitignore\n M .idea/branch_remover.iml\n M .idea/modules.xml\n M .idea/vcs.xml\n M builds/.DS_Store\n M builds/filter-branches_0_1.zip\n M builds/filter-branches_0_2.zip\n M builds/filter-branches_0_3.zip\n M builds/filter-branches_0_3/background.js\n M builds/filter-branches_0_3/content.js\n M builds/filter-branches_0_3/images/icon16.png\n M builds/filter-branches_0_3/images/icon24.png\n M builds/filter-branches_0_3/images/icon32.png\n M builds/filter-branches_0_3/manifest.json\n M builds/filter-branches_0_3/popup.css\n M builds/filter-branches_0_3/popup.html\n M builds/filter-branches_0_3/popup.js\n M builds/filter-branches_0_4.zip\n M builds/filter-branches_0_4/background.js\n M builds/filter-branches_0_4/content.js\n M builds/filter-branches_0_4/images/icon16.png\n M builds/filter-branches_0_4/images/icon24.png\n M builds/filter-branches_0_4/images/icon32.png\n M builds/filter-branches_0_4/manifest.json\n M builds/filter-branches_0_4/popup.css\n M builds/filter-branches_0_4/popup.html\n M builds/filter-branches_0_4/popup.js\n M builds/filter-branches_0_5.zip\n M icon.png\n M src/.DS_Store\n M src/background.js\n M src/content.js\n M src/images/icon16.png\n M src/images/icon24.png\n M src/images/icon32.png\n M src/manifest.json\n M src/popup.css\n M src/popup.html\n M src/popup.js\n?? builds/filter-branches_0_5/",
+  "legacyPath": "apps/filter-branches/legacy",
+  "note": "Working changes were file-mode changes plus the expanded 0.0.5 build. Original repositories remain untouched.",
+  "archiveSha256": {
+    "filter-branches_0_5.zip": "2461d562893de03aeced6d7c25b98dbd464f85988381b121f5930b69bf223a76",
+    "filter-branches_0_4.zip": "b96936d0c01d5e1f16b96bdb4fa235b69921a85c6200516723f5c44883ae1f09",
+    "filter-branches_0_3.zip": "b96936d0c01d5e1f16b96bdb4fa235b69921a85c6200516723f5c44883ae1f09",
+    "filter-branches_0_2.zip": "4c2b14e9aa8b6285ebfb264d04873673c50fccc1608442944c5dbf79071437e8",
+    "filter-branches_0_1.zip": "84c127a4fc6f6a18c5cf4c10ce499f9ab1553576dbc328218a12bbe8e11d2af4"
+  }
+}

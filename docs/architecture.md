@@ -10,7 +10,7 @@ One npm install and root lockfile resolve all workspace dependencies. Vite bundl
 
 Popup, options, and optional side-panel/detached views read their own app’s settings. Simple UI preferences may use that app’s storage helper. Durable/multi-step browser mutations go through typed worker messages into product-specific logic and Chrome APIs. Workers register listeners synchronously and persist durable state, because MV3 can stop and restart them. Cross-surface updates use chrome.storage.onChanged.
 
-Each app owns its domain data, Chrome permissions, storage helpers, errors, and migration policy. Daily Vocabulary retains its existing preferences and language-pair/progress/outbox keys. Tabs Groups retains its rules/favorites change tracking. Tabs Layout retains its serialized arrangement queue and conflict checks. Sharing identifiers does not synchronize preferences between extensions.
+Each app owns its domain data, Chrome permissions, storage helpers, errors, and migration policy. Daily Vocabulary retains its existing preferences and language-pair/progress/outbox keys. Tabs Groups retains its rules/favorites change tracking. Tabs Layout retains its serialized arrangement queue and conflict checks. FilterBranches owns its page-local Bitbucket DOM filtering and injects only after a toolbar invocation with activeTab access. Legacy source and import details are documented in apps/filter-branches/MIGRATION.md. Sharing identifiers does not synchronize preferences between extensions.
 
 ## Design and translations
 

@@ -1,6 +1,6 @@
 # Extension Studio
 
-Three independent Chrome extensions, a shared design foundation, and a clean starter in one npm workspace.
+Four independent Chrome extensions, a shared design foundation, and a clean starter in one npm workspace.
 
 ## Start
 
@@ -29,7 +29,7 @@ The scaffold includes popup/settings, a minimal worker, deterministic product ic
 
 Jump to [extensions and releases](#extensions-and-releases), [Web Store materials](#web-store-materials), [themes](#themes), [UI languages](#ui-languages), or [development and maintenance](#development-and-maintenance). [Detailed arguments and examples](docs/commands.md) are also available.
 
-`<extension>` is an app slug: `daily-vocab-flashcard`, `tabs-groups-pro`, `tabs-layout-pro`, or a new app you create. Angle brackets mark required arguments; square brackets mark optional arguments. Replace these placeholders when running a command.
+`<extension>` is an app slug: `daily-vocab-flashcard`, `tabs-groups-pro`, `tabs-layout-pro`, `filter-branches`, or a new app you create. Angle brackets mark required arguments; square brackets mark optional arguments. Replace these placeholders when running a command.
 
 Use the `/...` commands below in Cursor or Claude Code. Every workflow has a matching terminal command: `/ext:release tabs-layout-pro minor` becomes `npm run ext:release -- tabs-layout-pro minor`. Terminal creation generates a scaffold; AI skills additionally implement the brief. Web Store terminal helpers prepare seeds/briefs or capture/check files; AI skills finish the requested materials.
 
