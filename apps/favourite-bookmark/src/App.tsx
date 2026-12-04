@@ -331,6 +331,7 @@ function BookmarkBrowser({
       if (!response?.ok) {
         throw new Error(response?.error || "Could not open this bookmark.");
       }
+      if (!sidePanel) window.close();
     } catch (error) {
       console.error("Could not open bookmark:", error);
       setBookmarkError(true);
