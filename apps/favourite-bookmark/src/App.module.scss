@@ -1,0 +1,255 @@
+.browser {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 500px;
+  height: 600px;
+  padding: 14px;
+  color: var(--text);
+  background: var(--background);
+}
+
+.sidePanel {
+  width: 100%;
+  height: 100vh;
+  min-width: 320px;
+}
+
+.header {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.titleRow,
+.folderRow,
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.titleRow {
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  h1 {
+    margin: 0;
+    font-size: 18px;
+  }
+}
+
+.headerActions {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+
+  button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 7px;
+  }
+}
+
+.folderLabel {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.folderRow {
+  select {
+    flex: 1;
+    min-width: 0;
+  }
+
+}
+
+.bookmarkList {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+.scrollThumb {
+  position: absolute;
+  top: 0;
+  right: 2px;
+  width: 8px;
+  height: 0;
+  border-radius: 999px;
+  background: var(--muted);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity 160ms ease;
+
+  &.scrolling {
+    opacity: 0.7;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.category {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+
+  & + & {
+    margin-top: 8px;
+  }
+
+  summary {
+    padding: 10px;
+    overflow-wrap: anywhere;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+  }
+}
+
+.bookmarkGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0 8px 8px;
+  list-style: none;
+
+  li {
+    min-width: 0;
+  }
+}
+
+.bookmarkTile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  width: 100%;
+  min-width: 0;
+  height: 100px;
+  padding: 8px;
+  text-align: left;
+  background: var(--background);
+
+  &:hover {
+    background: var(--soft);
+  }
+}
+
+.bookmarkIcon {
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.bookmarkTitle {
+  display: -webkit-box;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.bookmarkUrl {
+  flex: 0 0 auto;
+  width: 100%;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.footer {
+  flex: 0 0 auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.message,
+.error,
+.note {
+  margin: 4px 0;
+  font-size: 13px;
+}
+
+.message,
+.note {
+  color: var(--muted);
+}
+
+.error {
+  color: var(--error);
+}
+
+.settingsPage {
+  width: min(100%, 520px);
+  margin: 0 auto;
+  padding: 24px;
+  color: var(--text);
+
+  h1 {
+    font-size: 22px;
+  }
+
+  fieldset {
+    margin: 24px 0 12px;
+    padding: 0;
+    border: 0;
+  }
+
+  label {
+    display: grid;
+    gap: 8px;
+    margin: 16px 0;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+  }
+}
+
+@media (max-width: 420px) {
+  .sidePanel {
+    padding: 10px;
+
+    .headerActions {
+      justify-content: flex-start;
+    }
+  }
+}
