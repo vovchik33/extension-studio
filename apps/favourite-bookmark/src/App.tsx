@@ -81,6 +81,7 @@ function BookmarkBrowser({
   const [loadError, setLoadError] = useState<string>();
   const [preferenceError, setPreferenceError] = useState(false);
   const [bookmarkError, setBookmarkError] = useState(false);
+  const [splitError, setSplitError] = useState<"unsupported" | "failed">();
   const [viewError, setViewError] = useState(false);
   const [settingsError, setSettingsError] = useState(false);
   const [reloadVersion, setReloadVersion] = useState(0);
@@ -310,6 +311,7 @@ function BookmarkBrowser({
 
   async function openBookmark(url: string) {
     setBookmarkError(false);
+    setSplitError(undefined);
     try {
       const response = await chrome.runtime.sendMessage({
         type: "bookmark:open-url",
@@ -322,6 +324,31 @@ function BookmarkBrowser({
     } catch (error) {
       console.error("Could not open bookmark:", error);
       setBookmarkError(true);
+    }
+  }
+
+  async function openSplitBookmark(url: string) {
+    setBookmarkError(false);
+    setSplitError(undefined);
+    if (!("createSplit" in chrome.tabs) || typeof chrome.tabs.createSplit !== "function") {
+      setSplitError("unsupported");
+      return;
+    }
+    try {
+      if (windowId === undefined) {
+        throw new Error("Could not identify the current browser window.");
+      }
+      const response = await chrome.runtime.sendMessage({
+        type: "bookmark:open-split",
+        url,
+        windowId,
+      });
+      if (!response?.ok) {
+        throw new Error(response?.error || "Could not open split view.");
+      }
+    } catch (error) {
+      console.error("Could not open bookmark in split view:", error);
+      setSplitError("failed");
     }
   }
 
@@ -542,6 +569,21 @@ function BookmarkBrowser({
                     </span>
                     <span className={styles.bookmarkUrl}>{bookmark.url}</span>
                   </button>
+                  <button
+                    className={styles.splitButton}
+                    type="button"
+                    disabled={windowId === undefined}
+                    aria-label={`${t("bookmark.openSplit")}: ${bookmark.title || bookmark.url}`}
+                    title={t("bookmark.openSplit")}
+                    onClick={() => void openSplitBookmark(bookmark.url ?? "")}
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"
+                      strokeLinejoin="round" aria-hidden="true" focusable="false">
+                      <rect x="3" y="4" width="18" height="16" rx="2" />
+                      <path d="M12 4v16" />
+                    </svg>
+                  </button>
                 </li>
               ))}
             </ul>
@@ -568,6 +610,11 @@ function BookmarkBrowser({
         </label>
         {bookmarkError && (
           <p className={styles.error} role="alert">{t("bookmark.openFailed")}</p>
+        )}
+        {splitError && (
+          <p className={styles.error} role="alert">
+            {t(splitError === "unsupported" ? "bookmark.splitUnsupported" : "bookmark.splitFailed")}
+          </p>
         )}
       </footer>
     </main>

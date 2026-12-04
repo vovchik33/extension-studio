@@ -7,6 +7,9 @@ test("worker persists preferences and routes bookmark opening through Chrome API
   let stored = { bookmarkPreferences: { displayMode: "sidepanel" } };
   let popup = "src/popup/index.html";
   let openPanelOnActionClick = false;
+  let activeTabs = [{ id: 42, splitViewId: -1 }];
+  let createError;
+  let updateError;
 
   globalThis.chrome = {
     runtime: {
@@ -41,8 +44,19 @@ test("worker persists preferences and routes bookmark opening through Chrome API
       close: async (options) => calls.push(["sidePanel.close", options]),
     },
     tabs: {
-      create: async (options) => calls.push(["tabs.create", options]),
-      update: async (options) => calls.push(["tabs.update", options]),
+      create: async (options) => {
+        calls.push(["tabs.create", options]);
+        if (createError) throw createError;
+      },
+      createSplit: async () => {},
+      query: async (options) => {
+        calls.push(["tabs.query", options]);
+        return activeTabs;
+      },
+      update: async (...args) => {
+        calls.push(["tabs.update", ...args]);
+        if (updateError) throw updateError;
+      },
     },
     windows: { WINDOW_ID_CURRENT: -2 },
   };
@@ -106,6 +120,77 @@ test("worker persists preferences and routes bookmark opening through Chrome API
   assert.ok(calls.some(([name, options]) =>
     name === "tabs.update" && options.url === "https://current.example/",
   ));
+
+  calls.length = 0;
+  response = undefined;
+  assert.equal(listeners.message(
+    { type: "bookmark:open-split", url: "https://split.example/", windowId: 7 },
+    {},
+    (value) => (response = value),
+  ), true);
+  await new Promise((resolve) => setTimeout(resolve, 0));
+  assert.deepEqual(response, { ok: true });
+  assert.deepEqual(calls, [
+    ["tabs.query", { active: true, windowId: 7 }],
+    ["tabs.create", { url: "https://split.example/", windowId: 7, splitWithTabId: 42 }],
+  ]);
+  assert.equal(stored.bookmarkPreferences.openInNewTab, false);
+
+  const requestSplit = async (url = "https://split.example/") => {
+    let result;
+    calls.length = 0;
+    listeners.message(
+      { type: "bookmark:open-split", url, windowId: 7 },
+      {},
+      (value) => (result = value),
+    );
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    return result;
+  };
+  activeTabs = [{ id: 42, splitViewId: 0 }];
+  assert.deepEqual(await requestSplit("https://replacement.example/"), { ok: true });
+  assert.deepEqual(calls, [
+    ["tabs.query", { active: true, windowId: 7 }],
+    ["tabs.update", 42, { url: "https://replacement.example/" }],
+  ]);
+  assert.equal(stored.bookmarkPreferences.openInNewTab, false);
+
+  const originalError = console.error;
+  console.error = () => {};
+  try {
+    delete chrome.tabs.createSplit;
+    assert.equal((await requestSplit()).ok, false);
+    assert.deepEqual(calls, []);
+    chrome.tabs.createSplit = async () => {};
+    assert.equal((await requestSplit("javascript:alert(1)")).ok, false);
+    assert.deepEqual(calls, []);
+    activeTabs = [];
+    assert.equal((await requestSplit()).ok, false);
+    assert.deepEqual(calls, [["tabs.query", { active: true, windowId: 7 }]]);
+    activeTabs = [{ id: 42, splitViewId: 0 }];
+    updateError = new Error("Could not update tab");
+    let failed = await requestSplit();
+    assert.equal(failed.ok, false);
+    assert.equal(failed.error, "Could not update tab");
+    assert.deepEqual(calls, [
+      ["tabs.query", { active: true, windowId: 7 }],
+      ["tabs.update", 42, { url: "https://split.example/" }],
+    ]);
+    updateError = undefined;
+    activeTabs = [{ id: 42, splitViewId: -1 }];
+    createError = new Error("Could not create split");
+    failed = await requestSplit();
+    assert.equal(failed.ok, false);
+    assert.equal(failed.error, "Could not create split");
+    createError = undefined;
+  } finally {
+    console.error = originalError;
+  }
+  assert.equal(listeners.message(
+    { type: "bookmark:open-split", url: "https://example.com/", windowId: -1 },
+    {},
+    () => {},
+  ), undefined);
 
   response = undefined;
   listeners.message(

@@ -23,6 +23,11 @@ type WorkerMessage =
       type: "bookmark:open-url";
       url: string;
       openInNewTab: boolean;
+    }
+  | {
+      type: "bookmark:open-split";
+      url: string;
+      windowId: number;
     };
 
 let operationQueue = Promise.resolve();
@@ -88,17 +93,42 @@ function savePreferences(patch: Partial<BookmarkPreferences>) {
   return enqueue(() => updatePreferences(patch));
 }
 
-async function openBookmark(url: string, openInNewTab: boolean) {
+function parseBookmarkUrl(url: string) {
   const parsedUrl = new URL(url);
   if (parsedUrl.protocol === "javascript:" || parsedUrl.protocol === "data:") {
     throw new Error("This bookmark uses an unsupported URL scheme.");
   }
+  return parsedUrl.href;
+}
 
+async function openBookmark(url: string, openInNewTab: boolean) {
+  const parsedUrl = parseBookmarkUrl(url);
   if (openInNewTab) {
-    await chrome.tabs.create({ url: parsedUrl.href, active: true });
+    await chrome.tabs.create({ url: parsedUrl, active: true });
   } else {
-    await chrome.tabs.update({ url: parsedUrl.href });
+    await chrome.tabs.update({ url: parsedUrl });
   }
+}
+
+async function openSplitBookmark(url: string, windowId: number) {
+  const parsedUrl = parseBookmarkUrl(url);
+  if (!("createSplit" in chrome.tabs) || typeof chrome.tabs.createSplit !== "function") {
+    throw new Error("Split view requires Chrome 155 or newer.");
+  }
+  const [activeTab] = await chrome.tabs.query({ active: true, windowId });
+  if (typeof activeTab?.id !== "number" || activeTab.id < 0) {
+    throw new Error("Could not identify the active tab.");
+  }
+  if (typeof activeTab.splitViewId === "number" && activeTab.splitViewId >= 0) {
+    await chrome.tabs.update(activeTab.id, { url: parsedUrl });
+    return;
+  }
+  const properties: chrome.tabs.CreateProperties = {
+    url: parsedUrl,
+    windowId,
+    splitWithTabId: activeTab.id,
+  };
+  await chrome.tabs.create(properties);
 }
 
 function isWorkerMessage(message: unknown): message is WorkerMessage {
@@ -112,6 +142,11 @@ function isWorkerMessage(message: unknown): message is WorkerMessage {
   }
   if (candidate.type === "bookmark:open-popup") {
     return typeof candidate.windowId === "number" &&
+      Number.isInteger(candidate.windowId) && candidate.windowId >= 0;
+  }
+  if (candidate.type === "bookmark:open-split") {
+    return typeof candidate.url === "string" &&
+      typeof candidate.windowId === "number" &&
       Number.isInteger(candidate.windowId) && candidate.windowId >= 0;
   }
   return (
@@ -161,6 +196,12 @@ chrome.runtime.onMessage.addListener((message: unknown, _sender, sendResponse) =
           await chrome.sidePanel.close({ windowId: message.windowId });
           await chrome.action.openPopup({ windowId: message.windowId });
         });
+        sendResponse({ ok: true });
+        return;
+      }
+
+      if (message.type === "bookmark:open-split") {
+        await openSplitBookmark(message.url, message.windowId);
         sendResponse({ ok: true });
         return;
       }
