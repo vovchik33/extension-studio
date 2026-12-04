@@ -101,6 +101,12 @@ function parseBookmarkUrl(url: string) {
   return parsedUrl.href;
 }
 
+class CloseSplitTabError extends Error {
+  constructor(cause: unknown) {
+    super("The bookmark opened, but the previous tab could not be closed.", { cause });
+  }
+}
+
 async function openBookmark(url: string, openInNewTab: boolean) {
   const parsedUrl = parseBookmarkUrl(url);
   if (openInNewTab) {
@@ -120,7 +126,12 @@ async function openSplitBookmark(url: string, windowId: number) {
     throw new Error("Could not identify the active tab.");
   }
   if (typeof activeTab.splitViewId === "number" && activeTab.splitViewId >= 0) {
-    await chrome.tabs.update(activeTab.id, { url: parsedUrl });
+    await chrome.tabs.create({ url: parsedUrl, windowId, active: true });
+    try {
+      await chrome.tabs.remove(activeTab.id);
+    } catch (error) {
+      throw new CloseSplitTabError(error);
+    }
     return;
   }
   const properties: chrome.tabs.CreateProperties = {
@@ -213,6 +224,7 @@ chrome.runtime.onMessage.addListener((message: unknown, _sender, sendResponse) =
       sendResponse({
         ok: false,
         error: error instanceof Error ? error.message : "The request failed.",
+        ...(error instanceof CloseSplitTabError ? { code: "close-split-tab-failed" } : {}),
       });
     }
   })();

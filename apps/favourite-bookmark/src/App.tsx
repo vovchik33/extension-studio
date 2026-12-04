@@ -13,6 +13,7 @@ import {
 } from "./bookmarks";
 import { themes, languageOptions } from "./config";
 import { useUi } from "./hooks/useUi";
+import { watchActiveSplit } from "./activeSplit";
 import styles from "./App.module.scss";
 
 type AppPage = "popup" | "options";
@@ -81,12 +82,13 @@ function BookmarkBrowser({
   const [loadError, setLoadError] = useState<string>();
   const [preferenceError, setPreferenceError] = useState(false);
   const [bookmarkError, setBookmarkError] = useState(false);
-  const [splitError, setSplitError] = useState<"unsupported" | "failed">();
+  const [splitError, setSplitError] = useState<"unsupported" | "failed" | "closeFailed">();
   const [viewError, setViewError] = useState(false);
   const [settingsError, setSettingsError] = useState(false);
   const [reloadVersion, setReloadVersion] = useState(0);
   const loadRequest = useRef(0);
   const [windowId, setWindowId] = useState<number>();
+  const [activeSplit, setActiveSplit] = useState<boolean>();
   const [switchingView, setSwitchingView] = useState(true);
   const [isScrolling, setIsScrolling] = useState(false);
   const scrollIdleTimeout = useRef<number | undefined>(undefined);
@@ -115,6 +117,14 @@ function BookmarkBrowser({
     thumb.style.height = `${thumbHeight}px`;
     thumb.style.transform = `translateY(${top}px)`;
   }, []);
+
+  useEffect(() => {
+    if (windowId === undefined) return;
+    return watchActiveSplit(windowId, setActiveSplit, (error) => {
+      console.error("Could not identify the active tab:", error);
+      setSplitError("failed");
+    });
+  }, [windowId]);
 
   function handleListScroll() {
     updateScrollThumb();
@@ -344,6 +354,11 @@ function BookmarkBrowser({
         windowId,
       });
       if (!response?.ok) {
+        if (response?.code === "close-split-tab-failed") {
+          console.error("Could not close the previous split tab:", response.error);
+          setSplitError("closeFailed");
+          return;
+        }
         throw new Error(response?.error || "Could not open split view.");
       }
     } catch (error) {
@@ -572,16 +587,22 @@ function BookmarkBrowser({
                   <button
                     className={styles.splitButton}
                     type="button"
-                    disabled={windowId === undefined}
-                    aria-label={`${t("bookmark.openSplit")}: ${bookmark.title || bookmark.url}`}
-                    title={t("bookmark.openSplit")}
+                    disabled={windowId === undefined || activeSplit === undefined}
+                    aria-label={`${t(activeSplit ? "bookmark.replaceSplitWithTab" : "bookmark.openSplit")}: ${bookmark.title || bookmark.url}`}
+                    title={t(activeSplit ? "bookmark.replaceSplitWithTab" : "bookmark.openSplit")}
                     onClick={() => void openSplitBookmark(bookmark.url ?? "")}
                   >
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
                       stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"
                       strokeLinejoin="round" aria-hidden="true" focusable="false">
-                      <rect x="3" y="4" width="18" height="16" rx="2" />
-                      <path d="M12 4v16" />
+                      {activeSplit ? (
+                        <path d="M4 12h16M14 6l6 6-6 6" />
+                      ) : (
+                        <>
+                          <rect x="3" y="4" width="18" height="16" rx="2" />
+                          <path d="M12 4v16" />
+                        </>
+                      )}
                     </svg>
                   </button>
                 </li>
@@ -613,7 +634,7 @@ function BookmarkBrowser({
         )}
         {splitError && (
           <p className={styles.error} role="alert">
-            {t(splitError === "unsupported" ? "bookmark.splitUnsupported" : "bookmark.splitFailed")}
+            {t(splitError === "unsupported" ? "bookmark.splitUnsupported" : splitError === "closeFailed" ? "bookmark.splitCloseFailed" : "bookmark.splitFailed")}
           </p>
         )}
       </footer>

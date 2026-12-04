@@ -9,7 +9,7 @@ test("worker persists preferences and routes bookmark opening through Chrome API
   let openPanelOnActionClick = false;
   let activeTabs = [{ id: 42, splitViewId: -1 }];
   let createError;
-  let updateError;
+  let removeError;
 
   globalThis.chrome = {
     runtime: {
@@ -49,13 +49,16 @@ test("worker persists preferences and routes bookmark opening through Chrome API
         if (createError) throw createError;
       },
       createSplit: async () => {},
+      remove: async (tabId) => {
+        calls.push(["tabs.remove", tabId]);
+        if (removeError) throw removeError;
+      },
       query: async (options) => {
         calls.push(["tabs.query", options]);
         return activeTabs;
       },
       update: async (...args) => {
         calls.push(["tabs.update", ...args]);
-        if (updateError) throw updateError;
       },
     },
     windows: { WINDOW_ID_CURRENT: -2 },
@@ -151,7 +154,8 @@ test("worker persists preferences and routes bookmark opening through Chrome API
   assert.deepEqual(await requestSplit("https://replacement.example/"), { ok: true });
   assert.deepEqual(calls, [
     ["tabs.query", { active: true, windowId: 7 }],
-    ["tabs.update", 42, { url: "https://replacement.example/" }],
+    ["tabs.create", { url: "https://replacement.example/", windowId: 7, active: true }],
+    ["tabs.remove", 42],
   ]);
   assert.equal(stored.bookmarkPreferences.openInNewTab, false);
 
@@ -168,15 +172,25 @@ test("worker persists preferences and routes bookmark opening through Chrome API
     assert.equal((await requestSplit()).ok, false);
     assert.deepEqual(calls, [["tabs.query", { active: true, windowId: 7 }]]);
     activeTabs = [{ id: 42, splitViewId: 0 }];
-    updateError = new Error("Could not update tab");
+    createError = new Error("Could not create tab");
     let failed = await requestSplit();
     assert.equal(failed.ok, false);
-    assert.equal(failed.error, "Could not update tab");
+    assert.equal(failed.error, "Could not create tab");
     assert.deepEqual(calls, [
       ["tabs.query", { active: true, windowId: 7 }],
-      ["tabs.update", 42, { url: "https://split.example/" }],
+      ["tabs.create", { url: "https://split.example/", windowId: 7, active: true }],
     ]);
-    updateError = undefined;
+    createError = undefined;
+    removeError = new Error("Could not remove tab");
+    failed = await requestSplit();
+    assert.equal(failed.ok, false);
+    assert.equal(failed.code, "close-split-tab-failed");
+    assert.deepEqual(calls, [
+      ["tabs.query", { active: true, windowId: 7 }],
+      ["tabs.create", { url: "https://split.example/", windowId: 7, active: true }],
+      ["tabs.remove", 42],
+    ]);
+    removeError = undefined;
     activeTabs = [{ id: 42, splitViewId: -1 }];
     createError = new Error("Could not create split");
     failed = await requestSplit();
